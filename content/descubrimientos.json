@@ -1,6 +1,25 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
+    {
+      "id": "guinos-red-dead-florida",
+      "date": "2026-11-29",
+      "cat": "reference",
+      "title": {
+        "es": "Guiños a Red Dead y a leyendas de Florida repartidos por Leónida",
+        "en": "Nods to Red Dead and Florida legends scattered around Leonida"
+      },
+      "text": {
+        "es": "Según ComicBook, una lista de guiños incluye el sombrero de Arthur Morgan en un mercadillo de Port Gellhorn y al Skunk Ape, la versión de Florida de Bigfoot, cerca del lago Cottonmouth. Son hallazgos de jugadores y Rockstar no los ha comentado. Sin spoilers.",
+        "en": "According to ComicBook, a list of nods includes Arthur Morgan's hat at a yard sale in Port Gellhorn and the Skunk Ape, Florida's Bigfoot, near Cottonmouth Lake. They're player finds and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "ComicBook.com",
+          "url": "https://comicbook.com/gaming/list/5-more-gta-6-easter-eggs-references-you-dont-want-to-miss/"
+        }
+      ]
+    },
     {
       "id": "alinea-53-millones",
       "date": "2026-11-28",

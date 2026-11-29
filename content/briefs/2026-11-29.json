@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-29",
+  "title": "Informes de cierres y apagones de consola con GTA VI: sin pruebas de que dañe el equipo",
+  "summary": "Techgenyz recoge quejas de cierres en PS5 y Xbox, aunque nada indica que el juego dañe consolas sanas. Además, un vídeo falso de IA sobre Mandy circula como si fuera real.",
+  "lead": "Tras el primer parche siguen los avisos de cierres en consola, pero sin pruebas de daño al equipo. Y ojo con un vídeo romántico generado con IA que se hace pasar por una escena del juego.",
+  "stories": [
+    {
+      "tag": "Aviso",
+      "title": "Jugadores de PS5 y Xbox cuentan cierres y apagones con GTA VI; no hay pruebas de que dañe la consola",
+      "change": "Según Techgenyz, hay jugadores que cuentan cierres del juego, apagones y consolas que no arrancan en PS5 y Xbox Series X. No hay pruebas de que GTA VI dañe consolas que funcionan bien y ni Sony, Microsoft ni Rockstar han comentado.",
+      "plain": "Si tu consola se apaga jugando, no eres el único, pero por ahora no hay confirmación de que el juego la estropee.",
+      "sources": [
+        {
+          "name": "Techgenyz",
+          "url": "https://techgenyz.com/gta-6-console-crashes/"
+        },
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/176033-gta-6-crashes-and-console-shutdowns-reported-on-ps5-and-xbox.html"
+        }
+      ],
+      "detail": "VGTimes recoge la opinión de técnicos de reparación que apuntan a una posible causa, como el calor, sin pruebas concluyentes. Si te pasa, actualiza el juego y el sistema, mantén la consola ventilada y contacta con el soporte oficial. Lo seguimos en parches y problemas.",
+      "why": "Te ayuda a actuar con calma ante un fallo que hoy no tiene causa confirmada."
+    },
+    {
+      "tag": "Aviso",
+      "title": "Un vídeo de «ligar con Mandy» en GTA VI es falso: está hecho con IA",
+      "change": "Según ComicBook, un vídeo viral que muestra que se puede llevar a Mandy a casa tras 17 intentos no es real: está generado con IA y enseña algo imposible en el juego. Rockstar no ha incluido nada así.",
+      "plain": "Si ves un clip del juego que parece demasiado bueno, comprueba que no esté hecho con IA antes de compartirlo.",
+      "sources": [
+        {
+          "name": "ComicBook.com",
+          "url": "https://comicbook.com/gaming/news/can-you-actually-take-mandy-home-in-gta-6-viral-romance-video-explained/"
+        }
+      ],
+      "detail": "Sin spoilers. No enlazamos ni reproducimos el vídeo. Los clips falsos se difunden rápido y confunden a quien aún no ha jugado. Fíate de vídeos con autor y fuente verificables.",
+      "why": "Evita compartir un clip falso como si fuera una escena del juego."
+    }
+  ],
+  "biggest": 0,
+  "more": [],
+  "rumors": [
+    {
+      "title": "Un periodista de Bloomberg cree que podría haber ampliaciones de historia o mapa junto al modo online",
+      "change": "Según Notebookcheck, Jason Schreier, de Bloomberg, cree posible que Rockstar saque ampliaciones de historia o de mapa junto al modo online. Es una opinión, no un plan confirmado; Rockstar no ha dicho nada.",
+      "plain": "Un periodista conocido cree que podría haber contenido extra, pero es una suposición y no hay anuncio.",
+      "reliability": "baja",
+      "who": "Jason Schreier (Bloomberg), según Notebookcheck",
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Insider-hints-GTA-6-story-or-map-expansions-could-release-alongside-online-mode.1462534.0.html"
+        }
+      ],
+      "detail": "Schreier tiene buen historial como periodista, pero aquí da su impresión y no una información concreta. Rockstar no ha anunciado fecha para el modo online ni contenido extra. Cuando lo haga, lo contaremos aquí.",
+      "why": "Anticipa qué podría llegar tras el lanzamiento, aunque aún sin confirmar."
+    }
+  ],
+  "posts": [
+    "Jugadores de PS5 y Xbox cuentan cierres y apagones con GTA VI, según Techgenyz. No hay pruebas de que dañe consolas sanas. Actualiza el juego y ventila la consola. 🎮",
+    "Cuidado: el vídeo de «llevar a Mandy a casa» tras 17 intentos en GTA VI es falso y está hecho con IA, según ComicBook. Comprueba la fuente antes de compartir. 🛡️",
+    "Jason Schreier cree que Rockstar podría lanzar ampliaciones de historia o mapa junto al online, según Notebookcheck. Es una opinión, sin anuncio oficial. 🗺️"
+  ],
+  "context": [
+    {
+      "title": "Alinea estima 53 millones de copias vendidas de GTA VI y 4.700 millones de dólares (estimación)",
+      "text": "Forbes lo recogió el 27 de noviembre; Rockstar solo dio la cifra del primer día.",
+      "date": "2026-11-27",
+      "sources": [
+        {
+          "name": "Forbes",
+          "url": "https://forbes.com/sites/paultassi/2026/11/27/gta-6-is-already-one-of-the-best-selling-games-ever-says-report"
+        }
+      ]
+    },
+    {
+      "title": "El primer parche de GTA VI corrige varios cierres, pero no todos",
+      "text": "Yahoo Tech detalló la actualización 01.002.002 del 23 de noviembre.",
+      "date": "2026-11-23",
+      "sources": [
+        {
+          "name": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/rockstar-announces-gta-vi-updates-182154058.html"
+        }
+      ]
+    }
+  ],
+  "en": {
+    "title": "Reports of crashes and console shutdowns with GTA VI: no evidence it damages hardware",
+    "summary": "Techgenyz relays complaints of crashes on PS5 and Xbox, though nothing suggests the game damages healthy consoles. Also, a fake AI video about Mandy is going around as if real.",
+    "lead": "After the first patch, crash reports on console continue, but with no evidence of hardware damage. And beware of an AI-generated romance video posing as a scene from the game.",
+    "stories": [
+      {
+        "tag": "Heads-up",
+        "title": "PS5 and Xbox players report crashes and shutdowns with GTA VI; no evidence it damages consoles",
+        "change": "According to Techgenyz, some players report game crashes, shutdowns and consoles that won't boot on PS5 and Xbox Series X. There's no evidence GTA VI damages working consoles, and Sony, Microsoft and Rockstar haven't commented.",
+        "plain": "If your console shuts off while playing, you're not alone, but there's no confirmation the game breaks it.",
+        "detail": "VGTimes relays repair technicians' view pointing to a possible cause, such as heat, with no conclusive evidence. If it happens to you, update the game and system, keep the console ventilated and contact official support. We track it in patches and issues.",
+        "why": "It helps you act calmly on a fault with no confirmed cause today."
+      },
+      {
+        "tag": "Heads-up",
+        "title": "A video of \"taking Mandy home\" in GTA VI is fake: it's made with AI",
+        "change": "According to ComicBook, a viral video showing you can take Mandy home after 17 attempts isn't real: it's AI-generated and shows something impossible in the game. Rockstar has included nothing like it.",
+        "plain": "If you see a game clip that looks too good to be true, check it isn't AI-made before sharing it.",
+        "detail": "No spoilers. We don't link or play the video. Fake clips spread fast and confuse people who haven't played yet. Trust videos with verifiable authors and sources.",
+        "why": "It keeps you from sharing a fake clip as if it were a scene from the game."
+      }
+    ],
+    "more": [],
+    "rumors": [
+      {
+        "title": "A Bloomberg journalist thinks story or map expansions could come alongside the online mode",
+        "change": "According to Notebookcheck, Bloomberg's Jason Schreier thinks Rockstar could release story or map expansions alongside the online mode. It's an opinion, not a confirmed plan; Rockstar hasn't said anything.",
+        "plain": "A well-known journalist thinks extra content could come, but it's a guess and nothing is announced.",
+        "detail": "Schreier has a good track record as a reporter, but here he gives an impression, not specific information. Rockstar hasn't announced a date for the online mode or extra content. When it does, we'll report it here.",
+        "why": "It anticipates what could arrive after launch, though still unconfirmed.",
+        "who": "Jason Schreier (Bloomberg), per Notebookcheck"
+      }
+    ],
+    "posts": [
+      "PS5 and Xbox players report crashes and shutdowns with GTA VI, per Techgenyz. No evidence it damages healthy consoles. Update the game and keep your console ventilated. 🎮",
+      "Careful: the \"take Mandy home\" video after 17 attempts in GTA VI is fake and AI-made, per ComicBook. Check the source before sharing. 🛡️",
+      "Jason Schreier thinks Rockstar could release story or map expansions alongside online, per Notebookcheck. It's an opinion, with no official announcement. 🗺️"
+    ],
+    "context": [
+      {
+        "title": "Alinea estimates 53 million GTA VI copies sold and $4.7 billion (estimate)",
+        "text": "Forbes reported it on November 27; Rockstar has only given the day-one figure."
+      },
+      {
+        "title": "GTA VI's first patch fixes several crashes, but not all",
+        "text": "Yahoo Tech detailed the November 23 update 01.002.002."
+      }
+    ]
+  }
+}
