@@ -1,0 +1,141 @@
+{
+  "date": "2026-11-30",
+  "title": "Las guías de trucos de GTA VI no coinciden en varios requisitos y secuencias",
+  "summary": "Infobae, Eurogamer y otras guías discrepan en requisitos de desbloqueo de trucos. Además, GTAboom propone limpiar la caché de PS5 si el clima sigue congelado.",
+  "lead": "Con cerca de 61 trucos en las guías, los medios aún no se ponen de acuerdo en cómo desbloquear algunos. Y para el clima congelado circula una guía casera, sin confirmar por Rockstar.",
+  "stories": [
+    {
+      "tag": "Aviso",
+      "title": "Las guías de trucos de GTA VI discrepan en requisitos y secuencias de varios códigos",
+      "change": "Infobae da requisitos distintos en dos guías (25 medallas de plata o de oro) para el truco de munición, y GamesRadar y Red Bull no dan las mismas secuencias en algunos. El del dinero (250.000 $, al acabar la historia) es el que más coincide.",
+      "plain": "Si un truco no te funciona, puede que la guía que usas se equivoque. Los códigos se desbloquean jugando y no todos están confirmados.",
+      "sources": [
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/27/trucos-de-gta-6-lista-de-codigos-y-como-activarlos/"
+        },
+        {
+          "name": "Eurogamer España",
+          "url": "https://www.eurogamer.es/gta-6-trucos-todos-codigos-cheats-grand-theft-auto-vi-como-introducirlos-playstation-5-xbox-cuando-puedo-usarlos"
+        },
+        {
+          "name": "GamesRadar",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+        }
+      ],
+      "detail": "En nuestra página de trucos solo marcamos como confirmados los que coinciden en al menos dos fuentes; los demás salen «en comprobación». Los trucos desactivan trofeos y guardado automático mientras están activos. Es contenido del modo historia, sin spoilers.",
+      "why": "Evita perder tiempo con requisitos o códigos mal copiados."
+    },
+    {
+      "tag": "Aviso",
+      "title": "GTAboom propone limpiar la caché de PS5 si el clima de GTA VI sigue congelado",
+      "change": "Según GTAboom, hay una guía de cinco pasos para limpiar la caché de PS5 en el caso de que el clima de GTA VI siga atascado tras el parche. Es un truco de jugadores: Rockstar no lo ha recomendado ni confirmado que funcione.",
+      "plain": "Si el clima no cambia, esta guía casera podría ayudar a algunos, pero no está confirmada por Rockstar.",
+      "sources": [
+        {
+          "name": "GTAboom",
+          "url": "https://www.gtaboom.com/how-to-fix-stuck-weather-in-gta-6-19a7"
+        }
+      ],
+      "detail": "Gamerant sigue contando que el sistema del clima falla para muchos jugadores una semana después. Haz copia de tus partidas antes de tocar nada en la consola. Lo seguimos en la sección de parches y problemas.",
+      "why": "Da una pista a quien tiene el clima congelado, aunque aún sin respaldo oficial."
+    }
+  ],
+  "biggest": 0,
+  "more": [],
+  "rumors": [
+    {
+      "title": "Archivos de la tienda de Xbox sugieren que historia y online serían descargas separadas",
+      "change": "Según Notebookcheck, archivos de la Xbox Store apuntan a que los modos historia y online de GTA VI podrían descargarse por separado. Ni Rockstar ni Microsoft lo han confirmado.",
+      "plain": "Podría pasar que el online sea una descarga aparte, pero por ahora es solo un indicio sin confirmar.",
+      "reliability": "baja",
+      "who": "Archivos de la Xbox Store, según Notebookcheck",
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Insider-hints-GTA-6-story-or-map-expansions-could-release-alongside-online-mode.1462534.0.html"
+        }
+      ],
+      "detail": "Es una interpretación de datos de la tienda, no un anuncio. Rockstar no ha dado fecha del modo online. Cuando lo haga, lo contaremos aquí y lo recogeremos en la guía de GTA 6 Online.",
+      "why": "Anticipa cómo podría llegar el online, aunque aún sin confirmar."
+    }
+  ],
+  "posts": [
+    "Las guías de trucos de GTA VI no coinciden en varios requisitos y secuencias: Infobae, Eurogamer y GamesRadar difieren. Aquí solo damos por buenos los que coinciden en 2 fuentes. 🎮",
+    "¿Clima congelado en GTA VI? GTAboom propone una guía de cinco pasos para limpiar la caché de PS5, pero Rockstar no la ha confirmado. Haz copia de tus partidas antes. 🌦️",
+    "Archivos de la Xbox Store sugieren que historia y online de GTA VI podrían ser descargas separadas, según Notebookcheck. Es un indicio, sin confirmar por Rockstar ni Microsoft. 📦"
+  ],
+  "context": [
+    {
+      "title": "Jugadores de PS5 y Xbox cuentan cierres y apagones con GTA VI; no hay pruebas de que dañe la consola",
+      "text": "Techgenyz lo recogió el 28 de noviembre; ni Sony, Microsoft ni Rockstar han comentado.",
+      "date": "2026-11-28",
+      "sources": [
+        {
+          "name": "Techgenyz",
+          "url": "https://techgenyz.com/gta-6-console-crashes/"
+        }
+      ]
+    },
+    {
+      "title": "Alinea estima 53 millones de copias vendidas de GTA VI (estimación)",
+      "text": "Forbes lo recogió el 27 de noviembre; Rockstar solo dio la cifra del primer día.",
+      "date": "2026-11-27",
+      "sources": [
+        {
+          "name": "Forbes",
+          "url": "https://forbes.com/sites/paultassi/2026/11/27/gta-6-is-already-one-of-the-best-selling-games-ever-says-report"
+        }
+      ]
+    }
+  ],
+  "en": {
+    "title": "GTA VI cheat guides disagree on several requirements and sequences",
+    "summary": "Infobae, Eurogamer and other guides disagree on cheat unlock requirements. Also, GTAboom suggests clearing the PS5 cache if the weather stays stuck.",
+    "lead": "With around 61 cheats in the guides, outlets still don't agree on how to unlock some. And for the stuck weather, a homemade guide is going around, unconfirmed by Rockstar.",
+    "stories": [
+      {
+        "tag": "Heads-up",
+        "title": "GTA VI cheat guides disagree on requirements and sequences for several codes",
+        "change": "Infobae gives different requirements in two guides (25 silver or gold medals) for the ammo cheat, and GamesRadar and Red Bull don't give the same sequences for some. The money cheat ($250,000, after the story) is the one that agrees most.",
+        "plain": "If a cheat doesn't work for you, the guide you're using may be wrong. Codes unlock through play and not all are confirmed.",
+        "detail": "On our cheats page we only mark as confirmed those that match in at least two sources; the rest show as \"being checked\". Cheats disable trophies and autosave while active. It's story-mode content, no spoilers.",
+        "why": "It saves you time on badly copied requirements or codes."
+      },
+      {
+        "tag": "Heads-up",
+        "title": "GTAboom suggests clearing the PS5 cache if GTA VI's weather stays stuck",
+        "change": "According to GTAboom, there's a five-step guide to clearing the PS5 cache in case GTA VI's weather stays stuck after the patch. It's a player workaround: Rockstar hasn't recommended it or confirmed it works.",
+        "plain": "If the weather won't change, this homemade guide might help some, but Rockstar hasn't confirmed it.",
+        "detail": "Gamerant still reports the weather system failing for many players a week later. Back up your saves before touching anything on the console. We track it in the patches and issues section.",
+        "why": "It gives a lead to anyone with stuck weather, though without official backing."
+      }
+    ],
+    "more": [],
+    "rumors": [
+      {
+        "title": "Xbox Store files suggest story and online would be separate downloads",
+        "change": "According to Notebookcheck, Xbox Store files point to GTA VI's story and online modes possibly downloading separately. Neither Rockstar nor Microsoft has confirmed it.",
+        "plain": "Online might be a separate download, but for now it's only an unconfirmed hint.",
+        "detail": "It's an interpretation of store data, not an announcement. Rockstar hasn't given a date for the online mode. When it does, we'll report it here and in the GTA 6 Online guide.",
+        "why": "It hints at how online could arrive, though still unconfirmed.",
+        "who": "Xbox Store files, per Notebookcheck"
+      }
+    ],
+    "posts": [
+      "GTA VI cheat guides disagree on several requirements and sequences: Infobae, Eurogamer and GamesRadar differ. Here we only accept those matching in 2 sources. 🎮",
+      "Stuck weather in GTA VI? GTAboom suggests a five-step PS5 cache-clearing guide, but Rockstar hasn't confirmed it. Back up your saves first. 🌦️",
+      "Xbox Store files suggest GTA VI story and online could be separate downloads, per Notebookcheck. It's a hint, unconfirmed by Rockstar or Microsoft. 📦"
+    ],
+    "context": [
+      {
+        "title": "PS5 and Xbox players report crashes and shutdowns with GTA VI; no evidence it damages consoles",
+        "text": "Techgenyz reported it on November 28; Sony, Microsoft and Rockstar haven't commented."
+      },
+      {
+        "title": "Alinea estimates 53 million GTA VI copies sold (estimate)",
+        "text": "Forbes reported it on November 27; Rockstar has only given the day-one figure."
+      }
+    ]
+  }
+}

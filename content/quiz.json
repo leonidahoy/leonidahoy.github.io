@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "count": 10,
   "items": [
     {
@@ -378,6 +378,60 @@
       "x": {
         "es": "Según Yahoo Noticias hay 61 trucos, que se desbloquean con retos del juego. Solo se conocen unos 21 códigos y, mientras un truco está activo, se desactivan trofeos y guardado automático.",
         "en": "According to Yahoo Noticias there are 61 cheats, unlocked through in-game challenges. Only about 21 codes are known and, while a cheat is active, trophies and autosave are disabled."
+      }
+    },
+    {
+      "id": "parche-numero",
+      "link": "patches",
+      "q": {
+        "es": "¿Qué versión tiene el primer parche de GTA VI en PS5, publicado el 23 de noviembre?",
+        "en": "What version is GTA VI's first PS5 patch, released on November 23?"
+      },
+      "o": {
+        "es": [
+          "01.000.001",
+          "01.002.002",
+          "02.000.000",
+          "01.010.100"
+        ],
+        "en": [
+          "01.000.001",
+          "01.002.002",
+          "02.000.000",
+          "01.010.100"
+        ]
+      },
+      "a": 1,
+      "x": {
+        "es": "Es la actualización 01.002.002 (1.0.2.2 en Xbox Series X|S), que corrige cierres, autoguardado y llamadas de teléfono, pero no el error CE-108255-1.",
+        "en": "It's update 01.002.002 (1.0.2.2 on Xbox Series X|S), which fixes crashes, autosave and phone calls, but not error CE-108255-1."
+      }
+    },
+    {
+      "id": "primer-dia",
+      "link": "news",
+      "q": {
+        "es": "¿Cuánto dijo Rockstar que facturó GTA VI el primer día, incluidas reservas?",
+        "en": "How much did Rockstar say GTA VI earned on day one, preorders included?"
+      },
+      "o": {
+        "es": [
+          "1.000 millones de dólares",
+          "2.360 millones de dólares",
+          "3.790 millones de dólares",
+          "4.700 millones de dólares"
+        ],
+        "en": [
+          "$1 billion",
+          "$2.36 billion",
+          "$3.79 billion",
+          "$4.7 billion"
+        ]
+      },
+      "a": 2,
+      "x": {
+        "es": "Rockstar dio 3.790 millones de dólares en el primer día. Los 4.700 millones son una estimación de Alinea Analytics ocho días después.",
+        "en": "Rockstar gave $3.79 billion on day one. The $4.7 billion is an Alinea Analytics estimate eight days later."
       }
     }
   ]

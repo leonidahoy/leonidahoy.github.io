@@ -1,6 +1,32 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "id": "detalles-virales-3-dias",
+      "url": "https://www.youtube.com/watch?v=tDRSdLTcZCU",
+      "lang": "en",
+      "date": "2026-11-30",
+      "cat": "explore",
+      "title": "GTA 6 in 3 Days: The Most Viral Details Everyone Missed",
+      "by": null,
+      "note": {
+        "es": "Un repaso a detalles del juego que se hicieron virales y que muchos pasaron por alto.",
+        "en": "A roundup of viral game details many people overlooked."
+      }
+    },
+    {
+      "id": "cuanto-dinero-llevas",
+      "url": "https://www.youtube.com/shorts/Olqf1NjeKK0",
+      "lang": "en",
+      "date": "2026-11-30",
+      "cat": "humor",
+      "title": "how much do y’all have in GTA 6 so far?",
+      "by": null,
+      "note": {
+        "es": "Un short que pregunta a la comunidad cuánto dinero lleva en el juego, en tono desenfadado.",
+        "en": "A short asking the community how much money they have in the game, in a light tone."
+      }
+    },
     {
       "id": "gta-espanol-latino",
       "url": "https://www.tiktok.com/@elarcade_del_wero/video/7680380449310444821",
