@@ -1,11 +1,44 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "status": {
     "level": "watch",
-    "es": "Ya hay una primera actualización con notas oficiales (01.002.002, 23 de noviembre) que corrige varios cierres y el autoguardado, pero no el error CE-108255-1 que cierra el juego en algunas PS5, según Notebookcheck.",
-    "en": "There's a first update with official notes (01.002.002, November 23) that fixes several crashes and autosave, but not error CE-108255-1, which closes the game on some PS5s, according to Notebookcheck."
+    "es": "La segunda actualización (01.003.000, 30 de noviembre) arregla, según sus notas, el clima, bloqueos de progreso y un fallo de fps en Xbox. Falta comprobar si resuelve los problemas abiertos, como el error CE-108255-1 de PS5.",
+    "en": "The second update (01.003.000, November 30) fixes, per its notes, weather, progress blockers and an Xbox frame-rate bug. It remains to be seen whether it resolves open issues such as PS5 error CE-108255-1."
   },
   "entries": [
+    {
+      "id": "update-01-003-000",
+      "date": "2026-11-30",
+      "type": "update",
+      "state": "notes",
+      "version": "01.003.000",
+      "platforms": [
+        "ps5",
+        "xbox"
+      ],
+      "title": {
+        "es": "Segunda actualización posterior al lanzamiento (01.003.000)",
+        "en": "Second post-launch update (01.003.000)"
+      },
+      "text": {
+        "es": "Rockstar la publicó el 30 de noviembre: unos 1,18 GB en PS5 y 2,34 GB en Xbox. Según las notas arregla problemas del clima (lluvia y huracanes), bloqueos que impedían avanzar en todos los capítulos, marcadores de misión que faltaban, un fallo de fps en Xbox tras reanudar, intereses de BuckMe sin pagar y ropa que desaparecía del vestidor. Las fuentes consultadas no mencionan el error CE-108255-1 de PS5. Sigue sin modo de 60 fps.",
+        "en": "Rockstar released it on November 30: about 1.18 GB on PS5 and 2.34 GB on Xbox. According to the notes it fixes weather problems (rain and hurricanes), blockers that stopped progress in every chapter, missing mission markers, an Xbox frame-rate bug after resuming, unpaid BuckMe interest and clothes vanishing from the wardrobe. The sources we checked don't mention PS5 error CE-108255-1. Still no 60 fps mode."
+      },
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/"
+        },
+        {
+          "name": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Update-01-003-000-Patch-Notes-PS5-Xbox-1561471/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/rockstar-games-addresses-weather-related-issues-in-new-gta-6-update/"
+        }
+      ]
+    },
     {
       "id": "graficos-peores",
       "date": "2026-11-28",

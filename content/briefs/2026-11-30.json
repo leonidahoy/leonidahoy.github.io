@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
-  "title": "Las guías de trucos de GTA VI no coinciden en varios requisitos y secuencias",
-  "summary": "Infobae, Eurogamer y otras guías discrepan en requisitos de desbloqueo de trucos. Además, GTAboom propone limpiar la caché de PS5 si el clima sigue congelado.",
-  "lead": "Con cerca de 61 trucos en las guías, los medios aún no se ponen de acuerdo en cómo desbloquear algunos. Y para el clima congelado circula una guía casera, sin confirmar por Rockstar.",
+  "title": "Rockstar publica la actualización 1.003.000 de GTA VI: clima, bloqueos de progreso y fallos en Xbox",
+  "summary": "La segunda actualización de GTA VI arregla el clima, bloqueos de progreso en todos los capítulos y un fallo de fps en Xbox. Las guías de trucos, además, no coinciden en requisitos.",
+  "lead": "Rockstar ha lanzado la 1.003.000, más larga que la primera. Mantén el juego actualizado; las guías de trucos y el clima congelado siguen en la sección de avisos.",
   "stories": [
     {
       "tag": "Aviso",
@@ -42,7 +42,30 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Actualización",
+      "title": "Rockstar publica la actualización 1.003.000 de GTA VI para PS5 y Xbox Series X|S",
+      "change": "Según Vice y PC Games Hardware, la 1.003.000 llega hoy: arregla problemas del clima (lluvia y huracanes), bloqueos de progreso en todos los capítulos, marcadores de misión que faltaban y un fallo de fps en Xbox. Pesa 1,18 GB en PS5 y 2,34 GB en Xbox.",
+      "plain": "Hay un parche nuevo que corrige varios fallos del clima y de las misiones. Descárgalo y comprueba si te funciona.",
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/"
+        },
+        {
+          "name": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Update-01-003-000-Patch-Notes-PS5-Xbox-1561471/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/rockstar-games-addresses-weather-related-issues-in-new-gta-6-update/"
+        }
+      ],
+      "detail": "También corrige intereses de BuckMe que no se pagaban y ropa que desaparecía del vestidor. El juego sigue apuntando a 30 fps, sin modo de 60. Las fuentes consultadas no mencionan el error CE-108255-1 de PS5, así que lo damos como no confirmado. Lo detallamos en parches y problemas.",
+      "why": "Puede arreglar el clima congelado y los bloqueos que te impedían avanzar."
+    }
+  ],
   "rumors": [
     {
       "title": "Archivos de la tienda de Xbox sugieren que historia y online serían descargas separadas",
@@ -90,9 +113,9 @@
     }
   ],
   "en": {
-    "title": "GTA VI cheat guides disagree on several requirements and sequences",
-    "summary": "Infobae, Eurogamer and other guides disagree on cheat unlock requirements. Also, GTAboom suggests clearing the PS5 cache if the weather stays stuck.",
-    "lead": "With around 61 cheats in the guides, outlets still don't agree on how to unlock some. And for the stuck weather, a homemade guide is going around, unconfirmed by Rockstar.",
+    "title": "Rockstar releases GTA VI update 1.003.000: weather, progress blockers and Xbox fixes",
+    "summary": "GTA VI's second update fixes weather, progress blockers in every chapter and an Xbox frame-rate bug. Also, cheat guides disagree on requirements.",
+    "lead": "Rockstar has released 1.003.000, longer than the first. Keep the game updated; cheat guides and stuck weather stay in the heads-up section.",
     "stories": [
       {
         "tag": "Heads-up",
@@ -111,7 +134,16 @@
         "why": "It gives a lead to anyone with stuck weather, though without official backing."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Update",
+        "title": "Rockstar releases GTA VI update 1.003.000 for PS5 and Xbox Series X|S",
+        "change": "According to Vice and PC Games Hardware, 1.003.000 arrives today: it fixes weather problems (rain and hurricanes), progress blockers in every chapter, missing mission markers and an Xbox frame-rate bug. It's 1.18 GB on PS5 and 2.34 GB on Xbox.",
+        "plain": "There's a new patch fixing several weather and mission bugs. Download it and see if it works for you.",
+        "detail": "It also fixes BuckMe interest not being paid and owned clothes vanishing from the wardrobe. The game still targets 30 fps, with no 60 fps mode. The sources we checked don't mention PS5 error CE-108255-1, so we treat it as unconfirmed. Details in patches and issues.",
+        "why": "It may fix the stuck weather and the blockers that kept you from progressing."
+      }
+    ],
     "rumors": [
       {
         "title": "Xbox Store files suggest story and online would be separate downloads",
