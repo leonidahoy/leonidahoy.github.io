@@ -1,6 +1,25 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "items": [
+    {
+      "id": "undead-nightmare-garaje",
+      "date": "2026-12-01",
+      "cat": "reference",
+      "title": {
+        "es": "Un guiño a Red Dead: Undead Nightmare en un garaje de Rialto Islands",
+        "en": "A Red Dead: Undead Nightmare nod in a Rialto Islands garage"
+      },
+      "text": {
+        "es": "Según KeenGamer, los jugadores han encontrado en un garaje de Rialto Islands una pintura en la pared que remite al DLC zombi de Red Dead Redemption. Es un hallazgo de la comunidad y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to KeenGamer, players have found a wall painting in a Rialto Islands garage that points to Red Dead Redemption's zombie DLC. It's a community find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
+        }
+      ]
+    },
     {
       "id": "guinos-red-dead-florida",
       "date": "2026-11-29",

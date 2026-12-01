@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "status": {
     "level": "watch",
     "es": "La segunda actualización (01.003.000, 30 de noviembre) arregla, según sus notas, el clima, bloqueos de progreso y un fallo de fps en Xbox. Falta comprobar si resuelve los problemas abiertos, como el error CE-108255-1 de PS5.",
@@ -21,8 +21,8 @@
         "en": "Second post-launch update (01.003.000)"
       },
       "text": {
-        "es": "Rockstar la publicó el 30 de noviembre: unos 1,18 GB en PS5 y 2,34 GB en Xbox. Según las notas arregla problemas del clima (lluvia y huracanes), bloqueos que impedían avanzar en todos los capítulos, marcadores de misión que faltaban, un fallo de fps en Xbox tras reanudar, intereses de BuckMe sin pagar y ropa que desaparecía del vestidor. Las fuentes consultadas no mencionan el error CE-108255-1 de PS5. Sigue sin modo de 60 fps.",
-        "en": "Rockstar released it on November 30: about 1.18 GB on PS5 and 2.34 GB on Xbox. According to the notes it fixes weather problems (rain and hurricanes), blockers that stopped progress in every chapter, missing mission markers, an Xbox frame-rate bug after resuming, unpaid BuckMe interest and clothes vanishing from the wardrobe. The sources we checked don't mention PS5 error CE-108255-1. Still no 60 fps mode."
+        "es": "Rockstar la publicó el 30 de noviembre (1,18 GB en PS5, 2,34 GB en Xbox). Según Make Tech Easier lista 117 arreglos: clima (lluvia y huracanes), bloqueos de progreso en todos los capítulos, marcadores de misión, un fallo de fps en Xbox, intereses de BuckMe y ropa del vestidor. En PS5 se despliega por tercios. No menciona el error CE-108255-1. Sin modo de 60 fps.",
+        "en": "Rockstar released it on November 30 (1.18 GB on PS5, 2.34 GB on Xbox). According to Make Tech Easier it lists 117 fixes: weather (rain and hurricanes), progress blockers in every chapter, mission markers, an Xbox frame-rate bug, BuckMe interest and wardrobe clothes. On PS5 it rolls out in thirds. It doesn't mention error CE-108255-1. No 60 fps mode."
       },
       "sources": [
         {
@@ -36,6 +36,10 @@
         {
           "name": "Insider Gaming",
           "url": "https://insider-gaming.com/rockstar-games-addresses-weather-related-issues-in-new-gta-6-update/"
+        },
+        {
+          "name": "Make Tech Easier",
+          "url": "https://maketecheasier.com/gta-6-update-117-fixes/"
         }
       ]
     },
