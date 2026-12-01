@@ -58,6 +58,21 @@
       ],
       "detail": "Schreier tiene buen historial como periodista, pero aquí no da detalles. Rockstar no ha anunciado ampliaciones ni fecha para el online. Cuando lo haga, lo contaremos aquí.",
       "why": "Anticipa que habrá contenido tras el lanzamiento, aunque sin forma ni fecha."
+    },
+    {
+      "title": "Schreier: Rockstar planea construir sus próximos juegos sobre la base técnica de GTA VI",
+      "change": "Según Mezha, Jason Schreier, de Bloomberg, dice que Rockstar planea reutilizar los sistemas de GTA VI para futuros juegos, en lugar de empezar de cero. Es una opinión de un periodista; Rockstar no lo ha confirmado.",
+      "plain": "Un periodista conocido cree que los próximos juegos de Rockstar aprovecharán lo que se ha hecho en GTA VI. No hay anuncio.",
+      "reliability": "media",
+      "who": "Jason Schreier (Bloomberg), según Mezha",
+      "sources": [
+        {
+          "name": "Mezha",
+          "url": "https://mezha.net/eng/news/mezha-b645fb221cb6191ffdfd7383_schreier_says_rockstar/"
+        }
+      ],
+      "detail": "Mezha cuenta lo que dijo Schreier y no aporta documentos. Rockstar no ha anunciado su siguiente proyecto. Cuando lo haga, lo contaremos aquí.",
+      "why": "Da pistas sobre el futuro del estudio, aunque sin confirmar."
     }
   ],
   "posts": [
@@ -120,6 +135,14 @@
         "detail": "Schreier has a good track record as a reporter, but gives no details here. Rockstar hasn't announced expansions or a date for online. When it does, we'll report it here.",
         "why": "It anticipates post-launch content, though without form or date.",
         "who": "Jason Schreier (Bloomberg), per GameRant"
+      },
+      {
+        "title": "Schreier: Rockstar plans to build its next games on GTA VI's technical foundation",
+        "change": "According to Mezha, Bloomberg's Jason Schreier says Rockstar plans to reuse GTA VI's systems for future games rather than starting from scratch. It's a journalist's view; Rockstar hasn't confirmed it.",
+        "plain": "A well-known journalist thinks Rockstar's next games will build on what was made for GTA VI. Nothing is announced.",
+        "detail": "Mezha relays what Schreier said and provides no documents. Rockstar hasn't announced its next project. When it does, we'll report it here.",
+        "why": "It hints at the studio's future, though unconfirmed.",
+        "who": "Jason Schreier (Bloomberg), per Mezha"
       }
     ],
     "posts": [
