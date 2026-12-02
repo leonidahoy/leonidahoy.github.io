@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-02",
+  "title": "Tras la 1.003.000, GamingBible repasa los fallos que Rockstar aún no ha arreglado en GTA VI",
+  "summary": "Según GamingBible, la 1.003.000 deja sin resolver varios fallos, y jugadores cuentan cierres en PS5 y retardo de mando en Xbox. Además, una guía detalla el puzle del cangrejo gigante.",
+  "lead": "El segundo gran parche arregla mucho, pero no todo. Si te sigue fallando algo, no eres el único. Y los secretos de Leónida siguen apareciendo.",
+  "stories": [
+    {
+      "tag": "Aviso",
+      "title": "Tras la 1.003.000, GamingBible repasa los fallos que Rockstar aún no ha arreglado en GTA VI",
+      "change": "Según GamingBible, el parche 1.003.000 deja sin resolver varios fallos. Jugadores cuentan en redes que siguen los cierres en algunas PS5, que hay retardo de mando en Xbox Series X y que desaparece ropa tras instalarlo. Rockstar no ha comentado esos casos.",
+      "plain": "Si tras el parche sigues con problemas, es normal: no todo está arreglado y Rockstar no ha dado fecha del próximo.",
+      "sources": [
+        {
+          "name": "GamingBible",
+          "url": "https://www.gamingbible.com/news/gta-6-update-930087001-rockstar-missing-fixes-532588-20261201"
+        },
+        {
+          "name": "SavePoint",
+          "url": "https://savepointmag.com/2026/12/01/gta-6-update-fixes-stuck-weather-patch-notes/"
+        }
+      ],
+      "detail": "Son informes de jugadores, no mediciones, y SavePoint recoge las notas oficiales con los arreglos que sí incluye. Mantén juego y sistema actualizados y guarda a mano con frecuencia. Lo seguimos en parches y problemas.",
+      "why": "Te ayuda a saber si tu fallo es conocido y qué esperar del siguiente parche."
+    },
+    {
+      "tag": "Mapa",
+      "title": "Una guía detalla el puzle del cangrejo gigante en la estación de investigación de Pelican Valley",
+      "change": "Según Mobalytics, en la estación de investigación de Pelican Valley hay un puzle de varios pasos con un cangrejo gigante. Al completarlo se consigue un arma única y se desbloquea un animal legendario, Karkinos. Rockstar no lo ha comentado.",
+      "plain": "Si te gusta explorar, hay un secreto con recompensa en Pelican Valley. Es un hallazgo de jugadores, no oficial.",
+      "sources": [
+        {
+          "name": "Mobalytics",
+          "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-giant-crab-easter-egg"
+        }
+      ],
+      "detail": "Sin spoilers de la historia. No detallamos los pasos para no estropear el hallazgo; la guía los explica. Es una guía de una web especializada, y las ubicaciones pueden variar con parches. Lo recogemos también en secretos.",
+      "why": "Es un secreto con premio que pide explorar el mapa."
+    }
+  ],
+  "biggest": 0,
+  "more": [],
+  "rumors": [
+    {
+      "title": "El último parche podría contener referencias a una versión oficial de PC para 2027",
+      "change": "Según Sportskeeda, la actualización 930.087.001 podría contener, sin querer, referencias a una versión oficial de PC prevista para 2027. Es una lectura de datos del parche y Rockstar no ha anunciado versión de PC.",
+      "plain": "Alguien cree haber visto pistas de PC en el parche, pero Rockstar no ha dicho nada. No hay versión oficial para PC por ahora.",
+      "reliability": "baja",
+      "who": "Lectura de datos del parche, según Sportskeeda",
+      "sources": [
+        {
+          "name": "Sportskeeda",
+          "url": "https://tech.sportskeeda.com/gaming-news/news-gta-6-latest-update-might-ve-leaked-official-pc-release-2027"
+        }
+      ],
+      "detail": "Interpretar archivos de un parche es poco fiable y no confirma planes. Un rumor de GamesBeat ya situaba PC en el primer trimestre de 2027, sin confirmación de Rockstar. Evita descargas de ports «no oficiales».",
+      "why": "Alimenta el rumor de PC en 2027, aunque sin confirmar."
+    }
+  ],
+  "posts": [
+    "Tras el parche 1.003.000, GamingBible repasa los fallos que Rockstar aún no ha arreglado en GTA VI. Hay jugadores con cierres en PS5 y retardo de mando en Xbox, sin comentario oficial. 🛠️",
+    "Una guía de Mobalytics detalla un puzle con un cangrejo gigante en la estación de investigación de Pelican Valley que da un arma única. Es un hallazgo de jugadores. 🦀",
+    "Sportskeeda dice que el último parche podría contener referencias a una versión de PC en 2027. Es una lectura de datos y Rockstar no ha anunciado nada. 🖥️"
+  ],
+  "context": [
+    {
+      "title": "La actualización 1.003.000 de GTA VI trae 117 arreglos y se despliega por tercios en PS5",
+      "text": "Make Tech Easier lo recogió el 1 de diciembre.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Make Tech Easier",
+          "url": "https://maketecheasier.com/gta-6-update-117-fixes/"
+        }
+      ]
+    },
+    {
+      "title": "Jugadores encuentran un guiño a Red Dead: Undead Nightmare en un garaje de Rialto Islands",
+      "text": "KeenGamer lo recogió el 1 de diciembre.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
+        }
+      ]
+    }
+  ],
+  "en": {
+    "title": "After 1.003.000, GamingBible reviews the bugs Rockstar still hasn't fixed in GTA VI",
+    "summary": "According to GamingBible, 1.003.000 leaves several bugs unresolved, and players report PS5 crashes and Xbox input lag. Also, a guide details the giant crab puzzle.",
+    "lead": "The second big patch fixes a lot, but not everything. If something still breaks for you, you're not alone. And Leonida's secrets keep appearing.",
+    "stories": [
+      {
+        "tag": "Heads-up",
+        "title": "After 1.003.000, GamingBible reviews the bugs Rockstar still hasn't fixed in GTA VI",
+        "change": "According to GamingBible, patch 1.003.000 leaves several bugs unresolved. Players say on social media that crashes continue on some PS5s, that Xbox Series X has input lag and that clothes vanish after installing it. Rockstar hasn't commented on those cases.",
+        "plain": "If you still have problems after the patch, that's normal: not everything is fixed and Rockstar hasn't given a date for the next one.",
+        "detail": "These are player reports, not measurements, and SavePoint relays the official notes with the fixes it does include. Keep game and system updated and save manually often. We track it in patches and issues.",
+        "why": "It helps you know whether your bug is known and what to expect from the next patch."
+      },
+      {
+        "tag": "Map",
+        "title": "A guide details the giant crab puzzle at Pelican Valley's research station",
+        "change": "According to Mobalytics, Pelican Valley's research station has a multi-step puzzle with a giant crab. Completing it earns a unique weapon and unlocks a legendary animal, Karkinos. Rockstar hasn't commented.",
+        "plain": "If you like exploring, there's a secret with a reward in Pelican Valley. It's a player find, not official.",
+        "detail": "No story spoilers. We don't detail the steps so as not to spoil the find; the guide explains them. It's a guide from a specialist site, and locations can change with patches. We also list it in secrets.",
+        "why": "It's a secret with a prize that calls for exploring the map."
+      }
+    ],
+    "more": [],
+    "rumors": [
+      {
+        "title": "The latest patch may contain references to an official PC version for 2027",
+        "change": "According to Sportskeeda, update 930.087.001 may inadvertently contain references to an official PC version planned for 2027. It's a reading of patch data and Rockstar hasn't announced a PC version.",
+        "plain": "Someone thinks they saw PC hints in the patch, but Rockstar hasn't said anything. There's no official PC version for now.",
+        "detail": "Interpreting a patch's files is unreliable and doesn't confirm plans. A GamesBeat rumor already put PC in Q1 2027, unconfirmed by Rockstar. Avoid \"unofficial\" port downloads.",
+        "why": "It feeds the PC-in-2027 rumor, though unconfirmed.",
+        "who": "Reading of patch data, per Sportskeeda"
+      }
+    ],
+    "posts": [
+      "After patch 1.003.000, GamingBible reviews the bugs Rockstar still hasn't fixed in GTA VI. Some players report PS5 crashes and Xbox input lag, with no official comment. 🛠️",
+      "A Mobalytics guide details a giant crab puzzle at Pelican Valley's research station that rewards a unique weapon. It's a player find. 🦀",
+      "Sportskeeda says the latest patch may contain references to a PC version in 2027. It's a reading of data and Rockstar hasn't announced anything. 🖥️"
+    ],
+    "context": [
+      {
+        "title": "GTA VI update 1.003.000 brings 117 fixes and rolls out in thirds on PS5",
+        "text": "Make Tech Easier reported it on December 1."
+      },
+      {
+        "title": "Players find a nod to Red Dead: Undead Nightmare in a Rialto Islands garage",
+        "text": "KeenGamer reported it on December 1."
+      }
+    ]
+  }
+}

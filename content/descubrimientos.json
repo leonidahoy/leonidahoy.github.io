@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "id": "cangrejo-gigante-pelican",
+      "date": "2026-12-02",
+      "cat": "secret",
+      "title": {
+        "es": "Un puzle con un cangrejo gigante en la estación de investigación de Pelican Valley",
+        "en": "A giant crab puzzle at Pelican Valley's research station"
+      },
+      "text": {
+        "es": "Según Mobalytics, la estación de investigación de Pelican Valley esconde un puzle de varios pasos con un cangrejo gigante. Al completarlo hay un arma única y se desbloquea el animal legendario Karkinos. Es un hallazgo de jugadores; sin spoilers.",
+        "en": "According to Mobalytics, Pelican Valley's research station hides a multi-step puzzle with a giant crab. Completing it gives a unique weapon and unlocks the legendary animal Karkinos. It's a player find; no spoilers."
+      },
+      "sources": [
+        {
+          "name": "Mobalytics",
+          "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-giant-crab-easter-egg"
+        }
+      ]
+    },
     {
       "id": "undead-nightmare-garaje",
       "date": "2026-12-01",

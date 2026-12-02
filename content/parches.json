@@ -1,11 +1,35 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "status": {
     "level": "watch",
     "es": "La segunda actualización (01.003.000, 30 de noviembre) arregla, según sus notas, el clima, bloqueos de progreso y un fallo de fps en Xbox. Falta comprobar si resuelve los problemas abiertos, como el error CE-108255-1 de PS5.",
     "en": "The second update (01.003.000, November 30) fixes, per its notes, weather, progress blockers and an Xbox frame-rate bug. It remains to be seen whether it resolves open issues such as PS5 error CE-108255-1."
   },
   "entries": [
+    {
+      "id": "fallos-tras-1-003-000",
+      "date": "2026-12-02",
+      "type": "issue",
+      "state": "open",
+      "platforms": [
+        "ps5",
+        "xbox"
+      ],
+      "title": {
+        "es": "Siguen fallos tras la 1.003.000: cierres en PS5 y retardo de mando en Xbox",
+        "en": "Problems persist after 1.003.000: PS5 crashes and Xbox input lag"
+      },
+      "text": {
+        "es": "Según GamingBible, la 1.003.000 deja sin resolver varios fallos. Jugadores cuentan en redes que algunas PS5 siguen cerrándose, que hay retardo de mando en Xbox Series X y que desaparece ropa. Son informes de jugadores y Rockstar no ha comentado.",
+        "en": "According to GamingBible, 1.003.000 leaves several bugs unresolved. Players say on social media that some PS5s still crash, that Xbox Series X has input lag and that clothes vanish. These are player reports and Rockstar hasn't commented."
+      },
+      "sources": [
+        {
+          "name": "GamingBible",
+          "url": "https://www.gamingbible.com/news/gta-6-update-930087001-rockstar-missing-fixes-532588-20261201"
+        }
+      ]
+    },
     {
       "id": "update-01-003-000",
       "date": "2026-11-30",
