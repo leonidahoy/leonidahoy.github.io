@@ -38,7 +38,22 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Estudio",
+      "title": "Un responsable de diseño de Rockstar dice que el mapa de Leónida se construyó pensando en usos futuros",
+      "change": "Según PC Games Hardware, que cita a Kotaku, Stephen Donkin, vicepresidente de diseño de Rockstar, explicó que el mapa se construyó a largo plazo y que algunas zonas se reservan para futuros contenidos. No anunció ampliaciones concretas.",
+      "plain": "Rockstar dice que parte del mapa aún no se usa y podría servir para contenido futuro, aunque no hay nada anunciado.",
+      "sources": [
+        {
+          "name": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Ungenutzte-Gebiete-koennten-kuenftig-fuer-neue-Inhalte-wichtig-werden-1561622/"
+        }
+      ],
+      "detail": "La fuente está en alemán y resume una entrevista a Kotaku, que no hemos visto. Es una declaración general y no incluye fechas ni detalles de contenido. No incluimos citas literales. Sin spoilers.",
+      "why": "Da una pista sobre cómo Rockstar piensa crecer el juego."
+    }
+  ],
   "rumors": [
     {
       "title": "El último parche podría contener referencias a una versión oficial de PC para 2027",
@@ -54,6 +69,21 @@
       ],
       "detail": "Interpretar archivos de un parche es poco fiable y no confirma planes. Un rumor de GamesBeat ya situaba PC en el primer trimestre de 2027, sin confirmación de Rockstar. Evita descargas de ports «no oficiales».",
       "why": "Alimenta el rumor de PC en 2027, aunque sin confirmar."
+    },
+    {
+      "title": "Jugadores especulan con contenido festivo tras un anuncio de radio por Acción de Gracias",
+      "change": "Según VGTimes, un anuncio de radio de Acción de Gracias dentro del juego ha llevado a jugadores a especular con eventos o contenido de temporada ligados a fiestas reales. Rockstar no ha confirmado nada.",
+      "plain": "Un anuncio del juego sobre una fiesta real ha hecho pensar a algunos que habrá eventos de temporada, pero es solo una teoría.",
+      "reliability": "baja",
+      "who": "Especulación de jugadores, según VGTimes",
+      "sources": [
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/176513-gta-6s-thanksgiving-radio-ad-hints-at-holiday-themed-game-content.html"
+        }
+      ],
+      "detail": "Un anuncio de radio no prueba contenido nuevo y puede ser un simple detalle ambiental. Rockstar no ha anunciado eventos de temporada. Cuando lo haga, lo contaremos aquí.",
+      "why": "Muestra qué espera la comunidad para las fiestas, aunque sin confirmar."
     }
   ],
   "posts": [
@@ -107,7 +137,16 @@
         "why": "It's a secret with a prize that calls for exploring the map."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Studio",
+        "title": "A Rockstar design lead says Leonida's map was built with future uses in mind",
+        "change": "According to PC Games Hardware, citing Kotaku, Rockstar design VP Stephen Donkin explained the map was built for the long term and some areas are reserved for future content. He announced no specific expansions.",
+        "plain": "Rockstar says part of the map isn't used yet and could serve future content, though nothing is announced.",
+        "detail": "The source is in German and summarizes a Kotaku interview we haven't seen. It's a general statement with no dates or content details. We include no direct quotes. No spoilers.",
+        "why": "It hints at how Rockstar plans to grow the game."
+      }
+    ],
     "rumors": [
       {
         "title": "The latest patch may contain references to an official PC version for 2027",
@@ -116,6 +155,14 @@
         "detail": "Interpreting a patch's files is unreliable and doesn't confirm plans. A GamesBeat rumor already put PC in Q1 2027, unconfirmed by Rockstar. Avoid \"unofficial\" port downloads.",
         "why": "It feeds the PC-in-2027 rumor, though unconfirmed.",
         "who": "Reading of patch data, per Sportskeeda"
+      },
+      {
+        "title": "Players speculate about holiday content after a Thanksgiving radio ad",
+        "change": "According to VGTimes, an in-game Thanksgiving radio ad has led players to speculate about seasonal events or content tied to real holidays. Rockstar hasn't confirmed anything.",
+        "plain": "An in-game ad about a real holiday has made some think seasonal events are coming, but it's only a theory.",
+        "detail": "A radio ad doesn't prove new content and may be just an ambient detail. Rockstar hasn't announced seasonal events. When it does, we'll report it here.",
+        "why": "It shows what the community expects for the holidays, though unconfirmed.",
+        "who": "Player speculation, per VGTimes"
       }
     ],
     "posts": [
