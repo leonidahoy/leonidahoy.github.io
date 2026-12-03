@@ -120,9 +120,11 @@ Verifica con `node scripts/check-clips.mjs` hasta que diga «✓ clips.json list
 7. Verifica con `node scripts/check-trucos.mjs` hasta que diga «✓ trucos.json listo» y sigue con los pasos 7, 9 y 10 (incluye `content/trucos.json` en el commit con `git add content`). En la respuesta, di qué trucos has añadido o confirmado.
 8. Si hay trucos nuevos, también pueden ser noticia del día en el resumen (con sus fuentes), por ejemplo: «Descubren el truco de … en GTA 6».
 
-## Guías (`content/guias.json`): consejos, dinero, radio, duración…
+## Guías (`content/guias.json`): preguntas frecuentes, consejos, dinero, radio, duración…
 
-Son páginas que no caducan y atraen visitas de Google. **No hace falta buscar nada extra** para ellas:
+Secciones admitidas: `tips`, `methods`, `stations`, `bars`, `facts` y `text` (texto propio: `{"type":"text","title":{es,en},"body":{"es":["párrafo","## Subtítulo",…],"en":[…]}}`).
+
+Son páginas que no caducan y atraen visitas de Google. Además del mantenimiento por turnos de cada mañana (ver «Calidad» en las reglas de AdSense):
 - Si en tus búsquedas del día aparece un **dato nuevo y confirmado** que afecta a una guía (por ejemplo, Rockstar confirma más emisoras, una cifra de duración oficial o un método de dinero nuevo del modo historia), actualiza esa guía en **español e inglés**, añade la fuente a su `sources` y pon `updated` con la fecha de hoy.
 - Escribe con tus palabras, sin spoilers de la historia (nada de nombres de misiones ni giros) y sin nada del modo online, glitches o mods.
 - No cambies los `slug` (romperían los enlaces). `node scripts/build.mjs` valida que no falte ningún texto en ningún idioma.
@@ -159,6 +161,12 @@ La web vive de la publicidad de Google AdSense y debe ser 100 % legal. Si una no
 - Marcas: «GTA», «Rockstar» y nombres del juego solo para identificar de qué se habla. Nunca sugieras que la web es oficial.
 
 El verificador (`check-brief.mjs`) bloquea enlaces y palabras de riesgo y citas largas; si te avisa, reescribe o quita ese elemento.
+
+**Calidad (AdSense rechazó la web una vez por «contenido de poco valor»)**
+- **Nada de grupos que publican builds o copias filtradas** del juego (tipo «un grupo dice haber soltado una build de Xbox»), ni de ports o versiones no oficiales salvo como aviso al consumidor o noticia de una acción legal. Ni siquiera como rumor.
+- Cada historia tiene que **aportar algo propio**: `plain` (qué significa para quien juega) y `detail`/`why` con contexto real (qué hacer, a qué afecta, qué no se sabe). Si solo puedes repetir el titular de otro medio, no la publiques.
+- Las fichas sueltas de cada noticia (`/noticias/…`, `/rumores/…`) están fuera de Google a propósito (`noindex`): lo que se indexa son los **resúmenes del día**, las **guías** y las **herramientas**. No lo cambies.
+- **Mantenimiento de guías (cada mañana, una guía, por turnos)**: elige la guía con `updated` más antiguo de `content/guias.json` y mejórala de verdad en español e inglés: corrige lo que haya cambiado, añade una pregunta útil a su `faq` o un párrafo propio en una sección `"type": "text"` (consejos prácticos, cómo organizarse, qué evitar…). Como mucho **1 búsqueda** extra; cualquier cifra nueva necesita **2 fuentes** y se añade a `sources`. Pon `updated` con la fecha de hoy. Si no hay nada que mejore la guía de verdad, no la toques (cambiar la fecha sin cambiar el contenido está prohibido).
 
 ## Reglas de contenido (obligatorias)
 

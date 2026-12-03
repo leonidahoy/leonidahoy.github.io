@@ -1,6 +1,304 @@
 {
   "guides": [
     {
+      "id": "faq",
+      "icon": "book",
+      "updated": "2026-12-03",
+      "slug": {
+        "es": "preguntas-frecuentes-gta-6",
+        "en": "gta-6-faq"
+      },
+      "short": {
+        "es": "Precio, PC, fps, Online y más",
+        "en": "Price, PC, fps, Online and more"
+      },
+      "title": {
+        "es": "GTA 6: preguntas frecuentes (precio, plataformas, PC, fps y Online)",
+        "en": "GTA 6 FAQ: price, platforms, PC, fps and Online"
+      },
+      "desc": {
+        "es": "Respuestas claras a lo que más se pregunta de GTA 6: en qué consolas está, cuánto cuesta, si sale en PC, si va a 60 fps, qué mejora la PS5 Pro, cuándo llega el Online y cuánto dura. Con fuentes.",
+        "en": "Clear answers to the most common GTA 6 questions: which consoles it's on, what it costs, whether it's on PC, whether it runs at 60 fps, what PS5 Pro adds, when Online arrives and how long it is. With sources."
+      },
+      "h1": {
+        "es": "GTA 6: preguntas frecuentes",
+        "en": "GTA 6: frequently asked questions"
+      },
+      "lead": {
+        "es": "Las dudas que más se repiten, respondidas en una sola página con lo que se sabe a día de hoy. Si algo no está confirmado, lo decimos.",
+        "en": "The questions people ask most, answered on one page with what's known today. If something isn't confirmed, we say so."
+      },
+      "quick": {
+        "es": "GTA 6 salió el 19 de noviembre de 2026 solo en PS5 y Xbox Series X|S. No hay versión de PC anunciada, en consolas apunta a 30 fps, la PS5 Pro añade sombras con trazado de rayos y el modo online todavía no ha llegado.",
+        "en": "GTA 6 launched on November 19, 2026 only on PS5 and Xbox Series X|S. There's no PC version announced, it targets 30 fps on consoles, PS5 Pro adds ray-traced shadows and the online mode hasn't arrived yet."
+      },
+      "sections": [
+        {
+          "type": "facts",
+          "title": {
+            "es": "Lo esencial, de un vistazo",
+            "en": "The essentials at a glance"
+          },
+          "items": [
+            {
+              "s": "ok",
+              "t": {
+                "es": "Salió el 19 de noviembre de 2026",
+                "en": "Released on November 19, 2026"
+              },
+              "d": {
+                "es": "En PS5 y Xbox Series X|S. Se desbloqueó a medianoche, hora local, en cada zona horaria.",
+                "en": "On PS5 and Xbox Series X|S. It unlocked at local midnight in each time zone."
+              }
+            },
+            {
+              "s": "ok",
+              "t": {
+                "es": "79,99 $ la estándar y 99,99 $ la Ultimate (EE. UU.)",
+                "en": "$79.99 standard and $99.99 Ultimate (US)"
+              },
+              "d": {
+                "es": "Son los precios de lanzamiento en Estados Unidos. En España el precio en euros depende de cada tienda.",
+                "en": "These are US launch prices. Prices in other currencies depend on each store."
+              }
+            },
+            {
+              "s": "ok",
+              "t": {
+                "es": "La PS5 Pro añade sombras con trazado de rayos",
+                "en": "PS5 Pro adds ray-traced shadows"
+              },
+              "d": {
+                "es": "Lo explicó Rockstar antes del lanzamiento. La PS5 normal y las Xbox Series no las tienen.",
+                "en": "Rockstar explained it before launch. Base PS5 and Xbox Series consoles don't get them."
+              }
+            },
+            {
+              "s": "no",
+              "t": {
+                "es": "Versión de PC",
+                "en": "PC version"
+              },
+              "d": {
+                "es": "Rockstar no la ha anunciado. Los «ports» no oficiales se basan en archivos filtrados, son ilegales y pueden traer malware.",
+                "en": "Rockstar hasn't announced it. Unofficial \"ports\" rely on leaked files, are illegal and can carry malware."
+              }
+            },
+            {
+              "s": "no",
+              "t": {
+                "es": "Modo online",
+                "en": "Online mode"
+              },
+              "d": {
+                "es": "No llegó con el juego y no tiene fecha oficial. Lo seguimos en su guía.",
+                "en": "It didn't ship with the game and has no official date. We track it in its own guide."
+              }
+            },
+            {
+              "s": "rumor",
+              "t": {
+                "es": "Modo a 60 fps",
+                "en": "60 fps mode"
+              },
+              "d": {
+                "es": "Varios medios dicen que el equipo técnico aún lo estudia. No hay nada anunciado.",
+                "en": "Several outlets say the tech team is still considering it. Nothing has been announced."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "¿Qué consola me conviene para jugar?",
+            "en": "Which console should I play on?"
+          },
+          "body": {
+            "es": [
+              "Si ya tienes una PS5 o una Xbox Series X|S, no hace falta cambiar nada: según la información publicada, el juego apunta a 30 fps estables en todas las consolas, también en la PS5 Pro. La diferencia entre modelos es sobre todo visual, no de fluidez.",
+              "## PS5 Pro",
+              "Es la única que añade sombras con trazado de rayos, según explicó Rockstar. Se nota en la iluminación de calles y edificios, pero no hace que el juego vaya a más fps. Si ya tienes una PS5 normal, no es motivo suficiente para cambiar de consola solo por este juego.",
+              "## Xbox Series S",
+              "Es la versión más modesta de la generación actual, pero el juego está pensado para ella. Microsoft usa precisamente los ajustes de Series S para la versión en la nube.",
+              "## Xbox One y la nube",
+              "Según Microsoft, GTA 6 también se puede jugar en streaming a través de la nube de Xbox en Xbox One y Xbox Series, con la calidad de una Series S. Hace falta una buena conexión y los requisitos de suscripción que marque la tienda de Xbox. En el lanzamiento no estaba previsto en PC, móviles ni televisores. En PS4 no está disponible."
+            ],
+            "en": [
+              "If you already own a PS5 or an Xbox Series X|S, there's no need to change anything: according to published information, the game targets a stable 30 fps on every console, PS5 Pro included. The difference between models is mostly visual, not smoothness.",
+              "## PS5 Pro",
+              "It's the only one that adds ray-traced shadows, as Rockstar explained. You'll notice it in the lighting of streets and buildings, but it doesn't push the game above 30 fps. If you already own a base PS5, it isn't reason enough to upgrade for this game alone.",
+              "## Xbox Series S",
+              "It's the most modest console of the current generation, but the game is built for it. Microsoft uses the Series S settings for the cloud version.",
+              "## Xbox One and the cloud",
+              "According to Microsoft, GTA 6 can also be streamed through Xbox Cloud Gaming on Xbox One and Xbox Series, at Series S quality. You need a good connection and whatever subscription the Xbox store requires. At launch it wasn't planned for PC, phones or TVs. It isn't available on PS4."
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Antes de comprarlo: tres cosas a vigilar",
+            "en": "Before you buy: three things to watch"
+          },
+          "body": {
+            "es": [
+              "## La edición en caja no trae disco",
+              "La versión física es un código de descarga dentro de una caja. Algunos compradores contaron que su código faltaba o ya estaba canjeado, así que compra en tiendas de confianza, guarda el tique y comprueba el código en cuanto lo tengas.",
+              "## Los códigos de PS5 van por regiones",
+              "Según Insider Gaming, los códigos de PS5 están atados a la región de la cuenta, mientras que los de Xbox no lo están. Si compras un código fuera de tu país, asegúrate de que vale para tu cuenta.",
+              "## Ten la consola al día",
+              "Antes del estreno hubo actualizaciones obligatorias del juego, y Sony pidió una del sistema de PS5. Deja la consola encendida en modo reposo con descargas automáticas y te ahorrarás esperas el día que quieras jugar."
+            ],
+            "en": [
+              "## The boxed edition has no disc",
+              "The physical version is a download code inside a box. Some buyers said their code was missing or already redeemed, so buy from trusted stores, keep the receipt and check the code as soon as you get it.",
+              "## PS5 codes are region-locked",
+              "According to Insider Gaming, PS5 codes are tied to your account's region, while Xbox codes aren't. If you buy a code from another country, make sure it works with your account.",
+              "## Keep your console up to date",
+              "There were mandatory game updates before launch, and Sony required a PS5 system update. Leave your console in rest mode with automatic downloads on and you'll avoid waiting on the day you want to play."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿En qué plataformas está GTA 6?",
+            "En PS5 y Xbox Series X|S desde el 19 de noviembre de 2026. También se puede jugar en streaming en Xbox One y Xbox Series a través de la nube de Xbox, según Microsoft. No está en PS4 ni en PC."
+          ],
+          [
+            "¿Sale GTA 6 en PC?",
+            "Rockstar no ha anunciado una versión de PC. Algunos medios hablan de 2027, pero es un rumor. Las versiones no oficiales que circulan son ilegales y pueden traer malware."
+          ],
+          [
+            "¿Cuánto cuesta GTA 6?",
+            "En Estados Unidos salió a 79,99 dólares la edición estándar y a 99,99 la Ultimate. En España el precio en euros depende de cada tienda."
+          ],
+          [
+            "¿GTA 6 va a 60 fps?",
+            "No. Según varios medios, Rockstar apunta a 30 fps estables en consolas, PS5 Pro incluida. Se habla de que el equipo técnico estudia un modo a 60 fps, pero no hay nada anunciado."
+          ],
+          [
+            "¿Qué mejora la PS5 Pro?",
+            "Añade sombras con trazado de rayos, que no tienen ni la PS5 normal ni las Xbox Series. No sube los fps."
+          ],
+          [
+            "¿Tiene modo online?",
+            "Todavía no. GTA 6 salió como juego para un jugador y Rockstar no ha dado fecha para el online. Lo explicamos en la guía «GTA 6 Online: cuándo sale»."
+          ],
+          [
+            "¿Cuánto dura GTA 6?",
+            "Unas 50 horas solo la historia y cerca de 200 para el 100 %, según las estimaciones publicadas. Rockstar no ha dado una cifra oficial."
+          ],
+          [
+            "¿Cuántos trofeos y logros tiene?",
+            "55, con platino incluido en PlayStation, según las listas que publican las guías especializadas."
+          ],
+          [
+            "¿Hay trucos en GTA 6?",
+            "Sí. Se introducen con el móvil del juego y la cruceta, y en GTA 6 se desbloquean superando retos. En nuestra página de trucos están los códigos en los que coinciden las guías."
+          ],
+          [
+            "¿Qué nota tiene GTA 6?",
+            "Las reseñas de la prensa le dieron un 99 en Metacritic, la nota más alta de un juego de Rockstar. La nota de los usuarios es más baja y cambia cada día."
+          ],
+          [
+            "¿Cuántas copias ha vendido?",
+            "Rockstar habló de 32,5 millones de copias vendidas antes del lanzamiento, y Take-Two de unos 3.790 millones de dólares entre reservas y primer día. Las demás cifras que circulan son estimaciones de terceros."
+          ],
+          [
+            "Se me cierra el juego, ¿es normal?",
+            "Tras el lanzamiento hubo muchos reportes de cierres en PS5 y Xbox. Rockstar ha ido publicando parches, como la 1.003.000 con 117 arreglos. Mantén el juego actualizado y guarda a mano a menudo. Lo seguimos en Parches y problemas."
+          ]
+        ],
+        "en": [
+          [
+            "What platforms is GTA 6 on?",
+            "PS5 and Xbox Series X|S since November 19, 2026. It can also be streamed on Xbox One and Xbox Series through Xbox Cloud Gaming, according to Microsoft. It isn't on PS4 or PC."
+          ],
+          [
+            "Is GTA 6 coming to PC?",
+            "Rockstar hasn't announced a PC version. Some outlets mention 2027, but it's a rumor. The unofficial versions going around are illegal and can carry malware."
+          ],
+          [
+            "How much does GTA 6 cost?",
+            "In the US it launched at $79.99 for the standard edition and $99.99 for Ultimate. Prices in other currencies depend on each store."
+          ],
+          [
+            "Does GTA 6 run at 60 fps?",
+            "No. According to several outlets, Rockstar targets a stable 30 fps on consoles, PS5 Pro included. There's talk of the tech team considering a 60 fps mode, but nothing has been announced."
+          ],
+          [
+            "What does PS5 Pro add?",
+            "Ray-traced shadows, which neither the base PS5 nor Xbox Series consoles get. It doesn't raise the frame rate."
+          ],
+          [
+            "Does it have an online mode?",
+            "Not yet. GTA 6 launched as a single-player game and Rockstar hasn't dated the online mode. We explain it in our \"GTA 6 Online release date\" guide."
+          ],
+          [
+            "How long is GTA 6?",
+            "About 50 hours for the story alone and close to 200 for 100%, according to published estimates. Rockstar hasn't given an official figure."
+          ],
+          [
+            "How many trophies and achievements does it have?",
+            "55, including the Platinum on PlayStation, according to the lists published by specialist guides."
+          ],
+          [
+            "Are there cheats in GTA 6?",
+            "Yes. You enter them with the in-game phone and the D-pad, and in GTA 6 they unlock by beating challenges. Our cheats page has the codes the guides agree on."
+          ],
+          [
+            "What's GTA 6's review score?",
+            "Press reviews gave it a 99 on Metacritic, the highest score for a Rockstar game. The user score is lower and changes daily."
+          ],
+          [
+            "How many copies has it sold?",
+            "Rockstar spoke of 32.5 million copies sold before launch, and Take-Two of about $3.79 billion between pre-orders and day one. Other figures going around are third-party estimates."
+          ],
+          [
+            "My game keeps crashing. Is that normal?",
+            "After launch there were many crash reports on PS5 and Xbox. Rockstar has been releasing patches, such as 1.003.000 with 117 fixes. Keep the game updated and save manually often. We track it in Patches and issues."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/gaming/news/gta-6-preorders-expectations-launch-1236943278/"
+        },
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-ps5-pro-framerate-features/"
+        },
+        {
+          "name": "TweakTown",
+          "url": "https://www.tweaktown.com/news/113337/rockstar-says-gta-6-will-run-at-30-fps-and-its-tech-team-is-still-unsure-about-a-60-fps-mode/index.html"
+        },
+        {
+          "name": "Windows Central",
+          "url": "https://www.windowscentral.com/gaming/xbox/grand-theft-auto-6-will-be-playable-on-xbox-cloud-gaming-but-there-are-a-few-catches"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-ps5-codes-are-region-locked-but-xbox-version-isnt/"
+        },
+        {
+          "name": "VideoCardz",
+          "url": "https://videocardz.com/newz/gta-6-generates-3-79-billion-in-first-day-sales-with-32-5-million-copies-sold-before-launch"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/paultassi/2026/11/18/the-gta-6-metacritic-review-score-is-in-and-ties-an-all-time-record/"
+        },
+        {
+          "name": "Make Tech Easier",
+          "url": "https://maketecheasier.com/gta-6-update-117-fixes/"
+        }
+      ]
+    },
+    {
       "id": "consejos",
       "icon": "tips",
       "updated": "2026-11-19",
@@ -549,7 +847,7 @@
     {
       "id": "duracion",
       "icon": "clock",
-      "updated": "2026-11-19",
+      "updated": "2026-12-03",
       "slug": {
         "es": "cuanto-dura-gta-6",
         "en": "how-long-is-gta-6"
@@ -661,6 +959,35 @@
               "hl": true
             }
           ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Cómo encaja en tu semana",
+            "en": "How it fits into your week"
+          },
+          "body": {
+            "es": [
+              "Las horas de arriba son medias de jugadores a ritmo normal. Si te paras a explorar, a hacer fotos o a escuchar la radio dando vueltas, súmale bastante; si vas directo de misión en misión, réstale.",
+              "## Calcula tu ritmo",
+              "Con una hora al día, la historia (unas 50 horas) te llevaría algo más de siete semanas. Con dos horas al día, unas tres semanas y media. Si juegas unas diez horas cada semana, sobre todo el fin de semana, cuenta con unas cinco semanas.",
+              "Para el 100 % (cerca de 200 horas) piensa en meses: a diez horas por semana son unas veinte semanas. Por eso conviene ir apuntando lo que llevas, y para eso hemos hecho «Mi 100 %».",
+              "## Por qué las cifras pueden cambiar",
+              "Las primeras estimaciones salen de la prensa, que juega con prisa para publicar su análisis, y de los primeros jugadores en terminarlo. Con el tiempo, cuando lo acaba mucha más gente, las medias se asientan. Si cambian de forma clara, actualizaremos esta guía y lo indicaremos en la fecha de abajo.",
+              "## Un consejo para no perder horas",
+              "Tras el lanzamiento hubo casos de cierres del juego que hicieron perder horas de progreso, incluso con el autoguardado. Guarda a mano antes de apagar y después de cada misión larga."
+            ],
+            "en": [
+              "The hours above are averages for players going at a normal pace. If you stop to explore, take photos or cruise around listening to the radio, add quite a bit; if you go straight from mission to mission, take some off.",
+              "## Work out your pace",
+              "At one hour a day, the story (about 50 hours) would take you just over seven weeks. At two hours a day, around three and a half weeks. If you play about ten hours a week, mostly at weekends, plan on roughly five weeks.",
+              "For 100% (close to 200 hours), think in months: at ten hours a week it's about twenty weeks. That's why it helps to keep track of what you've done, which is what we built \"My 100%\" for.",
+              "## Why the numbers may change",
+              "Early estimates come from the press, who play against the clock to publish their reviews, and from the first players to finish. Over time, as many more people complete it, the averages settle. If they change clearly, we'll update this guide and say so in the date below.",
+              "## A tip so you don't lose hours",
+              "After launch there were cases of the game crashing and losing hours of progress, even with autosave. Save manually before switching off and after every long mission."
+            ]
+          }
         }
       ],
       "faq": {
@@ -719,7 +1046,7 @@
     {
       "id": "online",
       "icon": "globe",
-      "updated": "2026-11-24",
+      "updated": "2026-12-03",
       "slug": {
         "es": "gta-6-online-cuando-sale",
         "en": "gta-6-online-release-date"
@@ -801,6 +1128,31 @@
               }
             }
           ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Mientras llega: cómo no caer en bulos",
+            "en": "While you wait: how not to fall for fakes"
+          },
+          "body": {
+            "es": [
+              "Cuando un modo muy esperado no tiene fecha, aparecen fechas «filtradas», vídeos y cartas falsas. Desde el lanzamiento ya hemos desmentido varios casos en nuestros resúmenes.",
+              "## Casos reales de estas semanas",
+              "Una supuesta carta de Rockstar que anunciaba un retraso a 2027 era falsa. Un vídeo viral de «ligar con Mandy» estaba hecho con inteligencia artificial. Un clip aseguraba que Kenny, de South Park, era un secreto del juego, y solo salía en el episodio de la serie. Y una ficha de «GTA 6» en Steam no era la versión de PC que esperaban los fans.",
+              "## Tres reglas sencillas",
+              "Primero, las fechas oficiales las da Rockstar en su web y en sus redes oficiales; si un vídeo no enlaza ahí, no lo des por bueno. Segundo, nadie da acceso anticipado al online a cambio de tus datos: no metas tu usuario ni tu contraseña de PlayStation, Xbox o Rockstar en webs que lo prometan. Tercero, desconfía de las capturas sin fuente, aunque se vean muy reales.",
+              "Cuando Rockstar anuncie algo, lo verás aquí con su fuente, separado de los rumores."
+            ],
+            "en": [
+              "When a long-awaited mode has no date, \"leaked\" dates, videos and fake letters appear. Since launch we've already debunked several in our briefs.",
+              "## Real cases from these weeks",
+              "A supposed Rockstar letter announcing a delay to 2027 was fake. A viral video about \"taking Mandy home\" was made with AI. A clip claimed South Park's Kenny was a secret in the game, when he only appears in the show's episode. And a \"GTA 6\" listing on Steam wasn't the PC version fans were hoping for.",
+              "## Three simple rules",
+              "First, official dates come from Rockstar on its website and official social accounts; if a video doesn't link there, don't take it as fact. Second, nobody gives early access to online in exchange for your details: never enter your PlayStation, Xbox or Rockstar login on sites that promise it. Third, be wary of screenshots without a source, however real they look.",
+              "When Rockstar announces something, you'll see it here with its source, kept apart from rumors."
+            ]
+          }
         }
       ],
       "note": {
@@ -859,7 +1211,7 @@
     {
       "id": "trofeos",
       "icon": "trophy",
-      "updated": "2026-11-24",
+      "updated": "2026-12-03",
       "slug": {
         "es": "trofeos-logros-gta-6",
         "en": "gta-6-trophies-achievements"
@@ -997,6 +1349,37 @@
               "link": "progress"
             }
           ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Un plan para el platino en tres fases",
+            "en": "A three-phase plan for the Platinum"
+          },
+          "body": {
+            "es": [
+              "Con cerca de 200 horas por delante, ir por orden ahorra mucho tiempo. Este es el plan que proponemos a partir de lo que cuentan las guías.",
+              "## Fase 1: la historia, sin prisa",
+              "Juega la historia principal disfrutándola y fíjate en el trofeo que se puede perder en el capítulo 1: es el único que obliga a estar atento desde el principio. Muchos trofeos de historia caen solos por el camino.",
+              "## Fase 2: actividades y retos",
+              "Con la historia hecha, el mapa está abierto. Es el momento de carreras, desafíos y actividades secundarias. Hazlas por zonas para no cruzar el mapa una y otra vez.",
+              "## Fase 3: limpieza",
+              "Lo último son los coleccionables y los trofeos acumulativos. Apunta lo que llevas en «Mi 100 %» para saber cuánto te falta de cada cosa y no repetir búsquedas.",
+              "## Guarda a mano",
+              "Guarda manualmente antes de cada misión importante. Tras el lanzamiento hubo cierres que hicieron perder progreso, y un guardado reciente te evita repetir horas."
+            ],
+            "en": [
+              "With close to 200 hours ahead of you, going in order saves a lot of time. Here's the plan we suggest based on what the guides report.",
+              "## Phase 1: the story, no rush",
+              "Play the main story and enjoy it, but watch out for the missable trophy in Chapter 1: it's the only one you need to keep in mind from the start. Many story trophies pop on their own along the way.",
+              "## Phase 2: activities and challenges",
+              "With the story done, the map is open. This is the time for races, challenges and side activities. Do them by area so you don't cross the map over and over.",
+              "## Phase 3: clean-up",
+              "Last come the collectibles and the cumulative trophies. Track your progress in \"My 100%\" so you know how much is left of each and don't repeat searches.",
+              "## Save manually",
+              "Save manually before every major mission. After launch there were crashes that lost progress, and a recent save spares you from replaying hours."
+            ]
+          }
         }
       ],
       "faq": {
@@ -1047,7 +1430,7 @@
     {
       "id": "coleccionables",
       "icon": "gem",
-      "updated": "2026-11-24",
+      "updated": "2026-12-03",
       "slug": {
         "es": "coleccionables-100-gta-6",
         "en": "gta-6-collectibles-100-percent"
@@ -1141,6 +1524,37 @@
               "link": "progress"
             }
           ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Cómo organizar la búsqueda",
+            "en": "How to organize the hunt"
+          },
+          "body": {
+            "es": [
+              "Con cientos de objetos repartidos por Leónida, la clave es no buscarlos de uno en uno ni por tipos, sino por zonas.",
+              "## Por zonas, no por tipos",
+              "Elige una zona del mapa y recoge todo lo que haya en ella antes de pasar a la siguiente: cartas, escaneos y lo demás. Cruzar el mapa entero para cada tipo de objeto es lo que más tiempo hace perder.",
+              "## No hace falta todo",
+              "Para el 100 % cuentan 15 de las 18 colecciones de cartas, según las guías. Si te atascas con las últimas, no te obsesiones: puedes dejar tres sin completar.",
+              "## Apunta lo que llevas",
+              "El juego te da algunos contadores, pero es fácil perder la cuenta entre sesiones. En «Mi 100 %» puedes anotar cuántas cartas, escaneos y colecciones llevas; se guarda en tu móvil u ordenador, sin cuentas.",
+              "## Los parches pueden mover cosas",
+              "Las ubicaciones que publican las guías pueden cambiar con actualizaciones. Si algo no está donde debería, mira la fecha de la guía que sigues y si ha salido un parche después."
+            ],
+            "en": [
+              "With hundreds of items spread across Leonida, the key is not to hunt them one by one or by type, but by area.",
+              "## By area, not by type",
+              "Pick an area of the map and collect everything in it before moving on: cards, scans and the rest. Crossing the whole map for each type of item is what wastes the most time.",
+              "## You don't need everything",
+              "Only 15 of the 18 card sets count for 100%, according to the guides. If you're stuck on the last ones, don't obsess: you can leave three incomplete.",
+              "## Keep track",
+              "The game gives you some counters, but it's easy to lose track between sessions. In \"My 100%\" you can note how many cards, scans and sets you have; it's saved on your phone or computer, no account needed.",
+              "## Patches can move things",
+              "Locations published by guides can change with updates. If something isn't where it should be, check the date of the guide you're following and whether a patch came out after it."
+            ]
+          }
         }
       ],
       "faq": {

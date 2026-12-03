@@ -547,7 +547,7 @@ const layout = (L, { title, description, key, body, active, type = "website", js
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">
 ${hreflang}
-<meta name="robots" content="${noindex ? "noindex" : "index, follow, max-image-preview:large, max-snippet:-1"}">
+<meta name="robots" content="${noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1"}">
 <meta name="theme-color" content="#0b0618" data-theme-color>
 <meta name="referrer" content="strict-origin-when-cross-origin">
 ${cfg.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(cfg.googleSiteVerification)}">` : ""}
@@ -1067,6 +1067,9 @@ for (const code of ACTIVE) {
         active: rumor ? "rumors" : "news",
         type: "article",
         published: `${it.date}T07:00:00+01:00`,
+        // Cada historia ya está completa en su resumen diario: la ficha suelta es solo para compartir.
+        // Fuera del índice para no publicar páginas cortas y repetidas (calidad para AdSense).
+        noindex: true,
         body: itemBody(L, it),
         jsonLd: [
           {
@@ -1087,7 +1090,6 @@ for (const code of ACTIVE) {
         ],
       })
     );
-    sitemap.push([it.key, it.path, it.date, "monthly", "0.7"]);
   }
 
   // ¿A qué hora sale? (búsqueda clave de la semana de lanzamiento)
@@ -1425,6 +1427,9 @@ for (const code of ACTIVE) {
         return `<section class="block">${title}<div class="stations">${sec.items.map((it) => `<article class="station" style="--h:${Number(it.hue) || 0}"><span class="station__ic" aria-hidden="true">${gIcon.radio}</span><div><h3>${esc(it.name)}</h3><span class="station__genre">${esc(it.genre[code])}</span><p><b>${esc(G.hosts)}:</b> ${esc(it.hosts)}</p></div></article>`).join("")}</div></section>`;
       if (sec.type === "facts")
         return `<section class="block">${title}<ul class="facts-st">${sec.items.map((it) => `<li class="fst fst--${esc(it.s)}"><span class="fst__chip">${it.s === "ok" ? I(uiIcon.check) : it.s === "rumor" ? I(uiIcon.warn) : I(gIcon.clock)}${esc(G.facts[it.s] || "")}</span><div><h3>${esc(it.t[code])}</h3><p>${esc(it.d[code])}</p></div></li>`).join("")}</ul></section>`;
+      // Texto propio de análisis: párrafos (y subtítulos opcionales) escritos por la redacción
+      if (sec.type === "text")
+        return `<section class="block">${title}<div class="prose gtext">${sec.body[code].map((p) => (p.startsWith("## ") ? `<h3>${esc(p.slice(3))}</h3>` : `<p>${esc(p)}</p>`)).join("")}</div></section>`;
       if (sec.type === "bars")
         return `<section class="block">${title}<ul class="hbars">${sec.items.map((it) => `<li class="${it.hl ? "is-hl" : ""}"><span class="hbars__t">${esc(it.t[code])}</span><span class="hbars__track"><span class="hbars__fill" style="--w:${Math.min(100, Math.round((it.v / (sec.max || 100)) * 100))}%"></span></span><b class="hbars__v">${esc(it.label[code])}</b></li>`).join("")}</ul></section>`;
       return "";
@@ -1868,7 +1873,8 @@ ${sitemap
   const newest = rawBriefs[0].date;
   const cutoff = new Date(new Date(newest + "T12:00:00Z").getTime() - 2 * 864e5).toISOString().slice(0, 10);
   const entries = [];
-  for (const code of ACTIVE) for (const it of DATA[code].items) if (it.date >= cutoff) entries.push([code, it]);
+  // Solo los resúmenes del día (las fichas sueltas no se indexan)
+  for (const code of ACTIVE) for (const b of DATA[code].briefs) if (b.date >= cutoff) entries.push([code, { path: LOCALES[code].paths.brief(b.date), date: b.date, title: b.title }]);
   write(
     "news-sitemap.xml",
     `<?xml version="1.0" encoding="UTF-8"?>

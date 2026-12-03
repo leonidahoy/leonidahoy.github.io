@@ -1666,3 +1666,9 @@ button, input[type="button"], input[type="submit"] { -webkit-appearance: none; a
   .pg-total { gap: 12px; padding: 14px; }
   .pg-total__ring { width: 80px; height: 80px; }
 }
+
+/* Texto propio de las guías */
+.gtext > :first-child { margin-top: 0; }
+.gtext h3 { margin: 1.3em 0 0.35em; font-size: 1.05rem; line-height: 1.3; }
+.gtext p { margin: 0 0 0.9em; }
+.gtext p:last-child { margin-bottom: 0; }

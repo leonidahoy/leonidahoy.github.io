@@ -465,26 +465,32 @@ export const LOCALES = {
       langHintCta: "Read in English →",
       langHintClose: "Cerrar",
       aboutTitle: "Acerca de Leónida Hoy y normas editoriales",
-      aboutDesc: "Quiénes somos, cómo elegimos las noticias de GTA VI y cómo contactar.",
+      aboutDesc: "Qué es Leónida Hoy, qué encontrarás, cómo elegimos y contrastamos la información de GTA VI y cómo pedir una corrección.",
       aboutEyebrow: "Acerca",
       aboutBody: (issues) => `
-    <h2>Qué hacemos</h2>
-    <p>Cada mañana leemos la actualidad de GTA VI y nos quedamos con las cinco historias que de verdad importan. Una línea por noticia, qué cambió y un enlace a la fuente original. Sin relleno.</p>
-    <h2>Nuestras normas</h2>
+    <h2>Qué es Leónida Hoy</h2>
+    <p>Leónida Hoy es una web independiente sobre GTA VI, en español y en inglés. Queremos que cualquiera, siga cada novedad o acabe de llegar, encuentre en un solo sitio lo que necesita para jugar y para estar al día: qué ha pasado hoy, qué es verdad y qué es rumor, y cómo sacar más partido al juego.</p>
+    <h2>Qué encontrarás aquí</h2>
     <ul>
-      <li><strong>Lo nuevo, primero.</strong> Cada resumen trae lo que aún no habíamos contado, priorizando lo más reciente; si algo se anunció antes, lo indicamos.</li>
-      <li><strong>Los rumores, aparte y etiquetados.</strong> Solo los más comentados, con quién lo dice y su nivel de fiabilidad. Si nadie identificable lo publica, no sale aquí.</li>
-      <li><strong>Enlace bajo cada historia.</strong> Siempre puedes leer el original.</li>
-      <li><strong>Las estimaciones se marcan como estimaciones.</strong> Las cifras de terceros nunca se presentan como oficiales.</li>
+      <li><strong>El resumen del día.</strong> Las noticias que importan, contadas con nuestras palabras, con qué cambia para ti y el enlace al medio original.</li>
+      <li><strong>Guías propias.</strong> Preguntas frecuentes, consejos para empezar, dinero, duración, trofeos, coleccionables, radio y GTA 6 Online. Las revisamos cuando cambia algo y cada una indica su fecha de actualización.</li>
+      <li><strong>Herramientas para jugar.</strong> Los trucos paso a paso según tu consola, «Mi 100 %» para apuntar tu progreso, un test para medir cuánto sabes y el estado de los parches y fallos conocidos.</li>
+      <li><strong>Lo que descubre la comunidad.</strong> Secretos y guiños encontrados por jugadores y clips destacados, siempre con su autor y su enlace original.</li>
     </ul>
-    <h2>Dos niveles de lectura</h2>
-    <p>Usa el selector «Sigo cada update / Soy nuevo»: los fans ven el detalle técnico y quien acaba de llegar ve la explicación en palabras simples.</p>
-    <h2>En dos idiomas</h2>
-    <p>Cada resumen se publica en español y en inglés. Cambia de idioma con el selector ES / EN de la cabecera.</p>
-    <h2>Contacto y correcciones</h2>
-    <p>¿Ves un error o tienes una pista con fuente? Abre una incidencia en el <a href="${issues}" rel="noopener" target="_blank">repositorio del proyecto</a>. Corregimos rápido y lo indicamos.</p>
+    <h2>Cómo trabajamos</h2>
+    <ul>
+      <li><strong>Fuentes identificables.</strong> Cada noticia enlaza al medio que la publica. Si nadie identificable lo cuenta, no sale aquí.</li>
+      <li><strong>Las cifras de las guías, contrastadas.</strong> Para datos como trofeos, coleccionables o códigos de trucos exigimos que coincidan al menos dos guías especializadas. Si no coinciden, lo marcamos como pendiente.</li>
+      <li><strong>Los rumores, aparte y etiquetados.</strong> Con quién lo dice y lo fiable que nos parece. Las estimaciones de terceros nunca se presentan como datos oficiales.</li>
+      <li><strong>Sin spoilers, sin trampas, sin piratería.</strong> No contamos la historia, no publicamos fallos para hacer trampas en el online y no damos cobertura a copias filtradas ni a versiones ilegales del juego.</li>
+      <li><strong>Sin material ajeno.</strong> No reproducimos artículos, capturas, logotipos ni música de otros. Los vídeos de la comunidad se muestran con el reproductor oficial de cada plataforma y su crédito.</li>
+    </ul>
+    <h2>Herramientas que usamos</h2>
+    <p>Nos ayudamos de inteligencia artificial para preparar y traducir los textos. Antes de publicarse, cada actualización pasa unas comprobaciones automáticas: que todas las noticias tengan fuente enlazada, que los rumores estén marcados, que no haya spoilers ni contenido no apto y que los vídeos sigan existiendo. Aun así se nos puede escapar algo, y por eso siempre enlazamos el original.</p>
+    <h2>Correcciones</h2>
+    <p>Si ves un error, avísanos y lo corregimos. Cuando una información cambia, lo indicamos en lugar de borrarla sin más. Puedes escribirnos en el <a href="${issues}" rel="noopener" target="_blank">formulario público del proyecto</a>.</p>
     <h2>Aviso</h2>
-    <p>Leónida Hoy es una web de fans independiente. No está afiliada, patrocinada ni aprobada por Rockstar Games ni Take-Two Interactive.</p>`,
+    <p>Leónida Hoy es una web de fans independiente. No está afiliada, patrocinada ni aprobada por Rockstar Games ni Take-Two Interactive. «Grand Theft Auto» y «GTA» son marcas de sus propietarios.</p>`,
       legalTitle: "Aviso legal",
       legalDesc: "Quién publica Leónida Hoy, cómo usamos las fuentes y cómo pedir una corrección o retirada.",
       legalBody: ({ owner, email, issues }) => `
@@ -989,26 +995,32 @@ export const LOCALES = {
       langHintCta: "Leer en español →",
       langHintClose: "Close",
       aboutTitle: "About Leónida Hoy and our standards",
-      aboutDesc: "Who we are, how we pick the GTA VI news and how to get in touch.",
+      aboutDesc: "What Leónida Hoy is, what you'll find here, how we pick and check GTA VI information and how to request a correction.",
       aboutEyebrow: "About",
       aboutBody: (issues) => `
-    <h2>What we do</h2>
-    <p>Every morning we read the GTA VI news and keep the five stories that really matter. One line per story, what changed and a link to the original source. No filler.</p>
-    <h2>Our standards</h2>
+    <h2>What Leónida Hoy is</h2>
+    <p>Leónida Hoy is an independent GTA VI site in English and Spanish. We want anyone, whether they follow every update or just arrived, to find in one place what they need to play and to keep up: what happened today, what's true and what's rumor, and how to get more out of the game.</p>
+    <h2>What you'll find here</h2>
     <ul>
-      <li><strong>What's new comes first.</strong> Each briefing brings what we hadn't covered yet, most recent first; if something was announced earlier, we say so.</li>
-      <li><strong>Rumors kept separate and labeled.</strong> Only the most talked-about ones, with who says it and how reliable it is. If nobody identifiable publishes it, it doesn't appear here.</li>
-      <li><strong>A link under every story.</strong> You can always read the original.</li>
-      <li><strong>Estimates are labeled as estimates.</strong> Third-party figures are never presented as official.</li>
+      <li><strong>The daily brief.</strong> The news that matters, in our own words, with what it changes for you and a link to the original outlet.</li>
+      <li><strong>Our own guides.</strong> FAQ, beginner tips, money, length, trophies, collectibles, radio and GTA 6 Online. We review them when something changes, and each one shows when it was last updated.</li>
+      <li><strong>Tools for playing.</strong> Step-by-step cheats for your console, "My 100%" to track your progress, a quiz to test what you know and the status of patches and known issues.</li>
+      <li><strong>What the community finds.</strong> Secrets and nods found by players, and standout clips, always with their creator and original link.</li>
     </ul>
-    <h2>Two reading levels</h2>
-    <p>Use the "I follow every update / I'm new here" switch: fans get the technical detail and newcomers get the plain-words explanation.</p>
-    <h2>In two languages</h2>
-    <p>Every briefing is published in English and Spanish. Switch language with the EN / ES selector in the header.</p>
-    <h2>Contact and corrections</h2>
-    <p>Spotted a mistake or have a sourced tip? Open an issue in the <a href="${issues}" rel="noopener" target="_blank">project repository</a>. We fix things quickly and say so.</p>
+    <h2>How we work</h2>
+    <ul>
+      <li><strong>Identifiable sources.</strong> Every story links to the outlet that published it. If nobody identifiable reports it, it doesn't appear here.</li>
+      <li><strong>Guide figures, cross-checked.</strong> For data such as trophies, collectibles or cheat codes we require at least two specialist guides to agree. If they don't, we mark it as pending.</li>
+      <li><strong>Rumors kept separate and labeled.</strong> With who says it and how reliable we think it is. Third-party estimates are never presented as official figures.</li>
+      <li><strong>No spoilers, no cheating, no piracy.</strong> We don't reveal the story, we don't publish exploits for cheating online and we don't cover leaked copies or illegal versions of the game.</li>
+      <li><strong>No borrowed material.</strong> We don't reproduce other people's articles, screenshots, logos or music. Community videos are shown with each platform's official player and credited.</li>
+    </ul>
+    <h2>Tools we use</h2>
+    <p>We use artificial intelligence to help prepare and translate our texts. Before it's published, every update goes through automatic checks: every story must have a linked source, rumors must be labeled, there must be no spoilers or unsuitable content, and videos must still exist. Something can still slip through, which is why we always link the original.</p>
+    <h2>Corrections</h2>
+    <p>If you spot a mistake, tell us and we'll fix it. When information changes, we say so instead of quietly deleting it. You can reach us through the <a href="${issues}" rel="noopener" target="_blank">project's public form</a>.</p>
     <h2>Disclaimer</h2>
-    <p>Leónida Hoy is an independent fan site. It is not affiliated with, sponsored or endorsed by Rockstar Games or Take-Two Interactive.</p>`,
+    <p>Leónida Hoy is an independent fan site. It is not affiliated with, sponsored or endorsed by Rockstar Games or Take-Two Interactive. "Grand Theft Auto" and "GTA" are trademarks of their owners.</p>`,
       legalTitle: "Legal notice",
       legalDesc: "Who publishes Leónida Hoy, how we use sources and how to request a correction or removal.",
       legalBody: ({ owner, email, issues }) => `

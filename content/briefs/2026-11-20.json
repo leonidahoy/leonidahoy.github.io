@@ -1,7 +1,7 @@
 {
   "date": "2026-11-20",
   "title": "Rockstar anuncia que GTA VI ya está disponible; Sensor Tower estima 19 millones de copias",
-  "summary": "Estimación de 19 millones de copias el primer día y problemas para entrar en PSN. Un grupo afirma haber publicado una build de Xbox sin autenticar y se encuentra una casa escondida en 2021.",
+  "summary": "Estimación de 19 millones de copias el primer día y problemas para entrar en PSN. Además, se encuentra una casa escondida en 2021.",
   "lead": "El primer día de GTA VI deja cifras enormes pero sin confirmar, y también las primeras averías: Sony no ha explicado por qué falló PSN. Aquí tienes lo que se sabe hoy y lo que es solo rumor.",
   "stories": [
     {
@@ -104,31 +104,7 @@
       "why": "Sitúa el estreno del juego junto a los mayores del cine."
     }
   ],
-  "rumors": [
-    {
-      "title": "Un grupo dice haber publicado una build de Xbox de GTA VI sin autenticar",
-      "change": "El grupo Cyberleek asegura haber publicado una build casi completa de Xbox, de unos 209 GB y sin ejecutable, según PC Gamer, VideoCardz y KeenGamer. Ni Rockstar ni investigadores independientes la han autenticado.",
-      "plain": "Hay una supuesta copia del juego en circulación, pero nadie ha comprobado que sea auténtica.",
-      "reliability": "baja",
-      "who": "Cyberleek · PC Gamer, VideoCardz y KeenGamer",
-      "sources": [
-        {
-          "name": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/cyberleek-drops-what-they-claim-is-a-near-complete-gta-6-xbox-build-online/"
-        },
-        {
-          "name": "VideoCardz",
-          "url": "https://videocardz.com/newz/gta-vi-xbox-build-allegedly-leaked-by-cyberleek"
-        },
-        {
-          "name": "KeenGamer",
-          "url": "https://www.keengamer.com/articles/news/gta-6-xbox-build-allegedly-leaked-by-cyberleek-209gb-files-surface-online/"
-        }
-      ],
-      "detail": "Según los medios, el grupo dice que soltará el ejecutable el 23 de noviembre. No enlazamos ni recomendamos buscar ese material: es contenido robado y puede ser peligroso. Rockstar no ha comentado el caso.",
-      "why": "Muestra que las filtraciones no paran ni tras el lanzamiento."
-    }
-  ],
+  "rumors": [],
   "posts": [
     "Rockstar ya ha anunciado oficialmente que GTA VI está disponible en PS5 y Xbox Series X|S. Sensor Tower estima unos 19 millones de copias vendidas el primer día: son cálculos, no cifras oficiales. 🎮",
     "Si no puedes entrar en PSN para jugar a GTA VI: hubo problemas de inicio de sesión en el lanzamiento y Sony no ha explicado la causa. Mira el estado de PlayStation antes de reiniciarlo todo. 🔌",
@@ -160,7 +136,7 @@
   ],
   "en": {
     "title": "Rockstar announces GTA VI is available; Sensor Tower estimates 19 million copies",
-    "summary": "An estimated 19 million copies on day one and sign-in problems on PSN. A group claims to have released an unauthenticated Xbox build, and a house hidden in 2021 turns up in the map.",
+    "summary": "An estimated 19 million copies on day one and sign-in problems on PSN. Plus, a house hidden in 2021 turns up in the map.",
     "lead": "GTA VI's first day brings huge but unconfirmed numbers, and the first outages too: Sony hasn't explained why PSN failed. Here's what's known today and what's only rumor.",
     "stories": [
       {
@@ -214,16 +190,7 @@
         "why": "It puts the game's launch next to the biggest in film."
       }
     ],
-    "rumors": [
-      {
-        "title": "A group says it released an unauthenticated Xbox build of GTA VI",
-        "change": "The group Cyberleek claims to have released a near-complete Xbox build, about 209 GB and without an executable, per PC Gamer, VideoCardz and KeenGamer. Neither Rockstar nor independent researchers have authenticated it.",
-        "plain": "A supposed copy of the game is circulating, but nobody has checked it's genuine.",
-        "detail": "According to the outlets, the group says it will drop the executable on November 23. We don't link or recommend looking for that material: it's stolen content and can be dangerous. Rockstar hasn't commented on the case.",
-        "why": "It shows leaks haven't stopped even after launch.",
-        "who": "Cyberleek · PC Gamer, VideoCardz and KeenGamer"
-      }
-    ],
+    "rumors": [],
     "posts": [
       "Rockstar has officially announced GTA VI is available on PS5 and Xbox Series X|S. Sensor Tower estimates about 19 million copies sold on day one: calculations, not official figures. 🎮",
       "Can't get into PSN to play GTA VI? There were sign-in problems at launch and Sony hasn't explained the cause. Check PlayStation's status before restarting everything. 🔌",

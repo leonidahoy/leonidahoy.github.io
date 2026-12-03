@@ -1,7 +1,7 @@
 {
   "date": "2026-11-23",
   "title": "GTA VI recibe su primer parche con notas: arregla cierres, autoguardado y llamadas",
-  "summary": "Rockstar publica el primer parche posterior al lanzamiento, con notas oficiales y despliegue por oleadas en PS5. Cyberleek dice haber soltado el archivo que faltaba de su build de Xbox.",
+  "summary": "Rockstar publica el primer parche posterior al lanzamiento, con notas oficiales y despliegue por oleadas en PS5.",
   "lead": "Tras cuatro días con problemas sin arreglo oficial, llega la primera actualización con notas. Si te cerraba el juego o no guardaba bien, esta es la que importa.",
   "stories": [
     {
@@ -66,31 +66,11 @@
       "why": "Es la primera respuesta oficial de Rockstar a los problemas del lanzamiento."
     }
   ],
-  "rumors": [
-    {
-      "title": "Cyberleek dice haber soltado el archivo que faltaba de su build de Xbox",
-      "change": "Según TechRadar y VGTimes, el grupo Cyberleek asegura haber publicado hoy el ejecutable que faltaba de su supuesta build de Xbox. Los medios no coinciden en si ya está disponible, y nadie independiente ha confirmado que sea auténtica. Rockstar no ha comentado.",
-      "plain": "Otra vez se habla de una filtración, pero no está verificada y es material robado. No lo busques.",
-      "reliability": "baja",
-      "who": "Cyberleek · TechRadar y VGTimes",
-      "sources": [
-        {
-          "name": "TechRadar",
-          "url": "https://www.techradar.com/gaming/final-piece-of-claimed-gta-6-leak-set-to-arrive-today-and-theres-hope-it-could-mean-rockstar-launches-the-pc-port-sooner"
-        },
-        {
-          "name": "VGTimes",
-          "url": "https://vgtimes.com/gaming-news/175497-hacker-leaks-missing-gta-6-file-could-enthusiasts-now-try-running-it-on-pc.html"
-        }
-      ],
-      "detail": "Algunos medios recuerdan que ya han circulado falsificaciones con malware que usan el nombre de GTA 6 y del propio grupo. No enlazamos ni recomendamos buscar este material: es contenido robado, el grupo pide dinero en criptomonedas y puede ser peligroso.",
-      "why": "Sirve de aviso: cualquier archivo que prometa «GTA 6 gratis o para PC» es un riesgo."
-    }
-  ],
+  "rumors": [],
   "posts": [
     "GTA VI tiene 61 trucos, pero se desbloquean con retos y solo se conocen unos 21 códigos, según Yahoo Noticias. Ojo: con un truco activo se desactivan trofeos, logros y guardado, según JuegosADN. 🎮",
     "Ha aparecido una ficha de GTA 6 en Steam, pero no es la versión de PC que esperan los fans, según Mezha. Rockstar no ha anunciado PC. Desconfía de ofertas de «GTA 6 para PC». 🛑",
-    "Hoy es la fecha fijada para la sentencia del autor de la filtración de 2022, según Notebookcheck. Seguimos sin confirmación de la build de Xbox de otro grupo. Lo contaremos cuando haya novedades. ⚖️"
+    "Hoy es la fecha fijada para la sentencia del autor de la filtración de 2022, según Notebookcheck. Lo contaremos cuando haya novedades. ⚖️"
   ],
   "context": [
     {
@@ -118,7 +98,7 @@
   ],
   "en": {
     "title": "GTA VI gets its first patch with notes: fixes crashes, autosave and phone calls",
-    "summary": "Rockstar releases its first post-launch patch, with official notes and a staged rollout on PS5. Cyberleek says it has dropped the missing file of its Xbox build.",
+    "summary": "Rockstar releases its first post-launch patch, with official notes and a staged rollout on PS5.",
     "lead": "After four days of problems with no official fix, the first update with notes arrives. If the game was closing on you or not saving properly, this is the one that matters.",
     "stories": [
       {
@@ -148,20 +128,11 @@
         "why": "It's Rockstar's first official response to the launch problems."
       }
     ],
-    "rumors": [
-      {
-        "title": "Cyberleek says it dropped the missing file of its Xbox build",
-        "change": "According to TechRadar and VGTimes, the group Cyberleek claims to have published today the executable missing from its alleged Xbox build. Outlets disagree on whether it's actually available, and no independent party has confirmed it's genuine. Rockstar hasn't commented.",
-        "plain": "Another leak is in the news, but it's unverified and it's stolen material. Don't look for it.",
-        "detail": "Some outlets recall that fakes carrying malware have already circulated using GTA 6's name and the group's. We don't link or recommend looking for this material: it's stolen content, the group asks for money in cryptocurrency and it can be dangerous.",
-        "why": "It serves as a warning: any file promising \"GTA 6 for free or for PC\" is a risk.",
-        "who": "Cyberleek · TechRadar and VGTimes"
-      }
-    ],
+    "rumors": [],
     "posts": [
       "GTA VI has 61 cheats, but they unlock through challenges and only about 21 codes are known, per Yahoo Noticias. Note: with a cheat active, trophies, achievements and autosave are disabled, per JuegosADN. 🎮",
       "A GTA 6 listing has appeared on Steam, but it isn't the PC version fans are waiting for, per Mezha. Rockstar hasn't announced PC. Be wary of \"GTA 6 for PC\" offers. 🛑",
-      "Today is the set date for sentencing of the 2022 leak's author, per Notebookcheck. Still no confirmation of another group's Xbox build. We'll report when there's news. ⚖️"
+      "Today is the set date for sentencing of the 2022 leak's author, per Notebookcheck. We'll report when there's news. ⚖️"
     ],
     "context": [
       {
