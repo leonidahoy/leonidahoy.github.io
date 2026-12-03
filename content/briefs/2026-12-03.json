@@ -52,6 +52,20 @@
       ],
       "detail": "Sin spoilers de la historia. Es una guía de una web especializada y los detalles pueden variar con los parches. No detallamos más para no estropear el hallazgo. Lo recogemos también en la sección de secretos.",
       "why": "Es una excusa más para explorar el parque nacional."
+    },
+    {
+      "tag": "Estudio",
+      "title": "Rockstar dice que llegó a plantear un tercer protagonista en GTA VI y lo descartó pronto",
+      "change": "Según Dexerto, Rockstar ha confirmado que en el desarrollo se planteó un tercer personaje principal, que se descartó pronto. Según la misma fuente, Rob Nelson añadió que el equipo llegó a barajar cuatro personajes jugables.",
+      "plain": "El juego pudo tener más protagonistas, pero Rockstar se quedó con los dos que ya conoces.",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gta/rockstar-says-they-considered-third-gta-6-character-but-he-was-scrapped-pretty-early-3433591/"
+        }
+      ],
+      "detail": "Es un dato de desarrollo y no desvela nada de la historia. No incluimos citas literales. Los resultados no precisan cuándo ni dónde lo dijeron. No tomamos como cierta ninguna filtración sobre ese personaje.",
+      "why": "Da contexto sobre cómo se diseñó el juego."
     }
   ],
   "rumors": [
@@ -69,6 +83,25 @@
       ],
       "detail": "Solo hay dos parches (23 y 30 de noviembre), así que el «patrón» es pobre. Rockstar no ha dicho si habrá más ni cuándo. Si ves una fecha concreta, compruébala en el Newswire de Rockstar antes de compartirla.",
       "why": "Evita dar por hecha una fecha de parche que nadie ha confirmado."
+    },
+    {
+      "title": "Los avisos DMCA de Take-Two hablarían de un «lanzamiento comercial» de GTA VI en PC",
+      "change": "Según DLCompare, los avisos DMCA de Take-Two contra los ports no oficiales mencionan un futuro lanzamiento comercial en PC. Golem apunta que Take-Two deja entrever una versión propia. Ni Rockstar ni Take-Two han anunciado fecha, requisitos ni tienda.",
+      "plain": "Un texto legal sugiere que habrá un PC oficial, pero no hay anuncio ni fecha.",
+      "reliability": "media",
+      "who": "Avisos legales de Take-Two, según DLCompare y Golem",
+      "sources": [
+        {
+          "name": "DLCompare",
+          "url": "https://www.dlcompare.de/spiele-news/gta-6-pc-version-dmca-antrag-heizt-geruechte-an"
+        },
+        {
+          "name": "Golem",
+          "url": "https://www.golem.de/news/xbox-leak-take-two-deutet-pc-version-von-gta-6-an-2612-215962.html"
+        }
+      ],
+      "detail": "Son indicios indirectos: un aviso legal no equivale a un anuncio. Las fuentes están en alemán. Un rumor de GamesBeat ya situaba PC en el primer trimestre de 2027. No enlazamos ningún port no oficial: no los descargues.",
+      "why": "Es el indicio más sólido hasta ahora de un PC oficial, aunque sin confirmar."
     }
   ],
   "posts": [
@@ -130,6 +163,14 @@
         "plain": "If you explore Mount Kalaga, there's a fun detail at the top. It's not official.",
         "detail": "No story spoilers. It's a guide from a specialist site and details can change with patches. We don't detail more so as not to spoil the find. We also list it in the secrets section.",
         "why": "It's one more excuse to explore the national park."
+      },
+      {
+        "tag": "Studio",
+        "title": "Rockstar says it considered a third GTA VI protagonist and scrapped him early",
+        "change": "According to Dexerto, Rockstar has confirmed development considered a third main character, scrapped early. According to the same source, Rob Nelson added that the team had weighed four playable characters.",
+        "plain": "The game could have had more protagonists, but Rockstar kept the two you know.",
+        "detail": "It's a development detail and reveals nothing of the story. We include no direct quotes. The results don't say when or where it was said. We take no leak about that character as fact.",
+        "why": "It gives context on how the game was designed."
       }
     ],
     "rumors": [
@@ -140,6 +181,14 @@
         "detail": "There are only two patches (November 23 and 30), so the \"pattern\" is thin. Rockstar hasn't said whether more are coming or when. If you see a specific date, check Rockstar's Newswire before sharing it.",
         "why": "It keeps you from taking a patch date nobody has confirmed as fact.",
         "who": "Outlet projection, per GameRant"
+      },
+      {
+        "title": "Take-Two's DMCA notices reportedly mention a \"commercial release\" of GTA VI on PC",
+        "change": "According to DLCompare, Take-Two's DMCA notices against unofficial ports mention a future commercial PC release. Golem notes Take-Two hints at its own version. Neither Rockstar nor Take-Two has announced a date, requirements or store.",
+        "plain": "A legal text suggests an official PC version is coming, but there's no announcement or date.",
+        "detail": "These are indirect hints: a legal notice isn't an announcement. The sources are in German. A GamesBeat rumor already put PC in Q1 2027. We link no unofficial port: don't download them.",
+        "why": "It's the strongest hint so far of an official PC version, though unconfirmed.",
+        "who": "Take-Two legal notices, per DLCompare and Golem"
       }
     ],
     "posts": [
