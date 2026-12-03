@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "id": "fuegos-artificiales-kalaga",
+      "date": "2026-12-03",
+      "cat": "secret",
+      "title": {
+        "es": "Fuegos artificiales en la cima de Mount Kalaga",
+        "en": "Fireworks at the top of Mount Kalaga"
+      },
+      "text": {
+        "es": "Según IntoIndieGames, llevar una bandera que da un senderista hasta el nido de águila de la cima de Mount Kalaga activa una escena con fuegos artificiales. Es un hallazgo de jugadores y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to IntoIndieGames, carrying a flag given by a hiker up to the eagle nest at Mount Kalaga's summit triggers a fireworks scene. It's a player find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "IntoIndieGames",
+          "url": "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-fireworks-easter-egg-mount-kalaga/"
+        }
+      ]
+    },
     {
       "id": "cangrejo-gigante-pelican",
       "date": "2026-12-02",

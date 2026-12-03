@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-03",
+  "title": "Rockstar confirma el álbum de la banda sonora original de GTA VI, de Justice, para el 11 de diciembre",
+  "summary": "Según GameRant y ScreenRant, la banda sonora original de Justice tendrá álbum propio el 11 de diciembre. Además, GitHub retira el port no oficial ScarlettPort tras una queja de Take-Two.",
+  "lead": "Rockstar prepara un lanzamiento musical para el 11 de diciembre, sin relación con parches ni contenido jugable. Y la vía legal sigue cerrando proyectos de PC no oficiales.",
+  "stories": [
+    {
+      "tag": "Música",
+      "title": "Rockstar confirma el álbum de la banda sonora original de GTA VI, de Justice, para el 11 de diciembre",
+      "change": "Según GameRant y ScreenRant, la banda sonora original de GTA VI, obra de Justice, saldrá como álbum el 11 de diciembre. Rockstar lo ha confirmado y aclara que no cambia nada del juego: no es un parche ni contenido nuevo.",
+      "plain": "Si te gusta la música del juego, podrás escucharla aparte el 11 de diciembre. No añade nada a la partida.",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-original-score-release-december-11-2026/"
+        },
+        {
+          "name": "ScreenRant",
+          "url": "https://screenrant.com/gta-6-post-launch-release-plans-december-2026/"
+        }
+      ],
+      "detail": "Es un lanzamiento aparte de la banda sonora de canciones con licencia. No hay novedades de historia ni de GTA Online en este anuncio. Los medios consultados no dan más detalles, como el formato, y los iremos añadiendo cuando se conozcan. Sin spoilers.",
+      "why": "Te dice la fecha para escuchar la música y evita confundirla con un parche."
+    },
+    {
+      "tag": "Aviso",
+      "title": "GitHub retira ScarlettPort, otro port no oficial de GTA VI para PC, tras una queja de Take-Two",
+      "change": "Según Hardwareluxx, GitHub ha bloqueado el proyecto no oficial ScarlettPort, que intentaba llevar GTA VI a PC, y sus copias, tras una queja de Take-Two. Rockstar no ha anunciado versión oficial de PC.",
+      "plain": "Las versiones de PC que circulan no son oficiales y se están cerrando por la vía legal. Descargarlas es un riesgo.",
+      "sources": [
+        {
+          "name": "Hardwareluxx",
+          "url": "https://www.hardwareluxx.de/index.php/news/software/spiele/71153-gta-6-pc-portierungen-unter-druck-update-behebt-missions-und-grafikfehler.html"
+        }
+      ],
+      "detail": "La fuente está en alemán y no enlazamos ningún proyecto ni archivo. Es el segundo caso tras el de Leonida. Estos intentos se apoyan en archivos de origen dudoso y pueden traer malware. La única versión oficial por ahora es la de PS5 y Xbox Series X|S.",
+      "why": "Evita descargas peligrosas y recuerda que no hay PC oficial."
+    }
+  ],
+  "biggest": 0,
+  "more": [
+    {
+      "tag": "Jugabilidad",
+      "title": "Una guía describe un secreto de fuegos artificiales en Mount Kalaga",
+      "change": "Según IntoIndieGames, en Mount Kalaga hay un secreto: llevar una bandera, que da un senderista del camino, hasta el nido de águila de la cima activa una escena con fuegos artificiales. Es un hallazgo de jugadores y Rockstar no lo ha comentado.",
+      "plain": "Si exploras Mount Kalaga, hay un detalle curioso en la cima. No es oficial.",
+      "sources": [
+        {
+          "name": "IntoIndieGames",
+          "url": "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-fireworks-easter-egg-mount-kalaga/"
+        }
+      ],
+      "detail": "Sin spoilers de la historia. Es una guía de una web especializada y los detalles pueden variar con los parches. No detallamos más para no estropear el hallazgo. Lo recogemos también en la sección de secretos.",
+      "why": "Es una excusa más para explorar el parque nacional."
+    }
+  ],
+  "rumors": [
+    {
+      "title": "Medios proyectan un tercer parche el 7 de diciembre, sin confirmación de Rockstar",
+      "change": "Según GameRant y otros medios, el siguiente parche de GTA VI podría llegar el lunes 7 de diciembre, siguiendo el patrón semanal de Rockstar. Rockstar no ha confirmado fecha, versión ni notas del parche.",
+      "plain": "Es una suposición por el ritmo de los parches anteriores. No hay nada anunciado.",
+      "reliability": "baja",
+      "who": "Proyección de medios, según GameRant",
+      "sources": [
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-future-updates-release-december-7-2026/"
+        }
+      ],
+      "detail": "Solo hay dos parches (23 y 30 de noviembre), así que el «patrón» es pobre. Rockstar no ha dicho si habrá más ni cuándo. Si ves una fecha concreta, compruébala en el Newswire de Rockstar antes de compartirla.",
+      "why": "Evita dar por hecha una fecha de parche que nadie ha confirmado."
+    }
+  ],
+  "posts": [
+    "Rockstar confirma que la banda sonora original de GTA VI, de Justice, saldrá como álbum el 11 de diciembre, según GameRant y ScreenRant. No es un parche ni contenido jugable. 🎵",
+    "GitHub retira ScarlettPort, otro port no oficial de GTA VI para PC, tras una queja de Take-Two, según Hardwareluxx. No hay versión oficial de PC y descargarlos es un riesgo. 🛡️",
+    "Medios proyectan un tercer parche de GTA VI el 7 de diciembre, pero Rockstar no ha confirmado nada, según GameRant. Compruébalo en el Newswire antes de compartir fechas. 🛠️"
+  ],
+  "context": [
+    {
+      "title": "Un responsable de diseño de Rockstar dice que el mapa de Leónida se construyó pensando en usos futuros",
+      "text": "PC Games Hardware lo recogió el 2 de diciembre, citando a Kotaku.",
+      "date": "2026-12-02",
+      "sources": [
+        {
+          "name": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Ungenutzte-Gebiete-koennten-kuenftig-fuer-neue-Inhalte-wichtig-werden-1561622/"
+        }
+      ]
+    },
+    {
+      "title": "La actualización 1.003.000 de GTA VI trae 117 arreglos y se despliega por tercios en PS5",
+      "text": "Make Tech Easier lo recogió el 1 de diciembre.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Make Tech Easier",
+          "url": "https://maketecheasier.com/gta-6-update-117-fixes/"
+        }
+      ]
+    }
+  ],
+  "en": {
+    "title": "Rockstar confirms the GTA VI original score album, by Justice, for December 11",
+    "summary": "According to GameRant and ScreenRant, Justice's original score gets its own album on December 11. Also, GitHub removes the unofficial ScarlettPort after a Take-Two complaint.",
+    "lead": "Rockstar has a music release set for December 11, unrelated to patches or gameplay content. And legal action keeps closing unofficial PC projects.",
+    "stories": [
+      {
+        "tag": "Music",
+        "title": "Rockstar confirms the GTA VI original score album, by Justice, for December 11",
+        "change": "According to GameRant and ScreenRant, GTA VI's original score, by Justice, will be released as an album on December 11. Rockstar has confirmed it and clarifies it changes nothing in the game: it's not a patch or new content.",
+        "plain": "If you like the game's music, you'll be able to listen to it separately on December 11. It adds nothing to gameplay.",
+        "detail": "It's a separate release from the licensed-songs soundtrack. There's no story or GTA Online news in this announcement. The outlets we checked give no more details, such as format, and we'll add them when known. No spoilers.",
+        "why": "It tells you the date to hear the music and keeps you from mistaking it for a patch."
+      },
+      {
+        "tag": "Heads-up",
+        "title": "GitHub removes ScarlettPort, another unofficial GTA VI PC port, after a Take-Two complaint",
+        "change": "According to Hardwareluxx, GitHub has blocked the unofficial ScarlettPort project, which tried to bring GTA VI to PC, and its copies, after a Take-Two complaint. Rockstar hasn't announced an official PC version.",
+        "plain": "The PC versions going around aren't official and are being shut down legally. Downloading them is a risk.",
+        "detail": "The source is in German and we link no project or file. It's the second case after Leonida. These attempts rely on files of doubtful origin and can bring malware. The only official version for now is for PS5 and Xbox Series X|S.",
+        "why": "It keeps you from dangerous downloads and reminds you there's no official PC."
+      }
+    ],
+    "more": [
+      {
+        "tag": "Gameplay",
+        "title": "A guide describes a fireworks secret at Mount Kalaga",
+        "change": "According to IntoIndieGames, there's a secret at Mount Kalaga: carrying a flag, given by a hiker on the trail, up to the summit's eagle nest triggers a fireworks scene. It's a player find and Rockstar hasn't commented.",
+        "plain": "If you explore Mount Kalaga, there's a fun detail at the top. It's not official.",
+        "detail": "No story spoilers. It's a guide from a specialist site and details can change with patches. We don't detail more so as not to spoil the find. We also list it in the secrets section.",
+        "why": "It's one more excuse to explore the national park."
+      }
+    ],
+    "rumors": [
+      {
+        "title": "Outlets project a third patch on December 7, unconfirmed by Rockstar",
+        "change": "According to GameRant and other outlets, GTA VI's next patch could arrive on Monday, December 7, following Rockstar's weekly pattern. Rockstar hasn't confirmed a date, version or patch notes.",
+        "plain": "It's a guess based on the pace of earlier patches. Nothing is announced.",
+        "detail": "There are only two patches (November 23 and 30), so the \"pattern\" is thin. Rockstar hasn't said whether more are coming or when. If you see a specific date, check Rockstar's Newswire before sharing it.",
+        "why": "It keeps you from taking a patch date nobody has confirmed as fact.",
+        "who": "Outlet projection, per GameRant"
+      }
+    ],
+    "posts": [
+      "Rockstar confirms GTA VI's original score, by Justice, will be released as an album on December 11, per GameRant and ScreenRant. It's not a patch or playable content. 🎵",
+      "GitHub removes ScarlettPort, another unofficial GTA VI PC port, after a Take-Two complaint, per Hardwareluxx. There's no official PC version and downloading them is a risk. 🛡️",
+      "Outlets project a third GTA VI patch on December 7, but Rockstar hasn't confirmed anything, per GameRant. Check the Newswire before sharing dates. 🛠️"
+    ],
+    "context": [
+      {
+        "title": "A Rockstar design lead says Leonida's map was built with future uses in mind",
+        "text": "PC Games Hardware reported it on December 2, citing Kotaku."
+      },
+      {
+        "title": "GTA VI update 1.003.000 brings 117 fixes and rolls out in thirds on PS5",
+        "text": "Make Tech Easier reported it on December 1."
+      }
+    ]
+  }
+}
