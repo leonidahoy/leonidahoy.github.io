@@ -16,6 +16,7 @@ export const LOCALES = {
       guide: "/guia/",
       archive: "/archivo/",
       about: "/acerca/",
+      contact: "/contacto/",
       privacy: "/privacidad/",
       legal: "/aviso-legal/",
       release: "/hora-de-salida/",
@@ -460,7 +461,7 @@ export const LOCALES = {
       readToday: "Leer el resumen de hoy",
       footerNote: "Web de fans independiente. No está afiliada, patrocinada ni aprobada por Rockstar Games ni Take-Two Interactive. Grand Theft Auto y GTA son marcas de sus respectivos propietarios.",
       footerNav: "Pie",
-      footerLinks: { guide: "Guía GTA VI", archive: "Archivo", about: "Acerca y normas", privacy: "Privacidad y cookies", legal: "Aviso legal" },
+      footerLinks: { guide: "Guía GTA VI", archive: "Archivo", about: "Acerca y normas", contact: "Contacto", privacy: "Privacidad y cookies", legal: "Aviso legal" },
       langHint: "Also available in English",
       langHintCta: "Read in English →",
       langHintClose: "Cerrar",
@@ -491,6 +492,24 @@ export const LOCALES = {
     <p>Si ves un error, avísanos y lo corregimos. Cuando una información cambia, lo indicamos en lugar de borrarla sin más. Puedes escribirnos en el <a href="${issues}" rel="noopener" target="_blank">formulario público del proyecto</a>.</p>
     <h2>Aviso</h2>
     <p>Leónida Hoy es una web de fans independiente. No está afiliada, patrocinada ni aprobada por Rockstar Games ni Take-Two Interactive. «Grand Theft Auto» y «GTA» son marcas de sus propietarios.</p>`,
+      contactTitle: "Contacto",
+      contactDesc: "Cómo escribir a Leónida Hoy para avisar de un error, mandar una pista con fuente o pedir la retirada de un contenido.",
+      contactBody: ({ email, issues, about, legal }) => `
+    <p>Leemos todos los mensajes. Esta es la forma más rápida de llegar a nosotros según lo que necesites.</p>
+    <h2>Escríbenos</h2>
+    <ul>
+      ${email ? `<li><strong>Correo:</strong> <a href="mailto:${email}">${email}</a></li>` : ""}
+      <li><strong>Formulario público:</strong> abre una incidencia en el <a href="${issues}" rel="noopener" target="_blank">formulario del proyecto</a>. Necesitas una cuenta gratuita de GitHub y tu mensaje será visible para todos, así que no incluyas datos personales.</li>
+    </ul>
+    <h2>Para avisar de un error</h2>
+    <p>Dinos en qué página está y qué dato es incorrecto y, si puedes, enlaza la fuente que lo corrige. Revisamos los avisos en la siguiente actualización (la web se actualiza dos veces al día) y, si cambiamos algo importante, lo indicamos.</p>
+    <h2>Para mandar una pista</h2>
+    <p>Si has visto una noticia, un secreto del juego o un clip que encaje aquí, mándanos el enlace al medio o a la publicación original. No publicamos nada sin una fuente identificable, ni material filtrado, ni spoilers.</p>
+    <h2>Derechos y retirada de contenidos</h2>
+    <p>Si crees que algo de esta web afecta a tus derechos (por ejemplo, un clip tuyo que aparece en Comunidad), escríbenos indicando la página y lo retiramos o corregimos lo antes posible. Más detalles en el <a href="${legal}">aviso legal</a>.</p>
+    <h2>Lo que no podemos hacer</h2>
+    <p>Somos una web de fans independiente: no somos Rockstar Games ni Take-Two y no podemos ayudarte con tu cuenta, compras, reembolsos ni partidas guardadas. Para eso, contacta con el soporte oficial de Rockstar o de tu plataforma.</p>
+    <p class="muted small">Más sobre quiénes somos y cómo trabajamos en <a href="${about}">Acerca y normas</a>.</p>`,
       legalTitle: "Aviso legal",
       legalDesc: "Quién publica Leónida Hoy, cómo usamos las fuentes y cómo pedir una corrección o retirada.",
       legalBody: ({ owner, email, issues }) => `
@@ -547,6 +566,7 @@ export const LOCALES = {
       guide: "/en/guide/",
       archive: "/en/archive/",
       about: "/en/about/",
+      contact: "/en/contact/",
       privacy: "/en/privacy/",
       legal: "/en/legal/",
       release: "/en/release-time/",
@@ -990,7 +1010,7 @@ export const LOCALES = {
       readToday: "Read today's briefing",
       footerNote: "Independent fan site. Not affiliated with, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of their respective owners.",
       footerNav: "Footer",
-      footerLinks: { guide: "GTA VI guide", archive: "Archive", about: "About & standards", privacy: "Privacy & cookies", legal: "Legal notice" },
+      footerLinks: { guide: "GTA VI guide", archive: "Archive", about: "About & standards", contact: "Contact", privacy: "Privacy & cookies", legal: "Legal notice" },
       langHint: "También disponible en español",
       langHintCta: "Leer en español →",
       langHintClose: "Close",
@@ -1021,6 +1041,24 @@ export const LOCALES = {
     <p>If you spot a mistake, tell us and we'll fix it. When information changes, we say so instead of quietly deleting it. You can reach us through the <a href="${issues}" rel="noopener" target="_blank">project's public form</a>.</p>
     <h2>Disclaimer</h2>
     <p>Leónida Hoy is an independent fan site. It is not affiliated with, sponsored or endorsed by Rockstar Games or Take-Two Interactive. "Grand Theft Auto" and "GTA" are trademarks of their owners.</p>`,
+      contactTitle: "Contact",
+      contactDesc: "How to reach Leónida Hoy to report a mistake, send a sourced tip or request content removal.",
+      contactBody: ({ email, issues, about, legal }) => `
+    <p>We read every message. Here's the quickest way to reach us depending on what you need.</p>
+    <h2>Write to us</h2>
+    <ul>
+      ${email ? `<li><strong>Email:</strong> <a href="mailto:${email}">${email}</a></li>` : ""}
+      <li><strong>Public form:</strong> open an issue on the <a href="${issues}" rel="noopener" target="_blank">project's form</a>. You need a free GitHub account and your message will be public, so don't include personal details.</li>
+    </ul>
+    <h2>To report a mistake</h2>
+    <p>Tell us which page and which detail is wrong and, if you can, link the source that corrects it. We review reports in the next update (the site updates twice a day) and, if we change something important, we say so.</p>
+    <h2>To send a tip</h2>
+    <p>If you've seen a story, an in-game secret or a clip that fits here, send us the link to the original outlet or post. We never publish anything without an identifiable source, leaked material or spoilers.</p>
+    <h2>Rights and content removal</h2>
+    <p>If you think something on this site affects your rights (for example, a clip of yours shown in Community), write to us with the page and we'll remove or correct it as soon as possible. More details in the <a href="${legal}">legal notice</a>.</p>
+    <h2>What we can't do</h2>
+    <p>We're an independent fan site: we aren't Rockstar Games or Take-Two and can't help with your account, purchases, refunds or save files. For that, contact Rockstar's official support or your platform's.</p>
+    <p class="muted small">More about who we are and how we work in <a href="${about}">About &amp; standards</a>.</p>`,
       legalTitle: "Legal notice",
       legalDesc: "Who publishes Leónida Hoy, how we use sources and how to request a correction or removal.",
       legalBody: ({ owner, email, issues }) => `

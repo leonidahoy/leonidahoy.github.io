@@ -301,7 +301,7 @@
     {
       "id": "consejos",
       "icon": "tips",
-      "updated": "2026-11-19",
+      "updated": "2026-12-03",
       "slug": {
         "es": "consejos-gta-6",
         "en": "gta-6-beginner-tips"
@@ -446,6 +446,41 @@
               "link": "cheats"
             }
           ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Tus primeras horas, paso a paso",
+            "en": "Your first hours, step by step"
+          },
+          "body": {
+            "es": [
+              "Los consejos de arriba sirven para toda la partida. Si acabas de empezar, este es el orden en que te recomendamos aplicarlos.",
+              "## Primera sesión: hábitos que te ahorran disgustos",
+              "Acostúmbrate desde el principio a guardar a mano antes de cada misión importante: según las guías no se pueden repetir misiones ya jugadas, y tras el lanzamiento hubo cierres que hicieron perder progreso. Y no vayas con mucho dinero encima, porque si te matan puedes perder una parte.",
+              "## Primeros días: invierte en tu personaje",
+              "Dedica un rato al gimnasio cuando puedas. Más fuerza significa más vida y más cardio, más aguante, y se nota en cada persecución y tiroteo. Practica también el modo concentración fuera de las misiones para entender qué te deja ver.",
+              "## Cuando la policía te persiga",
+              "Antes de liarte a tiros, prueba a perderla: cambia de coche, cámbiate de ropa y aléjate de la zona. Sale más barato y es más rápido. Y fíjate en si el coche que robas lleva localizador.",
+              "## Lo que puede esperar",
+              "Los trucos, el 100 % y los coleccionables más escondidos pueden esperar al final. Disfruta primero de la historia y del mapa: muchas cosas se desbloquean solas avanzando.",
+              "## Errores típicos de quien empieza",
+              "Cruzar el mapa con el depósito casi vacío, ir a una misión grande con el coche dañado, olvidar guardar después de una sesión larga y activar trucos sin saber que bloquean trofeos y guardado mientras están activos."
+            ],
+            "en": [
+              "The tips above apply to the whole game. If you're just starting, this is the order we recommend putting them into practice.",
+              "## First session: habits that save you trouble",
+              "Get used to saving manually before every major mission from the start: according to the guides you can't replay missions you've already done, and after launch there were crashes that lost progress. And don't carry lots of cash, because if you die you can lose part of it.",
+              "## First days: invest in your character",
+              "Spend some time at the gym when you can. More strength means more health and more cardio means more stamina, which you'll feel in every chase and shootout. Also practise Focus mode outside missions to learn what it shows you.",
+              "## When the police are after you",
+              "Before you start shooting, try to lose them: switch cars, change clothes and leave the area. It's cheaper and faster. And check whether the car you steal has a tracker.",
+              "## What can wait",
+              "Cheats, 100% and the most hidden collectibles can wait until the end. Enjoy the story and the map first: lots of things unlock on their own as you progress.",
+              "## Common beginner mistakes",
+              "Crossing the map with an almost empty tank, heading into a big mission with a damaged car, forgetting to save after a long session and turning on cheats without knowing they block trophies and saving while active."
+            ]
+          }
         }
       ],
       "faq": {
@@ -508,7 +543,7 @@
     {
       "id": "dinero",
       "icon": "money",
-      "updated": "2026-11-19",
+      "updated": "2026-12-03",
       "slug": {
         "es": "como-ganar-dinero-gta-6",
         "en": "gta-6-money-guide"
@@ -643,6 +678,41 @@
               "link": "cheats"
             }
           ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Cómo combinar los métodos sin perder lo que ganas",
+            "en": "How to combine the methods without losing what you earn"
+          },
+          "body": {
+            "es": [
+              "Ningún método sirve para toda la partida. Lo que mejor funciona es ir pasando de uno a otro según avanzas en la historia.",
+              "## Al principio: poco riesgo y repetible",
+              "Vende coches robados sin localizador y deja los atracos a tiendas para cuando necesites algo de dinero rápido. Pagan poco, pero no requieren preparación.",
+              "## A mitad de la historia: planifica",
+              "Las joyerías son el primer gran salto. Antes de entrar, piensa la huida: dónde vas a cambiar de coche y de ropa para perder a la policía. Guarda a mano antes de empezar.",
+              "## Más adelante: los golpes grandes",
+              "Las cámaras acorazadas de los bancos son lo que más paga, según la mayoría de guías. Se desbloquean tarde, así que no te agobies si al principio vas justo de dinero.",
+              "## Protege lo que ganas",
+              "Guarda el dinero en el escondite de tu casa o en el banco en cuanto puedas: si te matan, puedes perder parte de lo que llevas encima.",
+              "## Por qué no publicamos glitches",
+              "Los fallos para duplicar dinero suelen desaparecer con el siguiente parche y pueden estropear tu partida. En el modo online, además, van contra las normas de Rockstar y pueden acabar en la suspensión de la cuenta. Aquí solo hay métodos normales del modo historia."
+            ],
+            "en": [
+              "No single method works for the whole game. What works best is moving from one to the next as you progress through the story.",
+              "## Early on: low risk and repeatable",
+              "Sell stolen cars without trackers and save store robberies for when you need some quick cash. They pay little, but need no preparation.",
+              "## Mid-story: plan ahead",
+              "Jewelry stores are the first big jump. Before going in, plan your escape: where you'll switch cars and clothes to lose the police. Save manually before you start.",
+              "## Later: the big scores",
+              "Bank vaults pay the most, according to most guides. They unlock late, so don't worry if money is tight at first.",
+              "## Protect what you earn",
+              "Stash your money in your home's hideout or in the bank as soon as you can: if you die, you can lose part of what you're carrying.",
+              "## Why we don't publish glitches",
+              "Money duplication glitches usually disappear with the next patch and can break your save. In online play they also break Rockstar's rules and can get your account suspended. Here you'll only find normal story-mode methods."
+            ]
+          }
         }
       ],
       "note": {
@@ -705,7 +775,7 @@
     {
       "id": "radio",
       "icon": "radio",
-      "updated": "2026-11-19",
+      "updated": "2026-12-03",
       "slug": {
         "es": "emisoras-radio-gta-6",
         "en": "gta-6-radio-stations"
@@ -793,6 +863,33 @@
               "hue": 200
             }
           ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "La radio, más allá del juego",
+            "en": "The radio, beyond the game"
+          },
+          "body": {
+            "es": [
+              "La radio es una de las señas de identidad de GTA desde hace más de veinte años: es lo que más se recuerda de muchas partidas y lo que hace que una ciudad inventada parezca viva.",
+              "## Un nombre que vuelve",
+              "Flash FM, la emisora de pop, ya existía en GTA Vice City (2002), el juego que llevó la saga por primera vez a la versión ficticia de Miami. Su regreso es un guiño a los jugadores veteranos.",
+              "## Canciones que vuelven a sonar",
+              "Las canciones de un GTA suelen notarse fuera del juego. Tras el lanzamiento, una canción de Carly Rae Jepsen de hace diez años volvió a las listas gracias a GTA 6, y el teaser de la precarga se estrenó con un tema de Tove Lo.",
+              "## Cómo seguimos las emisoras",
+              "La lista de arriba recoge solo las emisoras que Rockstar ha detallado oficialmente, con su estilo y quién la presenta. Si se confirman más, las añadiremos con su fuente. No publicamos listas de canciones sacadas de los archivos del juego."
+            ],
+            "en": [
+              "Radio has been one of GTA's trademarks for more than twenty years: it's what people remember most from many playthroughs and what makes a made-up city feel alive.",
+              "## A name that returns",
+              "Flash FM, the pop station, already existed in GTA Vice City (2002), the game that first took the series to its fictional take on Miami. Its return is a nod to longtime players.",
+              "## Songs that chart again",
+              "A GTA's songs tend to make waves outside the game. After launch, a ten-year-old Carly Rae Jepsen song returned to the charts thanks to GTA 6, and the preload teaser premiered with a Tove Lo track.",
+              "## How we track the stations",
+              "The list above only includes stations Rockstar has officially detailed, with their style and host. If more are confirmed, we'll add them with their source. We don't publish song lists pulled from the game's files."
+            ]
+          }
         }
       ],
       "faq": {
@@ -837,6 +934,14 @@
         {
           "name": "Man of Many",
           "url": "https://manofmany.com/entertainment/gaming/gta-6-soundtrack-radio-stations-score"
+        },
+        {
+          "name": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/gta-vi-pre-loading-begins-151317413.html"
+        },
+        {
+          "name": "Queerty",
+          "url": "https://www.queerty.com/this-decade-old-carly-rae-jepsen-song-is-going-viral-thanks-to-gta-6-but-lets-not-forget-who-loved-it-first-%F0%9F%98%8F-20261125/"
         }
       ],
       "short": {

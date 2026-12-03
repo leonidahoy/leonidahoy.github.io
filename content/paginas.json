@@ -1,0 +1,92 @@
+{
+  "_info": "Texto propio que acompaña a las herramientas y al índice de guías. Párrafos en «body» (empieza por «## » para un subtítulo) y preguntas en «faq». Siempre en es y en.",
+  "progress": {
+    "title": { "es": "Cómo funciona «Mi 100 %»", "en": "How \"My 100%\" works" },
+    "body": {
+      "es": [
+        "«Mi 100 %» es una libreta para tu partida. Apuntas lo que vas consiguiendo y te dice cuánto te falta, tanto de cada cosa como en total. Está pensado para tenerlo abierto en el móvil mientras juegas en la consola.",
+        "## Cómo se calcula el total",
+        "Cada fila cuenta lo mismo. El porcentaje de una fila es lo que llevas dividido entre lo que hace falta: por ejemplo, 50 de 100 escaneos es un 50 %. El total es la media de todas las filas. En las colecciones de cartas el objetivo es 15, porque es lo que pide el 100 % del juego según las guías, aunque haya 18.",
+        "## Dónde se guarda",
+        "Todo se queda en este navegador, en tu dispositivo. No hay cuentas ni enviamos tu progreso a ningún servidor. Por eso, si cambias de móvil o borras los datos del navegador, el contador empieza de cero. Si lo tienes abierto en dos pestañas, se sincroniza solo.",
+        "## Cuándo cambian las cifras",
+        "Los máximos salen de las guías especializadas que enlazamos abajo. Si un parche o una lista oficial cambia alguna cifra y lo confirman al menos dos fuentes, la actualizamos aquí sin borrar lo que ya tienes apuntado."
+      ],
+      "en": [
+        "\"My 100%\" is a notebook for your playthrough. You note down what you've done and it tells you how much is left, for each category and overall. It's designed to sit open on your phone while you play on your console.",
+        "## How the total is worked out",
+        "Every row counts the same. A row's percentage is what you've done divided by what's needed: for example, 50 of 100 scans is 50%. The total is the average of all rows. For card sets the target is 15, because that's what the game's 100% requires according to the guides, even though there are 18.",
+        "## Where it's saved",
+        "Everything stays in this browser, on your device. There are no accounts and we don't send your progress to any server. So if you switch phones or clear your browser data, the counter starts from zero. If you have it open in two tabs, it syncs on its own.",
+        "## When the numbers change",
+        "The maximums come from the specialist guides linked below. If a patch or an official list changes a figure and at least two sources confirm it, we update it here without erasing what you've already logged."
+      ]
+    },
+    "faq": {
+      "es": [
+        ["¿Necesito registrarme para usar «Mi 100 %»?", "No. Funciona sin cuenta y el progreso se guarda solo en tu dispositivo."],
+        ["¿Puedo usarlo sin conexión?", "Normalmente sí: si ya la has abierto antes con conexión, la página queda guardada en el dispositivo y se puede abrir sin internet."],
+        ["¿Por qué las colecciones de cartas piden 15 y no 18?", "Según las guías, el 100 % del juego pide 15 colecciones completas de las 18 que hay. Completar las 18 es opcional."],
+        ["¿Qué pasa si me equivoco al apuntar?", "Usa el botón − o escribe el número directamente. Para empezar de cero, pulsa «Empezar de cero» al final de la lista."]
+      ],
+      "en": [
+        ["Do I need to sign up to use \"My 100%\"?", "No. It works without an account and your progress is saved only on your device."],
+        ["Can I use it offline?", "Usually, yes: if you've opened it before while online, the page is stored on your device and opens without internet."],
+        ["Why do card sets need 15 and not 18?", "According to the guides, the game's 100% requires 15 complete sets out of the 18 available. Completing all 18 is optional."],
+        ["What if I log something by mistake?", "Use the − button or type the number directly. To start over, tap \"Start over\" at the end of the list."]
+      ]
+    }
+  },
+  "quiz": {
+    "title": { "es": "Sobre este test", "en": "About this quiz" },
+    "body": {
+      "es": [
+        "Cada partida te hace 10 preguntas al azar sobre datos confirmados de GTA 6: lanzamiento, plataformas, trucos, secretos, radio, parches y más. No hay preguntas sobre la historia, así que puedes jugar aunque no lo hayas terminado.",
+        "## Cómo se elaboran las preguntas",
+        "Todas salen de información que ya hemos publicado en la web con su fuente. Después de cada respuesta te explicamos el dato y te enlazamos a la página donde lo contamos, por si quieres saber más. Añadimos preguntas nuevas cuando se confirma algo interesante.",
+        "## Tu mejor marca",
+        "Guardamos tu mejor resultado en este dispositivo para que puedas intentar superarlo. No hay ranking ni cuentas: es solo para ti y para compartirlo con quien quieras."
+      ],
+      "en": [
+        "Each round asks you 10 random questions about confirmed GTA 6 facts: launch, platforms, cheats, secrets, radio, patches and more. There are no story questions, so you can play even if you haven't finished it.",
+        "## How the questions are made",
+        "Every one comes from information we've already published on the site with its source. After each answer we explain the fact and link to the page where we cover it, in case you want to learn more. We add new questions when something interesting is confirmed.",
+        "## Your best score",
+        "We keep your best result on this device so you can try to beat it. There's no leaderboard and no accounts: it's just for you and for sharing with whoever you like."
+      ]
+    },
+    "faq": {
+      "es": [
+        ["¿El test tiene spoilers?", "No. Solo pregunta por datos públicos del juego y de su lanzamiento, nunca por la historia."],
+        ["¿Las preguntas son siempre las mismas?", "No. Cada partida elige 10 al azar de un banco que vamos ampliando."]
+      ],
+      "en": [
+        ["Does the quiz have spoilers?", "No. It only asks about public facts about the game and its launch, never about the story."],
+        ["Are the questions always the same?", "No. Each round picks 10 at random from a bank we keep expanding."]
+      ]
+    }
+  },
+  "guides": {
+    "title": { "es": "Cómo hacemos las guías", "en": "How we make our guides" },
+    "body": {
+      "es": [
+        "Las guías de Leónida Hoy responden a lo que más se busca de GTA 6 con lo que se sabe a día de hoy, sin spoilers de la historia. Cada una indica abajo la fecha de su última revisión y enlaza a las fuentes de donde salen sus datos.",
+        "## Datos contrastados",
+        "Las cifras concretas, como trofeos, coleccionables o códigos de trucos, solo las damos por buenas cuando coinciden al menos dos guías especializadas. Si no coinciden, lo decimos o lo dejamos como pendiente. Lo que es rumor va siempre marcado.",
+        "## Consejos propios",
+        "Además de los datos, cada guía incluye nuestras recomendaciones para organizarte: por dónde empezar, cómo no perder progreso, cómo planificar el 100 %. Las revisamos con frecuencia y las ampliamos cuando aprendemos algo útil.",
+        "## Solo modo historia y sin trampas",
+        "No publicamos glitches, fallos para conseguir dinero, mods ni nada del modo online que vaya contra las normas de Rockstar. Además de estropear la partida, pueden suponer la suspensión de tu cuenta."
+      ],
+      "en": [
+        "Leónida Hoy's guides answer the most searched GTA 6 questions with what's known today, without story spoilers. Each one shows the date of its last review at the bottom and links to the sources behind its data.",
+        "## Cross-checked data",
+        "Specific figures, such as trophies, collectibles or cheat codes, are only taken as fact when at least two specialist guides agree. If they don't, we say so or mark it as pending. Anything that's a rumor is always labeled.",
+        "## Our own advice",
+        "Beyond the data, each guide includes our recommendations to help you get organized: where to start, how not to lose progress, how to plan for 100%. We review them often and expand them when we learn something useful.",
+        "## Story mode only, no cheating",
+        "We don't publish glitches, money exploits, mods or anything for online play that breaks Rockstar's rules. Besides spoiling the game, they can get your account suspended."
+      ]
+    }
+  }
+}

@@ -176,6 +176,23 @@ const loadClips = async () => {
   return { updated: raw.updated, items: out };
 };
 const CLIPS = await loadClips();
+// Texto propio que acompaña a herramientas e índices (content/paginas.json)
+const PAGINAS = JSON.parse(fs.readFileSync(path.join(ROOT, "content/paginas.json"), "utf8"));
+for (const [k, v] of Object.entries(PAGINAS)) {
+  if (k.startsWith("_")) continue;
+  for (const lang of ["es", "en"]) if (!v.title?.[lang] || !Array.isArray(v.body?.[lang]) || !v.body[lang].length || (v.faq && !Array.isArray(v.faq[lang]))) throw new Error(`content/paginas.json: «${k}» necesita title, body (y faq si la lleva) en ${lang}`);
+}
+const pageInfo = (L, key) => {
+  const v = PAGINAS[key];
+  if (!v) return "";
+  const c = L.code;
+  const faq = v.faq?.[c] || [];
+  return `<section class="block"><div class="block__head"><h2>${esc(v.title[c])}</h2></div><div class="prose gtext">${v.body[c].map((p) => (p.startsWith("## ") ? `<h3>${esc(p.slice(3))}</h3>` : `<p>${esc(p)}</p>`)).join("")}</div></section>${faq.length ? `<section class="block"><div class="block__head"><h2>${esc(L.t.gd.faqTitle)}</h2></div><div class="faq">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div></section>` : ""}`;
+};
+const pageInfoLd = (L, key) => {
+  const faq = PAGINAS[key]?.faq?.[L.code] || [];
+  return faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", inLanguage: L.code, mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] : [];
+};
 const PROG = JSON.parse(fs.readFileSync(path.join(ROOT, "content/progreso.json"), "utf8"));
 for (const it of PROG.items) { if (!/^[a-z0-9-]+$/.test(it.id || "") || !["check", "count"].includes(it.kind) || (it.kind === "count" && !(Number.isInteger(it.max) && it.max > 0)) || !it.t?.es || !it.t?.en || !it.d?.es || !it.d?.en) throw new Error(`content/progreso.json: revisa «${it.id}» (id, kind check|count, max entero, t y d en es/en)`); }
 const QUIZ = JSON.parse(fs.readFileSync(path.join(ROOT, "content/quiz.json"), "utf8"));
@@ -403,7 +420,12 @@ const adUnit = (L, name, extra = "") => {
     <ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADS)}" data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>`;
 };
 
-const countdown = (L, size = "lg") => `
+// Tras el lanzamiento, el bloque se publica ya en su estado final (sin contador vacío en el HTML)
+const LAUNCHED = Date.now() >= new Date(cfg.launchDate).getTime();
+const countdown = (L, size = "lg") => LAUNCHED ? `
+  <div class="countdown countdown--${size}">
+    <div class="countdown__done"><span class="countdown__done-title">${esc(L.t.cdDone)}</span><small>${esc(L.t.cdDoneSub)}</small><span class="countdown__done-cta"><a class="btn btn--primary" href="${u(L.paths.cheats)}">${I(tabIcon.cheats)}${esc(L.t.ux.doneCheats)}</a><a class="btn btn--ghost" href="${u(L.paths.finds)}">${I(tabIcon.finds)}${esc(L.t.ux.doneFinds)}</a></span></div>
+  </div>` : `
   <div class="countdown countdown--${size}" data-countdown="${esc(cfg.launchDate)}" role="timer" aria-live="off">
     <div class="countdown__label">${esc(L.t.cdLabel)}</div>
     <div class="countdown__grid">
@@ -441,7 +463,7 @@ const header = (L, active, alts) => {
         ${nav.map(([href, label, key]) => `<a href="${u(href)}"${key === tabKey(active) ? ' aria-current="page"' : ""}${SECTION_SIG[L.code]?.[key] ? ` data-sig="${key}:${SECTION_SIG[L.code][key]}"` : ""}>${esc(label)}</a>`).join("")}
       </nav>
       ${langSwitch(L, alts)}
-      <div class="pill-count" data-countdown-mini="${esc(cfg.launchDate)}" data-done="${esc(L.t.miniDone)}" aria-hidden="true"><span class="dot"></span><span class="pill-pre" data-mini-pre>${esc(L.t.miniPre)}</span><span data-mini>19/11</span></div>
+      ${LAUNCHED ? "" : `<div class="pill-count" data-countdown-mini="${esc(cfg.launchDate)}" data-done="${esc(L.t.miniDone)}" aria-hidden="true"><span class="dot"></span><span class="pill-pre" data-mini-pre>${esc(L.t.miniPre)}</span><span data-mini>19/11</span></div>`}
       <button class="search-btn" type="button" data-search-open aria-label="${esc(L.t.ux.search.label)}" title="${esc(L.t.ux.search.open)} (/)">${tabIcon.search}</button>
       <button class="theme-toggle" type="button" data-theme-toggle data-to-light="${esc(L.t.themeToLight)}" data-to-dark="${esc(L.t.themeToDark)}" aria-label="${esc(L.t.themeTitle)}" title="${esc(L.t.themeTitle)}">
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg>
@@ -498,6 +520,7 @@ const footer = (L) => {
           <a href="${u(P.app)}">${I(uiIcon.install)} App</a>
           <a href="${u(P.saved)}">${I(bookmarkSvg)} ${esc(L.t.save.title)}</a>
           <a href="${u(P.about)}">${esc(L.t.footerLinks.about)}</a>
+          <a href="${u(P.contact)}">${esc(L.t.footerLinks.contact)}</a>
           <a href="${u(P.privacy)}">${esc(L.t.footerLinks.privacy)}</a>
           <a href="${u(P.legal)}">${esc(L.t.footerLinks.legal)}</a>
           <button class="footer-install" type="button" data-install hidden>${I(uiIcon.install)}${esc(L.t.app.install)}</button>
@@ -676,7 +699,7 @@ const sideCards = (L, { facts = true } = {}) => {
   const P = L.paths;
   return `
       ${guidesCard(L)}
-      <div class="card pre-only">${countdown(L, "sm")}</div>
+      ${LAUNCHED ? "" : `<div class="card pre-only">${countdown(L, "sm")}</div>`}
       ${adUnit(L, "sidebar", "ad--sticky")}
       ${
         facts
@@ -1105,6 +1128,7 @@ for (const code of ACTIVE) {
         description: L.t.releaseDesc,
         key: "release",
         active: "guide",
+        noindex: LAUNCHED, // página de la semana del lanzamiento: ya no aporta en buscadores
         type: "article",
         jsonLd: [
           { "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: L.t.releaseFaq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
@@ -1144,7 +1168,7 @@ for (const code of ACTIVE) {
   </div>`,
       })
     );
-    sitemap.push(["release", P.release, latest.date, "daily", "0.9"]);
+    if (!LAUNCHED) sitemap.push(["release", P.release, latest.date, "daily", "0.9"]);
   }
 
   // Leonida: mapa y personajes (búsquedas «Leonida», «mapa GTA 6», «personajes GTA 6»)
@@ -1189,6 +1213,7 @@ for (const code of ACTIVE) {
       description: L.t.reviewsDesc,
       key: "reviews",
       active: "reviews",
+      noindex: true, // lista de notas ajenas: útil para el lector, sin texto propio suficiente para indexar
       type: "article",
       jsonLd: [crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [L.t.reviewsH1, P.reviews]])],
       body: `
@@ -1210,7 +1235,7 @@ for (const code of ACTIVE) {
   </div>`,
     })
   );
-  sitemap.push(["reviews", P.reviews, REVIEWS.updated, "daily", "0.9"]);
+
 
   // Trucos: códigos dibujados paso a paso, con su requisito y su estado
   {
@@ -1480,14 +1505,15 @@ for (const code of ACTIVE) {
         { href: P.progress, ic: gIcon.trophy, t: L.t.prog.h1, d: L.t.prog.tileSub },
         { href: P.quiz, ic: uiIcon.spark, t: L.t.quiz.tile, d: L.t.quiz.tileSub },
         gItem(gi("consejos")), gItem(gi("dinero")), gItem(gi("duracion")), gItem(gi("radio")),
-        ...GUIAS.filter((x) => !["consejos", "dinero", "duracion", "radio"].includes(x.id)).map(gItem),
+        ...GUIAS.filter((x) => !["consejos", "dinero", "duracion", "radio", "faq"].includes(x.id)).map(gItem),
       ]],
       [L.t.ux.groups.status, [
         { href: P.patches, ic: findIcon.update, t: L.t.patch.h1, d: L.t.patch.level[PATCHES.status.level] || L.t.patch.tileSub },
         { href: P.reviews, ic: gIcon.trophy, t: L.t.tiles.reviews[0], d: L.t.tiles.reviews[1] },
-        { href: P.release, ic: gIcon.clock, t: L.t.tiles.release[0], d: L.t.tiles.release[1] },
+        ...(LAUNCHED ? [] : [{ href: P.release, ic: gIcon.clock, t: L.t.tiles.release[0], d: L.t.tiles.release[1] }]),
       ]],
       [L.t.ux.groups.world, [
+        gItem(gi("faq")),
         { href: P.leonida, ic: gIcon.map, t: L.t.tiles.leonida[0], d: L.t.tiles.leonida[1] },
         { href: P.guide, ic: gIcon.book, t: G.basics, d: G.basicsSub },
       ]],
@@ -1506,7 +1532,8 @@ for (const code of ACTIVE) {
         ],
         body: `
   <section class="page-head page-head--guide"><div class="wrap"><p class="eyebrow">${esc(G.indexEyebrow)}</p><h1>${esc(G.indexH1)}</h1><p class="lead-text">${esc(G.indexLead)}</p></div></section>
-  <div class="wrap gindex">${groups.map(([h, list]) => `<section class="block"><div class="block__head"><h2>${esc(h)}</h2></div><div class="gcards gcards--index">${list.map(gcard).join("")}</div></section>`).join("")}</div>`,
+  <div class="wrap gindex">${groups.map(([h, list]) => `<section class="block"><div class="block__head"><h2>${esc(h)}</h2></div><div class="gcards gcards--index">${list.map(gcard).join("")}</div></section>`).join("")}
+  <div class="narrow gindex__info">${pageInfo(L, "guides")}</div></div>`,
       })
     );
     sitemap.push(["guides", P.guides, GUIAS.map((g) => g.updated).sort().pop(), "weekly", "0.8"]);
@@ -1592,7 +1619,7 @@ for (const code of ACTIVE) {
         description: T.desc,
         key: "progress",
         active: "guide",
-        jsonLd: [crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.progress]])],
+        jsonLd: [crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.progress]]), ...pageInfoLd(L, "progress")],
         body: `
   <section class="page-head page-head--progress"><div class="wrap"><p class="eyebrow">${esc(T.eyebrow)}</p><h1>${esc(T.h1)}</h1><p class="lead-text">${esc(T.lead)}</p></div></section>
   <div class="wrap layout">
@@ -1603,6 +1630,7 @@ for (const code of ACTIVE) {
         <button type="button" class="btn btn--ghost pg-reset" data-pg-reset>${esc(T.reset)}</button>
       </div>
       <p class="muted small">${esc(T.note)}</p>
+      ${pageInfo(L, "progress")}
       ${sourcesHtml(L, PROG.sources)}
       ${adUnit(L, "bottom")}
     </div>
@@ -1629,6 +1657,7 @@ for (const code of ACTIVE) {
         jsonLd: [
           { "@context": "https://schema.org", "@type": "Quiz", inLanguage: code, name: T.h1, about: "Grand Theft Auto VI", educationalLevel: "beginner", hasPart: bank.slice(0, 10).map((b) => ({ "@type": "Question", name: b.q, acceptedAnswer: { "@type": "Answer", text: b.o[b.a] } })) },
           crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.quiz]]),
+          ...pageInfoLd(L, "quiz"),
         ],
         body: `
   <section class="page-head page-head--quiz"><div class="wrap"><p class="eyebrow">${esc(T.eyebrow)}</p><h1>${esc(T.h1)}</h1><p class="lead-text">${esc(T.lead)}</p></div></section>
@@ -1639,6 +1668,7 @@ for (const code of ACTIVE) {
       </div>
       <script type="application/json" id="quiz-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>
       <noscript><p>${esc(T.noscript)}</p><ol>${bank.map((b) => `<li>${esc(b.q)} <b>${esc(b.o[b.a])}</b></li>`).join("")}</ol></noscript>
+      ${pageInfo(L, "quiz")}
       ${adUnit(L, "bottom")}
     </div>
     <aside class="col-side">${sideCards(L)}</aside>
@@ -1768,6 +1798,23 @@ for (const code of ACTIVE) {
     })
   );
   sitemap.push(["about", P.about, latest.date, "yearly", "0.3"]);
+
+  // Contacto
+  write(
+    P.contact,
+    layout(L, {
+      title: L.t.contactTitle,
+      description: L.t.contactDesc,
+      key: "contact",
+      active: "",
+      jsonLd: [{ "@context": "https://schema.org", "@type": "ContactPage", inLanguage: code, name: L.t.contactTitle, url: abs(P.contact), publisher: { "@type": "Organization", name: cfg.name, url: abs(P.home), ...(cfg.legal?.email ? { email: cfg.legal.email } : {}) } }],
+      body: `
+  <section class="page-head"><div class="wrap"><p class="eyebrow">${esc(L.t.privacyEyebrow)}</p><h1>${esc(L.t.contactTitle)}</h1><p class="muted">${esc(L.t.contactDesc)}</p></div></section>
+  <div class="wrap narrow prose">${L.t.contactBody({ email: esc(cfg.legal?.email || ""), issues: ISSUES_URL, about: u(P.about), legal: u(P.legal) })}
+  </div>`,
+    })
+  );
+  sitemap.push(["contact", P.contact, latest.date, "yearly", "0.3"]);
 
   // Privacidad (necesaria para AdSense)
   write(
