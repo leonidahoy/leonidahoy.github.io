@@ -38,7 +38,54 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Aviso",
+      "title": "Sony ha reembolsado a un jugador de PS5 por el error CE-108255-1 de GTA VI, sin programa general",
+      "change": "Según TweakTown y Notebookcheck, Sony India dijo a un jugador que varios usuarios han reportado el cierre CE-108255-1 y le recomendó un reembolso por contenido defectuoso. Sony no ha anunciado un programa general de reembolsos ni pasos para arreglarlo.",
+      "plain": "Si tu PS5 sigue cerrando GTA VI, puedes pedir un reembolso al soporte de PlayStation, pero no está garantizado: se estudia caso por caso.",
+      "sources": [
+        {
+          "name": "TweakTown",
+          "url": "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/"
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html"
+        }
+      ],
+      "detail": "Es un caso documentado y no una política general. Los medios dicen que conviene contactar con el soporte, indicar el error y tener el juego actualizado. Ni Sony ni Rockstar han dado fecha para el arreglo. Lo seguimos en parches y problemas.",
+      "why": "Te dice qué puedes hacer si el error te impide jugar."
+    },
+    {
+      "tag": "Estudio",
+      "title": "Rockstar entrega a la Biblioteca Nacional de Francia GTA VI y un archivo inédito de su creación",
+      "change": "Según Tom's Hardware, Rockstar ha entregado a la Biblioteca Nacional de Francia un disco duro con el juego y un archivo de documentos de sus ocho años de desarrollo, entre ellos bocetos, transcripciones y documentos internos.",
+      "plain": "El juego y parte de su proceso creativo quedan guardados como patrimonio, junto a obras históricas de la biblioteca.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo"
+        }
+      ],
+      "detail": "Es una donación de conservación y los materiales no se han publicado. No sabemos si se podrán consultar ni cuándo. Sin spoilers. Lo recoge un solo medio en los resultados.",
+      "why": "Muestra el peso cultural que se le da al juego."
+    },
+    {
+      "tag": "Impacto",
+      "title": "GTA VI pasa a la segunda ronda de la categoría Voz de los Jugadores de los Game Awards",
+      "change": "Según PlayStation LifeStyle, GTA VI ha avanzado a la segunda ronda de la categoría Voz de los Jugadores y Rockstar agradece el apoyo. La misma fuente dice que el juego lidera con ocho nominaciones y que se puede votar hasta las 21:00.",
+      "plain": "Si quieres votar, aún estás a tiempo en la segunda ronda, según la fuente.",
+      "sources": [
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/04/gta-6-game-of-the-year-milestone-players-voice-round-2"
+        }
+      ],
+      "detail": "No hemos visto la ficha oficial de los premios y la hora del cierre de votación puede depender de la zona horaria. Compruébalo en la web oficial de los premios antes de votar.",
+      "why": "Da la oportunidad de votar y muestra el alcance del juego."
+    }
+  ],
   "rumors": [
     {
       "title": "Un insider llamado Florgus apunta al 1 de mayo de 2027 para GTA 6 Online",
@@ -111,7 +158,32 @@
         "why": "It's a useful detail for anyone wanting to boost the couple's bond."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Heads-up",
+        "title": "Sony has refunded a PS5 player over GTA VI error CE-108255-1, with no general program",
+        "change": "According to TweakTown and Notebookcheck, Sony India told a player that several users reported the CE-108255-1 crash and recommended a refund for faulty content. Sony hasn't announced a general refund program or fix steps.",
+        "plain": "If your PS5 keeps crashing GTA VI, you can ask PlayStation support for a refund, but it's not guaranteed: it's reviewed case by case.",
+        "detail": "It's one documented case, not a general policy. Outlets say to contact support, state the error and have the game updated. Neither Sony nor Rockstar has given a fix date. We track it in patches and issues.",
+        "why": "It tells you what you can do if the error keeps you from playing."
+      },
+      {
+        "tag": "Studio",
+        "title": "Rockstar gives the National Library of France GTA VI and an unseen archive of its making",
+        "change": "According to Tom's Hardware, Rockstar has given the National Library of France a hard drive with the game and an archive of documents from its eight years of development, including sketches, transcripts and internal documents.",
+        "plain": "The game and part of its creative process will be preserved as heritage, alongside historic works in the library.",
+        "detail": "It's a preservation donation and the materials haven't been published. We don't know if or when they can be consulted. No spoilers. It's reported by a single outlet in the results.",
+        "why": "It shows the cultural weight given to the game."
+      },
+      {
+        "tag": "Impact",
+        "title": "GTA VI advances to the second round of the Game Awards Players' Voice category",
+        "change": "According to PlayStation LifeStyle, GTA VI has advanced to the second round of the Players' Voice category and Rockstar thanks players for their support. The same source says it leads with eight nominations and voting runs until 9 p.m.",
+        "plain": "If you want to vote, you're still in time in the second round, per the source.",
+        "detail": "We haven't seen the awards' official page and the voting cutoff may depend on time zone. Check the official awards site before voting.",
+        "why": "It gives you the chance to vote and shows the game's reach."
+      }
+    ],
     "rumors": [
       {
         "title": "An insider called Florgus points to May 1, 2027 for GTA 6 Online",
