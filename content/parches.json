@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "status": {
     "level": "watch",
     "es": "La segunda actualización (01.003.000, 30 de noviembre) arregla, según sus notas, el clima, bloqueos de progreso y un fallo de fps en Xbox. Falta comprobar si resuelve los problemas abiertos, como el error CE-108255-1 de PS5.",
@@ -81,13 +81,21 @@
         "en": "Players say the game looks worse after the patch"
       },
       "text": {
-        "es": "Según Notebookcheck, algunos jugadores de PS5 y PS5 Pro se quejan de peor calidad gráfica tras la 01.002.002. Las notas del parche no mencionan cambios gráficos y Rockstar no ha comentado. Son impresiones de jugadores, sin mediciones.",
-        "en": "According to Notebookcheck, some PS5 and PS5 Pro players complain of worse graphics quality after 01.002.002. The patch notes don't mention graphics changes and Rockstar hasn't commented. These are player impressions, without measurements."
+        "es": "Según Notebookcheck, algunos jugadores de PS5 y PS5 Pro se quejan de peor calidad gráfica tras la 01.002.002. Las notas del parche no mencionan cambios gráficos y Rockstar no ha comentado. Son impresiones de jugadores, sin mediciones. Digital Foundry, según Push Square y GTAboom, no ve rebaja gráfica tras el parche 1.003.000.",
+        "en": "According to Notebookcheck, some PS5 and PS5 Pro players complain of worse graphics quality after 01.002.002. The patch notes don't mention graphics changes and Rockstar hasn't commented. These are player impressions, without measurements. Digital Foundry, per Push Square and GTAboom, sees no graphics downgrade after patch 1.003.000."
       },
       "sources": [
         {
           "name": "Notebookcheck",
           "url": "https://www.notebookcheck.com/GTA-6-Update-PS5-und-PS5-Pro-Zocker-beschweren-sich-ueber-schlechtere-Grafik.1461937.0.html"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch"
+        },
+        {
+          "name": "GTAboom",
+          "url": "https://www.gtaboom.com/digital-foundry-says-the-gta-6-patch-downgrade-was-just-the-weather-7ddb"
         }
       ]
     },

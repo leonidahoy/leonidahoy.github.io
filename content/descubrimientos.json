@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "id": "old-goliath-iniciales",
+      "date": "2026-12-04",
+      "cat": "tip",
+      "title": {
+        "es": "Grabar las iniciales en el árbol Old Goliath sube la relación de Jason y Lucia",
+        "en": "Carving initials in the Old Goliath tree boosts Jason and Lucia's relationship"
+      },
+      "text": {
+        "es": "Según ComingSoon, un clip muestra que Jason y Lucia pueden grabar sus iniciales dentro de un corazón en el árbol gigante Old Goliath, lo que sube su indicador de relación. Es un hallazgo de jugadores que cuenta un solo medio. Sin spoilers.",
+        "en": "According to ComingSoon, a clip shows Jason and Lucia can carve their initials inside a heart on the giant Old Goliath tree, raising their relationship meter. It's a player find reported by a single outlet. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "ComingSoon",
+          "url": "https://www.comingsoon.net/games/news/2236973-gta-6-old-goliath-relationship-boost-easter-egg"
+        }
+      ]
+    },
     {
       "id": "fuegos-artificiales-kalaga",
       "date": "2026-12-03",
