@@ -42,7 +42,22 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Jugabilidad",
+      "title": "Jugadores ven transacciones «desconocidas» en BuckMe, la app de pagos del juego, y debaten su origen",
+      "change": "Según VGTimes, algunos jugadores han visto en el historial de BuckMe, la app de pagos del juego, movimientos marcados como «desconocidos». Un hilo de Reddit sugiere que podrían ser compras de armas o de combustible. Rockstar no ha comentado.",
+      "plain": "Si ves un pago «desconocido» en tu app del juego, no eres el único. Es una teoría de jugadores sin confirmar.",
+      "sources": [
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/176875-gta-6-players-link-unknown-buckme-transactions-to-possible-criminal-payments.html"
+        }
+      ],
+      "detail": "No hay una explicación oficial y la teoría sale de un solo hilo de jugadores. Podría ser un detalle de ambiente o un fallo de texto. Sin spoilers. El parche 1.003.000 corrigió otro fallo de BuckMe, los intereses sin pagar.",
+      "why": "Aclara qué es un detalle curioso y qué no tiene explicación oficial."
+    }
+  ],
   "rumors": [],
   "posts": [
     "Rob Nelson, de Rockstar, pone cifras a GTA VI: más de 33.000 NPC únicos, más de 1.000 edificios accesibles y más de 100 bares, según PC Games Hardware, VGTimes y GTAboom. 🌆",
@@ -95,7 +110,16 @@
         "why": "It's an open mystery that invites exploring the towers."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Gameplay",
+        "title": "Players spot \"unknown\" transactions in BuckMe, the game's payments app, and debate their origin",
+        "change": "According to VGTimes, some players have seen entries marked \"unknown\" in the history of BuckMe, the game's payments app. A Reddit thread suggests they could be weapon or fuel purchases. Rockstar hasn't commented.",
+        "plain": "If you see an \"unknown\" payment in your in-game app, you're not alone. It's an unconfirmed player theory.",
+        "detail": "There's no official explanation and the theory comes from a single player thread. It could be an ambient detail or a text bug. No spoilers. Patch 1.003.000 fixed another BuckMe bug, unpaid interest.",
+        "why": "It separates a curious detail from what has no official explanation."
+      }
+    ],
     "rumors": [],
     "posts": [
       "Rockstar's Rob Nelson puts numbers on GTA VI: over 33,000 unique NPCs, over 1,000 enterable buildings and over 100 bars, per PC Games Hardware, VGTimes and GTAboom. 🌆",
