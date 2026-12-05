@@ -3,7 +3,7 @@
     {
       "id": "faq",
       "icon": "book",
-      "updated": "2026-12-03",
+      "updated": "2026-12-05",
       "slug": {
         "es": "preguntas-frecuentes-gta-6",
         "en": "gta-6-faq"
@@ -210,6 +210,10 @@
           [
             "Se me cierra el juego, ¿es normal?",
             "Tras el lanzamiento hubo muchos reportes de cierres en PS5 y Xbox. Rockstar ha ido publicando parches, como la 1.003.000 con 117 arreglos. Mantén el juego actualizado y guarda a mano a menudo. Lo seguimos en Parches y problemas."
+          ],
+          [
+            "¿Cómo de grande es el mundo de GTA 6?",
+            "Rob Nelson, de Rockstar, habló de más de 33.000 NPC únicos, más de 1.000 edificios en los que se puede entrar y más de 100 bares, según PC Games Hardware, VGTimes y GTAboom. Un recuento de jugadores sube los edificios a unos 1.500, sin confirmar por Rockstar."
           ]
         ],
         "en": [
@@ -260,6 +264,10 @@
           [
             "My game keeps crashing. Is that normal?",
             "After launch there were many crash reports on PS5 and Xbox. Rockstar has been releasing patches, such as 1.003.000 with 117 fixes. Keep the game updated and save manually often. We track it in Patches and issues."
+          ],
+          [
+            "How big is GTA 6's world?",
+            "Rockstar's Rob Nelson spoke of over 33,000 unique NPCs, over 1,000 enterable buildings and over 100 bars, according to PC Games Hardware, VGTimes and GTAboom. A player tally puts buildings at around 1,500, unconfirmed by Rockstar."
           ]
         ]
       },
@@ -295,6 +303,18 @@
         {
           "name": "Make Tech Easier",
           "url": "https://maketecheasier.com/gta-6-update-117-fixes/"
+        },
+        {
+          "name": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Rockstar-Games-confirms-staggering-numbers-of-NPCs-and-enterable-buildings-1561793/"
+        },
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/176646-gta-6-has-more-than-33000-npcs-over-1000-enterable-buildings-and-more-than-100-bars-rockstar-says.html"
+        },
+        {
+          "name": "GTAboom",
+          "url": "https://www.gtaboom.com/rob-nelson-puts-a-number-on-gta-6-npcs-and-enterable-buildings-for-the-first-time-aba6"
         }
       ]
     },

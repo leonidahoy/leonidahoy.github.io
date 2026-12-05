@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "id": "hombre-planeador",
+      "date": "2026-12-05",
+      "cat": "secret",
+      "title": {
+        "es": "El misterio del «Hombre Planeador» en cuatro torres de vigilancia",
+        "en": "The \"Gliding Man\" mystery at four watchtowers"
+      },
+      "text": {
+        "es": "Según Sportskeeda, cuatro torres de vigilancia de Leónida guardan diarios, transmisiones de radio extrañas y una figura que la comunidad llama el «Hombre Planeador». El misterio sigue sin resolver y Rockstar no ha dicho nada. Sin spoilers.",
+        "en": "According to Sportskeeda, four Leonida watchtowers hold logbooks, strange radio transmissions and a figure the community calls the \"Gliding Man\". The mystery remains unsolved and Rockstar hasn't said anything. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/gta/gta-6-gliding-man-easter-egg-all-locations-mystery-explored"
+        }
+      ]
+    },
     {
       "id": "old-goliath-iniciales",
       "date": "2026-12-04",
