@@ -39,7 +39,27 @@
   ],
   "biggest": 0,
   "more": [],
-  "rumors": [],
+  "rumors": [
+    {
+      "title": "Florgus dice que el online de GTA VI costaría 40 dólares por separado desde el primer día",
+      "change": "Según TweakTown y 3DMGAME, el insider Florgus afirma en un hilo de X que el online se vendería aparte por unos 40 dólares el primer día, con 100 jugadores por sala. No aporta pruebas y Rockstar no ha dicho nada del online.",
+      "plain": "Circula un precio para el online, pero lo da un insider sin pruebas y no Rockstar. No hay precio oficial.",
+      "reliability": "baja",
+      "who": "Florgus, según TweakTown y 3DMGAME",
+      "sources": [
+        {
+          "name": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115128/gta-6-online-leak-claims-rockstar-will-sell-multiplayer-separately-for-dollars40-from-day-one/index.html"
+        },
+        {
+          "name": "3DMGAME",
+          "url": "https://en.3dmgame.com/news/12745"
+        }
+      ],
+      "detail": "El hilo dice basarse en una versión antigua del juego y en una fuente interna, sin demostrarlo. Rockstar no ha anunciado fecha, precio ni formato del online. Lo seguimos en la guía de GTA 6 Online.",
+      "why": "Evita dar por buena una cifra que nadie ha confirmado."
+    }
+  ],
   "posts": [
     "Carly Rae Jepsen jugó la misión de GTA VI que suena con su «Run Away With Me» y compartió el vídeo, según NME y Men's Journal. Falla una rampa y luego la acierta. 🎶",
     "Video Games Chronicle explica cómo abrir el búnker de las Frampton Islands de GTA VI: tiene un código de cuatro cifras. Es un hallazgo de jugadores, sin confirmar por Rockstar. 🔐",
@@ -92,7 +112,16 @@
       }
     ],
     "more": [],
-    "rumors": [],
+    "rumors": [
+      {
+        "title": "Florgus says GTA VI's online would cost $40 separately from day one",
+        "change": "According to TweakTown and 3DMGAME, insider Florgus claims in an X thread that online would be sold separately for about $40 on day one, with 100 players per lobby. No proof is offered and Rockstar hasn't said anything about online.",
+        "plain": "A price for online is going around, but an insider without proof gives it, not Rockstar. There's no official price.",
+        "detail": "The thread says it's based on an old build and an internal source, without showing it. Rockstar hasn't announced a date, price or format for online. We track it in the GTA 6 Online guide.",
+        "why": "It keeps you from taking a figure nobody has confirmed as fact.",
+        "who": "Florgus, per TweakTown and 3DMGAME"
+      }
+    ],
     "posts": [
       "Carly Rae Jepsen played GTA VI's mission that plays her \"Run Away With Me\" and shared the video, per NME and Men's Journal. She misses a ramp, then lands one. 🎶",
       "Video Games Chronicle explains how to open GTA VI's Frampton Islands bunker: it has a four-digit code. It's a player find, unconfirmed by Rockstar. 🔐",
