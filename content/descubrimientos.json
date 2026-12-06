@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
+    {
+      "id": "bunker-frampton",
+      "date": "2026-12-06",
+      "cat": "secret",
+      "title": {
+        "es": "El búnker de las Frampton Islands, con código de cuatro cifras",
+        "en": "The Frampton Islands bunker, with a four-digit code"
+      },
+      "text": {
+        "es": "Según Video Games Chronicle, el búnker de las Frampton Islands se abre con un código de cuatro cifras, que su guía publica. Es un hallazgo de jugadores y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to Video Games Chronicle, the Frampton Islands bunker opens with a four-digit code, which its guide publishes. It's a player find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/"
+        }
+      ]
+    },
+    {
+      "id": "gato-fantasma-grayson",
+      "date": "2026-12-06",
+      "cat": "easter",
+      "title": {
+        "es": "Un gato fantasma con ritual de velas en Grayson",
+        "en": "A ghost cat with a candle ritual in Grayson"
+      },
+      "text": {
+        "es": "Según IntoIndieGames, una guía describe un ritual de varios pasos con velas para revivir a un gato negro llamado Gomez en Grayson, que exige dos visitas por la tarde. Es un hallazgo de jugadores y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to IntoIndieGames, a guide describes a multi-step candle ritual to revive a black cat named Gomez in Grayson, requiring two evening visits. It's a player find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "IntoIndieGames",
+          "url": "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-ghost-black-cat-pet-cemetry-resurrect-gomez-easter-egg/"
+        }
+      ]
+    },
     {
       "id": "hombre-planeador",
       "date": "2026-12-05",
