@@ -972,6 +972,79 @@
     paint();
   })();
 
+  // ================= Secretos: «Lo he encontrado» (se guarda en el dispositivo) =================
+  (function () {
+    var KEY = "lh-found";
+    var get = function () { try { var a = JSON.parse(store.get(KEY) || "[]"); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
+    // En «Mi 100 %»: cuántos de los secretos publicados has marcado
+    var pf = document.querySelector("[data-pg-finds]");
+    if (pf) {
+      var ids = pf.getAttribute("data-pg-finds").split(" ");
+      var paintPf = function () { var f = get(); pf.querySelector("[data-pg-finds-n]").textContent = ids.filter(function (id) { return f.indexOf(id) > -1; }).length; };
+      paintPf();
+      window.addEventListener("storage", function (e) { if (e.key === KEY) paintPf(); });
+    }
+    var btns = document.querySelectorAll("[data-found]");
+    if (!btns.length) return;
+    var list = document.querySelector("[data-finds]"), bar = document.querySelector("[data-found-bar]");
+    var hideBtn = bar && bar.querySelector("[data-found-hide]");
+    var hide = store.get("lh-found-hide") === "1";
+    function paint() {
+      var f = get(), n = 0;
+      btns.forEach(function (b) {
+        var on = f.indexOf(b.getAttribute("data-found")) > -1;
+        if (on) n++;
+        b.setAttribute("aria-pressed", String(on));
+        b.querySelector("span").textContent = b.getAttribute(on ? "data-on" : "data-off");
+        var card = b.closest(".find"); if (card) card.classList.toggle("is-found", on);
+      });
+      if (bar) {
+        bar.querySelector("[data-found-n]").textContent = n;
+        bar.querySelector("[data-found-fill]").style.width = Math.round((n / btns.length) * 100) + "%";
+        bar.classList.toggle("is-all", n === btns.length);
+      }
+      if (hideBtn) hideBtn.setAttribute("aria-pressed", String(hide));
+      if (list) list.classList.toggle("hide-found", hide);
+    }
+    document.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-found]");
+      if (b) {
+        var id = b.getAttribute("data-found"), f = get(), i = f.indexOf(id);
+        if (i > -1) f.splice(i, 1); else f.push(id);
+        store.set(KEY, JSON.stringify(f)); buzz(); paint();
+        return;
+      }
+      if (hideBtn && e.target.closest("[data-found-hide]")) { hide = !hide; store.set("lh-found-hide", hide ? "1" : "0"); swapAnim(); paint(); }
+    });
+    window.addEventListener("storage", function (e) { if (e.key === KEY) paint(); });
+    paint();
+  })();
+
+  // ================= Calculadora: ¿cuánto vas a tardar? =================
+  (function () {
+    var box = document.querySelector("[data-calc]");
+    if (!box) return;
+    var t; try { t = JSON.parse(box.querySelector("[data-calc-t]").textContent); } catch (e) { return; }
+    var inp = box.querySelector("[data-calc-h]"), out = box.querySelector("[data-calc-out]");
+    var rows = box.querySelectorAll("[data-calc-row]");
+    var df = null; try { df = new Intl.DateTimeFormat(box.getAttribute("data-locale") || "es-ES", { day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
+    var saved = +(store.get("lh-calc") || 0);
+    if (saved >= +inp.min && saved <= +inp.max) inp.value = saved;
+    function paint() {
+      var h = +inp.value || 10, min = +inp.min, max = +inp.max;
+      out.textContent = t.perWeek.replace("{n}", h);
+      inp.style.setProperty("--v", ((h - min) / (max - min)) * 100 + "%");
+      rows.forEach(function (r) {
+        var w = Math.max(1, Math.ceil(+r.getAttribute("data-h") / h));
+        r.querySelector("[data-calc-w]").textContent = w === 1 ? t.weeks1 : t.weeks.replace("{n}", w);
+        r.querySelector("[data-calc-d]").textContent = df ? t.finish.replace("{d}", df.format(new Date(Date.now() + w * 7 * 864e5))) : "";
+      });
+    }
+    inp.addEventListener("input", paint);
+    inp.addEventListener("change", function () { store.set("lh-calc", String(inp.value)); });
+    paint();
+  })();
+
   // ================= Test: ¿cuánto sabes de GTA 6? =================
   (function () {
     var box = document.querySelector("[data-quiz]"), dataEl = document.getElementById("quiz-data");

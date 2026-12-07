@@ -487,6 +487,87 @@
         "es": "Rockstar confirmó que la banda sonora original tendrá su propio lanzamiento el 11 de diciembre, según GameRant y ScreenRant. No es un parche ni contenido nuevo.",
         "en": "Rockstar confirmed the original score gets its own release on December 11, according to GameRant and ScreenRant. It's not a patch or new content."
       }
+    },
+    {
+      "id": "retrasos-gta6",
+      "link": "g:cronologia",
+      "q": {
+        "es": "¿Cuántas veces se retrasó GTA VI antes de salir?",
+        "en": "How many times was GTA VI delayed before launch?"
+      },
+      "o": {
+        "es": [
+          "Ninguna",
+          "Una",
+          "Dos",
+          "Tres"
+        ],
+        "en": [
+          "None",
+          "Once",
+          "Twice",
+          "Three times"
+        ]
+      },
+      "a": 2,
+      "x": {
+        "es": "Dos: en mayo de 2025 pasó de otoño de 2025 al 26 de mayo de 2026, y en noviembre de 2025, al 19 de noviembre de 2026.",
+        "en": "Twice: in May 2025 it moved from fall 2025 to May 26, 2026, and in November 2025 to November 19, 2026."
+      }
+    },
+    {
+      "id": "protas-gta5",
+      "link": "g:comparativa",
+      "q": {
+        "es": "¿Cuántos protagonistas jugables tenía GTA V?",
+        "en": "How many playable protagonists did GTA V have?"
+      },
+      "o": {
+        "es": [
+          "Uno",
+          "Dos",
+          "Tres",
+          "Cuatro"
+        ],
+        "en": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ]
+      },
+      "a": 2,
+      "x": {
+        "es": "Tres: Michael, Franklin y Trevor. GTA VI tiene dos, Lucia y Jason.",
+        "en": "Three: Michael, Franklin and Trevor. GTA VI has two, Lucia and Jason."
+      }
+    },
+    {
+      "id": "gta5-mil-millones",
+      "link": "g:comparativa",
+      "q": {
+        "es": "¿Cuánto tardó GTA V en superar los 1.000 millones de dólares en ventas?",
+        "en": "How long did GTA V take to pass $1 billion in sales?"
+      },
+      "o": {
+        "es": [
+          "Un día",
+          "Tres días",
+          "Diez días",
+          "Un mes"
+        ],
+        "en": [
+          "One day",
+          "Three days",
+          "Ten days",
+          "One month"
+        ]
+      },
+      "a": 1,
+      "x": {
+        "es": "Tres días, un récord que reconoció Guinness en 2013.",
+        "en": "Three days, a record recognized by Guinness in 2013."
+      }
     }
   ]
 }

@@ -972,7 +972,7 @@
     {
       "id": "duracion",
       "icon": "clock",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "slug": {
         "es": "cuanto-dura-gta-6",
         "en": "how-long-is-gta-6"
@@ -1038,6 +1038,36 @@
                 "es": "~200 h",
                 "en": "~200 h"
               }
+            }
+          ]
+        },
+        {
+          "type": "calc",
+          "title": {
+            "es": "¿Cuánto vas a tardar tú?",
+            "en": "How long will it take you?"
+          },
+          "items": [
+            {
+              "t": {
+                "es": "Solo historia",
+                "en": "Story only"
+              },
+              "h": 50
+            },
+            {
+              "t": {
+                "es": "Historia + secundarias",
+                "en": "Story + side content"
+              },
+              "h": 80
+            },
+            {
+              "t": {
+                "es": "100 %",
+                "en": "100%"
+              },
+              "h": 200
             }
           ]
         },
@@ -1728,6 +1758,762 @@
         {
           "name": "Game8",
           "url": "https://game8.co/games/GTA-6/archives/639715"
+        }
+      ]
+    },
+    {
+      "id": "cronologia",
+      "icon": "calendar",
+      "updated": "2026-12-07",
+      "slug": {
+        "es": "cronologia-gta-6",
+        "en": "gta-6-timeline"
+      },
+      "short": {
+        "es": "De 2022 al último parche",
+        "en": "From 2022 to the latest patch"
+      },
+      "title": {
+        "es": "Cronología de GTA 6: tráileres, retrasos, lanzamiento y parches",
+        "en": "GTA 6 timeline: trailers, delays, launch and patches"
+      },
+      "desc": {
+        "es": "Todas las fechas clave de GTA 6 en orden: el anuncio de 2022, los tráileres, los dos retrasos, el lanzamiento del 19 de noviembre de 2026 y las actualizaciones. Con fuentes.",
+        "en": "Every key GTA 6 date in order: the 2022 announcement, the trailers, the two delays, the November 19, 2026 launch and the updates. With sources."
+      },
+      "h1": {
+        "es": "Cronología de GTA 6",
+        "en": "GTA 6 timeline"
+      },
+      "lead": {
+        "es": "Del primer anuncio al último parche: lo que ha pasado con GTA VI, fecha a fecha, con lo que se sabe de cada momento.",
+        "en": "From the first announcement to the latest patch: what has happened with GTA VI, date by date, with what's known about each moment."
+      },
+      "quick": {
+        "es": "Rockstar confirmó el juego en febrero de 2022, lo presentó en diciembre de 2023 y lo retrasó dos veces (a mayo y después a noviembre de 2026). Salió el 19 de noviembre de 2026 y desde entonces ha recibido varias actualizaciones.",
+        "en": "Rockstar confirmed the game in February 2022, revealed it in December 2023 and delayed it twice (to May and then to November 2026). It launched on November 19, 2026 and has had several updates since."
+      },
+      "sections": [
+        {
+          "type": "timeline",
+          "title": {
+            "es": "Fecha a fecha",
+            "en": "Date by date"
+          },
+          "items": [
+            {
+              "date": "2013-09-17",
+              "kind": "context",
+              "t": {
+                "es": "Sale GTA V",
+                "en": "GTA V launches"
+              },
+              "d": {
+                "es": "El último GTA principal antes de VI. En solo tres días superó los 1.000 millones de dólares en ventas, un récord reconocido por Guinness.",
+                "en": "The last mainline GTA before VI. In just three days it passed $1 billion in sales, a record recognized by Guinness."
+              }
+            },
+            {
+              "date": "2022-02-04",
+              "kind": "news",
+              "t": {
+                "es": "Rockstar confirma que el próximo GTA está en marcha",
+                "en": "Rockstar confirms the next GTA is underway"
+              },
+              "d": {
+                "es": "Lo anunció al final de una publicación sobre GTA Online: el desarrollo activo del siguiente juego de la saga estaba «bien encaminado». Sin nombre ni fecha.",
+                "en": "It announced it at the end of a GTA Online post: active development of the next game in the series was \"well underway\". No name or date."
+              }
+            },
+            {
+              "date": "2023-12-05",
+              "kind": "trailer",
+              "t": {
+                "es": "Primer tráiler",
+                "en": "First trailer"
+              },
+              "d": {
+                "es": "Rockstar lo publicó unas horas antes de lo previsto (la tarde del 4 de diciembre en EE. UU.). Presentó Vice City y a Lucia y fijó el lanzamiento para 2025. Superó los 90 millones de visualizaciones en YouTube en 24 horas, un récord para un vídeo no musical.",
+                "en": "Rockstar released it a few hours early (the evening of December 4 in the US). It showed Vice City and Lucia and set a 2025 launch. It passed 90 million YouTube views in 24 hours, a record for a non-music video."
+              }
+            },
+            {
+              "date": "2025-05-02",
+              "kind": "delay",
+              "t": {
+                "es": "Primer retraso: al 26 de mayo de 2026",
+                "en": "First delay: to May 26, 2026"
+              },
+              "d": {
+                "es": "Rockstar pidió disculpas y explicó que necesitaba más tiempo para terminar el juego con la calidad esperada.",
+                "en": "Rockstar apologized and explained it needed more time to finish the game to the expected quality."
+              }
+            },
+            {
+              "date": "2025-05-06",
+              "kind": "trailer",
+              "t": {
+                "es": "Segundo tráiler y web oficial",
+                "en": "Second trailer and official website"
+              },
+              "d": {
+                "es": "Llegaron con los personajes y las regiones de Leónida. Rockstar habló de 475 millones de visualizaciones en todas las plataformas en 24 horas.",
+                "en": "They came with Leonida's characters and regions. Rockstar spoke of 475 million views across all platforms in 24 hours."
+              }
+            },
+            {
+              "date": "2025-11-06",
+              "kind": "delay",
+              "t": {
+                "es": "Segundo retraso: al 19 de noviembre de 2026",
+                "en": "Second delay: to November 19, 2026"
+              },
+              "d": {
+                "es": "Se anunció junto con los resultados trimestrales de Take-Two. Rockstar dijo que los meses extra servían para pulir el juego.",
+                "en": "It was announced alongside Take-Two's quarterly results. Rockstar said the extra months were for polishing the game."
+              }
+            },
+            {
+              "date": "2026-11-10",
+              "kind": "news",
+              "t": {
+                "es": "Abre la precarga",
+                "en": "Preload opens"
+              },
+              "d": {
+                "es": "La precarga digital llegó acompañada de un teaser nuevo con un tema de Tove Lo.",
+                "en": "The digital preload arrived with a new teaser featuring a Tove Lo track."
+              }
+            },
+            {
+              "date": "2026-11-13",
+              "kind": "patch",
+              "t": {
+                "es": "Primera actualización (1.002.000)",
+                "en": "First update (1.002.000)"
+              },
+              "d": {
+                "es": "Obligatoria para jugar el día del estreno y sin notas del parche: unos 1,07 GB en PS5 y 2,18 GB en Xbox Series.",
+                "en": "Mandatory to play on launch day and without patch notes: about 1.07 GB on PS5 and 2.18 GB on Xbox Series."
+              }
+            },
+            {
+              "date": "2026-11-18",
+              "kind": "news",
+              "t": {
+                "es": "Llegan las reseñas: 99 en Metacritic",
+                "en": "Reviews arrive: 99 on Metacritic"
+              },
+              "d": {
+                "es": "La nota de la prensa más alta de un juego de Rockstar, empatada con el récord histórico de la plataforma.",
+                "en": "The highest press score for a Rockstar game, tied with the platform's all-time record."
+              }
+            },
+            {
+              "date": "2026-11-19",
+              "kind": "launch",
+              "t": {
+                "es": "GTA VI sale a la venta",
+                "en": "GTA VI launches"
+              },
+              "d": {
+                "es": "En PS5 y Xbox Series X|S, a medianoche hora local en cada zona horaria. También se puede jugar en la nube de Xbox. Sin versión de PC ni modo online.",
+                "en": "On PS5 and Xbox Series X|S, at local midnight in each time zone. It can also be played on Xbox Cloud Gaming. No PC version or online mode."
+              }
+            },
+            {
+              "date": "2026-11-21",
+              "kind": "news",
+              "t": {
+                "es": "Primeras cifras oficiales de ventas",
+                "en": "First official sales figures"
+              },
+              "d": {
+                "es": "Rockstar habló de 32,5 millones de copias vendidas antes del lanzamiento y Take-Two, de unos 3.790 millones de dólares entre reservas y primer día.",
+                "en": "Rockstar spoke of 32.5 million copies sold before launch and Take-Two of about $3.79 billion between pre-orders and day one."
+              }
+            },
+            {
+              "date": "2026-11-23",
+              "kind": "patch",
+              "t": {
+                "es": "Primer parche con notas",
+                "en": "First patch with notes"
+              },
+              "d": {
+                "es": "Arregla varias causas de cierres, el clima que se quedaba fijo, un fallo de autoguardado y llamadas que no se activaban.",
+                "en": "It fixes several causes of crashes, weather getting stuck, an autosave bug and calls that didn't trigger."
+              }
+            },
+            {
+              "date": "2026-11-30",
+              "kind": "patch",
+              "t": {
+                "es": "Actualización 1.003.000: 117 arreglos",
+                "en": "Update 1.003.000: 117 fixes"
+              },
+              "d": {
+                "es": "Corrige bloqueos de progreso, pantallas negras, cierres y problemas del clima. En PS5 se desplegó por tandas.",
+                "en": "It fixes progress blockers, black screens, crashes and weather problems. On PS5 it rolled out in stages."
+              }
+            },
+            {
+              "date": "2026-12-05",
+              "kind": "news",
+              "t": {
+                "es": "Rockstar pone cifras a Leónida",
+                "en": "Rockstar puts numbers on Leonida"
+              },
+              "d": {
+                "es": "Más de 33.000 NPC únicos, más de 1.000 edificios en los que se puede entrar y más de 100 bares, según Rob Nelson, de Rockstar.",
+                "en": "More than 33,000 unique NPCs, over 1,000 enterable buildings and more than 100 bars, according to Rockstar's Rob Nelson."
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "kind": "news",
+              "t": {
+                "es": "Sale el álbum de la banda sonora original, de Justice",
+                "en": "The original score album by Justice is released"
+              },
+              "d": {
+                "es": "Rockstar ha confirmado la fecha. Es un disco para escuchar fuera del juego: no trae contenido nuevo ni es un parche.",
+                "en": "Rockstar has confirmed the date. It's an album to listen to outside the game: it adds no new content and isn't a patch."
+              }
+            }
+          ]
+        },
+        {
+          "type": "facts",
+          "title": {
+            "es": "Lo que falta por llegar",
+            "en": "What's still to come"
+          },
+          "items": [
+            {
+              "s": "no",
+              "t": {
+                "es": "GTA 6 Online",
+                "en": "GTA 6 Online"
+              },
+              "d": {
+                "es": "No llegó con el juego y Rockstar no le ha puesto fecha.",
+                "en": "It didn't ship with the game and Rockstar hasn't dated it."
+              }
+            },
+            {
+              "s": "no",
+              "t": {
+                "es": "Versión de PC",
+                "en": "PC version"
+              },
+              "d": {
+                "es": "Rockstar no la ha anunciado. Los ports no oficiales son ilegales y Take-Two los está retirando.",
+                "en": "Rockstar hasn't announced it. Unofficial ports are illegal and Take-Two is taking them down."
+              }
+            },
+            {
+              "s": "rumor",
+              "t": {
+                "es": "Ampliaciones de historia o del mapa",
+                "en": "Story or map expansions"
+              },
+              "d": {
+                "es": "Rockstar ha dicho que parte del mapa se reserva para usos futuros, pero no ha anunciado nada concreto.",
+                "en": "Rockstar has said part of the map is reserved for future use, but hasn't announced anything specific."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Por qué tardó tanto",
+            "en": "Why it took so long"
+          },
+          "body": {
+            "es": [
+              "Entre GTA V (2013) y GTA VI (2026) pasaron más de trece años, el mayor hueco entre dos entregas principales de la saga. En medio, Rockstar publicó Red Dead Redemption 2 (2018) y siguió ampliando GTA Online durante años.",
+              "Rockstar nunca ha dado un calendario interno del desarrollo. Lo que sí sabemos es lo que dijo al anunciar los dos retrasos: que necesitaba más tiempo para terminar el juego con la calidad que se espera de la saga. Desde el lanzamiento, su prioridad visible han sido los parches para arreglar cierres y bloqueos de progreso.",
+              "Iremos añadiendo aquí cada fecha importante: nuevas actualizaciones con notas, el anuncio del online o de una versión de PC si llegan, y cualquier cifra oficial relevante."
+            ],
+            "en": [
+              "More than thirteen years passed between GTA V (2013) and GTA VI (2026), the longest gap between two mainline entries in the series. In between, Rockstar released Red Dead Redemption 2 (2018) and kept expanding GTA Online for years.",
+              "Rockstar has never shared an internal development schedule. What we do know is what it said when announcing both delays: it needed more time to finish the game to the quality expected of the series. Since launch, its visible priority has been patches to fix crashes and progress blockers.",
+              "We'll keep adding every important date here: new updates with notes, the announcement of online or a PC version if they come, and any relevant official figures."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Cuándo se anunció GTA 6?",
+            "Rockstar confirmó que el siguiente GTA estaba en desarrollo el 4 de febrero de 2022 y lo presentó con su primer tráiler en diciembre de 2023."
+          ],
+          [
+            "¿Cuántas veces se retrasó GTA 6?",
+            "Dos: en mayo de 2025 pasó de otoño de 2025 al 26 de mayo de 2026, y en noviembre de 2025, al 19 de noviembre de 2026."
+          ],
+          [
+            "¿Cuándo salió GTA 6?",
+            "El 19 de noviembre de 2026 en PS5 y Xbox Series X|S, a medianoche hora local en cada país."
+          ],
+          [
+            "¿Cuánto tiempo pasó entre GTA 5 y GTA 6?",
+            "Algo más de trece años: GTA V salió el 17 de septiembre de 2013 y GTA VI, el 19 de noviembre de 2026."
+          ]
+        ],
+        "en": [
+          [
+            "When was GTA 6 announced?",
+            "Rockstar confirmed the next GTA was in development on February 4, 2022 and revealed it with its first trailer in December 2023."
+          ],
+          [
+            "How many times was GTA 6 delayed?",
+            "Twice: in May 2025 it moved from fall 2025 to May 26, 2026, and in November 2025 to November 19, 2026."
+          ],
+          [
+            "When did GTA 6 come out?",
+            "On November 19, 2026 on PS5 and Xbox Series X|S, at local midnight in each country."
+          ],
+          [
+            "How long was the gap between GTA 5 and GTA 6?",
+            "Just over thirteen years: GTA V launched on September 17, 2013 and GTA VI on November 19, 2026."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/its-finally-official-grand-theft-auto-6-is-coming"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2023/12/05/grand-theft-auto-vi-trailer-breaks-mrbeasts-record-for-most-youtube-views-in-24-hours/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-delayed-until-may-2026"
+        },
+        {
+          "name": "TechRadar",
+          "url": "https://www.techradar.com/gaming/the-latest-grand-theft-auto-6-trailer-has-set-a-major-record-by-racking-up-475-million-views-in-just-24-hours"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2025/11/gta-6-delayed-again-pushed-back-to-november-2026"
+        },
+        {
+          "name": "Guinness World Records",
+          "url": "https://guinnessworldrecords.com/news/2013/10/confirmed-grand-theft-auto-breaks-six-sales-world-records-51900"
+        },
+        {
+          "name": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/gta-vi-pre-loading-begins-151317413.html"
+        },
+        {
+          "name": "ComicBook.com",
+          "url": "https://comicbook.com/gaming/news/gta-6-update-patch-notes-1002000/"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/paultassi/2026/11/18/the-gta-6-metacritic-review-score-is-in-and-ties-an-all-time-record/"
+        },
+        {
+          "name": "Rockstar Games",
+          "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+        },
+        {
+          "name": "VideoCardz",
+          "url": "https://videocardz.com/newz/gta-6-generates-3-79-billion-in-first-day-sales-with-32-5-million-copies-sold-before-launch"
+        },
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/"
+        },
+        {
+          "name": "Make Tech Easier",
+          "url": "https://maketecheasier.com/gta-6-update-117-fixes/"
+        },
+        {
+          "name": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Rockstar-Games-confirms-staggering-numbers-of-NPCs-and-enterable-buildings-1561793/"
+        },
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-original-score-release-december-11-2026/"
+        }
+      ]
+    },
+    {
+      "id": "comparativa",
+      "icon": "versus",
+      "updated": "2026-12-07",
+      "slug": {
+        "es": "gta-6-vs-gta-5-diferencias",
+        "en": "gta-6-vs-gta-5-differences"
+      },
+      "short": {
+        "es": "Mapa, protagonistas, precio y ventas",
+        "en": "Map, leads, price and sales"
+      },
+      "title": {
+        "es": "GTA 6 vs GTA 5: todas las diferencias (mapa, protagonistas, precio y ventas)",
+        "en": "GTA 6 vs GTA 5: every difference (map, leads, price and sales)"
+      },
+      "desc": {
+        "es": "Comparamos GTA 6 y GTA 5 punto por punto: escenario, protagonistas, plataformas, precio, duración, online, notas y ventas. Y qué cambia al jugar si vienes de GTA V.",
+        "en": "We compare GTA 6 and GTA 5 point by point: setting, protagonists, platforms, price, length, online, scores and sales. Plus what changes in play if you're coming from GTA V."
+      },
+      "h1": {
+        "es": "GTA 6 vs GTA 5: las diferencias",
+        "en": "GTA 6 vs GTA 5: the differences"
+      },
+      "lead": {
+        "es": "Trece años separan los dos juegos. Esto es lo que cambia, con datos y sin spoilers.",
+        "en": "Thirteen years separate the two games. Here's what changes, with data and no spoilers."
+      },
+      "quick": {
+        "es": "GTA VI cambia Los Santos por Vice City y el estado de Leónida, pasa de tres protagonistas a dos (Lucia y Jason), solo está en PS5 y Xbox Series, cuesta más (79,99 $ frente a 59,99 $ en EE. UU.), su historia dura más (unas 50 horas frente a unas 31) y, a diferencia de GTA V, salió sin modo online.",
+        "en": "GTA VI swaps Los Santos for Vice City and the state of Leonida, goes from three protagonists to two (Lucia and Jason), is only on PS5 and Xbox Series, costs more ($79.99 vs $59.99 in the US), has a longer story (about 50 hours vs about 31) and, unlike GTA V, launched without an online mode."
+      },
+      "sections": [
+        {
+          "type": "compare",
+          "title": {
+            "es": "Cara a cara",
+            "en": "Head to head"
+          },
+          "cols": [
+            "GTA V",
+            "GTA VI"
+          ],
+          "items": [
+            {
+              "t": {
+                "es": "Lanzamiento",
+                "en": "Release"
+              },
+              "a": {
+                "es": "17 de septiembre de 2013",
+                "en": "September 17, 2013"
+              },
+              "b": {
+                "es": "19 de noviembre de 2026",
+                "en": "November 19, 2026"
+              }
+            },
+            {
+              "t": {
+                "es": "Plataformas de salida",
+                "en": "Launch platforms"
+              },
+              "a": {
+                "es": "PS3 y Xbox 360 (después llegó a PS4, Xbox One, PC, PS5 y Xbox Series)",
+                "en": "PS3 and Xbox 360 (later PS4, Xbox One, PC, PS5 and Xbox Series)"
+              },
+              "b": {
+                "es": "PS5 y Xbox Series X|S (y la nube de Xbox). Sin PC por ahora",
+                "en": "PS5 and Xbox Series X|S (plus Xbox Cloud Gaming). No PC for now"
+              }
+            },
+            {
+              "t": {
+                "es": "Escenario",
+                "en": "Setting"
+              },
+              "a": {
+                "es": "Los Santos y el condado de Blaine, en San Andreas (inspirado en California)",
+                "en": "Los Santos and Blaine County, in San Andreas (inspired by California)"
+              },
+              "b": {
+                "es": "Vice City y el estado de Leónida (inspirado en Florida)",
+                "en": "Vice City and the state of Leonida (inspired by Florida)"
+              }
+            },
+            {
+              "t": {
+                "es": "Protagonistas",
+                "en": "Protagonists"
+              },
+              "a": {
+                "es": "Tres: Michael, Franklin y Trevor",
+                "en": "Three: Michael, Franklin and Trevor"
+              },
+              "b": {
+                "es": "Dos: Lucia y Jason. Lucia es la primera protagonista mujer de la saga principal",
+                "en": "Two: Lucia and Jason. Lucia is the first female lead in the main series"
+              }
+            },
+            {
+              "t": {
+                "es": "Precio de salida (EE. UU.)",
+                "en": "Launch price (US)"
+              },
+              "a": {
+                "es": "59,99 $",
+                "en": "$59.99"
+              },
+              "b": {
+                "es": "79,99 $ la estándar y 99,99 $ la Ultimate",
+                "en": "$79.99 standard and $99.99 Ultimate"
+              }
+            },
+            {
+              "t": {
+                "es": "Historia principal",
+                "en": "Main story"
+              },
+              "a": {
+                "es": "Unas 31 horas",
+                "en": "About 31 hours"
+              },
+              "b": {
+                "es": "Unas 50 horas (estimación)",
+                "en": "About 50 hours (estimate)"
+              }
+            },
+            {
+              "t": {
+                "es": "Modo online",
+                "en": "Online mode"
+              },
+              "a": {
+                "es": "GTA Online llegó el 1 de octubre de 2013, dos semanas después",
+                "en": "GTA Online arrived on October 1, 2013, two weeks later"
+              },
+              "b": {
+                "es": "Sin modo online y sin fecha anunciada",
+                "en": "No online mode and no announced date"
+              }
+            },
+            {
+              "t": {
+                "es": "Fotogramas en consola",
+                "en": "Console frame rate"
+              },
+              "a": {
+                "es": "30 fps en PS3 y Xbox 360; 60 fps en las versiones de PS5 y Xbox Series",
+                "en": "30 fps on PS3 and Xbox 360; 60 fps on the PS5 and Xbox Series versions"
+              },
+              "b": {
+                "es": "30 fps, también en PS5 Pro",
+                "en": "30 fps, PS5 Pro included"
+              }
+            },
+            {
+              "t": {
+                "es": "Nota de la prensa (Metacritic)",
+                "en": "Press score (Metacritic)"
+              },
+              "a": {
+                "es": "97",
+                "en": "97"
+              },
+              "b": {
+                "es": "99",
+                "en": "99"
+              }
+            },
+            {
+              "t": {
+                "es": "Arranque en ventas",
+                "en": "Sales start"
+              },
+              "a": {
+                "es": "Más de 1.000 millones de dólares en tres días (récord Guinness)",
+                "en": "Over $1 billion in three days (Guinness record)"
+              },
+              "b": {
+                "es": "32,5 millones de copias antes del lanzamiento y unos 3.790 millones de dólares entre reservas y primer día",
+                "en": "32.5 million copies before launch and about $3.79 billion between pre-orders and day one"
+              }
+            },
+            {
+              "t": {
+                "es": "Ventas totales",
+                "en": "Lifetime sales"
+              },
+              "a": {
+                "es": "Más de 230 millones de copias (Take-Two, agosto de 2026)",
+                "en": "Over 230 million copies (Take-Two, August 2026)"
+              },
+              "b": {
+                "es": "Recién lanzado",
+                "en": "Just launched"
+              }
+            }
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Lo que cambia al jugar si vienes de GTA V",
+            "en": "What changes in play if you're coming from GTA V"
+          },
+          "items": [
+            {
+              "ic": "cheat",
+              "t": {
+                "es": "Los trucos hay que ganárselos",
+                "en": "Cheats have to be earned"
+              },
+              "d": {
+                "es": "En GTA V funcionaban desde el principio. En GTA VI se desbloquean con retos o al terminar la historia, y mientras están activos bloquean trofeos y guardado.",
+                "en": "In GTA V they worked from the start. In GTA VI they unlock through challenges or by finishing the story, and while active they block trophies and saving."
+              },
+              "link": "cheats"
+            },
+            {
+              "ic": "fuel",
+              "t": {
+                "es": "Gasolina y motor",
+                "en": "Fuel and engine"
+              },
+              "d": {
+                "es": "Los vehículos tienen combustible y estado del motor, algo que GTA V no tenía. Reposta y repara antes de un viaje largo o de una huida.",
+                "en": "Vehicles have fuel and engine condition, which GTA V didn't. Refuel and repair before a long trip or a getaway."
+              }
+            },
+            {
+              "ic": "stealth",
+              "t": {
+                "es": "La policía se fija en ti",
+                "en": "The police notice you"
+              },
+              "d": {
+                "es": "Además de esconderte, cambiarte de ropa y de coche ayuda mucho a perder el nivel de búsqueda.",
+                "en": "Besides hiding, changing your clothes and car helps a lot to lose your heat level."
+              }
+            },
+            {
+              "ic": "focus",
+              "t": {
+                "es": "Modo concentración",
+                "en": "Focus mode"
+              },
+              "d": {
+                "es": "Te deja ver enemigos a través de las paredes y pistas escondidas, como combinaciones de cajas fuertes.",
+                "en": "It lets you see enemies through walls and hidden clues, such as safe combinations."
+              }
+            },
+            {
+              "ic": "gym",
+              "t": {
+                "es": "Gimnasio con efecto",
+                "en": "A gym that matters"
+              },
+              "d": {
+                "es": "La fuerza sube tu vida máxima y el cardio tu aguante, así que entrenar pronto se nota en toda la partida.",
+                "en": "Strength raises your max health and cardio your stamina, so training early pays off for the whole game."
+              }
+            },
+            {
+              "ic": "car",
+              "t": {
+                "es": "Coches con localizador",
+                "en": "Cars with trackers"
+              },
+              "d": {
+                "es": "Algunos coches llevan localizador y el comprador de coches robados no los acepta. Fíjate antes de robar uno para venderlo.",
+                "en": "Some cars have trackers and the stolen-car buyer won't take them. Check before stealing one to sell."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "¿Merece la pena si te gustó GTA V?",
+            "en": "Is it worth it if you liked GTA V?"
+          },
+          "body": {
+            "es": [
+              "Si lo que más disfrutaste de GTA V fue su modo historia, GTA VI te da justo eso a lo grande: una historia más larga, con dos protagonistas, en un mapa nuevo y muy vivo. Rockstar habla de más de 33.000 NPC únicos y de más de 1.000 edificios en los que se puede entrar.",
+              "Si lo que te enganchaba era GTA Online, ten en cuenta que de momento no hay modo online y no tiene fecha. Puedes empezar con la historia, que da para muchas horas, y estar atento a los anuncios de Rockstar.",
+              "La parte técnica es el punto más discutido: el juego va a 30 fps en todas las consolas. Quien jugó GTA V en PS5 o Xbox Series a 60 fps notará la diferencia, aunque la prensa ha coincidido en que el mundo y la historia lo compensan, con un 99 en Metacritic.",
+              "Y si no tienes una PS5 o una Xbox Series, recuerda que GTA VI no está en PS4 ni en PC. En Xbox One solo se puede jugar en la nube de Xbox."
+            ],
+            "en": [
+              "If what you enjoyed most about GTA V was its story mode, GTA VI gives you exactly that on a bigger scale: a longer story, with two protagonists, on a new and very lively map. Rockstar speaks of more than 33,000 unique NPCs and over 1,000 enterable buildings.",
+              "If what hooked you was GTA Online, bear in mind there's no online mode for now and no date for it. You can start with the story, which lasts many hours, and keep an eye on Rockstar's announcements.",
+              "The technical side is the most debated point: the game runs at 30 fps on every console. Anyone who played GTA V on PS5 or Xbox Series at 60 fps will notice, although the press agreed that the world and story make up for it, with a 99 on Metacritic.",
+              "And if you don't have a PS5 or an Xbox Series, remember GTA VI isn't on PS4 or PC. On Xbox One it can only be played through Xbox Cloud Gaming."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿GTA 6 continúa la historia de GTA 5?",
+            "No. Es una historia nueva, con personajes nuevos y en otro estado, Leónida. Los jugadores sí han encontrado algunos guiños a GTA V, como referencias al misterio del monte Chiliad."
+          ],
+          [
+            "¿Es GTA 6 más grande que GTA 5?",
+            "Rockstar no ha dado una medida oficial del mapa. Lo que sí ha dicho es que hay más de 1.000 edificios en los que se puede entrar y más de 33.000 NPC únicos."
+          ],
+          [
+            "¿Puedo jugar a GTA 6 en la consola donde jugaba a GTA 5?",
+            "Solo si es una PS5 o una Xbox Series X|S. En PS4 no está, y en Xbox One solo se puede jugar en la nube de Xbox."
+          ],
+          [
+            "¿Qué juego vendió más al salir?",
+            "Son cifras distintas: GTA V superó los 1.000 millones de dólares en tres días, y de GTA VI Rockstar habló de 32,5 millones de copias antes del lanzamiento y Take-Two de unos 3.790 millones de dólares entre reservas y primer día."
+          ]
+        ],
+        "en": [
+          [
+            "Does GTA 6 continue GTA 5's story?",
+            "No. It's a new story, with new characters and in a different state, Leonida. Players have found a few nods to GTA V, though, such as references to the Mount Chiliad mystery."
+          ],
+          [
+            "Is GTA 6 bigger than GTA 5?",
+            "Rockstar hasn't given an official map size. What it has said is that there are over 1,000 enterable buildings and more than 33,000 unique NPCs."
+          ],
+          [
+            "Can I play GTA 6 on the console I played GTA 5 on?",
+            "Only if it's a PS5 or an Xbox Series X|S. It isn't on PS4, and on Xbox One it can only be played through Xbox Cloud Gaming."
+          ],
+          [
+            "Which game sold more at launch?",
+            "The figures aren't directly comparable: GTA V passed $1 billion in three days, while for GTA VI Rockstar spoke of 32.5 million copies before launch and Take-Two of about $3.79 billion between pre-orders and day one."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "Guinness World Records",
+          "url": "https://guinnessworldrecords.com/news/2013/10/confirmed-grand-theft-auto-breaks-six-sales-world-records-51900"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://pcgamer.com/gaming-industry/grand-theft-auto-5-averages-more-copies-sold-per-year-than-most-megahits-manage-in-their-entire-lifetime-with-a-total-of-230-million-since-2013"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/gaming/news/gta-6-preorders-expectations-launch-1236943278/"
+        },
+        {
+          "name": "VideoCardz",
+          "url": "https://videocardz.com/newz/gta-6-generates-3-79-billion-in-first-day-sales-with-32-5-million-copies-sold-before-launch"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/paultassi/2026/11/18/the-gta-6-metacritic-review-score-is-in-and-ties-an-all-time-record/"
+        },
+        {
+          "name": "TweakTown",
+          "url": "https://www.tweaktown.com/news/113337/rockstar-says-gta-6-will-run-at-30-fps-and-its-tech-team-is-still-unsure-about-a-60-fps-mode/index.html"
+        },
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/176646-gta-6-has-more-than-33000-npcs-over-1000-enterable-buildings-and-more-than-100-bars-rockstar-says.html"
+        },
+        {
+          "name": "Rockstar Games",
+          "url": "https://www.rockstargames.com/VI"
         }
       ]
     }

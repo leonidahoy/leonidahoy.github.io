@@ -122,12 +122,18 @@ Verifica con `node scripts/check-clips.mjs` hasta que diga «✓ clips.json list
 
 ## Guías (`content/guias.json`): preguntas frecuentes, consejos, dinero, radio, duración…
 
-Secciones admitidas: `tips`, `methods`, `stations`, `bars`, `facts` y `text` (texto propio: `{"type":"text","title":{es,en},"body":{"es":["párrafo","## Subtítulo",…],"en":[…]}}`).
+Secciones admitidas: `tips`, `methods`, `stations`, `bars`, `facts`, `timeline`, `compare`, `calc` y `text` (texto propio: `{"type":"text","title":{es,en},"body":{"es":["párrafo","## Subtítulo",…],"en":[…]}}`).
 
 Son páginas que no caducan y atraen visitas de Google. Además del mantenimiento por turnos de cada mañana (ver «Calidad» en las reglas de AdSense):
 - Si en tus búsquedas del día aparece un **dato nuevo y confirmado** que afecta a una guía (por ejemplo, Rockstar confirma más emisoras, una cifra de duración oficial o un método de dinero nuevo del modo historia), actualiza esa guía en **español e inglés**, añade la fuente a su `sources` y pon `updated` con la fecha de hoy.
 - Escribe con tus palabras, sin spoilers de la historia (nada de nombres de misiones ni giros) y sin nada del modo online, glitches o mods.
 - No cambies los `slug` (romperían los enlaces). `node scripts/build.mjs` valida que no falte ningún texto en ningún idioma.
+
+## Cronología y comparativa con GTA V
+
+- **Cronología** (guía `cronologia`, sección `timeline`): cuando pase algo **importante y confirmado** (Rockstar publica una actualización con notas, anuncia el online, una versión de PC o contenido nuevo, o da una cifra oficial de ventas), añade un hito: `{"date": "AAAA-MM-DD", "kind": "news|trailer|delay|launch|patch|context", "t": {"es","en"}, "d": {"es","en"}}` y su fuente a `sources`. Un hito con fecha futura (por ejemplo, un lanzamiento anunciado) sale solo como «Próximamente» hasta que llega el día. No metas rumores ni noticias menores. Si Rockstar anuncia el online o el PC, cambia también la lista «Lo que falta por llegar».
+- **GTA 6 vs GTA 5** (guía `comparativa`, sección `compare`): actualiza una fila solo con datos oficiales nuevos (por ejemplo, ventas totales que dé Take-Two en sus resultados), con la fuente.
+- Pon `updated` con la fecha de hoy cuando cambies cualquiera de las dos.
 
 ## GTA 6 Online, trofeos, coleccionables y «Mi 100 %»
 

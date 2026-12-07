@@ -116,3 +116,12 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - **«Mi 100 %»** (`/progreso-gta-6/`, `/en/gta-6-progress/`): contador personal de historia, trofeos (55), cartas (480 / 18 colecciones), escaneos (100), carreras (40), desafíos (13) y pruebas de dron (42). Tiene botones de sumar y restar, se puede escribir la cantidad, y muestra barras y el porcentaje total. Se guarda en el dispositivo. Los datos están en `content/progreso.json`: no cambies los `id`.
 - **Guías nuevas:** «GTA 6 Online: cuándo sale» (con etiquetas Confirmado / Sin anunciar / Rumor), «Trofeos y logros» y «Coleccionables y 100 %».
 - En la portada, «Mi 100 %» y el test aparecen como dos accesos destacados bajo las tarjetas.
+
+## Novedades para atraer y retener visitas (diciembre de 2026)
+
+- **Cronología de GTA 6** (`/guias/cronologia-gta-6/`): todas las fechas clave, del anuncio de 2022 al último parche. Lo próximo sale marcado como «Próximamente». La tarea diaria añade los hitos importantes.
+- **GTA 6 vs GTA 5** (`/guias/gta-6-vs-gta-5-diferencias/`): comparativa punto por punto y qué cambia al jugar si vienes de GTA V.
+- **Calculadora** en «¿Cuánto dura GTA 6?»: mueves las horas que juegas a la semana y te dice en cuántas semanas acabarías y en qué fecha.
+- **«Lo he encontrado»** en Secretos: cada jugador marca los secretos que ya ha visto (se guarda en su dispositivo), puede ocultarlos y el total aparece también en «Mi 100 %».
+- **Guías más útiles** en la portada: una fila de accesos directos a las guías con más búsquedas.
+

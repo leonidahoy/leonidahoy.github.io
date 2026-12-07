@@ -298,6 +298,8 @@ const cheatIcon = {
 const gIcon = {
   ...cheatIcon,
   globe: uiIcon.globe,
+  calendar: uiIcon.calendar,
+  versus: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="7" height="14" rx="2"/><rect x="14" y="5" width="7" height="14" rx="2"/><path d="M12 8v8"/></g></svg>',
   trophy: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v3M8.5 20.5h7M9.5 17h5v3.5h-5z"/></g></svg>',
   save: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 4h12.5L20 7.5V20H4z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></g></svg>',
   car: cheatIcon.vehicles,
@@ -337,7 +339,7 @@ const findCard = (L, f, { compact = false } = {}) => {
   return `<article class="find find--${f.cat}" data-cat="${esc(f.cat)}" id="${esc(f.id)}">
     <div class="find__top"><span class="find__ic" aria-hidden="true">${findIcon[f.cat] || findIcon.curiosity}</span><span class="find__cat">${esc(T.cats[f.cat] || f.cat)}</span>${isFresh(f.date, 3) ? `<span class="find__new">${esc(T.isNew)}</span>` : ""}<time datetime="${f.date}">${esc(fmtDate(L, f.date, { day: "numeric", month: "short" }))}</time>${compact ? "" : saveBtn(L, { u: `${u(L.paths.finds)}#${f.id}`, t: f.title[c] || f.title.es, k: "find" })}</div>
     <h3>${esc(f.title[c] || f.title.es)}</h3>
-    ${compact ? "" : `<p>${esc(f.text[c] || f.text.es)}</p>${g ? `<a class="tip__more" href="${u(L.paths.guideItem(g.slug[c]))}">${esc(T.related)}</a>` : ""}${sourcesHtml(L, f.sources)}`}
+    ${compact ? "" : `<p>${esc(f.text[c] || f.text.es)}</p>${g ? `<a class="tip__more" href="${u(L.paths.guideItem(g.slug[c]))}">${esc(T.related)}</a>` : ""}${sourcesHtml(L, f.sources)}<button type="button" class="find__found" data-found="${esc(f.id)}" aria-pressed="false" data-on="${esc(T.foundOn)}" data-off="${esc(T.foundOff)}">${I(uiIcon.check)}<span>${esc(T.foundOff)}</span></button>`}
   </article>`;
 };
 const clipCard = (L, c, { compact = false } = {}) => {
@@ -792,6 +794,11 @@ const briefBody = (L, b) => {
     </nav>
     <div class="cta-row"><a class="quiz-cta" href="${u(P.progress)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${gIcon.trophy}</span><span class="quiz-cta__txt"><b>${esc(L.t.prog.h1)}</b><small>${esc(L.t.prog.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.prog.cta)} →</span></a>
     <a class="quiz-cta" href="${u(P.quiz)}"><span class="quiz-cta__ic" aria-hidden="true">${uiIcon.spark}</span><span class="quiz-cta__txt"><b>${esc(L.t.quiz.h1)}</b><small>${esc(L.t.quiz.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.quiz.cta)} →</span></a></div>
+    ${(() => {
+      const ids = ["faq", "comparativa", "cronologia", "consejos", "dinero", "trofeos", "coleccionables", "online"];
+      const list = ids.map((id) => GUIAS.find((x) => x.id === id)).filter(Boolean);
+      return list.length ? `<nav class="gchips" aria-label="${esc(L.t.gd.popular)}"><h2 class="gchips__h">${esc(L.t.gd.popular)}</h2><div class="gchips__row">${list.map((x) => `<a class="gchip" href="${u(P.guideItem(x.slug[L.code]))}"><span aria-hidden="true">${gIcon[x.icon] || gIcon.book}</span>${esc(x.h1[L.code])}</a>`).join("")}</div></nav>` : "";
+    })()}
     ${adUnit(L, "top")}
   </div>
   ${
@@ -1368,7 +1375,7 @@ for (const code of ACTIVE) {
   <div class="wrap layout">
     <div class="col-main">
       ${cats.length > 1 ? `<div class="filter" role="group" data-find-filter><button type="button" data-fcat="all" aria-pressed="true">${esc(T.all)}</button>${cats.map((c) => `<button type="button" data-fcat="${esc(c)}" aria-pressed="false">${esc(T.cats[c] || c)}</button>`).join("")}</div>` : ""}
-      <p class="muted small">${esc(T.count(FINDS.items.length))}</p>
+      <div class="found-bar" data-found-bar><div class="found-bar__top"><p><b data-found-n>0</b> / ${FINDS.items.length} <span>${esc(T.foundOf)}</span></p><button type="button" class="found-bar__hide" data-found-hide aria-pressed="false">${esc(T.hideFound)}</button></div><div class="found-bar__track" aria-hidden="true"><span data-found-fill></span></div><p class="muted small">${esc(T.foundNote)}</p></div>
       <div class="finds" data-finds>${FINDS.items.map((f) => findCard(L, f)).join("")}</div>
       <p class="muted small" data-finds-none hidden>${esc(T.none)}</p>
       ${adUnit(L, "bottom")}
@@ -1452,6 +1459,26 @@ for (const code of ACTIVE) {
         return `<section class="block">${title}<div class="stations">${sec.items.map((it) => `<article class="station" style="--h:${Number(it.hue) || 0}"><span class="station__ic" aria-hidden="true">${gIcon.radio}</span><div><h3>${esc(it.name)}</h3><span class="station__genre">${esc(it.genre[code])}</span><p><b>${esc(G.hosts)}:</b> ${esc(it.hosts)}</p></div></article>`).join("")}</div></section>`;
       if (sec.type === "facts")
         return `<section class="block">${title}<ul class="facts-st">${sec.items.map((it) => `<li class="fst fst--${esc(it.s)}"><span class="fst__chip">${it.s === "ok" ? I(uiIcon.check) : it.s === "rumor" ? I(uiIcon.warn) : I(gIcon.clock)}${esc(G.facts[it.s] || "")}</span><div><h3>${esc(it.t[code])}</h3><p>${esc(it.d[code])}</p></div></li>`).join("")}</ul></section>`;
+      // Cronología: hitos con fecha (los futuros salen como «Próximamente»)
+      if (sec.type === "timeline") {
+        let year = "";
+        const today = BUILD_TIME.slice(0, 10);
+        return `<section class="block">${title}<ol class="tl">${[...sec.items].sort((a, b) => a.date.localeCompare(b.date)).map((it) => {
+          const y = it.date.slice(0, 4);
+          const mark = y !== year ? `<li class="tl__y" aria-hidden="true"><span>${(year = y)}</span></li>` : "";
+          const soon = it.date > today;
+          return `${mark}<li class="tl__i tl__i--${esc(it.kind)}${soon ? " is-soon" : ""}"><span class="tl__dot" aria-hidden="true"></span><div class="tl__body"><p class="tl__meta"><time datetime="${it.date}">${esc(fmtDate(L, it.date, { day: "numeric", month: "long", year: "numeric" }))}</time><span class="tl__tag">${esc(soon ? G.tl.soon : G.tl.kinds[it.kind] || "")}</span></p><h3>${esc(it.t[code])}</h3><p>${esc(it.d[code])}</p></div></li>`;
+        }).join("")}</ol></section>`;
+      }
+      // Comparativa a dos columnas (en móvil, cada fila se apila)
+      if (sec.type === "compare")
+        return `<section class="block">${title}<div class="cmp" role="table" aria-label="${esc(sec.title[code])}"><div class="cmp__row cmp__head" role="row"><span role="columnheader"><span class="sr-only">${esc(G.cmpWhat)}</span></span><b role="columnheader">${esc(sec.cols[0])}</b><b role="columnheader" class="cmp__hl">${esc(sec.cols[1])}</b></div>${sec.items.map((it) => `<div class="cmp__row" role="row"><span class="cmp__t" role="rowheader">${esc(it.t[code])}</span><span class="cmp__a" role="cell" data-col="${esc(sec.cols[0])}">${esc(it.a[code])}</span><span class="cmp__b" role="cell" data-col="${esc(sec.cols[1])}">${esc(it.b[code])}</span></div>`).join("")}</div></section>`;
+      // Calculadora: semanas para terminar según las horas que juegas
+      if (sec.type === "calc") {
+        const C = G.calc, def = 10;
+        const weeks = (h) => Math.max(1, Math.ceil(h / def));
+        return `<section class="block">${title}<div class="calc" data-calc data-locale="${esc(L.intl)}"><label class="calc__lab" for="calc-h">${esc(C.label)}</label><div class="calc__ctl"><input id="calc-h" type="range" min="2" max="40" step="1" value="${def}" data-calc-h><output for="calc-h" class="calc__out" data-calc-out>${esc(C.perWeek(def))}</output></div><ul class="calc__res">${sec.items.map((it) => `<li data-calc-row data-h="${it.h}"><span class="calc__t">${esc(it.t[code])} <small>· ${it.h} h</small></span><b data-calc-w>${esc(C.weeks(weeks(it.h)))}</b><small class="calc__d" data-calc-d>&nbsp;</small></li>`).join("")}</ul><p class="muted small">${esc(C.note)}</p><script type="application/json" data-calc-t>${JSON.stringify({ perWeek: C.perWeek("{n}"), weeks1: C.weeks(1), weeks: C.weeks(99).replace("99", "{n}"), finish: C.finish("{d}") }).replace(/</g, "\\u003c")}</script></div></section>`;
+      }
       // Texto propio de análisis: párrafos (y subtítulos opcionales) escritos por la redacción
       if (sec.type === "text")
         return `<section class="block">${title}<div class="prose gtext">${sec.body[code].map((p) => (p.startsWith("## ") ? `<h3>${esc(p.slice(3))}</h3>` : `<p>${esc(p)}</p>`)).join("")}</div></section>`;
@@ -1505,7 +1532,7 @@ for (const code of ACTIVE) {
         { href: P.progress, ic: gIcon.trophy, t: L.t.prog.h1, d: L.t.prog.tileSub },
         { href: P.quiz, ic: uiIcon.spark, t: L.t.quiz.tile, d: L.t.quiz.tileSub },
         gItem(gi("consejos")), gItem(gi("dinero")), gItem(gi("duracion")), gItem(gi("radio")),
-        ...GUIAS.filter((x) => !["consejos", "dinero", "duracion", "radio", "faq"].includes(x.id)).map(gItem),
+        ...GUIAS.filter((x) => !["consejos", "dinero", "duracion", "radio", "faq", "cronologia", "comparativa"].includes(x.id)).map(gItem),
       ]],
       [L.t.ux.groups.status, [
         { href: P.patches, ic: findIcon.update, t: L.t.patch.h1, d: L.t.patch.level[PATCHES.status.level] || L.t.patch.tileSub },
@@ -1514,6 +1541,8 @@ for (const code of ACTIVE) {
       ]],
       [L.t.ux.groups.world, [
         gItem(gi("faq")),
+        gItem(gi("comparativa")),
+        gItem(gi("cronologia")),
         { href: P.leonida, ic: gIcon.map, t: L.t.tiles.leonida[0], d: L.t.tiles.leonida[1] },
         { href: P.guide, ic: gIcon.book, t: G.basics, d: G.basicsSub },
       ]],
@@ -1627,6 +1656,7 @@ for (const code of ACTIVE) {
       <div class="progress-app" data-progress-app data-ask="${esc(T.resetAsk)}">
         <div class="pg-total"><div class="score-ring pg-total__ring" style="--p:0"><b data-pg-total>0</b><small>%</small></div><div><h2>${esc(T.total)}</h2><p class="muted small">${I(bookmarkSvg)} ${esc(T.saved)}</p></div></div>
         <ul class="pg-list">${PROG.items.map(row).join("")}</ul>
+        <a class="pg-finds" href="${u(P.finds)}" data-pg-finds="${esc(FINDS.items.map((f) => f.id).join(" "))}"><span class="pg__ic" aria-hidden="true">${findIcon.easter}</span><span class="pg-finds__t"><b>${esc(T.findsTitle)}</b><small>${esc(T.findsSub)}</small></span><span class="pg-finds__n"><b data-pg-finds-n>0</b> / ${FINDS.items.length}</span></a>
         <button type="button" class="btn btn--ghost pg-reset" data-pg-reset>${esc(T.reset)}</button>
       </div>
       <p class="muted small">${esc(T.note)}</p>
