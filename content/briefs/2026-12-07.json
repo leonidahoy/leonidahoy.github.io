@@ -42,7 +42,22 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Aviso",
+      "title": "Las tormentas de GTA VI impresionan, pero muchos jugadores dicen no haber visto aún la lluvia",
+      "change": "Según VGTimes, las tormentas del juego impresionan a quien las ve, pero muchos jugadores dicen que aún no han visto llover, pese a los arreglos del clima de los parches. Rockstar no ha comentado esos casos.",
+      "plain": "Si no te llueve en el juego, no eres el único. El clima mejoró con los parches, pero no a todos por igual.",
+      "sources": [
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/177013-gta-6s-stormy-weather-impresses-players-but-many-still-havent-even-seen-rain-in-the-game.html"
+        }
+      ],
+      "detail": "Son relatos de jugadores y no mediciones. Los parches 01.002.002 y 1.003.000 dicen corregir el clima atascado, y Digital Foundry vio que el cambio es real. Mantén el juego actualizado. Lo seguimos en parches y problemas.",
+      "why": "Te dice si el clima que ves es un fallo conocido."
+    }
+  ],
   "rumors": [],
   "posts": [
     "Forbes avisa de que el hilo viral con precio y fecha del online de GTA VI es poco creíble, aunque su autor cree que Rockstar lo venderá aparte. Rockstar no ha anunciado nada. ⚠️",
@@ -95,7 +110,16 @@
         "why": "It's a curious detail much discussed, even if it means nothing."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Heads-up",
+        "title": "GTA VI's storms impress, but many players say they still haven't seen rain",
+        "change": "According to VGTimes, the game's storms impress those who see them, but many players say they haven't seen rain yet, despite the patches' weather fixes. Rockstar hasn't commented on those cases.",
+        "plain": "If it never rains in your game, you're not alone. The weather improved with patches, but not for everyone equally.",
+        "detail": "These are player accounts, not measurements. Patches 01.002.002 and 1.003.000 say they fix stuck weather, and Digital Foundry saw the change is real. Keep the game updated. We track it in patches and issues.",
+        "why": "It tells you whether the weather you see is a known bug."
+      }
+    ],
     "rumors": [],
     "posts": [
       "Forbes warns the viral thread with GTA VI online's price and date is unlikely to be real, though its author thinks Rockstar will sell it separately. Rockstar hasn't announced anything. ⚠️",
