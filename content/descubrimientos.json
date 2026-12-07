@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "id": "postal-liberty-city",
+      "date": "2026-12-07",
+      "cat": "reference",
+      "title": {
+        "es": "Una postal de Liberty City en un motel, base de una teoría sobre GTA VII",
+        "en": "A Liberty City postcard in a motel, basis of a GTA VII theory"
+      },
+      "text": {
+        "es": "Según Dexerto y TheGamer, la recepción de un motel tiene una postal de Liberty City y los fans teorizan con que anticipa el escenario de GTA VII. Es especulación de jugadores y Rockstar no ha anunciado su próximo juego. Sin spoilers.",
+        "en": "According to Dexerto and TheGamer, a motel reception has a Liberty City postcard and fans theorize it foreshadows GTA VII's setting. It's player speculation and Rockstar hasn't announced its next game. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/"
+        },
+        {
+          "name": "TheGamer",
+          "url": "https://thegamer.com/grand-theft-auto-6-chapter-2-easter-egg-gta-7-setting"
+        }
+      ]
+    },
     {
       "id": "bunker-frampton",
       "date": "2026-12-06",
