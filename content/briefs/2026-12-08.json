@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-08",
+  "title": "Un responsable de Rockstar explica el enfado de los NPC de GTA VI: es una versión graciosa del mundo actual",
+  "summary": "Según Yahoo Tech, un responsable de Rockstar dice que los NPC de GTA VI están tan enfadados porque son una versión graciosa del mundo actual. Además, el parche del 7 de diciembre no se ha confirmado.",
+  "lead": "Rockstar explica el carácter de los NPC y de paso responde a una pregunta frecuente. Y la fecha de parche que circulaba para ayer no tenía respaldo oficial.",
+  "stories": [
+    {
+      "tag": "Estudio",
+      "title": "Un responsable de Rockstar explica el enfado de los NPC de GTA VI: es una versión graciosa del mundo actual",
+      "change": "Según Yahoo Tech, un responsable de Rockstar dijo que los NPC de GTA VI parecen tan enfadados porque son una versión graciosa del mundo en el que vivimos hoy. Es una explicación de intención de diseño: no cambia el juego ni anuncia parche.",
+      "plain": "Si te sorprende lo borde que es la gente en Leónida, es a propósito: Rockstar lo plantea como una sátira del mundo actual.",
+      "sources": [
+        {
+          "name": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/rockstar-boss-says-gta-6-141140705.html"
+        },
+        {
+          "name": "Yahoo Tech (análisis)",
+          "url": "https://tech.yahoo.com/gaming/articles/gta-6s-npcs-anger-merely-175205846.html"
+        }
+      ],
+      "detail": "No incluimos citas literales. Yahoo Tech lo cuenta en dos piezas, una con la declaración y otra de análisis, que no aportan fecha ni lugar de la entrevista. Es una declaración de diseño y no un dato técnico. Sin spoilers.",
+      "why": "Da contexto sobre el tono del juego."
+    },
+    {
+      "tag": "Aviso",
+      "title": "El parche del 7 de diciembre de GTA VI sigue sin confirmarse y no hay nuevo parche anunciado",
+      "change": "Según Stupid Dope y Joking Joystick, Rockstar no ha confirmado un parche para el lunes 7 de diciembre: no hay anuncio en el Newswire ni notas en su soporte. La última actualización sigue siendo la 1.003.000 del 30 de noviembre.",
+      "plain": "Si esperabas un parche ayer, no ha llegado ni se ha anunciado. Esa fecha era una suposición por el patrón de los lunes.",
+      "sources": [
+        {
+          "name": "Stupid Dope",
+          "url": "https://stupiddope.com/2026/12/gta-vi-next-patch-december-7-why-the-monday-date-is-unconfirmed/"
+        },
+        {
+          "name": "Joking Joystick",
+          "url": "https://jokingjoystick.com/news/gta-vi/is-gta-vi-getting-a-december-7-patch-rockstar-has-not-confirmed-the-monday-rumor/"
+        }
+      ],
+      "detail": "Ya publicamos la fecha como suposición. Las dos actualizaciones anteriores salieron en lunes, pero eso no garantiza un calendario. Comprueba el Newswire de Rockstar y la página de soporte para ver novedades oficiales. Lo seguimos en parches y problemas.",
+      "why": "Evita esperar un parche que nadie ha anunciado."
+    }
+  ],
+  "biggest": 0,
+  "more": [],
+  "rumors": [],
+  "posts": [
+    "Un responsable de Rockstar explica por qué los NPC de GTA VI están tan enfadados: es una versión graciosa del mundo actual, según Yahoo Tech. Es intención de diseño, no un fallo. 🎭",
+    "El parche del 7 de diciembre de GTA VI no se ha confirmado: no hay anuncio en el Newswire ni notas en el soporte, según Stupid Dope y Joking Joystick. La última sigue siendo la 1.003.000. 🛠️",
+    "Forbes avisa de que el hilo viral con precio y fecha del online de GTA VI es poco creíble, aunque su autor cree que Rockstar lo venderá aparte. Rockstar no ha anunciado nada. ⚠️"
+  ],
+  "context": [
+    {
+      "title": "Forbes: las filtraciones del online de GTA VI no son de fiar, pero plantean una duda clave",
+      "text": "Forbes y TweakTown lo recogieron el 5 y el 6 de diciembre.",
+      "date": "2026-12-06",
+      "sources": [
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/05/these-gta-6-online-leaks-cant-be-trusted-but-do-raise-a-key-question/"
+        }
+      ]
+    },
+    {
+      "title": "Las tormentas de GTA VI impresionan, pero muchos jugadores dicen no haber visto aún la lluvia",
+      "text": "VGTimes lo recogió el 7 de diciembre.",
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/177013-gta-6s-stormy-weather-impresses-players-but-many-still-havent-even-seen-rain-in-the-game.html"
+        }
+      ]
+    }
+  ],
+  "en": {
+    "title": "A Rockstar boss explains GTA VI's angry NPCs: it's a funny version of today's world",
+    "summary": "According to Yahoo Tech, a Rockstar boss says GTA VI's NPCs are so angry because they're a funny version of today's world. Also, the December 7 patch was not confirmed.",
+    "lead": "Rockstar explains the NPCs' character and answers a frequent question along the way. And the patch date that was going around for yesterday had no official backing.",
+    "stories": [
+      {
+        "tag": "Studio",
+        "title": "A Rockstar boss explains GTA VI's angry NPCs: it's a funny version of today's world",
+        "change": "According to Yahoo Tech, a Rockstar boss said GTA VI's NPCs seem so angry because they're a funny version of the world we live in today. It's a design-intent explanation: it doesn't change the game or announce a patch.",
+        "plain": "If you're surprised by how rude people are in Leonida, it's on purpose: Rockstar frames it as satire of today's world.",
+        "detail": "We include no direct quotes. Yahoo Tech covers it in two pieces, one with the statement and one of analysis, which give no date or place for the interview. It's a design statement and not technical data. No spoilers.",
+        "why": "It gives context on the game's tone."
+      },
+      {
+        "tag": "Heads-up",
+        "title": "GTA VI's December 7 patch remains unconfirmed and no new patch is announced",
+        "change": "According to Stupid Dope and Joking Joystick, Rockstar hasn't confirmed a patch for Monday, December 7: there's no Newswire announcement or support-site notes. The latest update remains 1.003.000 from November 30.",
+        "plain": "If you expected a patch yesterday, it hasn't arrived or been announced. That date was a guess based on the Monday pattern.",
+        "detail": "We already published the date as a guess. The two earlier updates came out on Mondays, but that doesn't guarantee a schedule. Check Rockstar's Newswire and support page for official news. We track it in patches and issues.",
+        "why": "It keeps you from waiting for a patch nobody has announced."
+      }
+    ],
+    "more": [],
+    "rumors": [],
+    "posts": [
+      "A Rockstar boss explains why GTA VI's NPCs are so angry: it's a funny version of today's world, per Yahoo Tech. It's design intent, not a bug. 🎭",
+      "GTA VI's December 7 patch wasn't confirmed: no Newswire announcement or support notes, per Stupid Dope and Joking Joystick. The latest is still 1.003.000. 🛠️",
+      "Forbes warns the viral thread with GTA VI online's price and date is unlikely to be real, though its author thinks Rockstar will sell it separately. Rockstar hasn't announced anything. ⚠️"
+    ],
+    "context": [
+      {
+        "title": "Forbes: GTA VI online leaks can't be trusted, but they raise a key question",
+        "text": "Forbes and TweakTown reported it on December 5 and 6."
+      },
+      {
+        "title": "GTA VI's storms impress, but many players say they still haven't seen rain",
+        "text": "VGTimes reported it on December 7."
+      }
+    ]
+  }
+}
