@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
-  "title": "Un responsable de Rockstar explica el enfado de los NPC de GTA VI: es una versión graciosa del mundo actual",
-  "summary": "Según Yahoo Tech, un responsable de Rockstar dice que los NPC de GTA VI están tan enfadados porque son una versión graciosa del mundo actual. Además, el parche del 7 de diciembre no se ha confirmado.",
-  "lead": "Rockstar explica el carácter de los NPC y de paso responde a una pregunta frecuente. Y la fecha de parche que circulaba para ayer no tenía respaldo oficial.",
+  "title": "Rockstar publica la actualización 1.003.001 de GTA VI: arregla bloqueos de misiones y autoguardado",
+  "summary": "Rockstar publica la 1.003.001, un parche pequeño que arregla bloqueos de misiones, autoguardados y fallos gráficos. Según ComicBook, no toca el clima. Además, los NPC enfadados son una sátira.",
+  "lead": "La tercera actualización llega tras la 1.003.000 y se centra en misiones. Un responsable de Rockstar también explica el enfado de los NPC.",
   "stories": [
     {
       "tag": "Estudio",
@@ -42,7 +42,34 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Actualización",
+      "title": "Rockstar publica la actualización 1.003.001 de GTA VI para PS5 y Xbox Series X|S",
+      "change": "Según Vice, PlayStation LifeStyle e Insider Gaming, la 1.003.001 (1.0.3.1 en Xbox) arregla bloqueos de misiones, el autoguardado, un fallo gráfico de efecto de calor, modelos de jugador invisibles o fusionados y quedarse atascado en un taller. ComicBook dice que no toca el clima.",
+      "plain": "Hay un parche pequeño centrado en misiones que se atascaban. Descárgalo; el clima congelado de algunos jugadores sigue sin tocarse, según ComicBook.",
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/"
+        },
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-update-today-features-rockstar-game/"
+        },
+        {
+          "name": "ComicBook.com",
+          "url": "https://comicbook.com/gaming/news/gta-6-update-december-8-weather-system-reaction"
+        }
+      ],
+      "detail": "Las fuentes no coinciden en el tamaño de la descarga. En PS5 se despliega por tandas. No citamos nombres de misiones para evitar spoilers. Es la tercera actualización tras el lanzamiento. Lo detallamos en parches y problemas.",
+      "why": "Puede desbloquear misiones que se atascaban, aunque el clima sigue como estaba."
+    }
+  ],
   "rumors": [],
   "posts": [
     "Un responsable de Rockstar explica por qué los NPC de GTA VI están tan enfadados: es una versión graciosa del mundo actual, según Yahoo Tech. Es intención de diseño, no un fallo. 🎭",
@@ -74,9 +101,9 @@
     }
   ],
   "en": {
-    "title": "A Rockstar boss explains GTA VI's angry NPCs: it's a funny version of today's world",
-    "summary": "According to Yahoo Tech, a Rockstar boss says GTA VI's NPCs are so angry because they're a funny version of today's world. Also, the December 7 patch was not confirmed.",
-    "lead": "Rockstar explains the NPCs' character and answers a frequent question along the way. And the patch date that was going around for yesterday had no official backing.",
+    "title": "Rockstar releases GTA VI update 1.003.001: fixes mission blockers and autosave",
+    "summary": "Rockstar releases 1.003.001, a small patch fixing mission blockers, autosaves and graphics glitches. According to ComicBook, it doesn't touch the weather. Also, angry NPCs are satire.",
+    "lead": "The third update arrives after 1.003.000 and focuses on missions. A Rockstar boss also explains the NPCs' anger.",
     "stories": [
       {
         "tag": "Studio",
@@ -95,7 +122,16 @@
         "why": "It keeps you from waiting for a patch nobody has announced."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Update",
+        "title": "Rockstar releases GTA VI update 1.003.001 for PS5 and Xbox Series X|S",
+        "change": "According to Vice, PlayStation LifeStyle and Insider Gaming, 1.003.001 (1.0.3.1 on Xbox) fixes mission blockers, autosave, a heat-haze graphics bug, invisible or merged player models and getting stuck in a shop. ComicBook says it doesn't touch the weather.",
+        "plain": "There's a small patch focused on missions that got stuck. Download it; some players' stuck weather is still untouched, per ComicBook.",
+        "detail": "The sources disagree on the download size. On PS5 it rolls out in stages. We cite no mission names to avoid spoilers. It's the third update since launch. Details in patches and issues.",
+        "why": "It may unstick missions that were blocked, though the weather stays as it was."
+      }
+    ],
     "rumors": [],
     "posts": [
       "A Rockstar boss explains why GTA VI's NPCs are so angry: it's a funny version of today's world, per Yahoo Tech. It's design intent, not a bug. 🎭",

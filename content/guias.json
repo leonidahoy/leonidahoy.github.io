@@ -1764,7 +1764,7 @@
     {
       "id": "cronologia",
       "icon": "calendar",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "slug": {
         "es": "cronologia-gta-6",
         "en": "gta-6-timeline"
@@ -1980,6 +1980,18 @@
                 "es": "Rockstar ha confirmado la fecha. Es un disco para escuchar fuera del juego: no trae contenido nuevo ni es un parche.",
                 "en": "Rockstar has confirmed the date. It's an album to listen to outside the game: it adds no new content and isn't a patch."
               }
+            },
+            {
+              "date": "2026-12-08",
+              "kind": "patch",
+              "t": {
+                "es": "Actualización 1.003.001: bloqueos de misiones",
+                "en": "Update 1.003.001: mission blockers"
+              },
+              "d": {
+                "es": "Parche pequeño que arregla misiones atascadas y el autoguardado. No toca el clima, según ComicBook.",
+                "en": "A small patch fixing stuck missions and autosave. It doesn't touch the weather, per ComicBook."
+              }
             }
           ]
         },
@@ -2143,6 +2155,18 @@
         {
           "name": "GameRant",
           "url": "https://gamerant.com/gta-6-original-score-release-december-11-2026/"
+        },
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/"
+        },
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-update-today-features-rockstar-game/"
         }
       ]
     },

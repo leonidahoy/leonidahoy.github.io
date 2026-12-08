@@ -1,11 +1,48 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "status": {
     "level": "watch",
-    "es": "La segunda actualización (01.003.000, 30 de noviembre) arregla, según sus notas, el clima, bloqueos de progreso y un fallo de fps en Xbox. Falta comprobar si resuelve los problemas abiertos, como el error CE-108255-1 de PS5.",
-    "en": "The second update (01.003.000, November 30) fixes, per its notes, weather, progress blockers and an Xbox frame-rate bug. It remains to be seen whether it resolves open issues such as PS5 error CE-108255-1."
+    "es": "La tercera actualización (01.003.001, 8 de diciembre) arregla bloqueos de misiones y el autoguardado. Siguen abiertos el clima congelado para algunos jugadores y el error CE-108255-1 de PS5.",
+    "en": "The third update (01.003.001, December 8) fixes mission blockers and autosave. Stuck weather for some players and PS5 error CE-108255-1 remain open."
   },
   "entries": [
+    {
+      "id": "update-01-003-001",
+      "date": "2026-12-08",
+      "type": "update",
+      "state": "notes",
+      "version": "01.003.001",
+      "platforms": [
+        "ps5",
+        "xbox"
+      ],
+      "title": {
+        "es": "Tercera actualización posterior al lanzamiento (01.003.001)",
+        "en": "Third post-launch update (01.003.001)"
+      },
+      "text": {
+        "es": "Rockstar la publicó el 8 de diciembre (1.0.3.1 en Xbox). Según las notas arregla bloqueos de misiones, el autoguardado, un fallo gráfico de efecto de calor, modelos de jugador invisibles o fusionados y quedarse atascado en un taller. En PS5 se despliega por tandas. ComicBook dice que no arregla el clima.",
+        "en": "Rockstar released it on December 8 (1.0.3.1 on Xbox). According to the notes it fixes mission blockers, autosave, a heat-haze graphics bug, invisible or merged player models and getting stuck in a shop. On PS5 it rolls out in stages. ComicBook says it doesn't fix the weather."
+      },
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/"
+        },
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-update-today-features-rockstar-game/"
+        },
+        {
+          "name": "ComicBook.com",
+          "url": "https://comicbook.com/gaming/news/gta-6-update-december-8-weather-system-reaction"
+        }
+      ]
+    },
     {
       "id": "fallos-tras-1-003-000",
       "date": "2026-12-02",
