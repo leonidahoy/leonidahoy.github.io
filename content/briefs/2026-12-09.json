@@ -24,7 +24,22 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Lanzamiento",
+      "title": "GTA VI se puede jugar sin consola en algunas smart TV Samsung mediante Xbox Cloud Gaming",
+      "change": "Según PC Games Hardware, Microsoft ha activado el juego en la nube de Xbox en algunas smart TV de Samsung, de modo que GTA VI puede jugarse en ellas sin consola. Rockstar y Microsoft no han dado más detalles, como requisitos o modelos.",
+      "plain": "Si tienes una smart TV Samsung compatible, podrías jugar a GTA VI en la nube sin consola. Necesitarás suscripción y buena conexión.",
+      "sources": [
+        {
+          "name": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Noch-vor-dem-PC-Release-GTA-6-laesst-sich-jetzt-offiziell-ohne-Spielkonsole-spielen-1562160/"
+        }
+      ],
+      "detail": "La fuente está en alemán y habla de «algunas» smart TV, sin lista completa. No hemos podido comprobar los modelos ni la suscripción necesaria, así que compruébalos en Xbox antes de contar con ello. La nube ya estaba disponible en Xbox, según nuestra guía de preguntas frecuentes.",
+      "why": "Amplía las formas de jugar sin comprar una consola."
+    }
+  ],
   "rumors": [
     {
       "title": "Un filtrador cree que Rockstar podría lanzar el PC antes de lo previsto, pero esperaba CPU de nueva generación",
@@ -40,6 +55,25 @@
       ],
       "detail": "Es una opinión de una sola cuenta anónima. Un rumor de GamesBeat ya situaba PC en el primer trimestre de 2027 y los avisos legales de Take-Two apuntan a un lanzamiento comercial, sin fecha. No descargues ports no oficiales: son ilegales y pueden traer malware.",
       "why": "Alimenta el rumor de un PC oficial, aunque sin confirmar."
+    },
+    {
+      "title": "Más de 30 entradas misteriosas de Rockstar North en Steam alimentan la especulación de un anuncio de PC",
+      "change": "Según Insider Gaming y PCGames.de, más de 30 entradas sin nombre ligadas a Rockstar North aparecieron en Steam el 9 de diciembre, antes de The Game Awards. Algunas se relacionan con GTA IV y GTA V. Rockstar no ha anunciado versión de PC de GTA VI.",
+      "plain": "Se ven entradas nuevas de Rockstar en Steam y hay quien piensa en un anuncio de PC, pero no se sabe para qué son.",
+      "reliability": "baja",
+      "who": "Entradas de Steam, según Insider Gaming y PCGames.de",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-pc-reveal-imminent-speculation-steam/"
+        },
+        {
+          "name": "PCGames.de",
+          "url": "https://www.pcgames.de/GTA-6-Spiel-55239/News/PC-Version-Rockstar-Steam-Game-Awards-Release-Ankuendigung-1562151/"
+        }
+      ],
+      "detail": "Las entradas no tienen nombre y algunas apuntan a juegos antiguos, así que podrían ser una remasterización u otra cosa. Rockstar no ha dicho nada. Un rumor de GamesBeat sitúa el PC en el primer trimestre de 2027. Si hay anuncio, será en el Newswire de Rockstar.",
+      "why": "Explica por qué se habla de un anuncio de PC, aunque sin confirmar."
     }
   ],
   "posts": [
@@ -85,7 +119,16 @@
         "why": "It tells you which problems remain open after the latest patch."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Launch",
+        "title": "GTA VI can be played without a console on some Samsung smart TVs via Xbox Cloud Gaming",
+        "change": "According to PC Games Hardware, Microsoft has enabled Xbox cloud gaming on some Samsung smart TVs, so GTA VI can be played on them without a console. Rockstar and Microsoft haven't given more details, such as requirements or models.",
+        "plain": "If you have a compatible Samsung smart TV, you might be able to play GTA VI in the cloud without a console. You'll need a subscription and a good connection.",
+        "detail": "The source is in German and speaks of \"some\" smart TVs, with no full list. We couldn't check the models or the subscription needed, so check with Xbox before counting on it. Cloud play was already available on Xbox, per our FAQ guide.",
+        "why": "It widens the ways to play without buying a console."
+      }
+    ],
     "rumors": [
       {
         "title": "A leaker thinks Rockstar could release PC earlier than expected, but waited for next-gen CPUs",
@@ -94,6 +137,14 @@
         "detail": "It's one anonymous account's opinion. A GamesBeat rumor already put PC in Q1 2027 and Take-Two's legal notices hint at a commercial release, with no date. Don't download unofficial ports: they're illegal and can bring malware.",
         "why": "It feeds the official-PC rumor, though unconfirmed.",
         "who": "Unnamed leaker, per Notebookcheck"
+      },
+      {
+        "title": "Over 30 mysterious Rockstar North Steam entries fuel speculation about a PC announcement",
+        "change": "According to Insider Gaming and PCGames.de, over 30 unnamed entries tied to Rockstar North appeared on Steam on December 9, ahead of The Game Awards. Some relate to GTA IV and GTA V. Rockstar hasn't announced a PC version of GTA VI.",
+        "plain": "New Rockstar entries show on Steam and some think a PC announcement is coming, but nobody knows what they're for.",
+        "detail": "The entries are unnamed and some point to older games, so they could be a remaster or something else. Rockstar hasn't said anything. A GamesBeat rumor puts PC in Q1 2027. If there's an announcement, it will be on Rockstar's Newswire.",
+        "why": "It explains why a PC announcement is being talked about, though unconfirmed.",
+        "who": "Steam entries, per Insider Gaming and PCGames.de"
       }
     ],
     "posts": [
