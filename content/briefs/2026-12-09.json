@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-09",
+  "title": "Tras la 1.003.001, jugadores de GTA VI siguen quejándose del clima y de la ropa de la Ultimate que desaparece",
+  "summary": "Según Vice y Tech Times, la 1.003.001 no incluye arreglo del clima ni de la ropa de la edición Ultimate que desaparece, y los jugadores se quejan. Además, un rumor sobre un PC oficial más temprano.",
+  "lead": "El tercer parche arregla misiones, pero no todo lo que esperaba la comunidad. Mientras tanto, un filtrador sin nombre da su opinión sobre cuándo llegaría un PC oficial.",
+  "stories": [
+    {
+      "tag": "Aviso",
+      "title": "Tras la 1.003.001, jugadores de GTA VI siguen quejándose del clima y de la ropa de la Ultimate que desaparece",
+      "change": "Según Vice y Tech Times, las notas de la 1.003.001 no mencionan ningún arreglo del clima ni de la ropa de la edición Ultimate que desaparece, y jugadores se quejan en redes. El parche sí arregla bloqueos de misiones y el autoguardado. Rockstar no ha comentado.",
+      "plain": "Si tu clima sigue atascado o te falta ropa de la Ultimate, el parche del 8 de diciembre no lo arregla, según las notas.",
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-is-live-but-players-are-still-complaining-about-one-major-issue/"
+        },
+        {
+          "name": "Tech Times",
+          "url": "https://www.techtimes.com/articles/332363/20261208/gta-6-update-fixes-three-missions-while-outfit-and-weather-bugs-go-unlisted.htm"
+        }
+      ],
+      "detail": "Son quejas de jugadores y las notas oficiales no recogen esos dos fallos. Rockstar no ha dicho si habrá otro parche. Mantén el juego actualizado y revisa el Newswire. Lo seguimos en parches y problemas, donde también está el error CE-108255-1 de PS5.",
+      "why": "Te dice qué problemas siguen abiertos tras el último parche."
+    }
+  ],
+  "biggest": 0,
+  "more": [],
+  "rumors": [
+    {
+      "title": "Un filtrador cree que Rockstar podría lanzar el PC antes de lo previsto, pero esperaba CPU de nueva generación",
+      "change": "Según Notebookcheck, un filtrador sin nombre opina que Rockstar podría adelantar el juego de PC, aunque habría querido esperar a las CPU de nueva generación. Ni Rockstar ni Take-Two han anunciado versión de PC ni fecha.",
+      "plain": "Alguien sin nombre cree que el PC llegaría antes de lo esperado. No hay anuncio ni fecha.",
+      "reliability": "baja",
+      "who": "Filtrador sin nombre, según Notebookcheck",
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Official-GTA-6-PC-port-Leaker-thinks-Rockstar-might-release-game-earlier-but-wanted-to-wait-for-next-gen-CPUs.1471722.0.html"
+        }
+      ],
+      "detail": "Es una opinión de una sola cuenta anónima. Un rumor de GamesBeat ya situaba PC en el primer trimestre de 2027 y los avisos legales de Take-Two apuntan a un lanzamiento comercial, sin fecha. No descargues ports no oficiales: son ilegales y pueden traer malware.",
+      "why": "Alimenta el rumor de un PC oficial, aunque sin confirmar."
+    }
+  ],
+  "posts": [
+    "Tras la 1.003.001, jugadores de GTA VI siguen quejándose del clima y de la ropa de la Ultimate que desaparece, según Vice y Tech Times: las notas no los mencionan. Rockstar no ha comentado. 🌦️",
+    "Un filtrador sin nombre cree que Rockstar podría lanzar el PC antes de lo previsto, según Notebookcheck. Es una opinión: no hay versión de PC anunciada. 🖥️",
+    "La 1.003.001 de GTA VI arregla bloqueos de misiones y el autoguardado, según Vice, PlayStation LifeStyle e Insider Gaming. En PS5 se despliega por tandas. 🛠️"
+  ],
+  "context": [
+    {
+      "title": "Rockstar publica la actualización 1.003.001 de GTA VI para PS5 y Xbox Series X|S",
+      "text": "Vice y PlayStation LifeStyle lo recogieron el 8 de diciembre.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/"
+        }
+      ]
+    },
+    {
+      "title": "Un responsable de Rockstar explica el enfado de los NPC de GTA VI: es una versión graciosa del mundo actual",
+      "text": "Yahoo Tech lo recogió el 8 de diciembre.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/rockstar-boss-says-gta-6-141140705.html"
+        }
+      ]
+    }
+  ],
+  "en": {
+    "title": "After 1.003.001, GTA VI players still complain about the weather and vanishing Ultimate clothing",
+    "summary": "According to Vice and Tech Times, 1.003.001 includes no fix for the weather or for vanishing Ultimate Edition clothing, and players complain. Also, a rumor about an earlier official PC version.",
+    "lead": "The third patch fixes missions, but not everything the community hoped for. Meanwhile, an unnamed leaker gives an opinion on when an official PC version would arrive.",
+    "stories": [
+      {
+        "tag": "Heads-up",
+        "title": "After 1.003.001, GTA VI players still complain about the weather and vanishing Ultimate clothing",
+        "change": "According to Vice and Tech Times, 1.003.001's notes mention no fix for the weather or for vanishing Ultimate Edition clothing, and players complain on social media. The patch does fix mission blockers and autosave. Rockstar hasn't commented.",
+        "plain": "If your weather is still stuck or Ultimate clothes are missing, the December 8 patch doesn't fix it, per the notes.",
+        "detail": "These are player complaints and the official notes don't cover those two bugs. Rockstar hasn't said whether another patch is coming. Keep the game updated and check the Newswire. We track it in patches and issues, which also has PS5 error CE-108255-1.",
+        "why": "It tells you which problems remain open after the latest patch."
+      }
+    ],
+    "more": [],
+    "rumors": [
+      {
+        "title": "A leaker thinks Rockstar could release PC earlier than expected, but waited for next-gen CPUs",
+        "change": "According to Notebookcheck, an unnamed leaker thinks Rockstar could bring the PC game forward, though it would have wanted to wait for next-gen CPUs. Neither Rockstar nor Take-Two has announced a PC version or date.",
+        "plain": "Someone unnamed thinks PC would arrive earlier than expected. There's no announcement or date.",
+        "detail": "It's one anonymous account's opinion. A GamesBeat rumor already put PC in Q1 2027 and Take-Two's legal notices hint at a commercial release, with no date. Don't download unofficial ports: they're illegal and can bring malware.",
+        "why": "It feeds the official-PC rumor, though unconfirmed.",
+        "who": "Unnamed leaker, per Notebookcheck"
+      }
+    ],
+    "posts": [
+      "After 1.003.001, GTA VI players still complain about the weather and vanishing Ultimate clothing, per Vice and Tech Times: the notes don't mention them. Rockstar hasn't commented. 🌦️",
+      "An unnamed leaker thinks Rockstar could release PC earlier than expected, per Notebookcheck. It's an opinion: no PC version is announced. 🖥️",
+      "GTA VI's 1.003.001 fixes mission blockers and autosave, per Vice, PlayStation LifeStyle and Insider Gaming. On PS5 it rolls out in stages. 🛠️"
+    ],
+    "context": [
+      {
+        "title": "Rockstar releases GTA VI update 1.003.001 for PS5 and Xbox Series X|S",
+        "text": "Vice and PlayStation LifeStyle reported it on December 8."
+      },
+      {
+        "title": "A Rockstar boss explains GTA VI's angry NPCs: it's a funny version of today's world",
+        "text": "Yahoo Tech reported it on December 8."
+      }
+    ]
+  }
+}

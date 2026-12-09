@@ -1,11 +1,35 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "status": {
     "level": "watch",
     "es": "La tercera actualización (01.003.001, 8 de diciembre) arregla bloqueos de misiones y el autoguardado. Siguen abiertos el clima congelado para algunos jugadores y el error CE-108255-1 de PS5.",
     "en": "The third update (01.003.001, December 8) fixes mission blockers and autosave. Stuck weather for some players and PS5 error CE-108255-1 remain open."
   },
   "entries": [
+    {
+      "id": "ropa-ultimate",
+      "date": "2026-12-09",
+      "type": "issue",
+      "state": "open",
+      "platforms": [
+        "ps5",
+        "xbox"
+      ],
+      "title": {
+        "es": "Ropa de la edición Ultimate que desaparece, sin arreglo en la 1.003.001",
+        "en": "Vanishing Ultimate Edition clothing, no fix in 1.003.001"
+      },
+      "text": {
+        "es": "Según Tech Times, jugadores cuentan que se les desaparece ropa de la edición Ultimate y las notas de la 1.003.001 no recogen un arreglo. Rockstar no ha comentado. Son informes de jugadores, sin confirmar.",
+        "en": "According to Tech Times, players say Ultimate Edition clothing vanishes and 1.003.001's notes list no fix. Rockstar hasn't commented. These are player reports, unconfirmed."
+      },
+      "sources": [
+        {
+          "name": "Tech Times",
+          "url": "https://www.techtimes.com/articles/332363/20261208/gta-6-update-fixes-three-missions-while-outfit-and-weather-bugs-go-unlisted.htm"
+        }
+      ]
+    },
     {
       "id": "update-01-003-001",
       "date": "2026-12-08",
@@ -150,8 +174,8 @@
         "en": "Some players still see stuck weather after the patch"
       },
       "text": {
-        "es": "El parche 01.002.002 corrige, según sus notas, el clima que se quedaba fijo, pero Yahoo Tech y GamesRadar cuentan que algunos jugadores siguen con el mismo problema. Rockstar no ha dicho cuándo llegará el siguiente parche. Los arreglos improvisados de la comunidad no son oficiales y no los recomendamos.",
-        "en": "Patch 01.002.002 fixes, per its notes, weather getting stuck, but Yahoo Tech and GamesRadar report some players still have the same problem. Rockstar hasn't said when the next patch will arrive. Community workarounds are not official and we don't recommend them."
+        "es": "El parche 01.002.002 corrige, según sus notas, el clima que se quedaba fijo, pero Yahoo Tech y GamesRadar cuentan que algunos jugadores siguen con el mismo problema. Rockstar no ha dicho cuándo llegará el siguiente parche. Los arreglos improvisados de la comunidad no son oficiales y no los recomendamos. Vice cuenta que la 1.003.001 (8 de diciembre) no lo menciona.",
+        "en": "Patch 01.002.002 fixes, per its notes, weather getting stuck, but Yahoo Tech and GamesRadar report some players still have the same problem. Rockstar hasn't said when the next patch will arrive. Community workarounds are not official and we don't recommend them. Vice reports that 1.003.001 (December 8) doesn't mention it."
       },
       "sources": [
         {
@@ -165,6 +189,10 @@
         {
           "name": "Game Rant",
           "url": "https://gamerant.com/gta-6-weather-system-broken/"
+        },
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-is-live-but-players-are-still-complaining-about-one-major-issue/"
         }
       ]
     },
