@@ -34,7 +34,36 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Aviso",
+      "title": "Las entradas de Steam de Rockstar North no son una prueba fiable de un PC cercano, según PC Games Hardware",
+      "change": "Según PC Games Hardware, las entradas de la base de datos de Steam ligadas a Rockstar North no aportan pruebas fiables de que un lanzamiento de PC esté cerca. Rockstar sigue sin anunciar una versión de PC de GTA VI ni su fecha.",
+      "plain": "Las entradas misteriosas de Rockstar en Steam no confirman nada. Si ves «anuncio de PC» en titulares, espera a que lo diga Rockstar.",
+      "sources": [
+        {
+          "name": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/PC-Steam-Datenbankeintraege-Online-1562266/"
+        }
+      ],
+      "detail": "La fuente está en alemán. Complementa el rumor de esta mañana: las entradas no tienen nombre y pueden ser marcadores de posición. Cualquier anuncio oficial aparecerá en el Newswire de Rockstar. No descargues ports no oficiales.",
+      "why": "Evita dar por hecho un anuncio de PC que nadie ha hecho."
+    },
+    {
+      "tag": "Evento",
+      "title": "GTA VI llega a The Game Awards líder con ocho nominaciones y con una actuación musical en directo",
+      "change": "Según Yahoo Tech, GTA VI lidera The Game Awards de esta noche con ocho nominaciones, entre ellas Juego del Año, y su música contará con una actuación en directo. La gala empieza a las 19:30 de la costa este de EE. UU.",
+      "plain": "Esta noche se sabrá si gana. La ceremonia es de madrugada en España y tendrá una actuación con la música del juego.",
+      "sources": [
+        {
+          "name": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/gta-6-leads-game-awards-055206593.html"
+        }
+      ],
+      "detail": "Una retransmisión en directo hablaba de nueve nominaciones, pero la mayoría de fuentes dice ocho. No se conocen los ganadores a la hora de escribir esto. Rockstar no ha anunciado otras sorpresas.",
+      "why": "Te dice cuándo seguir la gala y qué se juega el juego."
+    }
+  ],
   "rumors": [
     {
       "title": "Fotos de un rodaje en Miami apuntan a un videoclip de Travis Scott para GTA VI con la actriz de Lucia",
@@ -103,7 +132,24 @@
         "why": "It's a curious detail much discussed, even if it means nothing."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Heads-up",
+        "title": "Rockstar North's Steam entries aren't reliable proof of an imminent PC version, per PC Games Hardware",
+        "change": "According to PC Games Hardware, the Steam database entries tied to Rockstar North don't provide reliable evidence that a PC release is near. Rockstar still hasn't announced a PC version of GTA VI or its date.",
+        "plain": "Rockstar's mysterious Steam entries confirm nothing. If you see \"PC announcement\" in headlines, wait for Rockstar to say it.",
+        "detail": "The source is in German. It complements this morning's rumor: the entries are unnamed and may be placeholders. Any official announcement will appear on Rockstar's Newswire. Don't download unofficial ports.",
+        "why": "It keeps you from assuming a PC announcement nobody has made."
+      },
+      {
+        "tag": "Event",
+        "title": "GTA VI goes into The Game Awards leading with eight nominations and a live musical performance",
+        "change": "According to Yahoo Tech, GTA VI leads tonight's Game Awards with eight nominations, including Game of the Year, and its music will get a live performance. The show starts at 7:30 p.m. US Eastern.",
+        "plain": "Tonight we'll learn whether it wins. The ceremony is in the small hours in Spain and will feature a performance of the game's music.",
+        "detail": "One live blog mentioned nine nominations, but most sources say eight. Winners weren't known when this was written. Rockstar hasn't announced other surprises.",
+        "why": "It tells you when to follow the show and what the game has at stake."
+      }
+    ],
     "rumors": [
       {
         "title": "Photos of a Miami shoot point to a music video for Travis Scott's GTA VI song with Lucia's actress",
