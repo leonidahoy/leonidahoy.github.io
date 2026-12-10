@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "id": "barco-liberty-city",
+      "date": "2026-12-10",
+      "cat": "reference",
+      "title": {
+        "es": "Un barco de Millport con «Liberty City» y «290428» en la popa",
+        "en": "A Millport ship with \"Liberty City\" and \"290428\" on its stern"
+      },
+      "text": {
+        "es": "Según Dexerto, un barco de Millport lleva «Liberty City» y «290428» en la popa y los fans lo vinculan al aniversario de GTA IV. Es especulación de jugadores y Rockstar no ha anunciado DLC ni remake. Sin spoilers.",
+        "en": "According to Dexerto, a Millport ship bears \"Liberty City\" and \"290428\" on its stern and fans link it to GTA IV's anniversary. It's player speculation and Rockstar hasn't announced a DLC or remake. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gta/mysterious-gta-6-liberty-city-discovery-sparks-dlc-and-gta-4-remake-theories-3435428/"
+        }
+      ]
+    },
     {
       "id": "postal-liberty-city",
       "date": "2026-12-07",
