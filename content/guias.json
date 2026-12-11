@@ -1764,7 +1764,7 @@
     {
       "id": "cronologia",
       "icon": "calendar",
-      "updated": "2026-12-08",
+      "updated": "2026-12-11",
       "slug": {
         "es": "cronologia-gta-6",
         "en": "gta-6-timeline"
@@ -1992,6 +1992,18 @@
                 "es": "Parche pequeño que arregla misiones atascadas y el autoguardado. No toca el clima, según ComicBook.",
                 "en": "A small patch fixing stuck missions and autosave. It doesn't touch the weather, per ComicBook."
               }
+            },
+            {
+              "date": "2026-12-10",
+              "kind": "news",
+              "t": {
+                "es": "GTA VI gana el Juego del Año en The Game Awards",
+                "en": "GTA VI wins Game of the Year at The Game Awards"
+              },
+              "d": {
+                "es": "Se lleva el premio principal de la gala y varios más. Los medios dan recuentos distintos del total.",
+                "en": "It takes the show's main prize and several more. Outlets give different counts of the total."
+              }
             }
           ]
         },
@@ -2167,6 +2179,18 @@
         {
           "name": "Insider Gaming",
           "url": "https://insider-gaming.com/gta-6-update-today-features-rockstar-game/"
+        },
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111"
+        },
+        {
+          "name": "Deadline",
+          "url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/"
         }
       ]
     },
