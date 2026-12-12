@@ -1201,7 +1201,7 @@
     {
       "id": "online",
       "icon": "globe",
-      "updated": "2026-12-03",
+      "updated": "2026-12-12",
       "slug": {
         "es": "gta-6-online-cuando-sale",
         "en": "gta-6-online-release-date"
@@ -1281,6 +1281,17 @@
                 "es": "Take-Two ha dicho que seguirá dando soporte a GTA Online después del lanzamiento de GTA VI.",
                 "en": "Take-Two has said it will keep supporting GTA Online after GTA VI's launch."
               }
+            },
+            {
+              "s": "rumor",
+              "t": {
+                "es": "«40 dólares por separado», según un insider",
+                "en": "\"$40 separately\", per an insider"
+              },
+              "d": {
+                "es": "Lo dice Florgus en X sin pruebas; Forbes lo ve poco fiable. Rockstar no ha anunciado precio ni fecha.",
+                "en": "Florgus says so on X without proof; Forbes finds it unreliable. Rockstar hasn't announced a price or date."
+              }
             }
           ]
         },
@@ -1327,6 +1338,10 @@
           [
             "¿Se acaba GTA Online de GTA V?",
             "No. Take-Two ha dicho que seguirá dándole soporte tras el lanzamiento de GTA VI."
+          ],
+          [
+            "¿Es verdad que el online costará 40 dólares?",
+            "Es un rumor. Un insider llamado Florgus lo publicó en X sin pruebas, según TweakTown, y Forbes lo considera poco fiable. Rockstar no ha anunciado precio, fecha ni formato del online."
           ]
         ],
         "en": [
@@ -1341,6 +1356,10 @@
           [
             "Is GTA V's GTA Online ending?",
             "No. Take-Two has said it will keep supporting it after GTA VI's launch."
+          ],
+          [
+            "Is it true that online will cost $40?",
+            "It's a rumor. An insider called Florgus posted it on X without proof, according to TweakTown, and Forbes considers it unreliable. Rockstar hasn't announced a price, date or format for online."
           ]
         ]
       },
@@ -1360,6 +1379,14 @@
         {
           "name": "GTABase",
           "url": "https://www.gtabase.com/articles/gta-6/when-is-gta-6-online-coming-out"
+        },
+        {
+          "name": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115128/gta-6-online-leak-claims-rockstar-will-sell-multiplayer-separately-for-dollars40-from-day-one/index.html"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/05/these-gta-6-online-leaks-cant-be-trusted-but-do-raise-a-key-question/"
         }
       ]
     },

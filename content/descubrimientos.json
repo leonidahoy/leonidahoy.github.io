@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "id": "instalacion-submarina",
+      "date": "2026-12-12",
+      "cat": "secret",
+      "title": {
+        "es": "Una instalación de investigación abandonada bajo el agua",
+        "en": "An abandoned research facility underwater"
+      },
+      "text": {
+        "es": "Según ComingSoon, un vídeo de buceo muestra una instalación de investigación abandonada bajo el agua. Es un hallazgo de jugadores, la fuente no precisa la zona y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to ComingSoon, a diving video shows an abandoned research facility underwater. It's a player find, the source doesn't specify the area and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "ComingSoon",
+          "url": "https://www.comingsoon.net/games/news/2244205-gta-6-underwater-easter-egg-burg-industries"
+        }
+      ]
+    },
+    {
+      "id": "coche-torre-huevo",
+      "date": "2026-12-12",
+      "cat": "tip",
+      "title": {
+        "es": "El huevo de la torre esconde un coche deportivo único",
+        "en": "The tower egg hides a unique sports car"
+      },
+      "text": {
+        "es": "Según una guía de PC Games, el secreto del huevo en lo alto de la torre incluye un coche deportivo único. La fuente es un solo medio y está en alemán. Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to a PC Games guide, the egg secret at the top of the tower includes a unique sports car. The source is a single outlet and is in German. Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "PC Games",
+          "url": "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/Easter-Egg-Tower-Sports-Car-Pfister-Gentrifier-Comet-Guide-1562358/"
+        }
+      ]
+    },
     {
       "id": "barco-liberty-city",
       "date": "2026-12-10",
