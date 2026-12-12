@@ -34,7 +34,22 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Impacto",
+      "title": "La nota de GTA VI en Metacritic baja de 99 a 98 tras recibir su primera reseña «mixta»",
+      "change": "Según ComicBook, la nota de GTA VI en Metacritic ha bajado de 99 a 98 tras una reseña de 7 sobre 10, la primera con valoración «mixta» de un medio. Sigue siendo una de las notas más altas de la historia de la plataforma.",
+      "plain": "Una reseña más baja ha restado un punto a la media. La valoración global de la prensa sigue siendo altísima.",
+      "sources": [
+        {
+          "name": "ComicBook.com",
+          "url": "https://comicbook.com/gaming/news/gta-6-review-metacritic-score/"
+        }
+      ],
+      "detail": "Las medias de Metacritic cambian cuando se añaden reseñas y esta cifra la recoge un solo medio. Hemos actualizado el dato en nuestra página de notas. La reseña concreta no se cita, y no incluimos texto de ninguna reseña. Sin spoilers.",
+      "why": "Te dice cómo evoluciona la nota global tras el lanzamiento."
+    }
+  ],
   "rumors": [],
   "posts": [
     "Un vídeo de buceo muestra una instalación de investigación abandonada bajo el agua en GTA VI, según ComingSoon. Es un hallazgo de jugadores, no oficial. 🌊",
@@ -87,7 +102,16 @@
         "why": "It gives a useful prize for an already famous secret."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Impact",
+        "title": "GTA VI's Metacritic score drops from 99 to 98 after its first \"mixed\" review",
+        "change": "According to ComicBook, GTA VI's Metacritic score has dropped from 99 to 98 after a 7 out of 10 review, the first with a \"mixed\" rating from an outlet. It remains one of the highest scores in the platform's history.",
+        "plain": "One lower review took a point off the average. The press's overall verdict is still very high.",
+        "detail": "Metacritic averages change as reviews are added and one outlet reports this figure. We've updated the figure on our reviews page. We don't cite the specific review or include any review text. No spoilers.",
+        "why": "It tells you how the overall score evolves after launch."
+      }
+    ],
     "rumors": [],
     "posts": [
       "A diving video shows an abandoned research facility underwater in GTA VI, per ComingSoon. It's a player find, not official. 🌊",

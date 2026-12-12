@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-18",
+  "updated": "2026-12-12",
   "aggregates": [
     {
       "name": "Metacritic",
-      "score": 99,
+      "score": 98,
       "max": 100,
-      "url": "https://www.bloomberg.com/news/articles/2026-11-18/-grand-theft-auto-vi-becomes-the-best-reviewed-video-game-ever",
-      "source": "Bloomberg"
+      "url": "https://comicbook.com/gaming/news/gta-6-review-metacritic-score/",
+      "source": "ComicBook.com"
     },
     {
       "name": "OpenCritic",
