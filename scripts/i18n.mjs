@@ -509,6 +509,7 @@ export const LOCALES = {
     <p>Si ves un error, avísanos y lo corregimos. Cuando una información cambia, lo indicamos en lugar de borrarla sin más. Puedes escribirnos en el <a href="${issues}" rel="noopener" target="_blank">formulario público del proyecto</a>.</p>
     <h2>Aviso</h2>
     <p>Leónida Hoy es una web de fans independiente. No está afiliada, patrocinada ni aprobada por Rockstar Games ni Take-Two Interactive. «Grand Theft Auto» y «GTA» son marcas de sus propietarios.</p>`,
+      homeIntro: (g, a) => `<b>Leónida Hoy</b> es una web independiente sobre GTA VI: <a href="${g}">guías propias</a> sin spoilers, herramientas para tu partida (trucos, «Mi 100&nbsp;%», calculadora y test) y el resumen diario de lo que pasa, siempre con su fuente. <a href="${a}">Cómo trabajamos →</a>`,
       contactTitle: "Contacto",
       contactDesc: "Cómo escribir a Leónida Hoy para avisar de un error, mandar una pista con fuente o pedir la retirada de un contenido.",
       contactBody: ({ email, issues, about, legal }) => `
@@ -1075,6 +1076,7 @@ export const LOCALES = {
     <p>If you spot a mistake, tell us and we'll fix it. When information changes, we say so instead of quietly deleting it. You can reach us through the <a href="${issues}" rel="noopener" target="_blank">project's public form</a>.</p>
     <h2>Disclaimer</h2>
     <p>Leónida Hoy is an independent fan site. It is not affiliated with, sponsored or endorsed by Rockstar Games or Take-Two Interactive. "Grand Theft Auto" and "GTA" are trademarks of their owners.</p>`,
+      homeIntro: (g, a) => `<b>Leónida Hoy</b> is an independent GTA VI site: <a href="${g}">our own guides</a> with no spoilers, tools for your playthrough (cheats, "My 100%", a calculator and a quiz) and a daily brief of what's happening, always sourced. <a href="${a}">How we work →</a>`,
       contactTitle: "Contact",
       contactDesc: "How to reach Leónida Hoy to report a mistake, send a sourced tip or request content removal.",
       contactBody: ({ email, issues, about, legal }) => `

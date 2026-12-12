@@ -797,7 +797,7 @@ const briefBody = (L, b) => {
     ${(() => {
       const ids = ["faq", "comparativa", "cronologia", "consejos", "dinero", "trofeos", "coleccionables", "online"];
       const list = ids.map((id) => GUIAS.find((x) => x.id === id)).filter(Boolean);
-      return list.length ? `<nav class="gchips" aria-label="${esc(L.t.gd.popular)}"><h2 class="gchips__h">${esc(L.t.gd.popular)}</h2><div class="gchips__row">${list.map((x) => `<a class="gchip" href="${u(P.guideItem(x.slug[L.code]))}"><span aria-hidden="true">${gIcon[x.icon] || gIcon.book}</span>${esc(x.h1[L.code])}</a>`).join("")}</div></nav>` : "";
+      return list.length ? `<p class="home-intro">${L.t.homeIntro(u(P.guides), u(P.about))}</p><nav class="gchips" aria-label="${esc(L.t.gd.popular)}"><h2 class="gchips__h">${esc(L.t.gd.popular)}</h2><div class="gchips__row">${list.map((x) => `<a class="gchip" href="${u(P.guideItem(x.slug[L.code]))}"><span aria-hidden="true">${gIcon[x.icon] || gIcon.book}</span>${esc(x.h1[L.code])}</a>`).join("")}</div></nav>` : "";
     })()}
     ${adUnit(L, "top")}
   </div>
@@ -1072,18 +1072,19 @@ for (const code of ACTIVE) {
         key: `brief:${b.date}`,
         active: "archive",
         type: "article",
+        // Los resúmenes resumen noticias de otros medios: útiles para el lector, pero fuera del índice
+        // para que Google valore la web por sus guías y herramientas propias (calidad para AdSense).
+        noindex: true,
         published: `${b.date}T07:00:00+01:00`,
         body: briefBody(L, b),
         jsonLd: [briefJsonLd(L, b)],
       })
     );
-    sitemap.push([`brief:${b.date}`, P.brief(b.date), b.date, "monthly", "0.8"]);
   }
 
   // Noticias y rumores: listados y una página de detalle por elemento
   for (const [kind, key] of [["news", "news"], ["rumor", "rumors"]]) {
-    write(P[key], layout(L, { title: kind === "rumor" ? L.t.rumorsPageTitle : L.t.newsTitle, description: kind === "rumor" ? L.t.rumorsDesc : L.t.newsDesc, key, active: key, body: listBody(L, kind) }));
-    sitemap.push([key, P[key], latest.date, "daily", "0.9"]);
+    write(P[key], layout(L, { title: kind === "rumor" ? L.t.rumorsPageTitle : L.t.newsTitle, description: kind === "rumor" ? L.t.rumorsDesc : L.t.newsDesc, key, active: key, noindex: true, body: listBody(L, kind) }));
   }
   for (const it of DATA[code].items) {
     const rumor = it.kind === "rumor";
@@ -1323,6 +1324,7 @@ for (const code of ACTIVE) {
         description: T.desc,
         key: "clips",
         active: "clips",
+        noindex: true, // vídeos de terceros: útiles para el lector, sin texto propio suficiente
         jsonLd: [
           { "@context": "https://schema.org", "@type": "CollectionPage", inLanguage: code, name: T.h1, description: T.desc, dateModified: CLIPS.updated },
           ...(CLIPS.items.length
@@ -1350,7 +1352,7 @@ for (const code of ACTIVE) {
   </div>`,
       })
     );
-    sitemap.push(["clips", P.clips, CLIPS.updated, "daily", "0.9"]);
+
   }
 
   // Secretos y descubrimientos (se renueva cada día)
@@ -1754,6 +1756,7 @@ for (const code of ACTIVE) {
       description: L.t.archiveDesc,
       key: "archive",
       active: "archive",
+      noindex: true,
       body: `
   <section class="page-head"><div class="wrap"><p class="eyebrow">${esc(L.t.archiveEyebrow)}</p><h1>${esc(L.t.archiveH1)}</h1><p class="muted">${esc(L.t.archiveIntro)}</p></div></section>
   <div class="wrap narrow">
@@ -1770,7 +1773,7 @@ for (const code of ACTIVE) {
   </div>`,
     })
   );
-  sitemap.push(["archive", P.archive, latest.date, "daily", "0.6"]);
+
 
   // Guía (búsquedas evergreen: fecha, precio, PC, tamaño…)
   write(
@@ -1951,7 +1954,8 @@ ${sitemap
   const cutoff = new Date(new Date(newest + "T12:00:00Z").getTime() - 2 * 864e5).toISOString().slice(0, 10);
   const entries = [];
   // Solo los resúmenes del día (las fichas sueltas no se indexan)
-  for (const code of ACTIVE) for (const b of DATA[code].briefs) if (b.date >= cutoff) entries.push([code, { path: LOCALES[code].paths.brief(b.date), date: b.date, title: b.title }]);
+  // Los resúmenes están fuera del índice: el sitemap de noticias queda vacío (se mantiene el archivo por compatibilidad)
+  void cutoff;
   write(
     "news-sitemap.xml",
     `<?xml version="1.0" encoding="UTF-8"?>
@@ -1963,7 +1967,7 @@ ${entries
 `
   );
 }
-write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${abs("/sitemap.xml")}\nSitemap: ${abs("/news-sitemap.xml")}\n`);
+write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${abs("/sitemap.xml")}\n`);
 if (ADS) write("ads.txt", `google.com, ${ADS.replace(/^ca-/, "")}, DIRECT, f08c47fec0942fa0\n`);
 // ---------- app instalable (PWA) ----------
 for (const code of ACTIVE) {

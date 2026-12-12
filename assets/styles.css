@@ -1764,3 +1764,8 @@ button, input[type="button"], input[type="submit"] { -webkit-appearance: none; a
 .gchip span { display: grid; place-items: center; width: 22px; height: 22px; color: var(--pink-ink); }
 .gchip svg { width: 18px; height: 18px; }
 @media (min-width: 900px) { .gchips__row { flex-wrap: wrap; overflow: visible; } }
+
+/* Portada: presentación de la web */
+.home-intro { margin: 16px 0 4px; padding: 14px 16px; border-radius: 16px; background: var(--card-bg); border: 1px solid var(--line); color: var(--text-soft); font-size: 0.95rem; line-height: 1.55; }
+.home-intro b { color: var(--text); }
+.home-intro a { color: var(--accent-ink); font-weight: 700; }
