@@ -44,6 +44,25 @@
       ],
       "detail": "El mensaje no cita fuente. No contamos detalles de la historia. Un periodista de Bloomberg ha hablado de posibles ampliaciones, pero sin plazos. Si ves una fecha concreta, compruébala en el Newswire de Rockstar antes de compartirla.",
       "why": "Evita dar por hecha una ampliación que nadie ha anunciado."
+    },
+    {
+      "title": "Kotaku, con fuentes anónimas, apunta a que el online de GTA VI llegaría en verano de 2027 o más tarde",
+      "change": "Según Around Prague y AllKeyShop, que citan a Kotaku, fuentes anónimas dicen que el online de GTA VI sigue en desarrollo y llegaría en verano de 2027 como pronto. Rockstar no ha confirmado fecha, ventana ni nombre del online.",
+      "plain": "Un medio con fuentes anónimas dice que el online tardará hasta el verano de 2027 o más. No hay confirmación de Rockstar.",
+      "reliability": "media",
+      "who": "Fuentes anónimas de Kotaku, según Around Prague y AllKeyShop",
+      "sources": [
+        {
+          "name": "Around Prague",
+          "url": "https://aroundprague.cz/en/news/technology/when-is-gta-6-online-coming-report-says-summer-2027-or-later"
+        },
+        {
+          "name": "AllKeyShop",
+          "url": "https://www.allkeyshop.com/blog/gta-6-online-release-window-summer-2027-rumors-leaks-news-k/"
+        }
+      ],
+      "detail": "No hemos visto el artículo original de Kotaku, solo cómo lo recogen otros medios. Contradice el hilo viral de un insider que daba mayo de 2027. Lo seguimos en la guía de GTA 6 Online y lo moveremos si Rockstar anuncia algo.",
+      "why": "Da una referencia de cuándo esperar el online, aunque sin confirmar."
     }
   ],
   "posts": [
@@ -98,6 +117,14 @@
         "detail": "The message cites no source. We give no story details. A Bloomberg reporter has spoken of possible expansions, but with no timeline. If you see a specific date, check Rockstar's Newswire before sharing it.",
         "why": "It keeps you from taking an expansion nobody has announced as fact.",
         "who": "Viral message, per Around Prague"
+      },
+      {
+        "title": "Kotaku, citing anonymous sources, points to GTA VI's online arriving in summer 2027 or later",
+        "change": "According to Around Prague and AllKeyShop, citing Kotaku, anonymous sources say GTA VI's online is still in development and would arrive in summer 2027 at the earliest. Rockstar hasn't confirmed a date, window or name for online.",
+        "plain": "An outlet with anonymous sources says online will take until summer 2027 or later. Rockstar hasn't confirmed.",
+        "detail": "We haven't seen Kotaku's original article, only how other outlets relay it. It contradicts the viral insider thread that gave May 2027. We track it in the GTA 6 Online guide and will update it if Rockstar announces anything.",
+        "why": "It gives a reference for when to expect online, though unconfirmed.",
+        "who": "Kotaku's anonymous sources, per Around Prague and AllKeyShop"
       }
     ],
     "posts": [
