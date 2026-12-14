@@ -1,11 +1,42 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "status": {
     "level": "watch",
     "es": "La tercera actualización (01.003.001, 8 de diciembre) arregla bloqueos de misiones y el autoguardado. Siguen abiertos el clima congelado para algunos jugadores y el error CE-108255-1 de PS5.",
     "en": "The third update (01.003.001, December 8) fixes mission blockers and autosave. Stuck weather for some players and PS5 error CE-108255-1 remain open."
   },
   "entries": [
+    {
+      "id": "suspensiones-xbox-logro",
+      "date": "2026-12-14",
+      "type": "issue",
+      "state": "fixed",
+      "platforms": [
+        "xbox"
+      ],
+      "title": {
+        "es": "Suspensiones erróneas en Xbox por un logro con título vulgar",
+        "en": "Wrongful Xbox suspensions over an achievement with a vulgar title"
+      },
+      "text": {
+        "es": "Xbox suspendió 48 horas por error a jugadores que desbloquearon un logro de historia cuyo título se publicó solo y fue denunciado. Xbox Support dijo el 14 de diciembre que revierte las sanciones. Se puede desactivar compartir actividad en Ajustes > Preferencias.",
+        "en": "Xbox suspended players for 48 hours by mistake after they unlocked a story achievement whose title auto-posted and was reported. Xbox Support said on December 14 it's reversing the penalties. Activity sharing can be turned off in Settings > Preferences."
+      },
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Microsoft-reverses-GTA-6-Xbox-bans-triggered-by-profane-achievement.1478775.0.html"
+        },
+        {
+          "name": "PC Guide",
+          "url": "https://www.pcguide.com/news/gta-6-achievement-bans-are-being-fixed-says-xbox-support-after-gamers-hit-with-48-hour-suspensions/"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/14/xbox-was-banning-gta-6-players-for-a-vulgar-game-achievement/"
+        }
+      ]
+    },
     {
       "id": "ropa-ultimate",
       "date": "2026-12-09",

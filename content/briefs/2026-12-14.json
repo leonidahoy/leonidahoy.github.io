@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "title": "El bulo de los capítulos nuevos de GTA VI en enero se remonta a una web de fans, sin pruebas de Rockstar",
-  "summary": "Según Retrobroker y Around Prague, el mensaje viral de capítulos nuevos en enero se remonta a una web de fans que dice que Rockstar no lo ha confirmado. No hay pruebas de ninguna ampliación anunciada.",
-  "lead": "Un mensaje viral prometía nueva historia en enero, pero no viene de Rockstar. Si ves una fecha o un número de capítulos, desconfía.",
+  "title": "Xbox suspendió por error a jugadores de GTA VI por un logro con título vulgar y ya revierte las sanciones",
+  "summary": "Según Notebookcheck y PC Guide, Xbox suspendió 48 horas por error a jugadores que desbloquearon un logro de historia con título vulgar y ya revierte las sanciones. Además, el bulo de enero.",
+  "lead": "Un fallo de moderación de Xbox dejó sin función social a algunos jugadores por un logro de historia. Microsoft dice que lo corrige. Y el bulo de los capítulos de enero no tiene respaldo.",
   "stories": [
     {
       "tag": "Aviso",
@@ -24,7 +24,30 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Aviso",
+      "title": "Xbox suspendió por error a jugadores de GTA VI por un logro con título vulgar y ya revierte las sanciones",
+      "change": "Según Notebookcheck, PC Guide y Forbes, Xbox suspendió 48 horas, por un error de moderación, a jugadores que desbloquearon un logro de historia del capítulo 2 cuyo título vulgar se publicó solo en su actividad y fue denunciado. El soporte de Xbox dice que ya retira las sanciones.",
+      "plain": "Si te suspendieron al desbloquear un logro, no fue por tu conducta: Xbox lo reconoce como un error y lo está revirtiendo.",
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Microsoft-reverses-GTA-6-Xbox-bans-triggered-by-profane-achievement.1478775.0.html"
+        },
+        {
+          "name": "PC Guide",
+          "url": "https://www.pcguide.com/news/gta-6-achievement-bans-are-being-fixed-says-xbox-support-after-gamers-hit-with-48-hour-suspensions/"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/14/xbox-was-banning-gta-6-players-for-a-vulgar-game-achievement/"
+        }
+      ],
+      "detail": "Los afectados perdieron la actividad social 48 horas y algunos también mensajes y chat de voz. Puedes desactivar compartir actividad automáticamente en Ajustes > Preferencias > Fuente de actividad. Xbox no ha dicho si quita también avisos ni cuántas cuentas se vieron afectadas. No citamos el título del logro.",
+      "why": "Te dice qué ha pasado y cómo evitar que se repita."
+    }
+  ],
   "rumors": [],
   "posts": [
     "El mensaje viral de «capítulos nuevos de GTA VI en enero» se remonta a una web de fans y no tiene respaldo de Rockstar, según Retrobroker y Around Prague. No hay ampliación anunciada. ⚠️",
@@ -56,9 +79,9 @@
     }
   ],
   "en": {
-    "title": "The hoax of new GTA VI chapters in January traces back to a fan site, with no proof from Rockstar",
-    "summary": "According to Retrobroker and Around Prague, the viral message about new chapters in January traces to a fan site that says Rockstar hasn't confirmed it. There's no proof of any announced expansion.",
-    "lead": "A viral message promised new story in January, but it doesn't come from Rockstar. If you see a date or a chapter count, be skeptical.",
+    "title": "Xbox wrongly suspended GTA VI players over an achievement with a vulgar title and is now reversing it",
+    "summary": "According to Notebookcheck and PC Guide, Xbox wrongly suspended players for 48 hours over a story achievement with a vulgar title and is reversing it. Also, the January hoax.",
+    "lead": "A moderation bug on Xbox cut some players' social features over a story achievement. Microsoft says it's fixing it. And the January chapters hoax has no backing.",
     "stories": [
       {
         "tag": "Heads-up",
@@ -69,7 +92,16 @@
         "why": "It keeps you from spreading an expansion nobody has announced."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Heads-up",
+        "title": "Xbox wrongly suspended GTA VI players over an achievement with a vulgar title and is now reversing it",
+        "change": "According to Notebookcheck, PC Guide and Forbes, Xbox suspended players for 48 hours, by a moderation error, after they unlocked a Chapter 2 story achievement whose vulgar title auto-posted to their activity and got reported. Xbox Support says it's now removing the penalties.",
+        "plain": "If you were suspended after unlocking an achievement, it wasn't your conduct: Xbox acknowledges an error and is reversing it.",
+        "detail": "Affected players lost the social activity for 48 hours and some also messaging and voice chat. You can turn off automatic activity sharing in Settings > Preferences > Activity Feed. Xbox hasn't said whether it also clears warnings or how many accounts were hit. We don't cite the achievement's title.",
+        "why": "It tells you what happened and how to avoid a repeat."
+      }
+    ],
     "rumors": [],
     "posts": [
       "The viral message about \"new GTA VI chapters in January\" traces to a fan site and has no Rockstar backing, per Retrobroker and Around Prague. No expansion is announced. ⚠️",
