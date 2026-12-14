@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-14",
+  "title": "El bulo de los capítulos nuevos de GTA VI en enero se remonta a una web de fans, sin pruebas de Rockstar",
+  "summary": "Según Retrobroker y Around Prague, el mensaje viral de capítulos nuevos en enero se remonta a una web de fans que dice que Rockstar no lo ha confirmado. No hay pruebas de ninguna ampliación anunciada.",
+  "lead": "Un mensaje viral prometía nueva historia en enero, pero no viene de Rockstar. Si ves una fecha o un número de capítulos, desconfía.",
+  "stories": [
+    {
+      "tag": "Aviso",
+      "title": "El bulo de los capítulos nuevos de GTA VI en enero se remonta a una web de fans, sin pruebas de Rockstar",
+      "change": "Según Retrobroker y Around Prague, el mensaje viral de que llegarían capítulos nuevos en enero se remonta a una web de fans que lo publicó el 1 de diciembre y que dice que Rockstar no lo ha confirmado. No hay filtración, archivo ni captura que lo respalde.",
+      "plain": "No hay ampliación de historia anunciada para enero. Es un bulo, y conviene desconfiar de cifras de capítulos o fechas sin fuente.",
+      "sources": [
+        {
+          "name": "Retrobroker",
+          "url": "https://retrobroker.com/en-US/us/blog/gta-6-january-dlc-rumor-debunked"
+        },
+        {
+          "name": "Around Prague",
+          "url": "https://aroundprague.cz/en/news/technology/gta-6-rumor-5-more-chapters-in-january-and-niko-bellic-s-return-what-we-know"
+        }
+      ],
+      "detail": "Rockstar y Take-Two no han anunciado ninguna ampliación de historia. Un periodista de Bloomberg ha hablado de posibles ampliaciones, sin plazos. Las fuentes lo califican de bulo y no entramos en detalles de la historia. Comprueba el Newswire de Rockstar antes de compartir una fecha.",
+      "why": "Evita difundir una ampliación que nadie ha anunciado."
+    }
+  ],
+  "biggest": 0,
+  "more": [],
+  "rumors": [],
+  "posts": [
+    "El mensaje viral de «capítulos nuevos de GTA VI en enero» se remonta a una web de fans y no tiene respaldo de Rockstar, según Retrobroker y Around Prague. No hay ampliación anunciada. ⚠️",
+    "La nota de GTA VI en Metacritic bajó de 99 a 98 tras su primera reseña «mixta», según ComicBook. Sigue entre las más altas de la plataforma. 📊",
+    "Digital Trends dice que el parche de 117 arreglos empeoró los gráficos; Digital Foundry no ve rebaja y atribuye el cambio al clima. 🌦️"
+  ],
+  "context": [
+    {
+      "title": "Kotaku, con fuentes anónimas, apunta a que el online de GTA VI llegaría en verano de 2027 o más tarde",
+      "text": "Around Prague lo recogió el 13 de diciembre.",
+      "date": "2026-12-13",
+      "sources": [
+        {
+          "name": "Around Prague",
+          "url": "https://aroundprague.cz/en/news/technology/when-is-gta-6-online-coming-report-says-summer-2027-or-later"
+        }
+      ]
+    },
+    {
+      "title": "¿Empeoraron los gráficos de GTA VI con el parche? Digital Trends dice que sí y Digital Foundry que no",
+      "text": "Digital Trends y Push Square lo recogieron el 13 de diciembre.",
+      "date": "2026-12-13",
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch"
+        }
+      ]
+    }
+  ],
+  "en": {
+    "title": "The hoax of new GTA VI chapters in January traces back to a fan site, with no proof from Rockstar",
+    "summary": "According to Retrobroker and Around Prague, the viral message about new chapters in January traces to a fan site that says Rockstar hasn't confirmed it. There's no proof of any announced expansion.",
+    "lead": "A viral message promised new story in January, but it doesn't come from Rockstar. If you see a date or a chapter count, be skeptical.",
+    "stories": [
+      {
+        "tag": "Heads-up",
+        "title": "The hoax of new GTA VI chapters in January traces back to a fan site, with no proof from Rockstar",
+        "change": "According to Retrobroker and Around Prague, the viral message that new chapters would arrive in January traces to a fan site that published it on December 1 and says Rockstar hasn't confirmed it. No leak, file or screenshot backs it.",
+        "plain": "There's no story expansion announced for January. It's a hoax, and it's wise to distrust chapter counts or dates without a source.",
+        "detail": "Rockstar and Take-Two haven't announced any story expansion. A Bloomberg reporter has spoken of possible expansions, with no timeline. The sources call it a hoax and we go into no story details. Check Rockstar's Newswire before sharing a date.",
+        "why": "It keeps you from spreading an expansion nobody has announced."
+      }
+    ],
+    "more": [],
+    "rumors": [],
+    "posts": [
+      "The viral message about \"new GTA VI chapters in January\" traces to a fan site and has no Rockstar backing, per Retrobroker and Around Prague. No expansion is announced. ⚠️",
+      "GTA VI's Metacritic score dropped from 99 to 98 after its first \"mixed\" review, per ComicBook. It's still among the platform's highest. 📊",
+      "Digital Trends says the 117-fix patch worsened graphics; Digital Foundry sees no downgrade and attributes the change to the weather. 🌦️"
+    ],
+    "context": [
+      {
+        "title": "Kotaku, citing anonymous sources, points to GTA VI's online arriving in summer 2027 or later",
+        "text": "Around Prague reported it on December 13."
+      },
+      {
+        "title": "Did the patch worsen GTA VI's graphics? Digital Trends says yes and Digital Foundry says no",
+        "text": "Digital Trends and Push Square reported it on December 13."
+      }
+    ]
+  }
+}

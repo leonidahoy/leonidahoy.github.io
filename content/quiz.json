@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "count": 10,
   "items": [
     {
@@ -567,6 +567,60 @@
       "x": {
         "es": "Tres días, un récord que reconoció Guinness en 2013.",
         "en": "Three days, a record recognized by Guinness in 2013."
+      }
+    },
+    {
+      "id": "goty-game-awards",
+      "link": "news",
+      "q": {
+        "es": "¿Qué premio principal ganó GTA VI en The Game Awards 2026?",
+        "en": "What main award did GTA VI win at The Game Awards 2026?"
+      },
+      "o": {
+        "es": [
+          "Mejor juego independiente",
+          "Mejor juego de acción",
+          "Juego del Año",
+          "Mejor juego familiar"
+        ],
+        "en": [
+          "Best Independent Game",
+          "Best Action Game",
+          "Game of the Year",
+          "Best Family Game"
+        ]
+      },
+      "a": 2,
+      "x": {
+        "es": "GTA VI ganó el Juego del Año y varios premios más en la gala del 10 de diciembre, según VGC, Variety y Deadline. Los recuentos de premios varían entre medios.",
+        "en": "GTA VI won Game of the Year and several more awards at the December 10 show, according to VGC, Variety and Deadline. Award counts vary between outlets."
+      }
+    },
+    {
+      "id": "parche-1-003-001",
+      "link": "patches",
+      "q": {
+        "es": "¿Qué versión tiene en PS5 el parche del 8 de diciembre de GTA VI?",
+        "en": "What PS5 version is GTA VI's December 8 patch?"
+      },
+      "o": {
+        "es": [
+          "1.003.001",
+          "1.001.000",
+          "2.000.000",
+          "1.004.010"
+        ],
+        "en": [
+          "1.003.001",
+          "1.001.000",
+          "2.000.000",
+          "1.004.010"
+        ]
+      },
+      "a": 0,
+      "x": {
+        "es": "Es la 1.003.001 (1.0.3.1 en Xbox), un parche pequeño que arregla bloqueos de misiones y el autoguardado. No toca el clima, según ComicBook.",
+        "en": "It's 1.003.001 (1.0.3.1 on Xbox), a small patch fixing mission blockers and autosave. It doesn't touch the weather, per ComicBook."
       }
     }
   ]

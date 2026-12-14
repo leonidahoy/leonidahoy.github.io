@@ -3,7 +3,7 @@
     {
       "id": "faq",
       "icon": "book",
-      "updated": "2026-12-05",
+      "updated": "2026-12-14",
       "slug": {
         "es": "preguntas-frecuentes-gta-6",
         "en": "gta-6-faq"
@@ -214,6 +214,10 @@
           [
             "¿Cómo de grande es el mundo de GTA 6?",
             "Rob Nelson, de Rockstar, habló de más de 33.000 NPC únicos, más de 1.000 edificios en los que se puede entrar y más de 100 bares, según PC Games Hardware, VGTimes y GTAboom. Un recuento de jugadores sube los edificios a unos 1.500, sin confirmar por Rockstar."
+          ],
+          [
+            "¿Hay DLC o ampliaciones de historia anunciadas?",
+            "No. Rockstar no ha anunciado ninguna ampliación de historia ni fecha para el online. Un periodista de Bloomberg ha hablado de posibles «ampliaciones laterales» y circulan bulos, como el de «capítulos nuevos en enero», que se remonta a una web de fans. Comprueba el Newswire de Rockstar antes de dar por buena una fecha."
           ]
         ],
         "en": [
@@ -268,6 +272,10 @@
           [
             "How big is GTA 6's world?",
             "Rockstar's Rob Nelson spoke of over 33,000 unique NPCs, over 1,000 enterable buildings and over 100 bars, according to PC Games Hardware, VGTimes and GTAboom. A player tally puts buildings at around 1,500, unconfirmed by Rockstar."
+          ],
+          [
+            "Are any DLC or story expansions announced?",
+            "No. Rockstar hasn't announced any story expansion or a date for online. A Bloomberg journalist has spoken of possible \"sideways expansions\" and hoaxes are going around, like \"new chapters in January\", which traces to a fan site. Check Rockstar's Newswire before taking a date as fact."
           ]
         ]
       },
@@ -315,6 +323,18 @@
         {
           "name": "GTAboom",
           "url": "https://www.gtaboom.com/rob-nelson-puts-a-number-on-gta-6-npcs-and-enterable-buildings-for-the-first-time-aba6"
+        },
+        {
+          "name": "Retrobroker",
+          "url": "https://retrobroker.com/en-US/us/blog/gta-6-january-dlc-rumor-debunked"
+        },
+        {
+          "name": "Around Prague",
+          "url": "https://aroundprague.cz/en/news/technology/gta-6-rumor-5-more-chapters-in-january-and-niko-bellic-s-return-what-we-know"
+        },
+        {
+          "name": "GameRant",
+          "url": "https://gamerant.com/gta-6-dlc-expansion-leak/"
         }
       ]
     },
