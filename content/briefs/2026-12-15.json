@@ -24,7 +24,26 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Aviso",
+      "title": "El «lanzamiento de GTA VI en marzo de 2027» que circula es un álbum de música, no la versión de PC",
+      "change": "Según Around Prague, el titular de «nuevo lanzamiento de GTA VI en marzo de 2027» se refiere a un álbum de música, Vice City Dreamin', y no a la versión de PC ni a contenido jugable. Collider lo titula como lanzamiento, y su texto se contradice en el año.",
+      "plain": "Si ves «GTA VI sale en marzo de 2027», es un disco de música. No hay versión de PC ni ampliación anunciada.",
+      "sources": [
+        {
+          "name": "Around Prague",
+          "url": "https://aroundprague.cz/en/news/technology/gta-6-march-2027-release-it-s-a-vice-city-soundtrack-album-not-the-pc-version"
+        },
+        {
+          "name": "Collider",
+          "url": "https://collider.com/grand-theft-auto-6-new-album-release-march-2027/"
+        }
+      ],
+      "detail": "Es un lanzamiento musical aparte, sin fecha concreta según las fuentes, y no cambia el juego. Rockstar no ha anunciado versión de PC. Si una web habla de lanzamiento, comprueba que sea del juego y no del álbum. Sin spoilers.",
+      "why": "Evita confundir un disco con un anuncio del juego."
+    }
+  ],
   "rumors": [],
   "posts": [
     "Los usuarios puntúan GTA VI con un 6,2 en Metacritic (más de 133.000 valoraciones), frente al 98 de la crítica, según PC Games. Las notas de usuarios cambian a diario. 📊",
@@ -69,7 +88,16 @@
         "why": "It helps you interpret why there are two such different scores."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Heads-up",
+        "title": "The \"GTA VI release in March 2027\" going around is a music album, not the PC version",
+        "change": "According to Around Prague, the \"new GTA VI release in March 2027\" headline refers to a music album, Vice City Dreamin', and not to the PC version or playable content. Collider titles it as a release, and its text contradicts itself on the year.",
+        "plain": "If you see \"GTA VI out in March 2027\", it's a music record. There's no PC version or expansion announced.",
+        "detail": "It's a separate music release, with no specific date according to the sources, and it changes nothing in the game. Rockstar hasn't announced a PC version. If a site speaks of a release, check it's the game and not the album. No spoilers.",
+        "why": "It keeps you from mistaking a record for a game announcement."
+      }
+    ],
     "rumors": [],
     "posts": [
       "Users rate GTA VI 6.2 on Metacritic (over 133,000 ratings), versus critics' 98, per PC Games. User scores change daily. 📊",
