@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-15",
+  "title": "Los usuarios puntúan GTA VI con un 6,2 en Metacritic, muy por debajo del 98 de la crítica",
+  "summary": "Según PC Games, la nota de usuarios de GTA VI en Metacritic es de 6,2 sobre más de 133.000 valoraciones, frente al 98 de la crítica. El 98 se debe a una reseña de 7 sobre 10.",
+  "lead": "La crítica sigue entregada, pero los jugadores se muestran mucho más divididos en Metacritic. Aquí, qué significan las dos notas.",
+  "stories": [
+    {
+      "tag": "Impacto",
+      "title": "Los usuarios puntúan GTA VI con un 6,2 en Metacritic, muy por debajo del 98 de la crítica",
+      "change": "Según PC Games, la nota de usuarios de GTA VI en Metacritic es de 6,2 sobre más de 133.000 valoraciones, muy por debajo del 98 de la crítica. El 98 sale de bajar un punto tras una reseña de 7 sobre 10, la primera mixta, según ComicBook.",
+      "plain": "Críticos y jugadores no coinciden: la prensa le da casi la nota máxima y los usuarios, bastante menos. Las notas de usuarios se mueven mucho.",
+      "sources": [
+        {
+          "name": "PC Games",
+          "url": "https://www.pcgames.de/GTA-6-Spiel-55239/News/Tests-Reviews-Scores-Metacritic-Metascore-Jimquisition-1562511/"
+        },
+        {
+          "name": "ComicBook.com",
+          "url": "https://comicbook.com/gaming/news/gta-6-review-metacritic-score/"
+        }
+      ],
+      "detail": "Las valoraciones de usuarios en Metacritic cambian a diario y pueden ser votos masivos por quejas concretas, como fallos o el clima, y no un juicio del juego completo. Nuestra página de notas recoge la media de la crítica. No citamos reseñas concretas. Sin spoilers.",
+      "why": "Te ayuda a interpretar por qué hay dos notas tan distintas."
+    }
+  ],
+  "biggest": 0,
+  "more": [],
+  "rumors": [],
+  "posts": [
+    "Los usuarios puntúan GTA VI con un 6,2 en Metacritic (más de 133.000 valoraciones), frente al 98 de la crítica, según PC Games. Las notas de usuarios cambian a diario. 📊",
+    "Xbox revierte las suspensiones erróneas de 48 horas a jugadores de GTA VI por un logro con título vulgar, según Notebookcheck y PC Guide. 🎮",
+    "El mensaje de «capítulos nuevos en enero» de GTA VI se remonta a una web de fans y no tiene respaldo de Rockstar, según Retrobroker. ⚠️"
+  ],
+  "context": [
+    {
+      "title": "Xbox suspendió por error a jugadores de GTA VI por un logro con título vulgar y ya revierte las sanciones",
+      "text": "Notebookcheck y PC Guide lo recogieron el 14 de diciembre.",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Microsoft-reverses-GTA-6-Xbox-bans-triggered-by-profane-achievement.1478775.0.html"
+        }
+      ]
+    },
+    {
+      "title": "La nota de GTA VI en Metacritic baja de 99 a 98 tras recibir su primera reseña «mixta»",
+      "text": "ComicBook lo recogió el 12 de diciembre.",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "name": "ComicBook.com",
+          "url": "https://comicbook.com/gaming/news/gta-6-review-metacritic-score/"
+        }
+      ]
+    }
+  ],
+  "en": {
+    "title": "Users rate GTA VI 6.2 on Metacritic, far below critics' 98",
+    "summary": "According to PC Games, GTA VI's user score on Metacritic is 6.2 across over 133,000 ratings, versus critics' 98. The 98 comes from a 7 out of 10 review.",
+    "lead": "Critics remain enthusiastic, but players are much more divided on Metacritic. Here's what the two scores mean.",
+    "stories": [
+      {
+        "tag": "Impact",
+        "title": "Users rate GTA VI 6.2 on Metacritic, far below critics' 98",
+        "change": "According to PC Games, GTA VI's user score on Metacritic is 6.2 across over 133,000 ratings, far below critics' 98. The 98 comes from losing a point after a 7 out of 10 review, the first mixed one, per ComicBook.",
+        "plain": "Critics and players disagree: the press gives it nearly the top score and users quite a bit less. User scores swing a lot.",
+        "detail": "User ratings on Metacritic change daily and can be mass votes over specific complaints, such as bugs or the weather, rather than a judgment of the whole game. Our reviews page reflects the critics' average. We cite no specific reviews. No spoilers.",
+        "why": "It helps you interpret why there are two such different scores."
+      }
+    ],
+    "more": [],
+    "rumors": [],
+    "posts": [
+      "Users rate GTA VI 6.2 on Metacritic (over 133,000 ratings), versus critics' 98, per PC Games. User scores change daily. 📊",
+      "Xbox is reversing the wrongful 48-hour suspensions of GTA VI players over an achievement with a vulgar title, per Notebookcheck and PC Guide. 🎮",
+      "The \"new GTA VI chapters in January\" message traces to a fan site and has no Rockstar backing, per Retrobroker. ⚠️"
+    ],
+    "context": [
+      {
+        "title": "Xbox wrongly suspended GTA VI players over an achievement with a vulgar title and is now reversing it",
+        "text": "Notebookcheck and PC Guide reported it on December 14."
+      },
+      {
+        "title": "GTA VI's Metacritic score drops from 99 to 98 after its first \"mixed\" review",
+        "text": "ComicBook reported it on December 12."
+      }
+    ]
+  }
+}

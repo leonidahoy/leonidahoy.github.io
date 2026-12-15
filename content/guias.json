@@ -3,7 +3,7 @@
     {
       "id": "faq",
       "icon": "book",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "slug": {
         "es": "preguntas-frecuentes-gta-6",
         "en": "gta-6-faq"
@@ -201,7 +201,7 @@
           ],
           [
             "¿Qué nota tiene GTA 6?",
-            "Las reseñas de la prensa le dieron un 99 en Metacritic, la nota más alta de un juego de Rockstar. La nota de los usuarios es más baja y cambia cada día."
+            "Las reseñas de la prensa le dieron un 99 en Metacritic y después bajó a 98 tras una reseña de 7 sobre 10, según ComicBook. La nota de usuarios es mucho más baja (6,2 con más de 133.000 valoraciones, según PC Games) y cambia cada día."
           ],
           [
             "¿Cuántas copias ha vendido?",
@@ -259,7 +259,7 @@
           ],
           [
             "What's GTA 6's review score?",
-            "Press reviews gave it a 99 on Metacritic, the highest score for a Rockstar game. The user score is lower and changes daily."
+            "Press reviews gave it a 99 on Metacritic, and it later dropped to 98 after a 7 out of 10 review, per ComicBook. The user score is much lower (6.2 across over 133,000 ratings, per PC Games) and changes daily."
           ],
           [
             "How many copies has it sold?",
@@ -335,6 +335,14 @@
         {
           "name": "GameRant",
           "url": "https://gamerant.com/gta-6-dlc-expansion-leak/"
+        },
+        {
+          "name": "PC Games",
+          "url": "https://www.pcgames.de/GTA-6-Spiel-55239/News/Tests-Reviews-Scores-Metacritic-Metascore-Jimquisition-1562511/"
+        },
+        {
+          "name": "ComicBook.com",
+          "url": "https://comicbook.com/gaming/news/gta-6-review-metacritic-score/"
         }
       ]
     },
