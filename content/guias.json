@@ -349,7 +349,7 @@
     {
       "id": "consejos",
       "icon": "tips",
-      "updated": "2026-12-03",
+      "updated": "2026-12-16",
       "slug": {
         "es": "consejos-gta-6",
         "en": "gta-6-beginner-tips"
@@ -513,7 +513,9 @@
               "## Lo que puede esperar",
               "Los trucos, el 100 % y los coleccionables más escondidos pueden esperar al final. Disfruta primero de la historia y del mapa: muchas cosas se desbloquean solas avanzando.",
               "## Errores típicos de quien empieza",
-              "Cruzar el mapa con el depósito casi vacío, ir a una misión grande con el coche dañado, olvidar guardar después de una sesión larga y activar trucos sin saber que bloquean trofeos y guardado mientras están activos."
+              "Cruzar el mapa con el depósito casi vacío, ir a una misión grande con el coche dañado, olvidar guardar después de una sesión larga y activar trucos sin saber que bloquean trofeos y guardado mientras están activos.",
+              "## Antes de cada sesión: actualiza y guarda",
+              "Rockstar sigue publicando parches. La actualización 01.003.001, del 8 de diciembre, arregló según sus notas el autoguardado y varios bloqueos de misiones, así que conviene tener el juego al día antes de jugar. Aun así, el autoguardado solo salta en ciertos momentos: guarda a mano al terminar cada sesión y antes de apagar la consola. Si una misión no avanza, mira primero en Parches y problemas si es un fallo conocido antes de repetirla una y otra vez."
             ],
             "en": [
               "The tips above apply to the whole game. If you're just starting, this is the order we recommend putting them into practice.",
@@ -526,7 +528,9 @@
               "## What can wait",
               "Cheats, 100% and the most hidden collectibles can wait until the end. Enjoy the story and the map first: lots of things unlock on their own as you progress.",
               "## Common beginner mistakes",
-              "Crossing the map with an almost empty tank, heading into a big mission with a damaged car, forgetting to save after a long session and turning on cheats without knowing they block trophies and saving while active."
+              "Crossing the map with an almost empty tank, heading into a big mission with a damaged car, forgetting to save after a long session and turning on cheats without knowing they block trophies and saving while active.",
+              "## Before each session: update and save",
+              "Rockstar is still releasing patches. Update 01.003.001, from December 8, fixed autosave and several mission blockers according to its notes, so it's worth having the game up to date before you play. Even so, autosave only kicks in at certain points: save manually at the end of every session and before turning off your console. If a mission won't progress, check Patches and issues to see whether it's a known bug before retrying it over and over."
             ]
           }
         }
@@ -544,6 +548,10 @@
           [
             "¿Se pueden repetir misiones en GTA 6?",
             "Según las guías publicadas, no. Por eso conviene guardar a mano antes de cada misión importante."
+          ],
+          [
+            "¿GTA 6 guarda la partida automáticamente?",
+            "Sí, pero solo en ciertos momentos, y tras el lanzamiento hubo quien perdió horas de progreso. La actualización 01.003.001 (8 de diciembre) arregló fallos del autoguardado; aun así, guarda a mano antes de cerrar el juego."
           ]
         ],
         "en": [
@@ -558,6 +566,10 @@
           [
             "Can you replay missions in GTA 6?",
             "According to published guides, no. That's why it's worth saving manually before each big mission."
+          ],
+          [
+            "Does GTA 6 autosave?",
+            "Yes, but only at certain points, and after launch some players lost hours of progress. Update 01.003.001 (December 8) fixed autosave bugs; even so, save manually before quitting the game."
           ]
         ]
       },
@@ -581,6 +593,18 @@
         {
           "name": "TalkEsport",
           "url": "https://www.talkesport.com/gta-6/best-gta-6-tips-tricks-beginners/"
+        },
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026323012/gta-6-en-directo-todas-las-noticias-curiosidades-y-descubrimientos-del-dia-de-lanzamiento/"
+        },
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/"
+        },
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
         }
       ],
       "short": {
