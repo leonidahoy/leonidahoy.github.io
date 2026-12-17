@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-17",
+  "title": "Alinea estima 61,4 millones de copias y 5.400 millones de dólares de GTA VI (estimación)",
+  "summary": "Según Vice, Alinea Analytics estima 61,4 millones de copias y 5.400 millones de dólares a 14 de diciembre. Es una estimación: Rockstar solo ha dado la cifra del primer día.",
+  "lead": "Las estimaciones de ventas siguen subiendo, pero Rockstar y Take-Two no han publicado cifras totales. Aquí, qué es oficial y qué no.",
+  "stories": [
+    {
+      "tag": "Negocio",
+      "title": "Alinea estima 61,4 millones de copias y 5.400 millones de dólares de GTA VI (estimación)",
+      "change": "Según Vice, Alinea Analytics estima que GTA VI ha vendido 61,4 millones de copias y ha ingresado 5.400 millones de dólares en todo el mundo a 14 de diciembre, solo con compras de consumidores. Son estimaciones: Rockstar solo dio 32,5 millones de copias en reservas y 3.790 millones el primer día.",
+      "plain": "Son cálculos de una empresa de análisis y no cifras oficiales. Suben respecto a su estimación anterior de 53 millones, pero conviene fiarse solo de lo que den Rockstar y Take-Two.",
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/"
+        }
+      ],
+      "detail": "El mismo analista estimaba 53 millones de copias y 4.700 millones de dólares el 27 de noviembre, según Forbes. Cada firma mide distinto y Take-Two no ha publicado cifras de copias totales. Cuando lo haga, lo contaremos aquí.",
+      "why": "Da la escala del lanzamiento sin confundir una estimación con una cifra oficial."
+    }
+  ],
+  "biggest": 0,
+  "more": [],
+  "rumors": [],
+  "posts": [
+    "Alinea Analytics estima 61,4 millones de copias y 5.400 millones de dólares de GTA VI a 14 de diciembre, según Vice. Es una estimación: Rockstar solo dio la cifra del primer día. 📈",
+    "Los usuarios puntúan GTA VI con un 6,2 en Metacritic frente al 98 de la crítica, según PC Games. Las notas de usuarios cambian a diario. 📊",
+    "Un estudio de tatuajes de GTA VI esconde una sorpresa con una recreativa y un tatuaje de mariposa, según ComingSoon. Es un hallazgo de jugadores. 🦋"
+  ],
+  "context": [
+    {
+      "title": "Un estudio de tatuajes de GTA VI esconde una sorpresa con una recreativa y un tatuaje de mariposa",
+      "text": "ComingSoon lo recogió el 16 de diciembre.",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "ComingSoon",
+          "url": "https://www.comingsoon.net/games/news/2246015-gta-6-bizarre-tattoo-shop-unexpected-surprise"
+        }
+      ]
+    },
+    {
+      "title": "El «lanzamiento de GTA VI en marzo de 2027» que circula es un álbum de música, no la versión de PC",
+      "text": "Around Prague lo recogió el 15 de diciembre.",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "Around Prague",
+          "url": "https://aroundprague.cz/en/news/technology/gta-6-march-2027-release-it-s-a-vice-city-soundtrack-album-not-the-pc-version"
+        }
+      ]
+    }
+  ],
+  "en": {
+    "title": "Alinea estimates 61.4 million GTA VI copies and $5.4 billion in revenue as of December 14 (estimate)",
+    "summary": "According to Vice, Alinea Analytics estimates 61.4 million copies and $5.4 billion as of December 14. It's an estimate: Rockstar has only given the day-one figure.",
+    "lead": "Sales estimates keep rising, but Rockstar and Take-Two haven't published total figures. Here's what's official and what isn't.",
+    "stories": [
+      {
+        "tag": "Business",
+        "title": "Alinea estimates 61.4 million GTA VI copies and $5.4 billion in revenue as of December 14 (estimate)",
+        "change": "According to Vice, Alinea Analytics estimates GTA VI has sold 61.4 million copies and earned $5.4 billion worldwide as of December 14, counting consumer purchases only. These are estimates: Rockstar only gave 32.5 million preorder copies and $3.79 billion on day one.",
+        "plain": "These are calculations from an analytics firm, not official figures. They rise from its earlier 53 million estimate, but trust only what Rockstar and Take-Two give.",
+        "detail": "The same analyst estimated 53 million copies and $4.7 billion on November 27, per Forbes. Each firm measures differently and Take-Two hasn't published total copies. When it does, we'll report it here.",
+        "why": "It gives the scale of the launch without mistaking an estimate for an official figure."
+      }
+    ],
+    "more": [],
+    "rumors": [],
+    "posts": [
+      "Alinea Analytics estimates 61.4 million GTA VI copies and $5.4 billion as of December 14, per Vice. It's an estimate: Rockstar only gave the day-one figure. 📈",
+      "Users rate GTA VI 6.2 on Metacritic versus critics' 98, per PC Games. User scores change daily. 📊",
+      "A GTA VI tattoo studio hides a surprise with an arcade machine and a butterfly back tattoo, per ComingSoon. It's a player find. 🦋"
+    ],
+    "context": [
+      {
+        "title": "A GTA VI tattoo studio hides a surprise with an arcade machine and a butterfly tattoo",
+        "text": "ComingSoon reported it on December 16."
+      },
+      {
+        "title": "The \"GTA VI release in March 2027\" going around is a music album, not the PC version",
+        "text": "Around Prague reported it on December 15."
+      }
+    ]
+  }
+}
