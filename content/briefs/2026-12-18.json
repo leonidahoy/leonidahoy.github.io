@@ -20,7 +20,22 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Aviso",
+      "title": "Take-Two pide a Google ocultar enlaces a ports no oficiales de GTA VI y se avisa de malware",
+      "change": "Según Gameplays, Take-Two amplía sus bloqueos y pide a Google que oculte enlaces a webs con ports no oficiales para PC de GTA VI, aunque siguen activos. El medio avisa de malware que se hace pasar por el juego. Rockstar no ha anunciado versión de PC.",
+      "plain": "Esos ports no son oficiales y pueden contener malware. Descargarlos es un riesgo; espera a una versión oficial.",
+      "sources": [
+        {
+          "name": "Gameplays",
+          "url": "https://gameplayscassi.com.br/noticias/take-two-amplia-bloqueios-no-google-mas-ports-nao-oficiais-de-gta-6-seguem-ativos/137775/"
+        }
+      ],
+      "detail": "Es una acción legal de Take-Two, no un anuncio de PC. No enlazamos ni damos detalles de esos ports. Si no viene de Rockstar o de una tienda oficial, no lo instales. Sin spoilers.",
+      "why": "Protege al lector de descargas peligrosas."
+    }
+  ],
   "rumors": [
     {
       "title": "Fans ven pistas de otra ciudad, una playa y un centro espacial recortados; sin anuncio de Rockstar",
@@ -58,7 +73,16 @@
         "why": "It helps set realistic expectations without mistaking a bet for a date."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Heads-up",
+        "title": "Take-Two asks Google to hide links to unofficial GTA VI ports; malware warning",
+        "change": "According to Gameplays, Take-Two is widening its takedowns and asking Google to hide links to sites hosting unofficial GTA VI PC ports, which remain active. The outlet warns of malware posing as the game. Rockstar hasn't announced a PC version.",
+        "plain": "Those ports aren't official and may contain malware. Downloading them is a risk; wait for an official version.",
+        "detail": "It's a legal action by Take-Two, not a PC announcement. We don't link or detail those ports. If it doesn't come from Rockstar or an official store, don't install it. No spoilers.",
+        "why": "It protects readers from dangerous downloads."
+      }
+    ],
     "rumors": [
       {
         "title": "Fans spot clues of a cut city, beach and space center; Rockstar has announced nothing",
