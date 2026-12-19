@@ -34,6 +34,20 @@
       ],
       "detail": "Dexerto lo describe en su guía de secretos. No damos más detalles para evitar spoilers ni afirmamos que sea intencionado por parte de Rockstar.",
       "why": "Un secreto nuevo que se puede visitar sin avanzar en la historia."
+    },
+    {
+      "tag": "Mercancía",
+      "title": "Rockstar y Sideshow Collectibles preparan figuras oficiales de GTA VI, sin precio ni fecha",
+      "change": "Según Around Prague, Rockstar y Sideshow Collectibles se han asociado para fabricar coleccionables oficiales de GTA VI. Por ahora no hay precios ni fechas de lanzamiento.",
+      "plain": "Habrá figuras oficiales, pero aún no se sabe cuánto costarán ni cuándo salen. Desconfía de reventas con precio antes del anuncio.",
+      "sources": [
+        {
+          "name": "Around Prague",
+          "url": "https://aroundprague.cz/en/news/us/gta-6-figures-are-coming-what-rockstar-and-sideshow-have-confirmed-so-far"
+        }
+      ],
+      "detail": "Es una colaboración de mercancía y no afecta al juego. Cuando Rockstar o Sideshow publiquen precios y fechas, lo contaremos aquí. Sin spoilers.",
+      "why": "Aclara qué está confirmado y qué falta por saber."
     }
   ],
   "rumors": [],
@@ -65,6 +79,14 @@
         "plain": "A corner of the map referencing a TV show. It's an optional secret, unrelated to the story.",
         "detail": "Dexerto describes it in its secrets guide. We give no more details to avoid spoilers, and we don't claim Rockstar intended it.",
         "why": "A new secret you can visit without advancing the story."
+      },
+      {
+        "tag": "Merch",
+        "title": "Rockstar and Sideshow Collectibles prepare official GTA VI figures, no price or date yet",
+        "change": "According to Around Prague, Rockstar and Sideshow Collectibles have partnered to make official GTA VI collectibles. There are no prices or release dates yet.",
+        "plain": "Official figures are coming, but cost and timing are unknown. Be wary of resale listings with prices before an announcement.",
+        "detail": "It's a merchandise partnership and doesn't affect the game. When Rockstar or Sideshow publish prices and dates, we'll cover it here. No spoilers.",
+        "why": "It clarifies what's confirmed and what's still unknown."
       }
     ],
     "rumors": [],
