@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "id": "cueva-stranger-things",
+      "date": "2026-12-19",
+      "cat": "secret",
+      "title": {
+        "es": "Una cueva en Manifest Canyon parece un guiño a Stranger Things",
+        "en": "A cave in Manifest Canyon looks like a Stranger Things nod"
+      },
+      "text": {
+        "es": "Según Dexerto, al noreste de Port Gellhorn hay una cueva con un campamento improvisado que parece un guiño a Stranger Things. Es un hallazgo de jugadores y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to Dexerto, northeast of Port Gellhorn there's a cave with a makeshift camp that looks like a Stranger Things nod. It's a player find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/stranger-things-easter-egg/"
+        }
+      ]
+    },
     {
       "id": "tatuaje-mariposa-recreativa",
       "date": "2026-12-16",

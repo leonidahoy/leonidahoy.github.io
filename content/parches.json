@@ -1,11 +1,35 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-19",
   "status": {
     "level": "watch",
     "es": "La tercera actualización (01.003.001, 8 de diciembre) arregla bloqueos de misiones y el autoguardado. Siguen abiertos el clima congelado para algunos jugadores y el error CE-108255-1 de PS5.",
     "en": "The third update (01.003.001, December 8) fixes mission blockers and autosave. Stuck weather for some players and PS5 error CE-108255-1 remain open."
   },
   "entries": [
+    {
+      "id": "objetos-xbox-sesion-suspendida",
+      "date": "2026-12-19",
+      "type": "issue",
+      "state": "open",
+      "platforms": [
+        "xbox",
+        "ps5"
+      ],
+      "title": {
+        "es": "Objetos de la edición Ultimate que desaparecen al reabrir una sesión suspendida en Xbox",
+        "en": "Ultimate Edition items vanishing when reopening a suspended session on Xbox"
+      },
+      "text": {
+        "es": "Según Notebookcheck, jugadores de Xbox cuentan que ropa, armas y vehículos desaparecen al reabrir una sesión suspendida; en PS5 también hay pérdidas de ropa. Rockstar no ha comentado. Son informes de jugadores, sin confirmar. Guardar a mano antes de salir es una precaución.",
+        "en": "According to Notebookcheck, Xbox players say clothing, weapons and vehicles vanish when reopening a suspended session; PS5 players report lost clothing too. Rockstar hasn't commented. These are unconfirmed player reports. Saving manually before quitting is a precaution."
+      },
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/This-GTA-6-bug-on-Xbox-removes-Ultimate-Edition-items-players-report.1480472.0.html"
+        }
+      ]
+    },
     {
       "id": "suspensiones-xbox-logro",
       "date": "2026-12-14",
