@@ -34,6 +34,20 @@
       ],
       "detail": "El medio revisó lo que Rockstar ha publicado y no encontró anuncio para el juego nuevo. Si Rockstar anuncia algo, lo contaremos aquí. Sin spoilers.",
       "why": "Evita expectativas falsas sobre eventos que no se han anunciado."
+    },
+    {
+      "tag": "Reparto",
+      "title": "La actriz de Valentina espera volver en un DLC, pero no hay confirmación",
+      "change": "Según VGTimes, la actriz que da voz a Valentina dice que no sabía para qué GTA grababa y que le gustaría volver en un DLC, aunque no tiene ninguna confirmación. Rockstar no ha anunciado DLC de historia.",
+      "plain": "Es un deseo de la actriz, no un anuncio. Rockstar no ha confirmado ampliaciones de historia.",
+      "sources": [
+        {
+          "name": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/178317-gta-6-actor-hopes-valentina-will-return-in-dlc-but-has-no-confirmation.html"
+        }
+      ],
+      "detail": "Son declaraciones de la intérprete sobre su deseo de repetir. No sabemos nada del contenido de un posible DLC y no damos detalles de la historia. Sin spoilers.",
+      "why": "Evita leer un deseo como si fuera un anuncio de DLC."
     }
   ],
   "rumors": [],
@@ -65,6 +79,14 @@
         "plain": "If you're hoping for Christmas in GTA VI, nothing is confirmed for now. Don't trust videos or sites promising snow.",
         "detail": "The outlet checked what Rockstar has published and found no announcement for the new game. If Rockstar announces something, we'll cover it here. No spoilers.",
         "why": "It prevents false expectations about events that haven't been announced."
+      },
+      {
+        "tag": "Cast",
+        "title": "Valentina's actor hopes to return in DLC, but nothing is confirmed",
+        "change": "According to VGTimes, the actor who plays Valentina says she didn't know which GTA she was recording for and would like to return in DLC, though she has no confirmation. Rockstar hasn't announced story DLC.",
+        "plain": "It's the actor's wish, not an announcement. Rockstar hasn't confirmed story expansions.",
+        "detail": "These are the performer's remarks about wanting to return. We know nothing about any possible DLC's content and give no story details. No spoilers.",
+        "why": "It keeps a wish from being read as a DLC announcement."
       }
     ],
     "rumors": [],
