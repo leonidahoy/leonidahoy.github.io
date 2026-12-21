@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-21",
+  "title": "Un rumor de PC para marzo de 2027 nace de un mando de PS5, no de Rockstar",
+  "summary": "Según Vice, el rumor de una versión de PC en marzo de 2027 viene de un pódcast sobre un mando de PS5 y no de Rockstar, que no ha anunciado PC.",
+  "lead": "El rumor de PC en marzo de 2027 se apoya en un comentario sobre un mando, no en un anuncio.",
+  "stories": [
+    {
+      "tag": "PC",
+      "title": "El rumor de GTA VI en PC para marzo de 2027 viene de un mando de PS5, no de Rockstar",
+      "change": "Según Vice, la fecha de marzo de 2027 para PC sale de un pódcast que comentó una posible campaña de un mando de PS5, y las fuentes del pódcast no mencionaron GTA VI. Rockstar no ha anunciado versión de PC ni fecha.",
+      "plain": "No hay fecha oficial de PC. El rumor de marzo de 2027 se basa en una deducción sobre un mando, no en información de Rockstar.",
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/"
+        }
+      ],
+      "detail": "El mismo rumor circula junto a informes anónimos que hablan de PC a principios de 2027, que tampoco están confirmados. Hasta que Rockstar o Take-Two digan algo, lo tratamos como especulación. Cuando haya anuncio oficial, lo contaremos aquí.",
+      "why": "Separa una deducción de un anuncio y evita compartir una fecha sin base."
+    }
+  ],
+  "biggest": 0,
+  "more": [],
+  "rumors": [
+    {
+      "title": "Rumor de PC en marzo de 2027, apoyado en un mando de PS5; sin anuncio de Rockstar",
+      "change": "Según Vice, un pódcast ligó una campaña de un mando de PS5 con un posible lanzamiento en PC en febrero o marzo de 2027. Vice señala que las fuentes del pódcast no mencionaron GTA VI. Rockstar no ha anunciado PC.",
+      "plain": "Es una deducción, no un dato. No hay fecha oficial de PC.",
+      "reliability": "baja",
+      "who": "Pódcast, según Vice",
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/"
+        }
+      ],
+      "detail": "Informes anónimos citados por otros medios hablan de PC a principios de 2027, sin confirmar. Nada de esto viene de Rockstar o Take-Two.",
+      "why": "Evita dar por buena una fecha de PC sin base."
+    }
+  ],
+  "posts": [
+    "El rumor de GTA VI en PC para marzo de 2027 viene de un pódcast sobre un mando de PS5, según Vice. Rockstar no ha anunciado versión de PC. 🖥️",
+    "Sigue sin fecha oficial para GTA VI Online ni para PC. Cuando Rockstar anuncie algo, lo contaremos aquí. ✅",
+    "Rockstar no ha confirmado evento navideño en GTA VI, según Joking Joystick. Lo festivo es solo de GTA Online. 🎄"
+  ],
+  "context": [],
+  "en": {
+    "title": "A March 2027 PC rumor stems from a PS5 controller, not Rockstar",
+    "summary": "According to Vice, the March 2027 PC rumor comes from a podcast about a PS5 controller, not from Rockstar, which hasn't announced PC.",
+    "lead": "The March 2027 PC rumor rests on a remark about a controller, not an announcement.",
+    "stories": [
+      {
+        "tag": "PC",
+        "title": "The GTA VI PC rumor for March 2027 comes from a PS5 controller, not Rockstar",
+        "change": "According to Vice, the March 2027 PC date comes from a podcast discussing a possible PS5 controller campaign, and the podcast's sources didn't mention GTA VI. Rockstar hasn't announced a PC version or date.",
+        "plain": "There's no official PC date. The March 2027 rumor rests on an inference about a controller, not information from Rockstar.",
+        "detail": "The same rumor circulates alongside anonymous reports about PC in early 2027, which are also unconfirmed. Until Rockstar or Take-Two say something, we treat it as speculation. When there's an official announcement, we'll cover it here.",
+        "why": "It separates an inference from an announcement and avoids sharing a baseless date."
+      }
+    ],
+    "more": [],
+    "rumors": [
+      {
+        "title": "PC rumor for March 2027 built on a PS5 controller; no Rockstar announcement",
+        "change": "According to Vice, a podcast tied a PS5 controller campaign to a possible PC launch in February or March 2027. Vice notes the podcast's sources didn't mention GTA VI. Rockstar hasn't announced PC.",
+        "plain": "It's an inference, not a fact. There's no official PC date.",
+        "detail": "Anonymous reports cited by other outlets speak of PC in early 2027, unconfirmed. None of this comes from Rockstar or Take-Two.",
+        "why": "It keeps you from accepting a PC date with no basis.",
+        "who": "Podcast, per Vice"
+      }
+    ],
+    "posts": [
+      "The GTA VI PC rumor for March 2027 comes from a podcast about a PS5 controller, per Vice. Rockstar hasn't announced a PC version. 🖥️",
+      "There's still no official date for GTA VI Online or PC. When Rockstar announces something, we'll cover it here. ✅",
+      "Rockstar hasn't confirmed a Christmas event in GTA VI, per Joking Joystick. Festive content is only for GTA Online. 🎄"
+    ],
+    "context": []
+  }
+}
