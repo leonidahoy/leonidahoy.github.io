@@ -20,7 +20,22 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Aviso",
+      "title": "El insider Tex2 desmiente el supuesto filtrado de GTA Online que circulaba",
+      "change": "Según Dexerto, el insider Tex2 dijo en GTAForums el 20 de diciembre que el supuesto datamine de GTA Online que circulaba no es real. Rockstar no ha anunciado GTA Online para GTA VI ni sus funciones.",
+      "plain": "Si has visto detalles de un «GTA Online filtrado», no están confirmados y un insider con historial los desmiente. Rockstar no ha dicho nada.",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://dexerto.com/gta/gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-hidden-everything-3438377"
+        }
+      ],
+      "detail": "No repetimos el contenido del supuesto filtrado. Un desmentido de un insider tampoco es una confirmación oficial: la fuente de verdad es Rockstar. Cuando haya anuncio, lo contaremos aquí.",
+      "why": "Frena la difusión de un filtrado dudoso sin repetirlo."
+    }
+  ],
   "rumors": [
     {
       "title": "Rumor de PC en marzo de 2027, apoyado en un mando de PS5; sin anuncio de Rockstar",
@@ -58,7 +73,16 @@
         "why": "It separates an inference from an announcement and avoids sharing a baseless date."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Heads-up",
+        "title": "Insider Tex2 debunks the alleged GTA Online leak that was circulating",
+        "change": "According to Dexerto, insider Tex2 said on GTAForums on December 20 that the alleged GTA Online datamine going around isn't real. Rockstar hasn't announced GTA Online for GTA VI or its features.",
+        "plain": "If you've seen details of a \"leaked GTA Online\", they're unconfirmed and an insider with a track record disputes them. Rockstar has said nothing.",
+        "detail": "We don't repeat the alleged leak's content. An insider's debunk isn't official confirmation either: the source of truth is Rockstar. When there's an announcement, we'll cover it here.",
+        "why": "It slows the spread of a dubious leak without repeating it."
+      }
+    ],
     "rumors": [
       {
         "title": "PC rumor for March 2027 built on a PS5 controller; no Rockstar announcement",
