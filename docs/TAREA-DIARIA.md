@@ -111,7 +111,7 @@ Verifica con `node scripts/check-clips.mjs` hasta que diga «✓ clips.json list
 
 1. Lee `content/trucos.json` (lo ya publicado).
 2. **Truco nuevo con código:** solo si **al menos 2 medios o guías especializadas** (GameSpot, IGN, PC Gamer, Game Rant, Eurogamer, Vandal, 3DJuegos, VidaExtra, Polygon…) dan **exactamente la misma secuencia**. Añádelo al final de `cheats` con:
-   `{"id": "slug-corto", "status": "coincide", "cat": "money|player|armor|ammo|police|vehicles|world|combat", "added": "AAAA-MM-DD", "name": {"es": "…", "en": "…"}, "effect": {"es": "…", "en": "…"}, "unlock": {"es": "…", "en": "…"}, "seq": ["U","R","D","L",…]}`
+   `{"id": "slug-corto", "status": "coincide", "cat": "money|player|armor|ammo|police|vehicles|world|combat|filter", "added": "AAAA-MM-DD", "name": {"es": "…", "en": "…"}, "effect": {"es": "…", "en": "…"}, "unlock": {"es": "…", "en": "…"}, "seq": ["U","R","D","L",…]}`
    `seq` usa U (arriba), D (abajo), L (izquierda) y R (derecha), en el orden de la cruceta. `unlock` es el requisito para desbloquearlo, contado con tus palabras.
 3. **Las guías no coinciden** o falta el código: añádelo con `"status": "pendiente"`, `"seq": null`, `"unlock": null` (sale en la web como «en comprobación»). Si un pendiente ya coincide en 2 fuentes, pásalo a `"coincide"` con su `seq` y su `unlock`.
 4. **Nunca cambies** `id` ni la secuencia de un truco ya publicado salvo que 2 fuentes digan que estaba mal (en ese caso corrígelo y dilo en la respuesta).
@@ -127,6 +127,10 @@ Secciones admitidas: `tips`, `methods`, `stations`, `bars`, `facts`, `timeline`,
 Son páginas que no caducan y atraen visitas de Google. Además del mantenimiento por turnos de cada mañana (ver «Calidad» en las reglas de AdSense):
 - Si en tus búsquedas del día aparece un **dato nuevo y confirmado** que afecta a una guía (por ejemplo, Rockstar confirma más emisoras, una cifra de duración oficial o un método de dinero nuevo del modo historia), actualiza esa guía en **español e inglés**, añade la fuente a su `sources` y pon `updated` con la fecha de hoy.
 - Escribe con tus palabras, sin spoilers de la historia (nada de nombres de misiones ni giros) y sin nada del modo online, glitches o mods.
+- **Navidad** (guía `navidad`): si Rockstar anuncia un evento o nieve en GTA VI, cambia ese mismo día su `quick`, sus `facts` y su `faq` (con la fuente oficial). El 7 de enero de 2027 pasa a pasado el evento de GTA Online (terminó el 6 de enero).
+- **Coches** (guía `coches`) y **misiones** (guía `misiones`): cambia una cifra solo si 2 guías coinciden. En `misiones`, nunca escribas nombres de misiones ni nada de la trama.
+- **Guía rápida** (`content/guide.json` y `guide.en.json`): cuando salga un parche nuevo, actualiza la respuesta de la última actualización y su `updated`.
+- **Guía nueva:** pon `published` con la fecha de creación (AAAA-MM-DD) y no la cambies después; `updated` sí cambia. Título de 60 caracteres o menos y `desc` de 160 o menos, con «GTA 6» al principio si se puede: es lo que cabe en Google.
 - No cambies los `slug` (romperían los enlaces). `node scripts/build.mjs` valida que no falte ningún texto en ningún idioma.
 
 ## Cronología y comparativa con GTA V

@@ -13,17 +13,18 @@
         "en": "Price, PC, fps, Online and more"
       },
       "title": {
-        "es": "GTA 6: preguntas frecuentes (precio, plataformas, PC, fps y Online)",
-        "en": "GTA 6 FAQ: price, platforms, PC, fps and Online"
+        "es": "GTA 6: precio, PC, 60 fps, Online y más dudas resueltas",
+        "en": "GTA 6 FAQ: price, platforms, PC, 60 fps and Online"
       },
       "desc": {
-        "es": "Respuestas claras a lo que más se pregunta de GTA 6: en qué consolas está, cuánto cuesta, si sale en PC, si va a 60 fps, qué mejora la PS5 Pro, cuándo llega el Online y cuánto dura. Con fuentes.",
-        "en": "Clear answers to the most common GTA 6 questions: which consoles it's on, what it costs, whether it's on PC, whether it runs at 60 fps, what PS5 Pro adds, when Online arrives and how long it is. With sources."
+        "es": "Respuestas claras a lo que más se pregunta de GTA 6: consolas, precio, PC, 60 fps, PS5 Pro, cuándo llega el Online y cuánto dura. Con fuentes.",
+        "en": "Clear answers to the most common GTA 6 questions: consoles, price, PC, 60 fps, PS5 Pro, when Online arrives and how long it is. With sources."
       },
       "h1": {
         "es": "GTA 6: preguntas frecuentes",
         "en": "GTA 6: frequently asked questions"
       },
+      "published": "2026-12-03",
       "lead": {
         "es": "Las dudas que más se repiten, respondidas en una sola página con lo que se sabe a día de hoy. Si algo no está confirmado, lo decimos.",
         "en": "The questions people ask most, answered on one page with what's known today. If something isn't confirmed, we say so."
@@ -366,6 +367,7 @@
         "es": "Consejos para empezar en GTA 6",
         "en": "GTA 6 beginner tips"
       },
+      "published": "2026-11-19",
       "lead": {
         "es": "Lo que más repiten las guías especializadas para no perder dinero ni tiempo en las primeras horas. Sin spoilers de la historia.",
         "en": "What specialist guides repeat most so you don't waste money or time in your first hours. No story spoilers."
@@ -601,13 +603,14 @@
         "en": "How to make money in GTA 6 (story mode): the best methods"
       },
       "desc": {
-        "es": "Las formas de ganar dinero en el modo historia de GTA 6 ordenadas de principio a fin: coches robados, atracos a joyerías, cámaras acorazadas y el truco de 250.000 $. Sin spoilers.",
+        "es": "Cómo ganar dinero en el modo historia de GTA 6, de principio a fin: coches, atracos, cámaras acorazadas y el truco de 250.000 $. Sin spoilers.",
         "en": "Ways to make money in GTA 6 story mode, ordered from start to finish: stolen cars, jewelry store robberies, bank vaults and the $250,000 cheat. No spoilers."
       },
       "h1": {
         "es": "Cómo ganar dinero en GTA 6",
         "en": "How to make money in GTA 6"
       },
+      "published": "2026-11-19",
       "lead": {
         "es": "Los métodos legítimos del modo historia, ordenados según cuándo se desbloquean. Las cantidades son aproximadas y salen de las guías publicadas.",
         "en": "Legit story-mode methods, ordered by when they unlock. Amounts are approximate and come from published guides."
@@ -840,6 +843,7 @@
         "es": "Emisoras de radio de GTA 6",
         "en": "GTA 6 radio stations"
       },
+      "published": "2026-11-19",
       "lead": {
         "es": "Las emisoras que Rockstar ha detallado, con su estilo y quién las presenta. Hay más emisoras en el juego: las iremos añadiendo cuando estén confirmadas.",
         "en": "The stations Rockstar has detailed, with their style and who hosts them. There are more stations in the game: we'll add them as they're confirmed."
@@ -1000,7 +1004,7 @@
     {
       "id": "duracion",
       "icon": "clock",
-      "updated": "2026-12-07",
+      "updated": "2026-12-22",
       "slug": {
         "es": "cuanto-dura-gta-6",
         "en": "how-long-is-gta-6"
@@ -1017,13 +1021,14 @@
         "es": "¿Cuánto dura GTA 6?",
         "en": "How long is GTA 6?"
       },
+      "published": "2026-11-19",
       "lead": {
         "es": "Rockstar no ha dado una cifra oficial. Estas son las estimaciones que publica la prensa, comparadas con los juegos anteriores.",
         "en": "Rockstar hasn't given an official figure. These are the estimates the press reports, compared with previous games."
       },
       "quick": {
-        "es": "Unas 50 horas solo la historia principal (unas 100 misiones), alrededor de 80 horas si haces también misiones secundarias y cerca de 200 horas para completarlo al 100 %.",
-        "en": "About 50 hours for the main story alone (around 100 missions), roughly 80 hours with side content and close to 200 hours for 100% completion."
+        "es": "Unas 50 horas solo la historia principal (91 misiones), alrededor de 80 horas si haces también misiones secundarias y cerca de 200 horas para completarlo al 100 %.",
+        "en": "About 50 hours for the main story alone (91 missions), roughly 80 hours with side content and close to 200 hours for 100% completion."
       },
       "sections": [
         {
@@ -1177,7 +1182,7 @@
         "es": [
           [
             "¿Cuántas horas dura la historia de GTA 6?",
-            "Según las estimaciones publicadas, unas 50 horas y alrededor de 100 misiones. Rockstar no ha dado una cifra oficial."
+            "Según las estimaciones publicadas, unas 50 horas y 91 misiones. Rockstar no ha dado una cifra oficial."
           ],
           [
             "¿Cuánto se tarda en completar GTA 6 al 100 %?",
@@ -1191,7 +1196,7 @@
         "en": [
           [
             "How many hours is the GTA 6 story?",
-            "According to published estimates, about 50 hours and around 100 missions. Rockstar hasn't given an official figure."
+            "According to published estimates, about 50 hours and 91 missions. Rockstar hasn't given an official figure."
           ],
           [
             "How long does it take to 100% GTA 6?",
@@ -1219,6 +1224,10 @@
         {
           "name": "Sportskeeda",
           "url": "https://www.sportskeeda.com/gta/gta-6-completionist-runtime-revealed"
+        },
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/us-en/gta-6-complete-mission-list"
         }
       ],
       "short": {
@@ -1250,6 +1259,7 @@
         "es": "GTA 6 Online: cuándo sale",
         "en": "GTA 6 Online: when is it coming?"
       },
+      "published": "2026-11-24",
       "lead": {
         "es": "GTA VI salió el 19 de noviembre de 2026 solo con modo historia. Esto es lo que se sabe del multijugador, separando lo confirmado de lo que solo se comenta.",
         "en": "GTA VI launched on November 19, 2026 with story mode only. Here's what we know about multiplayer, separating what's confirmed from what's only being talked about."
@@ -1432,7 +1442,7 @@
       },
       "title": {
         "es": "Trofeos y logros de GTA 6: los 55, el platino y cuánto se tarda",
-        "en": "GTA 6 trophies and achievements: all 55, the Platinum and how long it takes"
+        "en": "GTA 6 trophies and achievements: all 55 and the Platinum"
       },
       "desc": {
         "es": "Cuántos trofeos y logros tiene GTA 6, cómo se reparten, cuántas horas lleva el platino y cuál se puede perder si no lo haces a tiempo.",
@@ -1442,6 +1452,7 @@
         "es": "Trofeos y logros de GTA 6",
         "en": "GTA 6 trophies and achievements"
       },
+      "published": "2026-11-24",
       "lead": {
         "es": "Lo esencial para ir a por el platino o los 1.000 puntos de logros, según las guías especializadas. Sin spoilers de la historia.",
         "en": "The essentials for going after the Platinum or the 1,000 Gamerscore, according to specialist guides. No story spoilers."
@@ -1661,6 +1672,7 @@
         "es": "Coleccionables y 100 % de GTA 6",
         "en": "GTA 6 collectibles and 100%"
       },
+      "published": "2026-11-24",
       "lead": {
         "es": "Qué hay que buscar por Leónida y qué cuenta para completar el juego, según las guías. Las cifras pueden ajustarse: el menú del juego es el que manda.",
         "en": "What to hunt for around Leonida and what counts toward completion, according to guides. Numbers may shift: the in-game menu has the final say."
@@ -1833,13 +1845,14 @@
         "en": "GTA 6 timeline: trailers, delays, launch and patches"
       },
       "desc": {
-        "es": "Todas las fechas clave de GTA 6 en orden: el anuncio de 2022, los tráileres, los dos retrasos, el lanzamiento del 19 de noviembre de 2026 y las actualizaciones. Con fuentes.",
+        "es": "Las fechas clave de GTA 6 en orden: anuncio, tráileres, retrasos, lanzamiento y parches, hasta hoy. Con lo que aún falta por llegar y sus fuentes.",
         "en": "Every key GTA 6 date in order: the 2022 announcement, the trailers, the two delays, the November 19, 2026 launch and the updates. With sources."
       },
       "h1": {
         "es": "Cronología de GTA 6",
         "en": "GTA 6 timeline"
       },
+      "published": "2026-12-07",
       "lead": {
         "es": "Del primer anuncio al último parche: lo que ha pasado con GTA VI, fecha a fecha, con lo que se sabe de cada momento.",
         "en": "From the first announcement to the latest patch: what has happened with GTA VI, date by date, with what's known about each moment."
@@ -2262,7 +2275,7 @@
         "en": "Map, leads, price and sales"
       },
       "title": {
-        "es": "GTA 6 vs GTA 5: todas las diferencias (mapa, protagonistas, precio y ventas)",
+        "es": "GTA 6 vs GTA 5: diferencias de mapa, precio y ventas",
         "en": "GTA 6 vs GTA 5: every difference (map, leads, price and sales)"
       },
       "desc": {
@@ -2273,6 +2286,7 @@
         "es": "GTA 6 vs GTA 5: las diferencias",
         "en": "GTA 6 vs GTA 5: the differences"
       },
+      "published": "2026-12-07",
       "lead": {
         "es": "Trece años separan los dos juegos. Esto es lo que cambia, con datos y sin spoilers.",
         "en": "Thirteen years separate the two games. Here's what changes, with data and no spoilers."
@@ -2617,6 +2631,791 @@
         {
           "name": "Rockstar Games",
           "url": "https://www.rockstargames.com/VI"
+        }
+      ]
+    },
+    {
+      "id": "navidad",
+      "icon": "calendar",
+      "updated": "2026-12-22",
+      "slug": {
+        "es": "navidad-nieve-gta-6",
+        "en": "gta-6-christmas-snow"
+      },
+      "short": {
+        "es": "Nieve, evento y casa navideña",
+        "en": "Snow, event and the Christmas house"
+      },
+      "title": {
+        "es": "Navidad en GTA 6: ¿hay nieve o evento? Fechas y casa navideña",
+        "en": "GTA 6 Christmas: is there snow or an event? Dates and house"
+      },
+      "desc": {
+        "es": "¿Hay evento de Navidad o nieve en GTA 6? Qué ha confirmado Rockstar, las fechas del evento de GTA Online y dónde está la casa navideña de Leónida.",
+        "en": "Is there a Christmas event or snow in GTA 6? What Rockstar has confirmed, the GTA Online event dates and where to find Leonida's Christmas house."
+      },
+      "h1": {
+        "es": "Navidad en GTA 6: nieve, evento y casa navideña",
+        "en": "GTA 6 Christmas: snow, event and the Christmas house"
+      },
+      "published": "2026-12-22",
+      "lead": {
+        "es": "Qué hay de verdad estas fiestas en Leónida, qué es solo de GTA Online y qué es un rumor.",
+        "en": "What's really in Leonida this holiday season, what's only in GTA Online and what's just a rumor."
+      },
+      "quick": {
+        "es": "A 22 de diciembre de 2026, Rockstar no ha anunciado ningún evento de Navidad ni nieve para GTA 6. La nieve y los regalos son de GTA Online, del 17 de diciembre al 6 de enero. Lo que sí puedes visitar en Leónida es una casa decorada de Navidad en Key Lento.",
+        "en": "As of December 22, 2026, Rockstar hasn't announced any Christmas event or snow for GTA 6. The snow and gifts are in GTA Online, from December 17 to January 6. What you can visit in Leonida is a house decorated for Christmas in Key Lento."
+      },
+      "sections": [
+        {
+          "type": "facts",
+          "title": {
+            "es": "Qué está confirmado y qué no",
+            "en": "What's confirmed and what isn't"
+          },
+          "items": [
+            {
+              "s": "ok",
+              "t": {
+                "es": "Evento navideño en GTA Online",
+                "en": "Holiday event in GTA Online"
+              },
+              "d": {
+                "es": "Del 17 de diciembre de 2026 al 6 de enero de 2027, con nieve en Los Santos y Blaine County, modos de temporada y un Maibatsu MonstroCiti gratis. Es el online de GTA V, no GTA 6.",
+                "en": "From December 17, 2026 to January 6, 2027, with snow in Los Santos and Blaine County, seasonal modes and a free Maibatsu MonstroCiti. That's GTA V's online mode, not GTA 6."
+              }
+            },
+            {
+              "s": "ok",
+              "t": {
+                "es": "Una casa navideña en Leónida",
+                "en": "A Christmas house in Leonida"
+              },
+              "d": {
+                "es": "Está en Key Lento, en Sunset Drive. No depende de ningún evento anunciado.",
+                "en": "It's in Key Lento, on Sunset Drive. It isn't tied to any announced event."
+              }
+            },
+            {
+              "s": "no",
+              "t": {
+                "es": "Evento de Navidad en GTA 6",
+                "en": "Christmas event in GTA 6"
+              },
+              "d": {
+                "es": "Rockstar no ha anunciado ninguno. Las notas del último parche, del 8 de diciembre, tampoco lo mencionan.",
+                "en": "Rockstar hasn't announced one. The latest patch notes, from December 8, don't mention it either."
+              }
+            },
+            {
+              "s": "no",
+              "t": {
+                "es": "Nieve en Leónida",
+                "en": "Snow in Leonida"
+              },
+              "d": {
+                "es": "No aparece jugando con normalidad. Los vídeos con nieve que circulan se han grabado con copias modificadas, según varios medios.",
+                "en": "It doesn't appear in normal play. The snowy videos going around were recorded on modified copies, according to several outlets."
+              }
+            },
+            {
+              "s": "rumor",
+              "t": {
+                "es": "Evento de invierno a partir del 22 de diciembre",
+                "en": "Winter event from December 22"
+              },
+              "d": {
+                "es": "Lo han difundido cuentas de redes sociales. Rockstar no lo ha confirmado y los medios que lo han revisado no han encontrado respaldo.",
+                "en": "Social media accounts have been spreading it. Rockstar hasn't confirmed it and the outlets that looked into it found nothing to back it up."
+              }
+            }
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Cómo ver la casa navideña",
+            "en": "How to see the Christmas house"
+          },
+          "items": [
+            {
+              "ic": "map",
+              "t": {
+                "es": "Ve a Sunset Drive, en Key Lento",
+                "en": "Go to Sunset Drive, in Key Lento"
+              },
+              "d": {
+                "es": "Está en el lado del agua, al suroeste de la primera casa de Jason y pasada la torre Badger R&D.",
+                "en": "It's on the waterfront side, southwest of Jason's first house and just past the Badger R&D Tower."
+              }
+            },
+            {
+              "ic": "clock",
+              "t": {
+                "es": "Acércate de noche",
+                "en": "Go at night"
+              },
+              "d": {
+                "es": "De día las luces están apagadas. Al anochecer se encienden y, según gta.wiki, suena música navideña cerca.",
+                "en": "The lights are off during the day. They come on after dark and, according to gta.wiki, Christmas music plays nearby."
+              }
+            },
+            {
+              "ic": "focus",
+              "t": {
+                "es": "Escanéala con WAiNK",
+                "en": "Scan it with WAiNK"
+              },
+              "d": {
+                "es": "La casa cuenta como una de las 35 curiosidades del juego. La lancha Rudolph Tao, aparcada fuera, se escanea aparte.",
+                "en": "The house counts as one of the game's 35 Curiosities. The Rudolph Tao boat parked outside is scanned separately."
+              }
+            },
+            {
+              "ic": "gem",
+              "t": {
+                "es": "No te dejes al caniche",
+                "en": "Don't miss the poodle"
+              },
+              "d": {
+                "es": "Cerca hay un caniche teñido de fiesta. Se registra estudiándolo, no al escanear la casa.",
+                "en": "There's a festively dyed poodle nearby. You log it by studying it, not by scanning the house."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Qué hacer si te prometen nieve o regalos",
+            "en": "What to do if someone promises snow or gifts"
+          },
+          "body": {
+            "es": [
+              "En estas fechas circulan muchos vídeos y publicaciones con «la nieve de GTA 6». Antes de creértelos, busca el anuncio en la web de Rockstar: un evento real se publica allí, con sus fechas.",
+              "## No instales nada",
+              "Un evento oficial llega con una actualización de la consola o se activa solo. Nunca hace falta descargar un archivo, introducir tu contraseña en otra web ni pagar a nadie.",
+              "## Si quieres nieve estas fiestas",
+              "La opción oficial es entrar en GTA Online con GTA V antes del 6 de enero. El progreso y el dinero de GTA Online no pasan a la historia de GTA 6."
+            ],
+            "en": [
+              "At this time of year there are plenty of videos and posts showing \"GTA 6 snow\". Before you believe them, look for the announcement on Rockstar's site: a real event is published there, with its dates.",
+              "## Don't install anything",
+              "An official event arrives through a console update or switches on by itself. You never need to download a file, type your password into another site or pay anyone.",
+              "## If you want snow this holiday season",
+              "The official option is to play GTA Online in GTA V before January 6. GTA Online progress and money don't carry over to the GTA 6 story."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Hay nieve en GTA 6?",
+            "No en una partida normal. Rockstar no ha anunciado nieve para Leónida y los vídeos que circulan proceden de copias modificadas, según varios medios."
+          ],
+          [
+            "¿GTA 6 tiene evento de Navidad?",
+            "A 22 de diciembre de 2026, Rockstar no ha anunciado ninguno. El evento navideño confirmado es el de GTA Online."
+          ],
+          [
+            "¿Hasta cuándo dura el evento de Navidad de GTA Online?",
+            "Hasta el 6 de enero de 2027. Empezó el 17 de diciembre de 2026."
+          ],
+          [
+            "¿Dónde está la casa de Navidad en GTA 6?",
+            "En Sunset Drive, en Key Lento, al suroeste de la primera casa de Jason. Se ve mejor de noche y no se puede entrar."
+          ]
+        ],
+        "en": [
+          [
+            "Is there snow in GTA 6?",
+            "Not in a normal game. Rockstar hasn't announced snow for Leonida, and the videos going around come from modified copies, according to several outlets."
+          ],
+          [
+            "Does GTA 6 have a Christmas event?",
+            "As of December 22, 2026, Rockstar hasn't announced one. The confirmed holiday event is GTA Online's."
+          ],
+          [
+            "When does the GTA Online Christmas event end?",
+            "On January 6, 2027. It started on December 17, 2026."
+          ],
+          [
+            "Where is the Christmas house in GTA 6?",
+            "On Sunset Drive in Key Lento, southwest of Jason's first house. It looks best at night and you can't go inside."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "International Business Times",
+          "url": "https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661"
+        },
+        {
+          "name": "Joking Joystick",
+          "url": "https://jokingjoystick.com/news/gta-vi/does-gta-vi-have-a-christmas-event-or-snow-in-december-2026-what-rockstar-has-actually-confirmed/"
+        },
+        {
+          "name": "GameBrief",
+          "url": "https://www.gamebrief.net/gta-6/gta-6-christmas-event-update-is-there-one"
+        },
+        {
+          "name": "Gamertag Mythras",
+          "url": "https://gamertagmythras.com/blog/gta-6/gta-6-christmas-house"
+        }
+      ]
+    },
+    {
+      "id": "coches",
+      "icon": "car",
+      "updated": "2026-12-22",
+      "slug": {
+        "es": "coches-mas-rapidos-gta-6",
+        "en": "gta-6-fastest-cars"
+      },
+      "short": {
+        "es": "Los 10 más rápidos y dónde están",
+        "en": "The 10 fastest and where to find them"
+      },
+      "title": {
+        "es": "Coches más rápidos de GTA 6: lista y dónde encontrarlos",
+        "en": "Fastest cars in GTA 6: ranked list and where to find them"
+      },
+      "desc": {
+        "es": "Los 10 coches más rápidos de GTA 6 según su velocidad en el juego, dónde encontrar los mejores y cuál coger si acabas de empezar. Sin spoilers.",
+        "en": "The 10 fastest cars in GTA 6 by in-game speed rating, where to find the best ones and which to pick if you're just starting. No spoilers."
+      },
+      "h1": {
+        "es": "Los coches más rápidos de GTA 6",
+        "en": "The fastest cars in GTA 6"
+      },
+      "published": "2026-12-22",
+      "lead": {
+        "es": "Ordenados por la velocidad que marca el propio juego, de 0 a 10, y contrastados en dos o más guías.",
+        "en": "Ranked by the game's own speed rating, from 0 to 10, and checked against two or more guides."
+      },
+      "quick": {
+        "es": "El coche más rápido de GTA 6 es el Andrew Node's Thrax, con 9,2 de velocidad. Está en el garaje de una mansión de Starfish Island. Si quieres uno sin hacer la actividad que lo desbloquea, el Honeycomb Emerus (8,9) aparece aparcado junto a un local de coches de lujo de Vice City.",
+        "en": "The fastest car in GTA 6 is Andrew Node's Thrax, with a 9.2 speed rating. It's in a mansion garage on Starfish Island. If you'd rather skip the activity that unlocks it, the Honeycomb Emerus (8.9) spawns parked by a luxury car business in Vice City."
+      },
+      "sections": [
+        {
+          "type": "bars",
+          "title": {
+            "es": "Los 10 más rápidos (velocidad del juego, de 0 a 10)",
+            "en": "The 10 fastest (in-game speed, 0 to 10)"
+          },
+          "max": 10,
+          "items": [
+            {
+              "t": {
+                "es": "Andrew Node's Thrax",
+                "en": "Andrew Node's Thrax"
+              },
+              "v": 9.2,
+              "label": {
+                "es": "9,2",
+                "en": "9.2"
+              },
+              "hl": true
+            },
+            {
+              "t": {
+                "es": "Honeycomb Emerus",
+                "en": "Honeycomb Emerus"
+              },
+              "v": 8.9,
+              "label": {
+                "es": "8,9",
+                "en": "8.9"
+              }
+            },
+            {
+              "t": {
+                "es": "Black Widow Emerus",
+                "en": "Black Widow Emerus"
+              },
+              "v": 8.9,
+              "label": {
+                "es": "8,9",
+                "en": "8.9"
+              }
+            },
+            {
+              "t": {
+                "es": "Seaspray Emerus",
+                "en": "Seaspray Emerus"
+              },
+              "v": 8.9,
+              "label": {
+                "es": "8,9",
+                "en": "8.9"
+              }
+            },
+            {
+              "t": {
+                "es": "Truffade Thrax",
+                "en": "Truffade Thrax"
+              },
+              "v": 8.7,
+              "label": {
+                "es": "8,7",
+                "en": "8.7"
+              }
+            },
+            {
+              "t": {
+                "es": "Status RSX",
+                "en": "Status RSX"
+              },
+              "v": 8.7,
+              "label": {
+                "es": "8,7",
+                "en": "8.7"
+              }
+            },
+            {
+              "t": {
+                "es": "Dante's Vitello",
+                "en": "Dante's Vitello"
+              },
+              "v": 8.6,
+              "label": {
+                "es": "8,6",
+                "en": "8.6"
+              }
+            },
+            {
+              "t": {
+                "es": "Dolce Vita RSX",
+                "en": "Dolce Vita RSX"
+              },
+              "v": 8.6,
+              "label": {
+                "es": "8,6",
+                "en": "8.6"
+              }
+            },
+            {
+              "t": {
+                "es": "Royal Ruby Emerus",
+                "en": "Royal Ruby Emerus"
+              },
+              "v": 8.6,
+              "label": {
+                "es": "8,6",
+                "en": "8.6"
+              }
+            },
+            {
+              "t": {
+                "es": "Class Act Comet",
+                "en": "Class Act Comet"
+              },
+              "v": 8.5,
+              "label": {
+                "es": "8,5",
+                "en": "8.5"
+              }
+            }
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Dónde encontrar los mejores",
+            "en": "Where to find the best ones"
+          },
+          "items": [
+            {
+              "ic": "car",
+              "t": {
+                "es": "Andrew Node's Thrax (9,2)",
+                "en": "Andrew Node's Thrax (9.2)"
+              },
+              "d": {
+                "es": "En el garaje de una mansión de Starfish Island. Se abre con un código que consigues en la actividad «No Flusher», escaneando 10 de las 15 pintadas de Vice Beach.",
+                "en": "In a mansion garage on Starfish Island. It opens with a code you get from the \"No Flusher\" activity, by scanning 10 of the 15 tags in Vice Beach."
+              }
+            },
+            {
+              "ic": "car",
+              "t": {
+                "es": "Honeycomb Emerus (8,9)",
+                "en": "Honeycomb Emerus (8.9)"
+              },
+              "d": {
+                "es": "Aparcado en la calle junto a un negocio de coches de lujo de Vice City (Dolos Exotic Car Rental, según Screen Rant). No siempre está: si falta, vuelve más tarde.",
+                "en": "Parked outside a luxury car business in Vice City (Dolos Exotic Car Rental, according to Screen Rant). It isn't always there: if it's missing, come back later."
+              }
+            },
+            {
+              "ic": "car",
+              "t": {
+                "es": "Black Widow Emerus (8,9)",
+                "en": "Black Widow Emerus (8.9)"
+              },
+              "d": {
+                "es": "Dentro de un contenedor del puerto de Vice City. Necesitas la herramienta de corte, que llega en el capítulo 3, y abrirlo atrae a la policía.",
+                "en": "Inside a shipping container at Port Vice City. You need the cutting tool, which arrives in chapter 3, and opening it draws the police."
+              }
+            },
+            {
+              "ic": "car",
+              "t": {
+                "es": "Seaspray Emerus (8,9)",
+                "en": "Seaspray Emerus (8.9)"
+              },
+              "d": {
+                "es": "En un garaje cerrado. Screen Rant lo sitúa en Capri.",
+                "en": "In a locked garage. Screen Rant places it in Capri."
+              }
+            },
+            {
+              "ic": "car",
+              "t": {
+                "es": "Dante's Vitello (8,6)",
+                "en": "Dante's Vitello (8.6)"
+              },
+              "d": {
+                "es": "En el garaje de otra mansión de Starfish Island, así que puedes ir a por él en el mismo viaje que el Thrax.",
+                "en": "In the garage of another Starfish Island mansion, so you can get it on the same trip as the Thrax."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Cómo elegir y no perder el coche",
+            "en": "How to choose, and keep, your car"
+          },
+          "body": {
+            "es": [
+              "La cifra de velocidad es la ficha del coche en el juego, sin mejoras. No es una velocidad punta en km/h, que el juego no muestra. Entre dos coches con la misma nota, mira la aceleración y el manejo: en ciudad se notan más.",
+              "## Si acabas de empezar",
+              "No necesitas el número uno. El Emerus normal tiene 8,3 y el Vitello normal, 8,2, y los dos se ven en los barrios ricos de Vice City. Sirven de sobra para carreras y huidas.",
+              "## Los coches «Standout»",
+              "Casi todos los puestos altos son versiones especiales, con pintura propia y mejores números que el modelo normal. Por eso hay cuatro Emerus distintos entre los diez primeros. El décimo puesto está empatado a 8,5 con el Dragon Gate Furia y el Purple Drank Emerus.",
+              "## Regístralo antes de encariñarte",
+              "Un coche robado hay que registrarlo para quedártelo, y no es barato: Red Bull da 70.000 $ para el Andrew Node's Thrax y 43.750 $ para el Vitello. Llega con ese dinero preparado y mejóralo después en un taller.",
+              "## ¿Y en moto?",
+              "Según Red Bull, la más rápida es la Principe Burnished Alvino, con 7,6 de velocidad. Está en la zona sur de Starfish Island. Solo lo hemos visto en esa fuente."
+            ],
+            "en": [
+              "The speed figure is the car's in-game rating, without upgrades. It isn't a top speed in mph, which the game doesn't show. Between two cars with the same rating, look at acceleration and handling: they matter more in the city.",
+              "## If you're just starting",
+              "You don't need number one. The regular Emerus has 8.3 and the regular Vitello 8.2, and both show up in Vice City's wealthy neighborhoods. They're more than enough for races and getaways.",
+              "## \"Standout\" cars",
+              "Almost all the top spots are special versions, with their own paint and better numbers than the regular model. That's why there are four different Emerus in the top ten. Tenth place is a tie at 8.5 with the Dragon Gate Furia and the Purple Drank Emerus.",
+              "## Register it before you get attached",
+              "You have to register a stolen car to keep it, and it isn't cheap: Red Bull lists $70,000 for Andrew Node's Thrax and $43,750 for the Vitello. Have the money ready, then upgrade it at a mod shop.",
+              "## What about bikes?",
+              "According to Red Bull, the fastest is the Principe Burnished Alvino, with 7.6 speed. It's in the south of Starfish Island. We've only seen this in that one source."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Cuál es el coche más rápido de GTA 6?",
+            "El Andrew Node's Thrax, con 9,2 de velocidad en la ficha del juego. Está en una mansión de Starfish Island."
+          ],
+          [
+            "¿Cuál es el coche rápido más fácil de conseguir?",
+            "El Honeycomb Emerus (8,9), porque aparece aparcado en la calle en Vice City. Si no está, vuelve más tarde."
+          ],
+          [
+            "¿Hay truco para conseguir coches en GTA 6?",
+            "Sí. Hay códigos que hacen aparecer el Progen Emerus, el Truffade Thrax y otros vehículos, pero se desbloquean con retos y desactivan los trofeos."
+          ],
+          [
+            "¿Se pueden mejorar los coches rápidos?",
+            "Sí, en los talleres. Las cifras de esta lista son de los coches sin mejoras."
+          ]
+        ],
+        "en": [
+          [
+            "What is the fastest car in GTA 6?",
+            "Andrew Node's Thrax, with a 9.2 in-game speed rating. It's in a mansion on Starfish Island."
+          ],
+          [
+            "Which fast car is the easiest to get?",
+            "The Honeycomb Emerus (8.9), because it spawns parked on the street in Vice City. If it isn't there, come back later."
+          ],
+          [
+            "Is there a car cheat in GTA 6?",
+            "Yes. There are codes that spawn the Progen Emerus, the Truffade Thrax and other vehicles, but they unlock through challenges and disable trophies."
+          ],
+          [
+            "Can you upgrade the fast cars?",
+            "Yes, at mod shops. The figures in this list are for cars without upgrades."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them/"
+        },
+        {
+          "name": "Screen Rant",
+          "url": "https://screenrant.com/gta-6-fastest-cars-locations/"
+        },
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/us-en/gta-6-fastest-cars-and-vehicles"
+        }
+      ]
+    },
+    {
+      "id": "misiones",
+      "icon": "map",
+      "updated": "2026-12-22",
+      "slug": {
+        "es": "misiones-gta-6-contenido-perdible",
+        "en": "gta-6-missions-missables"
+      },
+      "short": {
+        "es": "91 misiones y lo que puedes perderte",
+        "en": "91 missions and what you can miss"
+      },
+      "title": {
+        "es": "¿Cuántas misiones tiene GTA 6? Capítulos y qué te puedes perder",
+        "en": "How many missions are in GTA 6? Chapters and missables"
+      },
+      "desc": {
+        "es": "GTA 6 tiene 91 misiones principales en 5 capítulos. Cuántas hay en cada uno, los puntos de no retorno y qué hacer antes de avanzar. Sin spoilers.",
+        "en": "GTA 6 has 91 main missions across 5 chapters. How many are in each, the points of no return and what to do before moving on. No spoilers."
+      },
+      "h1": {
+        "es": "Misiones de GTA 6: cuántas hay y qué te puedes perder",
+        "en": "GTA 6 missions: how many there are and what you can miss"
+      },
+      "published": "2026-12-22",
+      "lead": {
+        "es": "Los números de la historia y los avisos importantes, sin nombres de misiones y sin contar nada de la trama.",
+        "en": "The story in numbers and the warnings that matter, with no mission names and nothing about the plot."
+      },
+      "quick": {
+        "es": "La historia de GTA 6 tiene 91 misiones principales repartidas en 5 capítulos. Cada capítulo acaba en un punto de no retorno y hay encargos que desaparecen después, pero, según Game Rant, nada de lo que se pierde hace falta para el 100 % ni para los trofeos.",
+        "en": "The GTA 6 story has 91 main missions across 5 chapters. Each chapter ends at a point of no return and some jobs disappear afterwards but, according to Game Rant, nothing you can miss is needed for 100% or for any trophy."
+      },
+      "sections": [
+        {
+          "type": "bars",
+          "title": {
+            "es": "Misiones principales por capítulo",
+            "en": "Main missions per chapter"
+          },
+          "max": 26,
+          "items": [
+            {
+              "t": {
+                "es": "Capítulo 1",
+                "en": "Chapter 1"
+              },
+              "v": 22,
+              "label": {
+                "es": "22",
+                "en": "22"
+              }
+            },
+            {
+              "t": {
+                "es": "Capítulo 2",
+                "en": "Chapter 2"
+              },
+              "v": 11,
+              "label": {
+                "es": "11",
+                "en": "11"
+              }
+            },
+            {
+              "t": {
+                "es": "Capítulo 3",
+                "en": "Chapter 3"
+              },
+              "v": 26,
+              "label": {
+                "es": "26",
+                "en": "26"
+              },
+              "hl": true
+            },
+            {
+              "t": {
+                "es": "Capítulo 4",
+                "en": "Chapter 4"
+              },
+              "v": 25,
+              "label": {
+                "es": "25",
+                "en": "25"
+              }
+            },
+            {
+              "t": {
+                "es": "Capítulo 5",
+                "en": "Chapter 5"
+              },
+              "v": 7,
+              "label": {
+                "es": "7",
+                "en": "7"
+              }
+            }
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Qué hacer antes de cerrar cada capítulo",
+            "en": "What to do before finishing each chapter"
+          },
+          "items": [
+            {
+              "ic": "money",
+              "t": {
+                "es": "Capítulo 1: gasta el dinero guardado",
+                "en": "Chapter 1: spend your stashed cash"
+              },
+              "d": {
+                "es": "El dinero que dejes en el escondite de la primera casa deja de estar disponible. Haz también los dos encargos que te ofrece una vecina: después ya no salen.",
+                "en": "Cash left in the first house's stash is no longer available afterwards. Also do the two jobs a neighbor offers you: they don't come back."
+              }
+            },
+            {
+              "ic": "book",
+              "t": {
+                "es": "Capítulo 2: revisa donde duermes",
+                "en": "Chapter 2: check where you're staying"
+              },
+              "d": {
+                "es": "Las revistas y objetos del alojamiento dejan de estar a mano al terminar. Hay otras copias por el mapa, así que no pasa nada si se te escapa alguna.",
+                "en": "Magazines and items where you're staying are out of reach once it ends. There are other copies around the map, so missing one is no disaster."
+              }
+            },
+            {
+              "ic": "phone",
+              "t": {
+                "es": "Capítulo 3: mira el móvil a menudo",
+                "en": "Chapter 3: check your phone often"
+              },
+              "d": {
+                "es": "Es el que más cosas temporales tiene: una publicación que lleva a un garaje gratis, una carrera con tiempo límite y otro garaje cuyo código hay que usar antes del final del capítulo.",
+                "en": "It has the most time-limited content: a post that leads to a free garage, a timed race and another garage whose code must be used before the chapter ends."
+              }
+            },
+            {
+              "ic": "car",
+              "t": {
+                "es": "Capítulo 4: no dejes las secundarias para luego",
+                "en": "Chapter 4: don't put off side jobs"
+              },
+              "d": {
+                "es": "Al menos un encargo desaparece hacia el final y otro solo se ofrece durante un tiempo. Hazlos en cuanto aparezcan.",
+                "en": "At least one job disappears towards the end and another is only offered for a while. Do them as soon as they show up."
+              }
+            },
+            {
+              "ic": "vault",
+              "t": {
+                "es": "Capítulo 5: guarda el dinero",
+                "en": "Chapter 5: bank your money"
+              },
+              "d": {
+                "es": "El juego te pregunta si quieres seguir o esperar antes del tramo final. Según GTA Scoop, el dinero que lleves encima se pierde, así que pásalo antes a los ahorros.",
+                "en": "The game asks whether to proceed or wait before the final stretch. According to GTA Scoop, cash you're carrying is lost, so move it to your savings first."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Cómo no perderte nada importante",
+            "en": "How not to miss anything important"
+          },
+          "body": {
+            "es": [
+              "No hace falta jugar con una lista delante. Con dos costumbres evitas casi todos los disgustos: guardar a mano y no dejar para luego los encargos con límite de tiempo.",
+              "## Guarda antes de cada misión grande",
+              "El juego no deja repetir misiones ya terminadas. Ten al menos dos partidas guardadas a mano y alterna entre ellas: si algo se te escapa, puedes volver atrás.",
+              "## Las armas especiales",
+              "Muchas armas únicas solo se consiguen durante una misión concreta. Mira bien los escenarios antes de salir, sobre todo después de un tiroteo.",
+              "## Qué queda después de la historia",
+              "Al terminar vuelves al mundo abierto para acabar lo pendiente. Los coleccionables, las carreras y casi todos los personajes secundarios siguen ahí, así que el 100 % puede esperar."
+            ],
+            "en": [
+              "You don't need to play with a checklist in front of you. Two habits avoid almost every regret: save manually and don't put off time-limited jobs.",
+              "## Save before every big mission",
+              "The game doesn't let you replay finished missions. Keep at least two manual saves and alternate between them: if you miss something, you can go back.",
+              "## Special weapons",
+              "Many unique weapons can only be picked up during a specific mission. Look around before leaving, especially after a shootout.",
+              "## What's left after the story",
+              "When you finish, you return to the open world to complete whatever is pending. Collectibles, races and almost all side characters are still there, so 100% can wait."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Cuántas misiones tiene GTA 6?",
+            "91 misiones principales, según varias guías que las han contado. No incluye los encargos secundarios."
+          ],
+          [
+            "¿Cuántos capítulos tiene GTA 6?",
+            "Cinco. El tercero es el más largo, con 26 misiones, y el quinto el más corto, con 7."
+          ],
+          [
+            "¿Se pueden repetir misiones en GTA 6?",
+            "No por ahora: no hay menú para repetirlas. La alternativa es cargar una partida guardada a mano."
+          ],
+          [
+            "¿Puedo quedarme sin el 100 % por perderme algo?",
+            "Según Game Rant, no: nada de lo que se pierde es obligatorio para el 100 % ni para los trofeos."
+          ]
+        ],
+        "en": [
+          [
+            "How many missions are in GTA 6?",
+            "91 main missions, according to several guides that have counted them. That doesn't include side jobs."
+          ],
+          [
+            "How many chapters does GTA 6 have?",
+            "Five. The third is the longest, with 26 missions, and the fifth the shortest, with 7."
+          ],
+          [
+            "Can you replay missions in GTA 6?",
+            "Not for now: there's no mission replay menu. The alternative is loading a manual save."
+          ],
+          [
+            "Can I lose 100% by missing something?",
+            "According to Game Rant, no: nothing missable is required for 100% or for the trophies."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/us-en/gta-6-complete-mission-list"
+        },
+        {
+          "name": "GTA VI Insider",
+          "url": "https://gtaviinsider.com/gta-6-missions-list/"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+        },
+        {
+          "name": "GTA Scoop",
+          "url": "https://gtascoop.com/guides/gta-6-missables/"
         }
       ]
     }

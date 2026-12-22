@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-18",
-  "title": "Guía rápida de GTA VI: fecha, precio, plataformas y tamaño",
-  "description": "Todo lo confirmado de GTA VI en una página: cuándo sale, a qué hora, cuánto cuesta, en qué consolas, cuánto ocupa y si saldrá en PC.",
+  "updated": "2026-12-22",
+  "title": "Guía rápida de GTA 6: precio, plataformas, tamaño y PC",
+  "description": "Lo esencial de GTA 6 en una página: cuánto cuesta, en qué consolas está, cuánto ocupa, a cuántos FPS va, qué nota tiene y si saldrá en PC.",
   "facts": [
     {
       "label": "Lanzamiento",
@@ -9,11 +9,7 @@
     },
     {
       "label": "Crítica",
-      "value": "99 en Metacritic"
-    },
-    {
-      "label": "Hora",
-      "value": "00:00 hora local (desbloqueo por región)"
+      "value": "98 en Metacritic"
     },
     {
       "label": "Plataformas",
@@ -24,7 +20,7 @@
       "value": "79,99 $ estándar · 99,99 $ Ultimate"
     },
     {
-      "label": "Precarga",
+      "label": "Tamaño",
       "value": "≈ 210 GB"
     },
     {
@@ -34,8 +30,8 @@
   ],
   "faq": [
     {
-      "q": "¿Cuándo sale GTA VI?",
-      "a": "El 19 de noviembre de 2026 en PS5 y Xbox Series X|S. Se desbloquea a las 00:00 hora local de cada región.",
+      "q": "¿Cuándo salió GTA 6?",
+      "a": "El 19 de noviembre de 2026 en PS5 y Xbox Series X|S. Ya se puede jugar en todo el mundo.",
       "sources": [
         {
           "name": "Variety",
@@ -45,18 +41,30 @@
     },
     {
       "q": "¿Cuánto dura GTA 6?",
-      "a": "Según el análisis de MeriStation, completar la historia principal (cinco capítulos y 95 misiones) les llevó unas 70 horas. Hacerlo todo puede llevar bastante más.",
+      "a": "Unas 50 horas la historia principal, que tiene cinco capítulos y 91 misiones, según las guías. A MeriStation le llevó unas 70 horas. El 100 % ronda las 200.",
       "sources": [
         {
           "name": "El Demócrata",
           "url": "https://www.democrata.es/cultura/gta-vi-nota-10-analisis-cuanto-dura-historia/"
+        },
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/time-to-beat/"
+        },
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/us-en/gta-6-complete-mission-list"
         }
       ]
     },
     {
       "q": "¿Qué nota tiene GTA 6?",
-      "a": "GTA VI tiene un 99 en Metacritic, la nota media más alta de su historia junto a Zelda: Ocarina of Time, y un 98 en OpenCritic. Medios como IGN, GameSpot, Vandal o MeriStation le dan la nota máxima.",
+      "a": "Tiene un 98 en Metacritic. Salió con un 99 y bajó en diciembre tras una reseña de 7 sobre 10. Medios como IGN, GameSpot, Vandal o MeriStation le dan la nota máxima.",
       "sources": [
+        {
+          "name": "FinChannel",
+          "url": "https://finchannel.com/gta-6-metacritic-score-falls-to-98-after-a-single-mixed-review/144965/gaming/2026/12/"
+        },
         {
           "name": "Bloomberg",
           "url": "https://www.bloomberg.com/news/articles/2026-11-18/-grand-theft-auto-vi-becomes-the-best-reviewed-video-game-ever"
@@ -69,7 +77,7 @@
     },
     {
       "q": "¿Cuánto cuesta GTA VI?",
-      "a": "En EE. UU., 79,99 $ la edición estándar y 99,99 $ la Ultimate. Ambas incluyen como bonus de reserva el Vintage Vice City Pack y un mes de GTA+. El precio en euros puede variar según la tienda.",
+      "a": "En EE. UU., 79,99 $ la edición estándar y 99,99 $ la Ultimate. El precio en euros puede variar según la tienda.",
       "sources": [
         {
           "name": "Variety",
@@ -89,7 +97,7 @@
     },
     {
       "q": "¿Cuánto ocupa GTA VI?",
-      "a": "La precarga ronda los 210 GB en la mayoría de regiones, más el parche obligatorio 1.002.000 (≈1,07 GB en PS5 y ≈2,18 GB en Xbox).",
+      "a": "Unos 210 GB en la mayoría de regiones, más las actualizaciones. Deja espacio libre de sobra antes de instalarlo.",
       "sources": [
         {
           "name": "Kotaku",
@@ -116,22 +124,12 @@
       ]
     },
     {
-      "q": "¿Hay que descargar algo antes de jugar?",
-      "a": "Sí. La actualización 1.002.000, publicada el 13 de noviembre, es obligatoria. Déjala descargada antes del día 19.",
+      "q": "¿Cuál es la última actualización de GTA 6?",
+      "a": "A 22 de diciembre de 2026, la 1.003.001, publicada el 8 de diciembre. En la sección de parches seguimos cada actualización y los problemas abiertos.",
       "sources": [
         {
-          "name": "ComicBook.com",
-          "url": "https://comicbook.com/gaming/news/gta-6-update-patch-notes-1002000/"
-        }
-      ]
-    },
-    {
-      "q": "¿Dónde puedo ver GTA VI en directo el día del lanzamiento?",
-      "a": "YouTube emite 24 horas seguidas desde el 19 de noviembre a las 00:00 hora del Este (06:00 en España peninsular), con más de 30 creadores.",
-      "sources": [
-        {
-          "name": "KeenGamer",
-          "url": "https://www.keengamer.com/articles/news/gta-6-announces-24-hour-youtube-livestream-event-for-launch-day/"
+          "name": "Game Rant",
+          "url": "https://gamerant.com/new-gta-6-updates-slowing-down/"
         }
       ]
     }

@@ -20,7 +20,7 @@ try {
 }
 
 const isoDate = /^\d{4}-\d{2}-\d{2}$/;
-const CATS = ["money", "player", "armor", "ammo", "police", "vehicles", "world", "combat"];
+const CATS = ["money", "player", "armor", "ammo", "police", "vehicles", "world", "combat", "filter"];
 const DIRS = ["U", "D", "L", "R"];
 // Solo trucos oficiales del modo historia: nada de fallos, online, mods ni trampas que rompan normas
 const banned = /\b(glitch(?:es)?|exploit|bug de dinero|money glitch|duplica(?:r|ción)?|dupe|mod ?menu|menú de mods|mods?|hack(?:s|eo)?|trainer|online|gta online|multijugador|multiplayer|modded|cheat engine|jailbreak|torrent|crack)\b/i;
