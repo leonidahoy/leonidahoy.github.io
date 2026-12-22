@@ -207,4 +207,40 @@
     painters.push(paint);
     paint();
   })();
+
+  // ================= Buscador de vehículos =================
+  (function () {
+    var app = document.querySelector("[data-vehicles]");
+    if (!app) return;
+    var q = app.querySelector("[data-vh-q]"), cls = app.querySelector("[data-vh-c]"), sort = app.querySelector("[data-vh-s]");
+    var ul = app.querySelector("[data-vh-list]"), out = app.querySelector("[data-vh-n]"), none = app.querySelector("[data-vh-none]");
+    var norm = function (s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); };
+    var items = Array.prototype.map.call(ul.children, function (li) {
+      return { li: li, c: li.getAttribute("data-c"), p: +li.getAttribute("data-p") || 0, x: norm([].map.call(li.querySelectorAll("h3, .vh__c, dd"), function (e) { return e.textContent; }).join(" ")) };
+    });
+    function filter() {
+      var words = norm(q.value).split(/\s+/).filter(Boolean), n = 0;
+      items.forEach(function (i) {
+        var ok = (!cls.value || i.c === cls.value) && words.every(function (w) { return i.x.indexOf(w) > -1; });
+        i.li.hidden = !ok; if (ok) n++;
+      });
+      out.textContent = n === 1 ? app.getAttribute("data-one") : app.getAttribute("data-count").replace("{n}", n);
+      none.hidden = n > 0;
+    }
+    function order() {
+      var k = sort.value, arr = items.slice();
+      // Sin precio conocido, siempre al final
+      if (k !== "name") arr.sort(function (a, b) { return !a.p || !b.p ? (b.p ? 1 : 0) - (a.p ? 1 : 0) : k === "low" ? a.p - b.p : b.p - a.p; });
+      var f = document.createDocumentFragment();
+      arr.forEach(function (i) { f.appendChild(i.li); });
+      ul.appendChild(f);
+    }
+    var t;
+    q.addEventListener("input", function () { clearTimeout(t); t = setTimeout(filter, 80); });
+    cls.addEventListener("change", filter);
+    sort.addEventListener("change", order);
+    // Al volver atrás, el navegador puede restaurar lo que estaba escrito
+    if (q.value || cls.value) filter();
+    if (sort.value !== "name") order();
+  })();
 })();

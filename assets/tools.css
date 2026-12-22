@@ -53,3 +53,25 @@
 .tr__cup { color: var(--tier); }
 .tr__cup svg { width: 24px; height: 24px; }
 .tr.is-got { border-color: color-mix(in srgb, #2bd47d 55%, transparent); }
+
+/* Buscador de vehículos */
+.vh-app { display: grid; gap: 0.9rem; min-width: 0; }
+.vh-bar { display: grid; gap: 0.6rem; padding: 1rem; border-radius: 16px; background: var(--card-bg); border: 1px solid var(--line-2); }
+.vh-bar label { font-weight: 700; }
+.vh-bar input, .vh-bar select { width: 100%; min-width: 0; min-height: 46px; padding: 0.6rem 0.8rem; border-radius: 12px; border: 1px solid var(--line-2); background: var(--bg-2); color: var(--text); font: 400 1rem var(--font); }
+.vh-sel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+.vh-sel label { display: grid; gap: 0.3rem; font-size: 0.88rem; }
+.vh-n { margin: 0; font-weight: 700; }
+.vh-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.vh { padding: 0.8rem 1rem; border-radius: 14px; background: var(--card-bg); border: 1px solid var(--line); scroll-margin-top: 6rem; content-visibility: auto; contain-intrinsic-size: auto 130px; }
+.vh[hidden] { display: none; }
+.vh__top { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; }
+.vh h3 { margin: 0; font-size: 1.05rem; }
+.vh p { margin: 0; }
+.vh .vh__p { font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.vh__c, .vh__s { color: var(--muted); font-size: 0.88rem; }
+.vh dl { display: grid; gap: 0.2rem; margin: 0.4rem 0 0; }
+.vh dl div { display: flex; flex-wrap: wrap; gap: 0 0.4rem; }
+.vh dt { color: var(--muted); }
+.vh dd { margin: 0; min-width: 0; }
+.vh p.vh__s { margin-top: 0.3rem; }

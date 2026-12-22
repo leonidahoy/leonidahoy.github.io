@@ -533,7 +533,8 @@
      "d": {
       "es": "Modelos base distintos. Con 100 tienes un trofeo.",
       "en": "Different base models. 100 earns a trophy."
-     }
+     },
+      "link": "vehicles"
     },
     {
      "id": "armas",

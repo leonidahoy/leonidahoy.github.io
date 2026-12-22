@@ -3,6 +3,21 @@
 
 export const TOOLS_T = {
   es: {
+    veh: {
+      title: "Vehículos de GTA 6: lista de coches, motos y barcos con su modelo real", h1: "Vehículos de GTA 6", eyebrow: "Buscador",
+      desc: (n) => `Busca entre ${n} vehículos de GTA 6 por nombre, marca o coche real en el que se inspiran. Con el precio de matricularlos y las zonas donde aparecen.`,
+      lead: "Escribe un coche del juego o uno real, como Ferrari o Mustang, y encuentra su equivalente en Leónida.",
+      tile: (n) => `${n} coches, motos, barcos y más, con su modelo real`,
+      label: "Buscar vehículo, marca, coche real o zona", ph: "Ej.: Ferrari, Pegassi, Vice Beach", all: "Todos", type: "Tipo de vehículo",
+      cls: { sport: "Deportivos", muscle: "Muscle y lujo", sedan: "Turismos", suv: "SUV", offroad: "Todoterrenos y pickups", moto: "Motos", bike: "Bicis", work: "Furgonetas y camiones", police: "Emergencias", boat: "Barcos", air: "Aviones y helicópteros", other: "Otros" },
+      sort: "Ordenar", sorts: { name: "Por nombre", low: "Más baratos primero", high: "Más caros primero" },
+      count: "{n} vehículos", one: "1 vehículo", none: "No hay ningún vehículo con esa búsqueda. Prueba con otra palabra o quita el filtro.",
+      real: "Se inspira en", where: "Zonas", price: "Matricularlo", single: "Según una sola fuente",
+      noteT: "De dónde salen estos datos",
+      note: "Son datos de la comunidad, no oficiales. El precio es lo que cuesta matricular el vehículo en el juego y las zonas son donde se ha visto, así que puede aparecer en otras. Cuando falta un dato es porque aún no está comprobado.",
+      credit: "Datos: {a}, con licencia {b}. Los hemos filtrado, agrupado y ordenado.", faqT: "Preguntas frecuentes",
+      faq: (n) => [["¿Cuántos vehículos hay en GTA 6?", `En esta lista hay ${n}, contando variantes especiales de un mismo modelo. Para el 100 % del juego hay que descubrir 200 modelos base.`], ["¿Los coches de GTA 6 son reales?", "No. El juego usa marcas inventadas, pero muchos diseños recuerdan a coches reales. El parecido lo señalan los jugadores: Rockstar no lo confirma."]],
+    },
     kinds: "requisitos completos", of: "de", hideDone: "Ocultar lo completado", next: "¿Qué hago ahora?", nextNone: "No te queda nada pendiente. ¡Enhorabuena!",
     nextLead: "Te falta poco para:", nextStart: "Puedes empezar por:", nextLeft: "te faltan {n}", nextGo: "Ver en la lista",
     trophies: "Trofeos y logros", trophiesSub: "Márcalos uno a uno en la lista de los 55",
@@ -19,6 +34,21 @@ export const TOOLS_T = {
     trNote: "Los nombres son los del juego en inglés. Los requisitos están contrastados en varias guías; en Xbox son los mismos, como logros.",
   },
   en: {
+    veh: {
+      title: "GTA 6 vehicles: list of cars, bikes and boats with their real-life models", h1: "GTA 6 vehicles", eyebrow: "Finder",
+      desc: (n) => `Search ${n} GTA 6 vehicles by name, maker or the real car they're based on. With registration prices and the areas where they show up.`,
+      lead: "Type a car from the game or a real one, like Ferrari or Mustang, and find its match in Leonida.",
+      tile: (n) => `${n} cars, bikes, boats and more, with their real models`,
+      label: "Search by vehicle, maker, real car or area", ph: "E.g. Ferrari, Pegassi, Vice Beach", all: "All", type: "Vehicle type",
+      cls: { sport: "Sports", muscle: "Muscle and luxury", sedan: "Sedans", suv: "SUVs", offroad: "Off-road and pickups", moto: "Motorcycles", bike: "Bicycles", work: "Vans and trucks", police: "Emergency", boat: "Boats", air: "Planes and helicopters", other: "Other" },
+      sort: "Sort", sorts: { name: "By name", low: "Cheapest first", high: "Priciest first" },
+      count: "{n} vehicles", one: "1 vehicle", none: "No vehicles match that search. Try another word or clear the filter.",
+      real: "Based on", where: "Areas", price: "Registration", single: "From a single source",
+      noteT: "Where this data comes from",
+      note: "This is community data, not official. The price is what it costs to register the vehicle in the game, and the areas are where it has been seen, so it may show up elsewhere. When something is missing, it hasn't been checked yet.",
+      credit: "Data: {a}, licensed under {b}. We've filtered, grouped and sorted it.", faqT: "Frequently asked questions",
+      faq: (n) => [["How many vehicles are in GTA 6?", `This list has ${n}, counting special variants of the same model. The game's 100% needs you to discover 200 base models.`], ["Are the cars in GTA 6 real?", "No. The game uses made-up brands, but many designs resemble real cars. Players point out the likeness: Rockstar doesn't confirm it."]],
+    },
     kinds: "requirements complete", of: "of", hideDone: "Hide completed", next: "What should I do next?", nextNone: "Nothing left to do. Congratulations!",
     nextLead: "You're close to:", nextStart: "You could start with:", nextLeft: "{n} to go", nextGo: "See in the list",
     trophies: "Trophies and achievements", trophiesSub: "Tick them off one by one in the list of 55",
@@ -41,7 +71,13 @@ const ID = /^[a-z0-9-]+$/;
 const both = (x) => x?.es && x?.en;
 
 // Comprueba los datos antes de publicar: un error aquí detiene la publicación.
-export const checkTools = (prog, trophies) => {
+export const checkTools = (prog, trophies, vehicles) => {
+  if (!vehicles.source?.url || !vehicles.source?.licenseUrl) throw new Error("content/vehiculos.json: falta la fuente o su licencia (es obligatorio citarla)");
+  const vids = new Set();
+  for (const v of vehicles.items) {
+    if (!ID.test(v.id || "") || vids.has(v.id) || !v.name || !TOOLS_T.es.veh.cls[v.cls] || (v.price !== undefined && !(v.price > 0))) throw new Error(`content/vehiculos.json: revisa «${v.id}»`);
+    vids.add(v.id);
+  }
   const ids = new Set();
   for (const g of prog.groups) {
     if (!ID.test(g.id || "") || !both(g.t)) throw new Error(`content/progreso.json: revisa el grupo «${g.id}»`);
@@ -130,4 +166,26 @@ export const trophiesApp = ({ L, trophies, esc, I, icons, url, sources }) => {
         <p class="muted small" data-tr-none hidden>${esc(X.none)}</p>
       </div>
       <p class="muted small">${esc(X.trNote)}</p>${sources}</section>`;
+};
+
+export const vehiclesApp = ({ L, vehicles, esc }) => {
+  const X = TOOLS_T[L.code].veh;
+  const nf = (n) => new Intl.NumberFormat(L.intl, { useGrouping: "always" }).format(n);
+  const money = (n) => (L.code === "es" ? `${nf(n)} $` : `$${nf(n)}`);
+  const real = (v) => (v.real ? v.real[L.code] || v.real : "");
+  const used = Object.keys(X.cls).filter((c) => vehicles.items.some((v) => v.cls === c));
+  const row = (v) => {
+    const facts = [[X.real, real(v)], [X.where, v.where]].filter(([, t]) => t).map(([k, t]) => `<div><dt>${esc(k)}</dt><dd>${esc(t)}</dd></div>`).join("");
+    return `<li class="vh" id="${esc(v.id)}" data-c="${v.cls}"${v.price ? ` data-p="${v.price}"` : ""}><div class="vh__top"><h3>${esc(v.name)}</h3>${v.price ? `<p class="vh__p"><span class="sr-only">${esc(X.price)}: </span>${money(v.price)}</p>` : ""}</div><p class="vh__c">${esc([X.cls[v.cls], v.maker].filter(Boolean).join(" · "))}</p>${facts ? `<dl>${facts}</dl>` : ""}${v.single ? `<p class="vh__s">${esc(X.single)}</p>` : ""}</li>`;
+  };
+  const S = vehicles.source;
+  const link = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+  return `<div class="vh-app" data-vehicles data-count="${esc(X.count)}" data-one="${esc(X.one)}">
+        <div class="vh-bar"><label for="vh-q">${esc(X.label)}</label><input id="vh-q" type="search" placeholder="${esc(X.ph)}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" data-vh-q>
+        <div class="vh-sel"><label>${esc(X.type)}<select data-vh-c><option value="">${esc(X.all)}</option>${used.map((c) => `<option value="${c}">${esc(X.cls[c])}</option>`).join("")}</select></label><label>${esc(X.sort)}<select data-vh-s>${Object.entries(X.sorts).map(([k, t]) => `<option value="${k}">${esc(t)}</option>`).join("")}</select></label></div></div>
+        <p class="vh-n" role="status" data-vh-n>${esc(X.count.replace("{n}", vehicles.items.length))}</p>
+        <ul class="vh-list" data-vh-list>${vehicles.items.map(row).join("")}</ul>
+        <p class="muted" data-vh-none hidden>${esc(X.none)}</p>
+      </div>
+      <section class="block"><div class="block__head"><h2>${esc(X.noteT)}</h2></div><p>${esc(X.note)}</p><p>${esc(X.credit).replace("{a}", link(S.url, S.name)).replace("{b}", link(S.licenseUrl, S.license))}</p></section>`;
 };

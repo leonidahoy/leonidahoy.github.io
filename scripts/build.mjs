@@ -5,7 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import crypto from "node:crypto";
 import { LOCALES } from "./i18n.mjs";
-import { TOOLS_T, checkTools, progressApp, trophiesApp } from "./tools.mjs";
+import { TOOLS_T, checkTools, progressApp, trophiesApp, vehiclesApp } from "./tools.mjs";
 import { paletteCss, THEME_COLORS, TXT as VISTA, paletteIcon, viewButton, viewSheet, homePalettes } from "./vista.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -202,7 +202,8 @@ const pageInfoLd = (L, key) => {
 };
 const PROG = JSON.parse(fs.readFileSync(path.join(ROOT, "content/progreso.json"), "utf8"));
 const TROPHIES = JSON.parse(fs.readFileSync(path.join(ROOT, "content/trofeos.json"), "utf8"));
-checkTools(PROG, TROPHIES);
+const VEHICLES = JSON.parse(fs.readFileSync(path.join(ROOT, "content/vehiculos.json"), "utf8"));
+checkTools(PROG, TROPHIES, VEHICLES);
 const QUIZ = JSON.parse(fs.readFileSync(path.join(ROOT, "content/quiz.json"), "utf8"));
 const GUIAS = JSON.parse(fs.readFileSync(path.join(ROOT, "content/guias.json"), "utf8")).guides;
 for (const g of GUIAS) for (const k of ["slug", "title", "desc", "h1", "lead", "quick"]) for (const c of ["es", "en"]) if (!g[k]?.[c]) throw new Error(`content/guias.json: a la guía «${g.id}» le falta ${k}.${c}`);
@@ -1549,6 +1550,7 @@ for (const code of ACTIVE) {
         { href: P.finds, ic: findIcon.easter, t: L.t.finds.h1, d: L.t.finds.tileSub(FINDS.items.length) },
         { href: P.clips, ic: tabIcon.community, t: L.t.clips.h1, d: L.t.clips.tileSub(CLIPS.items.length) },
         { href: P.progress, ic: gIcon.trophy, t: L.t.prog.h1, d: L.t.prog.tileSub },
+        { href: P.vehicles, ic: gIcon.car, t: TOOLS_T[code].veh.h1, d: TOOLS_T[code].veh.tile(VEHICLES.items.length) },
         { href: P.quiz, ic: uiIcon.spark, t: L.t.quiz.tile, d: L.t.quiz.tileSub },
         gItem(gi("consejos")), gItem(gi("dinero")), gItem(gi("duracion")), gItem(gi("radio")),
         ...GUIAS.filter((x) => !["consejos", "dinero", "duracion", "radio", "faq", "cronologia", "comparativa"].includes(x.id)).map(gItem),
@@ -1613,6 +1615,7 @@ for (const code of ACTIVE) {
     add("page", L.t.clips.h1, L.t.clips.desc, P.clips, null, "videos youtube tiktok shorts");
     add("page", L.t.quiz.h1, L.t.quiz.desc, P.quiz, null, "test quiz trivial preguntas");
     add("page", L.t.prog.h1, L.t.prog.desc, P.progress, null, "100 % completar progreso contador trofeos cartas escaneos carreras drones platino");
+    add("page", TOOLS_T[code].veh.h1, TOOLS_T[code].veh.desc(VEHICLES.items.length), P.vehicles, VEHICLES.updated, "coches cars motos bikes barcos boats aviones helicópteros vehicles lista list modelo real precio price Ferrari Lamborghini Mustang Porsche BMW");
     for (const t of TROPHIES.items) if (!t.hidden) add("guide", t.name, `${TOOLS_T[code].tiers[t.tier]} · ${t.t[code]}`, `${P.guideItem(GUIAS.find((g) => g.id === "trofeos").slug[code])}#t-${t.id}`, null, `${TOOLS_T[code].trophies}`);
     for (const c of CLIPS.items) add("clip", c.title, `${c.author} · ${PLATFORM[c.platform]} · ${c.note?.[code] || c.note?.es || ""}`, `${P.clips}#clip-${c.id}`, c.date, L.t.clips.cats[c.cat] || "");
     for (const f of FINDS.items) add("find", f.title[code] || f.title.es, f.text[code] || f.text.es, `${P.finds}#${f.id}`, f.date, L.t.finds.cats[f.cat] || "");
@@ -1643,7 +1646,7 @@ for (const code of ACTIVE) {
   // Mi 100 %: contador de progreso personal (se guarda en el dispositivo)
   {
     const T = L.t.prog;
-    const linkOf = (k) => (k && k.startsWith("g:") ? (GUIAS.find((g) => g.id === k.slice(2)) ? P.guideItem(GUIAS.find((g) => g.id === k.slice(2)).slug[code]) : "") : "");
+    const linkOf = (k) => k === "vehicles" ? P.vehicles : (k && k.startsWith("g:") ? (GUIAS.find((g) => g.id === k.slice(2)) ? P.guideItem(GUIAS.find((g) => g.id === k.slice(2)).slug[code]) : "") : "");
     write(
       P.progress,
       layout(L, {
@@ -1668,6 +1671,39 @@ for (const code of ACTIVE) {
       })
     );
     sitemap.push(["progress", P.progress, PROG.updated, "weekly", "0.7"]);
+  }
+
+  // Buscador de vehículos
+  {
+    const T = TOOLS_T[code].veh;
+    const n = VEHICLES.items.length;
+    const faq = T.faq(n);
+    write(
+      P.vehicles,
+      layout(L, {
+        title: T.title,
+        description: T.desc(n),
+        key: "vehicles",
+        tools: true,
+        active: "guide",
+        jsonLd: [
+          crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.vehicles]]),
+          { "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+        ],
+        body: `
+  <section class="page-head page-head--guide"><div class="wrap"><p class="eyebrow">${esc(T.eyebrow)}</p><h1>${esc(T.h1)}</h1><p class="lead-text">${esc(T.lead)}</p></div></section>
+  <div class="wrap layout">
+    <div class="col-main">
+      ${vehiclesApp({ L, vehicles: VEHICLES, esc })}
+      <section class="block"><div class="block__head"><h2>${esc(T.faqT)}</h2></div><div class="faq">${faq.map(([q, a], i) => `<details${i < 1 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div></section>
+      <p class="muted small">${esc(L.t.gd.updated(fmtDate(L, VEHICLES.updated, { day: "numeric", month: "long", year: "numeric" })))}</p>
+      ${adUnit(L, "bottom")}
+    </div>
+    <aside class="col-side">${sideCards(L)}</aside>
+  </div>`,
+      })
+    );
+    sitemap.push(["vehicles", P.vehicles, VEHICLES.updated, "weekly", "0.9"]);
   }
 
   // Test: ¿cuánto sabes de GTA 6?

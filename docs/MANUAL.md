@@ -116,6 +116,7 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - **«Mi 100 %»** (`/progreso-gta-6/`, `/en/gta-6-progress/`): los 35 requisitos que pide el juego para el 100 %, por grupos, con botones de sumar y restar, «¿Qué hago ahora?» y «Ocultar lo completado». Se guarda en el dispositivo. Los datos están en `content/progreso.json` (`goal` = lo que pide el 100 %, `max` = lo que hay en el juego): no cambies los `id`.
 - **Lista de los 55 trofeos** (dentro de la guía de trofeos): cada uno se marca al conseguirlo, y los 28 ocultos salen tapados. Los datos están en `content/trofeos.json`: no cambies los `id`.
 - **Pasar a otro dispositivo:** un enlace lleva el progreso, los trofeos y los secretos marcados a otro móvil o a la app instalada. Va detrás de `#`, así que no llega a ningún servidor.
+- **Buscador de vehículos** (`/vehiculos-gta-6/`, `/en/gta-6-vehicles/`): nombre, marca, coche real en el que se inspira, precio de matrícula y zonas. Los datos son de Leonida Bay (CC BY 4.0) y la licencia obliga a mantener el crédito de la página. Para actualizarlos: `node scripts/update-vehiculos.mjs`, que se detiene si cambia la licencia.
 - El código de estas herramientas está en `scripts/tools.mjs`, `assets/tools.js` y `assets/tools.css`, que solo se cargan en sus páginas.
 - **Guías nuevas:** «GTA 6 Online: cuándo sale» (con etiquetas Confirmado / Sin anunciar / Rumor), «Trofeos y logros» y «Coleccionables y 100 %».
 - En la portada, «Mi 100 %» y el test aparecen como dos accesos destacados bajo las tarjetas.
