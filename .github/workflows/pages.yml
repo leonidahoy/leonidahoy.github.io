@@ -39,7 +39,7 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           CLIPS_VERIFY: "1"
       - name: Minificar CSS y JS
-        run: npx --yes esbuild@0.25.0 _site/assets/app.js _site/assets/styles.css --minify --outdir=_site/assets --allow-overwrite --log-level=warning
+        run: npx --yes esbuild@0.25.0 _site/assets/app.js _site/assets/tools.js _site/assets/styles.css _site/assets/tools.css --minify --outdir=_site/assets --allow-overwrite --log-level=warning
       - name: Publicar en gh-pages
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

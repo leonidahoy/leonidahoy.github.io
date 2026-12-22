@@ -5,6 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import crypto from "node:crypto";
 import { LOCALES } from "./i18n.mjs";
+import { TOOLS_T, checkTools, progressApp, trophiesApp, vehiclesApp } from "./tools.mjs";
 import { paletteCss, THEME_COLORS, TXT as VISTA, paletteIcon, viewButton, viewSheet, homePalettes } from "./vista.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -27,7 +28,10 @@ const assetVer = (f) => crypto.createHash("sha1").update(fs.readFileSync(path.jo
 const CSS = fs.readFileSync(path.join(ROOT, "assets/styles.css"), "utf8") + paletteCss();
 const CSS_V = crypto.createHash("sha1").update(CSS).digest("hex").slice(0, 8);
 const JS_V = assetVer("app.js");
-const FONTS_V = assetVer("fonts.css");
+const TOOLS_CSS_V = assetVer("tools.css");
+const TOOLS_JS_V = assetVer("tools.js");
+// Las fuentes van en el propio HTML: una petición menos antes de pintar la página
+const FONTS_CSS = fs.readFileSync(path.join(ROOT, "assets/fonts.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s+/g, " ").replace(/ ?([{}:;,]) ?/g, "$1").trim();
 
 // ---------- utilidades ----------
 const esc = (s = "") =>
@@ -197,7 +201,9 @@ const pageInfoLd = (L, key) => {
   return faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", inLanguage: L.code, mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] : [];
 };
 const PROG = JSON.parse(fs.readFileSync(path.join(ROOT, "content/progreso.json"), "utf8"));
-for (const it of PROG.items) { if (!/^[a-z0-9-]+$/.test(it.id || "") || !["check", "count"].includes(it.kind) || (it.kind === "count" && !(Number.isInteger(it.max) && it.max > 0)) || !it.t?.es || !it.t?.en || !it.d?.es || !it.d?.en) throw new Error(`content/progreso.json: revisa «${it.id}» (id, kind check|count, max entero, t y d en es/en)`); }
+const TROPHIES = JSON.parse(fs.readFileSync(path.join(ROOT, "content/trofeos.json"), "utf8"));
+const VEHICLES = JSON.parse(fs.readFileSync(path.join(ROOT, "content/vehiculos.json"), "utf8"));
+checkTools(PROG, TROPHIES, VEHICLES);
 const QUIZ = JSON.parse(fs.readFileSync(path.join(ROOT, "content/quiz.json"), "utf8"));
 const GUIAS = JSON.parse(fs.readFileSync(path.join(ROOT, "content/guias.json"), "utf8")).guides;
 for (const g of GUIAS) for (const k of ["slug", "title", "desc", "h1", "lead", "quick"]) for (const c of ["es", "en"]) if (!g[k]?.[c]) throw new Error(`content/guias.json: a la guía «${g.id}» le falta ${k}.${c}`);
@@ -563,7 +569,7 @@ const articleLd = (L, j, url, image) => ({
   publisher,
   about: { "@type": "VideoGame", name: "Grand Theft Auto VI", alternateName: ["GTA 6", "GTA VI"] },
 });
-const layout = (L, { title, description, key, body, active, type = "website", jsonLd = [], published, noindex = false }) => {
+const layout = (L, { title, description, key, body, active, type = "website", jsonLd = [], published, noindex = false, tools = false }) => {
   body = visibleCrumbs(L, jsonLd, body);
   const alts = counterparts(key);
   const pathName = alts[L.code];
@@ -621,9 +627,11 @@ ${type === "article" && modified ? `<meta property="article:modified_time" conte
 <link rel="alternate" type="application/rss+xml" title="${esc(cfg.name)} (${L.label})" href="${u(L.paths.feed)}">
 <link rel="preload" href="${u("/assets/fonts/inter-latin.woff2")}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${u("/assets/fonts/anton-latin.woff2")}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${u("/assets/fonts.css")}?v=${FONTS_V}">
+<style>${FONTS_CSS.replace(/url\(fonts\//g, `url(${u("/assets/fonts/")}`)}</style>
 <script>(function(){var r=document.documentElement,t=null;r.className+=" js";try{var d=sessionStorage.getItem("lh-vt");if(d){r.className+=" vt-"+d;sessionStorage.removeItem("lh-vt")}}catch(e){}try{if(Date.now()>=new Date("${esc(cfg.launchDate)}").getTime())r.className+=" launched"}catch(e){}try{if(localStorage.getItem("lh-aud")==="nuevos")r.setAttribute("data-reader","nuevos");localStorage.removeItem("lh-theme");t=localStorage.getItem("lh-tema")}catch(e){}var y=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";if(t!=="light"&&t!=="dark")t=null;if(t)r.setAttribute("data-theme",t);var n=t||y,c=${JSON.stringify(THEME_COLORS)},p="neon";r.setAttribute("data-theme-now",n);try{var o=JSON.parse(localStorage.getItem("lh-vista")||"{}"),k={p:"palette",s:"size",l:"layout",r:"read",c:"contrast",m:"motion"};for(var q in k)if(/^[a-z]{1,12}$/.test(o[q]||""))r.setAttribute("data-"+k[q],o[q]);if(c[o.p])p=o.p}catch(e){}var m=document.querySelector("[data-theme-color]");if(m)m.setAttribute("content",c[p][n==="light"?0:1]);try{if(sessionStorage.getItem("lh-seen"))r.className+=" warm";sessionStorage.setItem("lh-seen","1")}catch(e){}addEventListener("pagereveal",function(e){var v=e.viewTransition;if(!v)return;try{var a=window.navigation&&navigation.activation;if(a&&a.navigationType==="traverse"&&a.from&&a.entry&&!/vt-/.test(r.className))r.classList.add(a.from.index>a.entry.index?"vt-prev":"vt-next")}catch(x){}var f=function(){r.classList.remove("vt-next","vt-prev")};v.ready.catch(f);v.finished.then(f,f)})})()</script>
 <link rel="stylesheet" href="${u("/assets/styles.css")}?v=${CSS_V}">
+${tools ? `<link rel="stylesheet" href="${u("/assets/tools.css")}?v=${TOOLS_CSS_V}">
+<script src="${u("/assets/tools.js")}?v=${TOOLS_JS_V}" defer></script>` : ""}
 ${ADS ? `<meta name="google-adsense-account" content="${esc(ADS)}">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS)}" crossorigin="anonymous"></script>` : ""}
 ${GA ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(GA)}"></script>
@@ -1526,6 +1534,7 @@ for (const code of ACTIVE) {
           title: g.title[code],
           description: g.desc[code],
           key: `g:${g.id}`,
+          tools: g.id === "trofeos",
           active: "guide",
           type: "article",
           jsonLd: [
@@ -1538,6 +1547,7 @@ for (const code of ACTIVE) {
   <div class="wrap layout">
     <div class="col-main">
       <div class="quick"><span class="quick__ic" aria-hidden="true">${gIcon[g.icon] || gIcon.tips}</span><div><b>${esc(G.quick)}</b><p>${esc(g.quick[code])}</p></div></div>
+      ${g.id === "trofeos" ? trophiesApp({ L, trophies: TROPHIES, esc, I, icons: { g: gIcon, ui: uiIcon, share: tabIcon.share }, url: abs(href), sources: sourcesHtml(L, TROPHIES.sources) }) : ""}
       ${g.sections.map(section).join("")}
       ${g.note ? `<aside class="callout callout--warn"><p>⚠︎ ${esc(g.note[code])}</p></aside>` : ""}
       ${adUnit(L, "bottom")}
@@ -1561,6 +1571,7 @@ for (const code of ACTIVE) {
         { href: P.finds, ic: findIcon.easter, t: L.t.finds.h1, d: L.t.finds.tileSub(FINDS.items.length) },
         { href: P.clips, ic: tabIcon.community, t: L.t.clips.h1, d: L.t.clips.tileSub(CLIPS.items.length) },
         { href: P.progress, ic: gIcon.trophy, t: L.t.prog.h1, d: L.t.prog.tileSub },
+        { href: P.vehicles, ic: gIcon.car, t: TOOLS_T[code].veh.h1, d: TOOLS_T[code].veh.tile(VEHICLES.items.length) },
         { href: P.quiz, ic: uiIcon.spark, t: L.t.quiz.tile, d: L.t.quiz.tileSub },
         gItem(gi("navidad")), gItem(gi("coches")), gItem(gi("misiones")), gItem(gi("consejos")), gItem(gi("dinero")), gItem(gi("duracion")), gItem(gi("radio")),
         ...GUIAS.filter((x) => !["navidad", "coches", "misiones", "consejos", "dinero", "duracion", "radio", "faq", "cronologia", "comparativa"].includes(x.id)).map(gItem),
@@ -1625,6 +1636,8 @@ for (const code of ACTIVE) {
     add("page", L.t.clips.h1, L.t.clips.desc, P.clips, null, "videos youtube tiktok shorts");
     add("page", L.t.quiz.h1, L.t.quiz.desc, P.quiz, null, "test quiz trivial preguntas");
     add("page", L.t.prog.h1, L.t.prog.desc, P.progress, null, "100 % completar progreso contador trofeos cartas escaneos carreras drones platino");
+    add("page", TOOLS_T[code].veh.h1, TOOLS_T[code].veh.desc(VEHICLES.items.length), P.vehicles, VEHICLES.updated, "coches cars motos bikes barcos boats aviones helicópteros vehicles lista list modelo real precio price Ferrari Lamborghini Mustang Porsche BMW");
+    for (const t of TROPHIES.items) if (!t.hidden) add("guide", t.name, `${TOOLS_T[code].tiers[t.tier]} · ${t.t[code]}`, `${P.guideItem(GUIAS.find((g) => g.id === "trofeos").slug[code])}#t-${t.id}`, null, `${TOOLS_T[code].trophies}`);
     for (const c of CLIPS.items) add("clip", c.title, `${c.author} · ${PLATFORM[c.platform]} · ${c.note?.[code] || c.note?.es || ""}`, `${P.clips}#clip-${c.id}`, c.date, L.t.clips.cats[c.cat] || "");
     for (const f of FINDS.items) add("find", f.title[code] || f.title.es, f.text[code] || f.text.es, `${P.finds}#${f.id}`, f.date, L.t.finds.cats[f.cat] || "");
     for (const e of PATCHES.entries) add("patch", e.title[code] || e.title.es, e.text[code] || e.text.es, `${P.patches}#${e.id}`, e.date);
@@ -1654,42 +1667,21 @@ for (const code of ACTIVE) {
   // Mi 100 %: contador de progreso personal (se guarda en el dispositivo)
   {
     const T = L.t.prog;
-    const linkOf = (k) => (k && k.startsWith("g:") ? (GUIAS.find((g) => g.id === k.slice(2)) ? P.guideItem(GUIAS.find((g) => g.id === k.slice(2)).slug[code]) : "") : "");
-    const row = (it) => {
-      const max = it.goal || it.max || 1;
-      const lk = linkOf(it.link);
-      return `<li class="pg" data-pg="${esc(it.id)}" data-kind="${it.kind}" data-max="${it.max || 1}" data-goal="${max}">
-        <span class="pg__ic" aria-hidden="true">${gIcon[it.ic] || gIcon.map}</span>
-        <div class="pg__body">
-          <div class="pg__top"><h3>${esc(it.t[code])}</h3>${lk ? `<a class="pg__guide" href="${u(lk)}">${esc(T.guide)}</a>` : ""}</div>
-          <p class="pg__d">${esc(it.d[code])}</p>
-          ${
-            it.kind === "check"
-              ? `<button type="button" class="pg__check" data-pg-check aria-pressed="false" data-on="${esc(T.done)}" data-off="${esc(T.todo)}">${I(uiIcon.check)}<span>${esc(T.todo)}</span></button>`
-              : `<div class="pg__ctl"><button type="button" class="pg__btn" data-pg-step="-1" aria-label="${esc(T.minus)}">−</button><label class="pg__val"><input type="number" inputmode="numeric" min="0" max="${it.max}" value="0" data-pg-input aria-label="${esc(T.edit)}: ${esc(it.t[code])}"><span>/ ${it.goal ? `${it.goal} (${it.max})` : it.max}</span></label><button type="button" class="pg__btn" data-pg-step="1" aria-label="${esc(T.plus)}">+</button></div>
-          <div class="pg__bar"><span style="width:0%"></span></div>`
-          }
-        </div>
-      </li>`;
-    };
+    const linkOf = (k) => k === "vehicles" ? P.vehicles : (k && k.startsWith("g:") ? (GUIAS.find((g) => g.id === k.slice(2)) ? P.guideItem(GUIAS.find((g) => g.id === k.slice(2)).slug[code]) : "") : "");
     write(
       P.progress,
       layout(L, {
         title: T.title,
         description: T.desc,
         key: "progress",
+        tools: true,
         active: "guide",
         jsonLd: [crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.progress]]), ...pageInfoLd(L, "progress")],
         body: `
   <section class="page-head page-head--progress"><div class="wrap"><p class="eyebrow">${esc(T.eyebrow)}</p><h1>${esc(T.h1)}</h1><p class="lead-text">${esc(T.lead)}</p></div></section>
   <div class="wrap layout">
     <div class="col-main">
-      <div class="progress-app" data-progress-app data-ask="${esc(T.resetAsk)}">
-        <div class="pg-total"><div class="score-ring pg-total__ring" style="--p:0"><b data-pg-total>0</b><small>%</small></div><div><h2>${esc(T.total)}</h2><p class="muted small">${I(bookmarkSvg)} ${esc(T.saved)}</p></div></div>
-        <ul class="pg-list">${PROG.items.map(row).join("")}</ul>
-        <a class="pg-finds" href="${u(P.finds)}" data-pg-finds="${esc(FINDS.items.map((f) => f.id).join(" "))}"><span class="pg__ic" aria-hidden="true">${findIcon.easter}</span><span class="pg-finds__t"><b>${esc(T.findsTitle)}</b><small>${esc(T.findsSub)}</small></span><span class="pg-finds__n"><b data-pg-finds-n>0</b> / ${FINDS.items.length}</span></a>
-        <button type="button" class="btn btn--ghost pg-reset" data-pg-reset>${esc(T.reset)}</button>
-      </div>
+      ${progressApp({ L, T, prog: PROG, trophies: TROPHIES, finds: FINDS.items.map((f) => f.id), esc, u, I, icons: { g: gIcon, ui: uiIcon, find: findIcon, bookmark: bookmarkSvg }, linkOf, trophiesUrl: linkOf("g:trofeos") + "#trofeos", shareUrl: abs(P.progress) })}
       <p class="muted small">${esc(T.note)}</p>
       ${pageInfo(L, "progress")}
       ${sourcesHtml(L, PROG.sources)}
@@ -1700,6 +1692,39 @@ for (const code of ACTIVE) {
       })
     );
     sitemap.push(["progress", P.progress, PROG.updated, "weekly", "0.7"]);
+  }
+
+  // Buscador de vehículos
+  {
+    const T = TOOLS_T[code].veh;
+    const n = VEHICLES.items.length;
+    const faq = T.faq(n);
+    write(
+      P.vehicles,
+      layout(L, {
+        title: T.title,
+        description: T.desc(n),
+        key: "vehicles",
+        tools: true,
+        active: "guide",
+        jsonLd: [
+          crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.vehicles]]),
+          { "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+        ],
+        body: `
+  <section class="page-head page-head--guide"><div class="wrap"><p class="eyebrow">${esc(T.eyebrow)}</p><h1>${esc(T.h1)}</h1><p class="lead-text">${esc(T.lead)}</p></div></section>
+  <div class="wrap layout">
+    <div class="col-main">
+      ${vehiclesApp({ L, vehicles: VEHICLES, esc })}
+      <section class="block"><div class="block__head"><h2>${esc(T.faqT)}</h2></div><div class="faq">${faq.map(([q, a], i) => `<details${i < 1 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div></section>
+      <p class="muted small">${esc(L.t.gd.updated(fmtDate(L, VEHICLES.updated, { day: "numeric", month: "long", year: "numeric" })))}</p>
+      ${adUnit(L, "bottom")}
+    </div>
+    <aside class="col-side">${sideCards(L)}</aside>
+  </div>`,
+      })
+    );
+    sitemap.push(["vehicles", P.vehicles, VEHICLES.updated, "weekly", "0.9"]);
   }
 
   // Test: ¿cuánto sabes de GTA 6?
@@ -2057,7 +2082,7 @@ write("version.json", JSON.stringify({ build: BUILD_ID, time: BUILD_TIME }) + "\
 {
   const core = [
     u("/"), ...ACTIVE.filter((c) => c !== "es").map((c) => u(LOCALES[c].paths.home)), u("/offline.html"),
-    `${u("/assets/styles.css")}?v=${CSS_V}`, `${u("/assets/app.js")}?v=${JS_V}`, `${u("/assets/fonts.css")}?v=${FONTS_V}`,
+    `${u("/assets/styles.css")}?v=${CSS_V}`, `${u("/assets/app.js")}?v=${JS_V}`,
     u("/assets/fonts/inter-latin.woff2"), u("/assets/fonts/anton-latin.woff2"), u("/assets/fonts/yellowtail-latin.woff2"),
     u("/assets/favicon.svg"), u("/assets/icon-192.png"), u("/assets/icon-maskable-192.png"),
   ];
