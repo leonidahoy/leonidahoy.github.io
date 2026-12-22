@@ -7,7 +7,8 @@
     del: function (k) { try { localStorage.removeItem(k); } catch (e) {} },
   };
 
-  var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var sysReduced = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  var reduced = sysReduced || document.documentElement.getAttribute("data-motion") === "off"; // sistema o ajuste «Sin animaciones»
 
   // Cuenta atrás (hora local del visitante: GTA VI se desbloquea a las 00:00 locales)
   var pad = function (n) { return String(n).padStart(2, "0"); };
@@ -60,12 +61,19 @@
   }
 
   // Modo claro / oscuro: por defecto, el del sistema (móvil u ordenador).
-  // El botón lo cambia; si eliges el mismo que tiene el sistema, o el sistema cambia
-  // (p. ej. modo oscuro automático al anochecer), la web vuelve a seguir al sistema.
+  // El botón lo cambia; si eliges el mismo que tiene el sistema, la web vuelve a seguir al sistema.
+  // En el panel de ajustes se puede fijar claro u oscuro, y entonces se respeta aunque el sistema cambie.
   var root = document.documentElement;
   var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
   var themeBtns = document.querySelectorAll("[data-theme-toggle]");
   var themeMeta = document.querySelector("[data-theme-color]");
+  var themeColors = {};
+  try { themeColors = JSON.parse(document.body.getAttribute("data-colors")) || {}; } catch (e) {}
+  function setMode(m) { // "light", "dark" o "auto" (seguir al sistema)
+    if (m === "light" || m === "dark") { root.setAttribute("data-theme", m); store.set("lh-tema", m); }
+    else { root.removeAttribute("data-theme"); store.del("lh-tema"); }
+    syncTheme();
+  }
   function systemTheme() { return mq && mq.matches ? "light" : "dark"; }
   function effectiveTheme() {
     var t = root.getAttribute("data-theme");
@@ -74,16 +82,15 @@
   function syncTheme() {
     var now = effectiveTheme();
     root.setAttribute("data-theme-now", now);
-    if (themeMeta) themeMeta.setAttribute("content", now === "light" ? "#fff6fb" : "#0b0618");
+    var c = themeColors[root.getAttribute("data-palette")] || themeColors.neon;
+    if (themeMeta && c) themeMeta.setAttribute("content", c[now === "light" ? 0 : 1]);
     themeBtns.forEach(function (b) { var l = b.getAttribute(now === "dark" ? "data-to-light" : "data-to-dark"); if (l) b.setAttribute("aria-label", l); });
   }
   themeBtns.forEach(function (b) {
     b.addEventListener("click", function () {
       var next = effectiveTheme() === "dark" ? "light" : "dark";
       var apply = function () {
-        if (next === systemTheme()) { root.removeAttribute("data-theme"); store.del("lh-tema"); }
-        else { root.setAttribute("data-theme", next); store.set("lh-tema", next); }
-        syncTheme();
+        setMode(next === systemTheme() ? "auto" : next);
       };
       if (document.startViewTransition && !reduced) {
         var r = b.getBoundingClientRect();
@@ -96,8 +103,7 @@
     });
   });
   if (mq) {
-    var onSys = function () { root.removeAttribute("data-theme"); store.del("lh-tema"); syncTheme(); };
-    if (mq.addEventListener) mq.addEventListener("change", onSys); else if (mq.addListener) mq.addListener(onSys);
+    if (mq.addEventListener) mq.addEventListener("change", syncTheme); else if (mq.addListener) mq.addListener(syncTheme);
   }
   syncTheme();
   // Al volver a la app (iPhone/Android) el sistema puede haber cambiado de modo mientras tanto
@@ -641,11 +647,14 @@
         else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
       }
     });
-    // Arrastrar el panel hacia abajo para cerrarlo, como en una app
-    var panel = sheet.querySelector(".sheet__panel"), sy = 0, sdy = 0, sdrag = false;
+    dragToClose(sheet.querySelector(".sheet__panel"), function () { closeSheet(true); });
+  }
+  // Arrastrar un panel hacia abajo para cerrarlo, como en una app
+  function dragToClose(panel, close) {
+    var sy = 0, sdy = 0, sdrag = false;
     panel.addEventListener("touchstart", function (e) { if (panel.scrollTop > 0 || e.touches.length !== 1) return; sdrag = true; sy = e.touches[0].clientY; sdy = 0; panel.style.transition = "none"; }, { passive: true });
     panel.addEventListener("touchmove", function (e) { if (!sdrag) return; sdy = Math.max(0, e.touches[0].clientY - sy); panel.style.transform = "translateY(" + sdy + "px)"; }, { passive: true });
-    var sEnd = function () { if (!sdrag) return; sdrag = false; panel.style.transition = ""; if (sdy > 90) closeSheet(true); else panel.style.transform = ""; };
+    var sEnd = function () { if (!sdrag) return; sdrag = false; panel.style.transition = ""; if (sdy > 90) close(); else panel.style.transform = ""; };
     panel.addEventListener("touchend", sEnd, { passive: true });
     panel.addEventListener("touchcancel", sEnd, { passive: true });
   }
@@ -673,7 +682,7 @@
     var tryOpen = function () {
       // no interrumpir mientras se lee un aviso o se está escribiendo
       var a = document.activeElement;
-      if ((a && /INPUT|TEXTAREA|SELECT/.test(a.tagName)) || document.hidden) { if (++tries < 6) setTimeout(tryOpen, 4000); return; }
+      if ((a && /INPUT|TEXTAREA|SELECT/.test(a.tagName)) || document.hidden || root.classList.contains("sheet-lock")) { if (++tries < 6) setTimeout(tryOpen, 4000); return; }
       openSheet(false);
     };
     setTimeout(tryOpen, pv >= 2 ? 2500 : 7000);
@@ -714,7 +723,7 @@
       buzz();
       if (i === cur && samePath(a)) { // tocar la pestaña activa = volver arriba
         e.preventDefault();
-        window.scrollTo({ top: 0, behavior: mqm("(prefers-reduced-motion: reduce)") ? "auto" : "smooth" });
+        window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" });
         return;
       }
       if (cur >= 0 && i !== cur) { e.preventDefault(); goTab(i, i > cur ? "next" : "prev"); }
@@ -787,7 +796,7 @@
     };
     window.addEventListener("touchstart", function (e) {
       active = false; lock = 0; dx = 0; side = 0; swTo = -1; // cada gesto empieza de cero (forma y flecha del indicador)
-      if (e.touches.length !== 1 || sheetOpen || window.innerWidth >= 860) return;
+      if (e.touches.length !== 1 || sheetOpen || root.classList.contains("sheet-lock") || window.innerWidth >= 860) return;
       var t = e.touches[0];
       if (t.clientX < EDGE || t.clientX > window.innerWidth - EDGE) return; // bordes: gesto «atrás» del sistema
       if (scrollsX(e.target)) return;
@@ -1204,6 +1213,104 @@
       if (((e.key === "/" && !typing) || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k")) && (!box || box.hidden)) { e.preventDefault(); open(); }
     });
     window.addEventListener("pageshow", function (e) { if (e.persisted) close(); });
+  })();
+
+  // --- Temas de color y ajustes de vista ---
+  (function () {
+    var KEY = "lh-vista";
+    var ATTR = { p: "palette", s: "size", l: "layout", r: "read", c: "contrast", m: "motion" };
+    var DEF = { p: "neon", s: "m", l: "cards", r: "", c: "", m: "" };
+    var tpl = document.querySelector("[data-view-tpl]"), openers = document.querySelectorAll("[data-view-open]"), pals = document.querySelectorAll("[data-pal]");
+    var view = null, isOpen = false, last = null, hideT = 0, v = {};
+    function read() { try { v = JSON.parse(store.get(KEY) || "{}") || {}; } catch (e) { v = {}; } }
+    function get(k) { return v[k] || DEF[k]; }
+    function apply() {
+      Object.keys(ATTR).forEach(function (k) {
+        if (v[k]) root.setAttribute("data-" + ATTR[k], v[k]); else root.removeAttribute("data-" + ATTR[k]);
+      });
+      reduced = sysReduced || v.m === "off";
+      syncTheme();
+      paint();
+    }
+    function paint() {
+      pals.forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-pal") === get("p"))); });
+      if (!view) return;
+      view.querySelectorAll("input").forEach(function (i) {
+        var k = i.name.slice(2), val = k === "mode" ? root.getAttribute("data-theme") || "auto" : get(k);
+        i.checked = i.value === val;
+        if (k === "m" && sysReduced) { i.checked = true; i.disabled = true; } // ya lo pide el sistema
+      });
+    }
+    function set(k, val) {
+      if (!val || val === DEF[k]) delete v[k]; else v[k] = val;
+      if (Object.keys(v).length) store.set(KEY, JSON.stringify(v)); else store.del(KEY);
+      apply();
+    }
+    function build() {
+      view = tpl.content.firstElementChild.cloneNode(true);
+      document.body.appendChild(view);
+      view.addEventListener("change", function (e) {
+        var i = e.target, k = i.name.slice(2);
+        buzz();
+        if (k === "mode") { setMode(i.value); paint(); }
+        else set(k, i.type === "checkbox" && !i.checked ? "" : i.value);
+      });
+      view.addEventListener("click", function (e) {
+        if (e.target.closest("[data-view-close]")) close();
+        else if (e.target.closest("[data-view-reset]")) { v = {}; store.del(KEY); setMode("auto"); apply(); }
+      });
+      dragToClose(view.querySelector(".sheet__panel"), close);
+    }
+    function open() {
+      if (isOpen) return;
+      if (!view) build();
+      clearTimeout(hideT);
+      paint();
+      isOpen = true; last = document.activeElement;
+      view.hidden = false;
+      root.classList.add("sheet-lock");
+      store.set("lh-vista-ok", "1");
+      openers.forEach(function (b) { b.classList.remove("is-new"); });
+      requestAnimationFrame(function () { requestAnimationFrame(function () { if (isOpen) view.classList.add("is-open"); }); });
+      setTimeout(function () { try { view.querySelector(".sheet__panel").focus({ preventScroll: true }); } catch (e) {} }, 60);
+    }
+    function close() {
+      if (!isOpen) return;
+      isOpen = false;
+      view.classList.remove("is-open");
+      view.querySelector(".sheet__panel").style.transform = "";
+      root.classList.remove("sheet-lock");
+      hideT = setTimeout(function () { view.hidden = true; }, 420);
+      try { if (last && last.focus) last.focus({ preventScroll: true }); } catch (e) {}
+    }
+    if (!tpl || !tpl.content) return;
+    read(); paint();
+    openers.forEach(function (b) {
+      if (b.classList.contains("view-btn") && !store.get("lh-vista-ok")) b.classList.add("is-new");
+      b.addEventListener("click", function () { buzz(); open(); });
+    });
+    pals.forEach(function (b) { b.addEventListener("click", function () { buzz(); set("p", b.getAttribute("data-pal")); }); });
+    document.addEventListener("keydown", function (e) {
+      if (!isOpen) return;
+      if (e.key === "Escape") { close(); return; }
+      if (e.key !== "Tab") return;
+      // el foco no se escapa del panel (de cada grupo de opciones solo cuenta la marcada)
+      var f = Array.prototype.filter.call(view.querySelectorAll("button,input"), function (x) { return !x.disabled && (x.type !== "radio" || x.checked); });
+      var a = document.activeElement;
+      if (e.shiftKey && (a === f[0] || !view.contains(a) || a.classList.contains("sheet__panel"))) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && (a === f[f.length - 1] || !view.contains(a))) { e.preventDefault(); f[0].focus(); }
+    });
+    // Otra pestaña cambió algo, o se vuelve atrás a una página guardada en memoria
+    window.addEventListener("storage", function (e) { if (e.key === KEY || e.key === "lh-tema") { read(); apply(); } });
+    function refresh() {
+      read();
+      var t = store.get("lh-tema");
+      if (t === "light" || t === "dark") root.setAttribute("data-theme", t); else root.removeAttribute("data-theme");
+      apply();
+    }
+    window.addEventListener("pageshow", function (e) { if (e.persisted) { close(); refresh(); } });
+    // Página preparada de antemano: pudo cargarse antes del último cambio de tema
+    if (document.prerendering) document.addEventListener("prerenderingchange", refresh, { once: true });
   })();
 
   // AdSense: activa cada bloque manual presente en la página

@@ -6,6 +6,7 @@ import { fileURLToPath } from "node:url";
 import crypto from "node:crypto";
 import { LOCALES } from "./i18n.mjs";
 import { TOOLS_T, checkTools, progressApp, trophiesApp } from "./tools.mjs";
+import { paletteCss, THEME_COLORS, TXT as VISTA, paletteIcon, viewButton, viewSheet, homePalettes } from "./vista.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.resolve(ROOT, process.env.OUT_DIR || "_site");
@@ -23,7 +24,9 @@ const BUILD_ID = crypto.createHash("sha1").update(BUILD_TIME).digest("hex").slic
 const ISSUES_URL = "https://github.com/leonidahoy/leonidahoy.github.io/issues";
 // Versión de CSS/JS según su contenido: cada cambio obliga al navegador a descargarlos de nuevo.
 const assetVer = (f) => crypto.createHash("sha1").update(fs.readFileSync(path.join(ROOT, "assets", f))).digest("hex").slice(0, 8);
-const CSS_V = assetVer("styles.css");
+// styles.css se publica con los temas de color de vista.mjs añadidos al final
+const CSS = fs.readFileSync(path.join(ROOT, "assets/styles.css"), "utf8") + paletteCss();
+const CSS_V = crypto.createHash("sha1").update(CSS).digest("hex").slice(0, 8);
 const JS_V = assetVer("app.js");
 const TOOLS_CSS_V = assetVer("tools.css");
 const TOOLS_JS_V = assetVer("tools.js");
@@ -476,6 +479,7 @@ const header = (L, active, alts) => {
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg>
         <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.4 14.6A8.5 8.5 0 0 1 9.4 3.6a.6.6 0 0 0-.8-.7 9.6 9.6 0 1 0 12.5 12.5.6.6 0 0 0-.7-.8Z"/></svg>
       </button>
+      ${viewButton(L.code)}
     </div>
     <div class="progress" aria-hidden="true"><span data-progress></span></div>
   </header>`;
@@ -530,6 +534,7 @@ const footer = (L) => {
           <a href="${u(P.contact)}">${esc(L.t.footerLinks.contact)}</a>
           <a href="${u(P.privacy)}">${esc(L.t.footerLinks.privacy)}</a>
           <a href="${u(P.legal)}">${esc(L.t.footerLinks.legal)}</a>
+          <button class="footer-view" type="button" data-view-open aria-haspopup="dialog">${I(paletteIcon)}${esc(VISTA[L.code].footer)}</button>
           <button class="footer-install" type="button" data-install hidden>${I(uiIcon.install)}${esc(L.t.app.install)}</button>
           ${soc.map(([k, v]) => `<a href="${esc(v)}" rel="me noopener" target="_blank">${esc(k === "x" ? "X" : k.charAt(0).toUpperCase() + k.slice(1))}</a>`).join("")}
         </div>
@@ -605,7 +610,7 @@ ${published ? `<meta property="article:published_time" content="${published}">` 
 <link rel="preload" href="${u("/assets/fonts/inter-latin.woff2")}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${u("/assets/fonts/anton-latin.woff2")}" as="font" type="font/woff2" crossorigin>
 <style>${FONTS_CSS.replace(/url\(fonts\//g, `url(${u("/assets/fonts/")}`)}</style>
-<script>(function(){var r=document.documentElement,t=null;r.className+=" js";try{var d=sessionStorage.getItem("lh-vt");if(d){r.className+=" vt-"+d;sessionStorage.removeItem("lh-vt")}}catch(e){}try{if(Date.now()>=new Date("${esc(cfg.launchDate)}").getTime())r.className+=" launched"}catch(e){}try{if(localStorage.getItem("lh-aud")==="nuevos")r.setAttribute("data-reader","nuevos");localStorage.removeItem("lh-theme");t=localStorage.getItem("lh-tema")}catch(e){}var y=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";if(t!=="light"&&t!=="dark"||t===y){if(t)try{localStorage.removeItem("lh-tema")}catch(e){}t=null}if(t)r.setAttribute("data-theme",t);var n=t||y;r.setAttribute("data-theme-now",n);var m=document.querySelector("[data-theme-color]");if(m)m.setAttribute("content",n==="light"?"#fff6fb":"#0b0618");try{if(sessionStorage.getItem("lh-seen"))r.className+=" warm";sessionStorage.setItem("lh-seen","1")}catch(e){}addEventListener("pagereveal",function(e){var v=e.viewTransition;if(!v)return;try{var a=window.navigation&&navigation.activation;if(a&&a.navigationType==="traverse"&&a.from&&a.entry&&!/vt-/.test(r.className))r.classList.add(a.from.index>a.entry.index?"vt-prev":"vt-next")}catch(x){}var f=function(){r.classList.remove("vt-next","vt-prev")};v.ready.catch(f);v.finished.then(f,f)})})()</script>
+<script>(function(){var r=document.documentElement,t=null;r.className+=" js";try{var d=sessionStorage.getItem("lh-vt");if(d){r.className+=" vt-"+d;sessionStorage.removeItem("lh-vt")}}catch(e){}try{if(Date.now()>=new Date("${esc(cfg.launchDate)}").getTime())r.className+=" launched"}catch(e){}try{if(localStorage.getItem("lh-aud")==="nuevos")r.setAttribute("data-reader","nuevos");localStorage.removeItem("lh-theme");t=localStorage.getItem("lh-tema")}catch(e){}var y=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";if(t!=="light"&&t!=="dark")t=null;if(t)r.setAttribute("data-theme",t);var n=t||y,c=${JSON.stringify(THEME_COLORS)},p="neon";r.setAttribute("data-theme-now",n);try{var o=JSON.parse(localStorage.getItem("lh-vista")||"{}"),k={p:"palette",s:"size",l:"layout",r:"read",c:"contrast",m:"motion"};for(var q in k)if(/^[a-z]{1,12}$/.test(o[q]||""))r.setAttribute("data-"+k[q],o[q]);if(c[o.p])p=o.p}catch(e){}var m=document.querySelector("[data-theme-color]");if(m)m.setAttribute("content",c[p][n==="light"?0:1]);try{if(sessionStorage.getItem("lh-seen"))r.className+=" warm";sessionStorage.setItem("lh-seen","1")}catch(e){}addEventListener("pagereveal",function(e){var v=e.viewTransition;if(!v)return;try{var a=window.navigation&&navigation.activation;if(a&&a.navigationType==="traverse"&&a.from&&a.entry&&!/vt-/.test(r.className))r.classList.add(a.from.index>a.entry.index?"vt-prev":"vt-next")}catch(x){}var f=function(){r.classList.remove("vt-next","vt-prev")};v.ready.catch(f);v.finished.then(f,f)})})()</script>
 <link rel="stylesheet" href="${u("/assets/styles.css")}?v=${CSS_V}">
 ${tools ? `<link rel="stylesheet" href="${u("/assets/tools.css")}?v=${TOOLS_CSS_V}">
 <script src="${u("/assets/tools.js")}?v=${TOOLS_JS_V}" defer></script>` : ""}
@@ -616,7 +621,7 @@ ${GA ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(GA)
 ${CF ? `<script>(function(){function go(){var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token":"${esc(CF)}"}');document.head.appendChild(s)}if(document.prerendering)document.addEventListener("prerenderingchange",go,{once:true});else go()})()</script>` : ""}
 ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
 </head>
-<body data-base="${BASE}" data-search="${u(`/search-${L.code}.json`)}"${ROOT_KEYS.has(key) ? " data-root" : ""} data-app='${esc(JSON.stringify({ ...L.t.app, swipe: L.t.inst.swipe, saveAdd: L.t.save.add, saveRemove: L.t.save.remove, newDot: L.t.newDot, search: { savedTitle: L.t.save.title, savedAll: L.t.save.seeAll, savedUrl: u(L.paths.saved), savedKinds: L.t.save.kinds, label: L.t.ux.search.label, ph: L.t.ux.search.ph, close: L.t.ux.search.close, loading: L.t.ux.search.loading, try: L.t.ux.search.try, tryWords: L.t.ux.search.tryWords, none: L.t.ux.search.none("{q}"), one: L.t.ux.search.results(1), many: L.t.ux.search.results(7).replace("7", "{n}") } }))}'>
+<body data-base="${BASE}" data-search="${u(`/search-${L.code}.json`)}"${ROOT_KEYS.has(key) ? " data-root" : ""} data-colors='${esc(JSON.stringify(THEME_COLORS))}' data-app='${esc(JSON.stringify({ ...L.t.app, swipe: L.t.inst.swipe, saveAdd: L.t.save.add, saveRemove: L.t.save.remove, newDot: L.t.newDot, search: { savedTitle: L.t.save.title, savedAll: L.t.save.seeAll, savedUrl: u(L.paths.saved), savedKinds: L.t.save.kinds, label: L.t.ux.search.label, ph: L.t.ux.search.ph, close: L.t.ux.search.close, loading: L.t.ux.search.loading, try: L.t.ux.search.try, tryWords: L.t.ux.search.tryWords, none: L.t.ux.search.none("{q}"), one: L.t.ux.search.results(1), many: L.t.ux.search.results(7).replace("7", "{n}") } }))}'>
 <a class="skip" href="#main">${esc(L.t.skip)}</a>
 ${header(L, active, alts)}
 ${langHint(L, alts)}
@@ -631,6 +636,7 @@ ${body}
 </main>
 ${tabbar(L, active)}
 ${installSheet(L)}
+${viewSheet(L.code)}
 <button class="to-top" type="button" aria-label="${esc(L.t.toTop)}" data-to-top><svg class="to-top__ring" viewBox="0 0 48 48" aria-hidden="true"><circle class="track" cx="24" cy="24" r="22.5" pathLength="100"/><circle class="bar" cx="24" cy="24" r="22.5" pathLength="100" data-progress-ring/></svg><svg class="to-top__arrow" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 15l6-6 6 6"/></svg></button>
 ${footer(L)}
 <script src="${u("/assets/app.js")}?v=${JS_V}" defer></script>
@@ -806,6 +812,7 @@ const briefBody = (L, b) => {
       const list = ids.map((id) => GUIAS.find((x) => x.id === id)).filter(Boolean);
       return list.length ? `<p class="home-intro">${L.t.homeIntro(u(P.guides), u(P.about))}</p><nav class="gchips" aria-label="${esc(L.t.gd.popular)}"><h2 class="gchips__h">${esc(L.t.gd.popular)}</h2><div class="gchips__row">${list.map((x) => `<a class="gchip" href="${u(P.guideItem(x.slug[L.code]))}"><span aria-hidden="true">${gIcon[x.icon] || gIcon.book}</span>${esc(x.h1[L.code])}</a>`).join("")}</div></nav>` : "";
     })()}
+    ${homePalettes(L.code)}
     ${adUnit(L, "top")}
   </div>
   ${
@@ -1032,6 +1039,7 @@ const briefJsonLd = (L, b) => ({
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 fs.cpSync(path.join(ROOT, "assets"), path.join(OUT, "assets"), { recursive: true });
+fs.writeFileSync(path.join(OUT, "assets/styles.css"), CSS);
 
 const sitemap = []; // [clave, ruta, lastmod, changefreq, priority]
 
