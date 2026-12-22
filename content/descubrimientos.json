@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "id": "casa-navidad-key-lento",
+      "date": "2026-12-22",
+      "cat": "secret",
+      "title": {
+        "es": "Una casa decorada de Navidad se ilumina de noche en Key Lento",
+        "en": "A house decorated for Christmas lights up at night in Key Lento"
+      },
+      "text": {
+        "es": "En Sunset Drive, en Key Lento, hay una casa roja y blanca con Santa y sus renos en el tejado. Las luces se encienden al anochecer y cuenta como curiosidad al escanearla con WAiNK. No forma parte de ningún evento anunciado por Rockstar.",
+        "en": "On Sunset Drive in Key Lento there's a red-and-white house with Santa and his reindeer on the roof. The lights come on after dark and it counts as a Curiosity when you scan it with WAiNK. It isn't part of any event announced by Rockstar."
+      },
+      "link": "navidad",
+      "sources": [
+        {
+          "name": "GameBrief",
+          "url": "https://www.gamebrief.net/gta-6/gta-6-christmas-event-update-is-there-one"
+        },
+        {
+          "name": "Gamertag Mythras",
+          "url": "https://gamertagmythras.com/blog/gta-6/gta-6-christmas-house"
+        }
+      ]
+    },
+    {
+      "id": "llamada-torre-manifest-canyon",
+      "date": "2026-12-22",
+      "cat": "secret",
+      "title": {
+        "es": "Una llamada misteriosa al forzar la caseta de una torre en Manifest Canyon",
+        "en": "A mysterious call when forcing a tower hut's door in Manifest Canyon"
+      },
+      "text": {
+        "es": "Según PlayStation LifeStyle, si en la torre de telefonía de Manifest Canyon intentas forzar la puerta de la caseta en vez de irte cuando te avisa un altavoz, suena una llamada misteriosa. Es un hallazgo de jugadores y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to PlayStation LifeStyle, at the Manifest Canyon cell tower, if you try to force the hut's door instead of leaving when a speaker warns you off, a mysterious call rings. It's a player find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://playstationlifestyle.net/2026/12/21/gta-6-manifest-canyon-jason-duval-mystery"
+        }
+      ]
+    },
     {
       "id": "cueva-stranger-things",
       "date": "2026-12-19",

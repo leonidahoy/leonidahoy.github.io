@@ -27,7 +27,8 @@
 
 ## Buscadores
 
-- **Bing, Yandex y otros (IndexNow):** automático. Cada publicación avisa de todas las URLs del sitemap.
+- **Títulos:** el nombre de la web solo se añade al título si cabe en unos 60 caracteres. Las fechas del sitemap son las reales de cada contenido; las páginas fijas (acerca, contacto, legales) van sin fecha.
+- **Bing, Yandex y otros (IndexNow):** automático. Cada publicación avisa de las páginas que han cambiado en los últimos 2 días.
 - **Google Search Console:** añade una propiedad «Prefijo de la URL» con `https://leonidahoy.github.io/`, elige verificación «Etiqueta HTML», copia el valor de `content="…"` en `googleSiteVerification` de `site.config.json`, publica, pulsa «Verificar» y envía `sitemap.xml` en «Sitemaps».
 
 ## Resumen automático

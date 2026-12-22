@@ -1779,6 +1779,13 @@ button, input[type="button"], input[type="submit"] { -webkit-appearance: none; a
 .home-intro b { color: var(--text); }
 .home-intro a { color: var(--accent-ink); font-weight: 700; }
 
+/* Trucos por grupos (61 códigos) */
+.cheat--filter { --c: var(--pink-ink); }
+.cheat-jump { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.cheat-jump .gchip { padding-left: 0.875rem; }
+.cheat-jump small { color: var(--muted); }
+.cheat-group h2 { scroll-margin-top: 5.6rem; }
+
 /* ================= temas de color y ajustes de vista ================= */
 /* Los colores de cada tema se generan desde scripts/vista.mjs. Lo elegido va en atributos de <html>. */
 .view-btn {

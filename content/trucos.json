@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-12-22",
   "howTo": {
     "es": [
       "Pulsa <b>↑</b> en la cruceta para sacar el móvil.",
@@ -102,6 +102,148 @@
       ]
     },
     {
+      "id": "sin-dano-caida",
+      "status": "coincide",
+      "cat": "player",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Sin daño por caída",
+        "en": "No Fall Damage"
+      },
+      "effect": {
+        "es": "Las caídas dejan de hacerte daño.",
+        "en": "Falling no longer hurts you."
+      },
+      "unlock": {
+        "es": "Sobrevivir 20 veces a una caída libre de unos 12 metros (40 pies).",
+        "en": "Survive a 40-foot freefall 20 times."
+      },
+      "seq": [
+        "D",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "U",
+        "D"
+      ]
+    },
+    {
+      "id": "paracaidas",
+      "status": "coincide",
+      "cat": "player",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Paracaídas",
+        "en": "Parachute"
+      },
+      "effect": {
+        "es": "Te equipa con un paracaídas.",
+        "en": "Equips you with a parachute."
+      },
+      "unlock": {
+        "es": "Hacer 50 saltos en paracaídas desde más de 90 metros (300 pies).",
+        "en": "Complete 50 skydives or base jumps from over 300 feet."
+      },
+      "seq": [
+        "R",
+        "U",
+        "L",
+        "U",
+        "R",
+        "U",
+        "L",
+        "U",
+        "R"
+      ]
+    },
+    {
+      "id": "borracho",
+      "status": "coincide",
+      "cat": "player",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Efecto de embriaguez",
+        "en": "Drunk"
+      },
+      "effect": {
+        "es": "Tu personaje se tambalea y la imagen se distorsiona.",
+        "en": "Your character staggers and the picture gets distorted."
+      },
+      "unlock": {
+        "es": "Gastar 2.500 $ en bares y bebidas.",
+        "en": "Spend $2,500 on drinks."
+      },
+      "seq": [
+        "U",
+        "L",
+        "R",
+        "U",
+        "U",
+        "L",
+        "R",
+        "U",
+        "L",
+        "R"
+      ]
+    },
+    {
+      "id": "subir-alerta",
+      "status": "coincide",
+      "cat": "police",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Subir la alerta de la zona",
+        "en": "Raise Heat Level"
+      },
+      "effect": {
+        "es": "Aumenta la vigilancia policial en el mapa.",
+        "en": "Raises police heat across the map."
+      },
+      "unlock": {
+        "es": "Escapar 25 veces de un nivel de búsqueda de 3 estrellas.",
+        "en": "Lose a 3-star wanted level 25 times."
+      },
+      "seq": [
+        "L",
+        "D",
+        "R",
+        "D",
+        "U",
+        "D",
+        "U"
+      ]
+    },
+    {
+      "id": "subir-busqueda",
+      "status": "coincide",
+      "cat": "police",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Subir el nivel de búsqueda",
+        "en": "Raise Wanted Level"
+      },
+      "effect": {
+        "es": "Aumenta tu nivel de búsqueda de la policía.",
+        "en": "Raises your police wanted level."
+      },
+      "unlock": {
+        "es": "Escapar 50 veces de un nivel de búsqueda de 3 estrellas.",
+        "en": "Lose a 3-star wanted level 50 times."
+      },
+      "seq": [
+        "L",
+        "D",
+        "R",
+        "D",
+        "U",
+        "R",
+        "U"
+      ]
+    },
+    {
       "id": "municion",
       "status": "coincide",
       "cat": "ammo",
@@ -132,10 +274,40 @@
       ]
     },
     {
-      "id": "sin-recarga",
-      "status": "pendiente",
+      "id": "municion-infinita",
+      "status": "coincide",
       "cat": "ammo",
-      "added": "2026-11-19",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Munición infinita",
+        "en": "Infinite Ammo"
+      },
+      "effect": {
+        "es": "La munición no se gasta.",
+        "en": "Your ammo never runs out."
+      },
+      "unlock": {
+        "es": "Ganar 25 medallas de plata o mejores en los campos de tiro.",
+        "en": "Win 25 silver medals or better at shooting ranges."
+      },
+      "seq": [
+        "D",
+        "U",
+        "R",
+        "D",
+        "L",
+        "L",
+        "U",
+        "D",
+        "D",
+        "D"
+      ]
+    },
+    {
+      "id": "sin-recarga",
+      "status": "coincide",
+      "cat": "ammo",
+      "added": "2026-12-22",
       "name": {
         "es": "Sin recargar",
         "en": "No Reload"
@@ -144,24 +316,1461 @@
         "es": "Disparas sin tener que recargar.",
         "en": "Shoot without reloading."
       },
-      "unlock": null,
-      "seq": null
+      "unlock": {
+        "es": "Ganar 25 medallas de oro en los campos de tiro.",
+        "en": "Win 25 gold medals at shooting ranges."
+      },
+      "seq": [
+        "D",
+        "U",
+        "R",
+        "D",
+        "L",
+        "L",
+        "U",
+        "D",
+        "D",
+        "U"
+      ]
     },
     {
-      "id": "subir-busqueda",
-      "status": "pendiente",
-      "cat": "police",
-      "added": "2026-11-19",
+      "id": "armas-explosivas",
+      "status": "coincide",
+      "cat": "ammo",
+      "added": "2026-12-22",
       "name": {
-        "es": "Subir el nivel de búsqueda",
-        "en": "Raise Heat Level"
+        "es": "Todas las armas explosivas",
+        "en": "All Explosive Weapons"
       },
       "effect": {
-        "es": "Aumenta el nivel de búsqueda de la policía.",
-        "en": "Raises your police heat level."
+        "es": "Añade las armas explosivas con la munición llena.",
+        "en": "Adds the explosive weapons with full ammo."
       },
-      "unlock": null,
-      "seq": null
+      "unlock": {
+        "es": "Lanzar 100 granadas.",
+        "en": "Throw 100 grenades."
+      },
+      "seq": [
+        "R",
+        "U",
+        "L",
+        "U",
+        "R",
+        "U",
+        "L",
+        "U",
+        "L"
+      ]
+    },
+    {
+      "id": "municion-incendiaria",
+      "status": "coincide",
+      "cat": "ammo",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Munición incendiaria",
+        "en": "Incendiary Ammo"
+      },
+      "effect": {
+        "es": "Tus disparos prenden fuego.",
+        "en": "Your shots set things on fire."
+      },
+      "unlock": {
+        "es": "Derrotar a 100 enemigos con fuego.",
+        "en": "Burn 100 enemies."
+      },
+      "seq": [
+        "D",
+        "U",
+        "R",
+        "D",
+        "L",
+        "D",
+        "U",
+        "R",
+        "D",
+        "D"
+      ]
+    },
+    {
+      "id": "escopeta-explosiva",
+      "status": "coincide",
+      "cat": "ammo",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Escopeta explosiva",
+        "en": "Explosive Shotgun"
+      },
+      "effect": {
+        "es": "Te da una escopeta con cartuchos explosivos.",
+        "en": "Gives you a shotgun with explosive shells."
+      },
+      "unlock": {
+        "es": "Alcanzar a 100 enemigos con daño explosivo.",
+        "en": "Hit 100 enemies with explosive damage."
+      },
+      "seq": [
+        "D",
+        "U",
+        "R",
+        "D",
+        "L",
+        "D",
+        "U",
+        "R",
+        "D",
+        "L"
+      ]
+    },
+    {
+      "id": "hauners-h-at",
+      "status": "coincide",
+      "cat": "ammo",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Hauners H-AT",
+        "en": "Hauners H-AT"
+      },
+      "effect": {
+        "es": "Añade el arma pesada Hauners H-AT.",
+        "en": "Adds the Hauners H-AT heavy weapon."
+      },
+      "unlock": {
+        "es": "Destruir 100 vehículos con explosiones.",
+        "en": "Blow up 100 vehicles."
+      },
+      "seq": [
+        "R",
+        "U",
+        "L",
+        "U",
+        "R",
+        "U",
+        "L",
+        "U",
+        "U"
+      ]
+    },
+    {
+      "id": "botellas-explosivas",
+      "status": "coincide",
+      "cat": "combat",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Botellas explosivas",
+        "en": "Exploding Bottles"
+      },
+      "effect": {
+        "es": "Las botellas explotan al romperse.",
+        "en": "Bottles explode when they break."
+      },
+      "unlock": {
+        "es": "Lanzar 100 cócteles molotov.",
+        "en": "Throw 100 molotovs."
+      },
+      "seq": [
+        "D",
+        "U",
+        "L",
+        "L",
+        "R",
+        "D",
+        "D",
+        "U",
+        "L"
+      ]
+    },
+    {
+      "id": "pelotas-explosivas",
+      "status": "coincide",
+      "cat": "combat",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Pelotas explosivas",
+        "en": "Exploding Balls"
+      },
+      "effect": {
+        "es": "Las pelotas deportivas explotan al chocar.",
+        "en": "Sports balls explode on impact."
+      },
+      "unlock": {
+        "es": "Alcanzar a 20 enemigos con daño explosivo.",
+        "en": "Hit 20 enemies with explosive damage."
+      },
+      "seq": [
+        "D",
+        "U",
+        "L",
+        "L",
+        "R",
+        "D",
+        "D",
+        "U",
+        "R"
+      ]
+    },
+    {
+      "id": "fuerza-ataque",
+      "status": "coincide",
+      "cat": "combat",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Fuerza de ataque",
+        "en": "Attack Force"
+      },
+      "effect": {
+        "es": "Tus golpes y disparos lanzan por los aires a los enemigos.",
+        "en": "Your hits and shots send enemies flying."
+      },
+      "unlock": {
+        "es": "Terminar la historia principal.",
+        "en": "Finish the main story."
+      },
+      "seq": [
+        "D",
+        "U",
+        "L",
+        "L",
+        "R",
+        "D",
+        "D",
+        "U",
+        "D"
+      ]
+    },
+    {
+      "id": "fuerza-vehiculo",
+      "status": "coincide",
+      "cat": "combat",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Fuerza de vehículo",
+        "en": "Vehicle Force"
+      },
+      "effect": {
+        "es": "Los choques con tu vehículo lanzan lejos lo que golpean.",
+        "en": "Hits with your vehicle launch whatever they touch."
+      },
+      "unlock": {
+        "es": "Derrotar a 25 enemigos con un vehículo.",
+        "en": "Take out 25 enemies with a vehicle."
+      },
+      "seq": [
+        "D",
+        "U",
+        "L",
+        "L",
+        "R",
+        "D",
+        "L",
+        "U",
+        "D"
+      ]
+    },
+    {
+      "id": "reparar-vehiculo",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Reparar vehículo",
+        "en": "Repair Vehicle"
+      },
+      "effect": {
+        "es": "Repara por completo el vehículo que conduces.",
+        "en": "Fully repairs the vehicle you are in."
+      },
+      "unlock": {
+        "es": "Quedar primero en 10 carreras en Gellhorn Raceway, Thrillbilly Mud Club y Boone Speedway.",
+        "en": "Finish 1st in 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway."
+      },
+      "seq": [
+        "R",
+        "D",
+        "D",
+        "R",
+        "D",
+        "R",
+        "R",
+        "D"
+      ]
+    },
+    {
+      "id": "nitro-ilimitado",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Nitro ilimitado",
+        "en": "Unlimited Nitrous"
+      },
+      "effect": {
+        "es": "El nitro y la gasolina no se gastan.",
+        "en": "Nitrous and fuel never run out."
+      },
+      "unlock": {
+        "es": "Completar 50 saltos acrobáticos.",
+        "en": "Complete 50 stunt jumps."
+      },
+      "seq": [
+        "R",
+        "D",
+        "D",
+        "R",
+        "D",
+        "R",
+        "R",
+        "L"
+      ]
+    },
+    {
+      "id": "emerus",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Progen Emerus",
+        "en": "Progen Emerus"
+      },
+      "effect": {
+        "es": "Hace aparecer un superdeportivo cerca de ti.",
+        "en": "Spawns a supercar near you."
+      },
+      "unlock": {
+        "es": "Completar todos los desafíos de vehículos.",
+        "en": "Complete every vehicle challenge."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "R",
+        "U",
+        "R"
+      ]
+    },
+    {
+      "id": "thrax",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Truffade Thrax",
+        "en": "Truffade Thrax"
+      },
+      "effect": {
+        "es": "Hace aparecer un superdeportivo cerca de ti.",
+        "en": "Spawns a supercar near you."
+      },
+      "unlock": {
+        "es": "Completar todos los desafíos de compras.",
+        "en": "Complete every shopping challenge."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "R",
+        "U",
+        "U"
+      ]
+    },
+    {
+      "id": "banshee",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Bravado Banshee",
+        "en": "Bravado Banshee"
+      },
+      "effect": {
+        "es": "Hace aparecer un deportivo cerca de ti.",
+        "en": "Spawns a sports car near you."
+      },
+      "unlock": {
+        "es": "Completar todos los desafíos de combate.",
+        "en": "Complete every combat challenge."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "R",
+        "U",
+        "L"
+      ]
+    },
+    {
+      "id": "dominator-65",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "'65 Vapid Dominator",
+        "en": "'65 Vapid Dominator"
+      },
+      "effect": {
+        "es": "Hace aparecer un clásico musculoso cerca de ti.",
+        "en": "Spawns a classic muscle car near you."
+      },
+      "unlock": {
+        "es": "Completar todos los desafíos de forma física.",
+        "en": "Complete every fitness challenge."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "R",
+        "L",
+        "R"
+      ]
+    },
+    {
+      "id": "lazer",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Hauners P-996 Lazer",
+        "en": "Hauners P-996 Lazer"
+      },
+      "effect": {
+        "es": "Hace aparecer un caza cerca de ti.",
+        "en": "Spawns a fighter jet near you."
+      },
+      "unlock": {
+        "es": "Completar todos los desafíos del juego.",
+        "en": "Complete every challenge in the game."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "U",
+        "U",
+        "D"
+      ]
+    },
+    {
+      "id": "tanque-rhino",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Hauners Rhino Tank",
+        "en": "Hauners Rhino Tank"
+      },
+      "effect": {
+        "es": "Hace aparecer un tanque cerca de ti.",
+        "en": "Spawns a tank near you."
+      },
+      "unlock": {
+        "es": "Completar todos los desafíos de supervivencia.",
+        "en": "Complete every survival challenge."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "R",
+        "L",
+        "U"
+      ]
+    },
+    {
+      "id": "sea-sparrow",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Nagasaki Sea Sparrow",
+        "en": "Nagasaki Sea Sparrow"
+      },
+      "effect": {
+        "es": "Hace aparecer un helicóptero anfibio cerca de ti.",
+        "en": "Spawns an amphibious helicopter near you."
+      },
+      "unlock": {
+        "es": "Completar 5 desafíos de exploración.",
+        "en": "Complete 5 exploration challenges."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "U",
+        "U",
+        "R"
+      ]
+    },
+    {
+      "id": "mallard",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Lapwing Mallard",
+        "en": "Lapwing Mallard"
+      },
+      "effect": {
+        "es": "Hace aparecer el vehículo Lapwing Mallard cerca de ti.",
+        "en": "Spawns a Lapwing Mallard near you."
+      },
+      "unlock": {
+        "es": "Completar 5 desafíos de vehículos.",
+        "en": "Complete 5 vehicle challenges."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "U",
+        "U",
+        "U"
+      ]
+    },
+    {
+      "id": "speeder-700",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Speeder 700 GT",
+        "en": "Speeder 700 GT"
+      },
+      "effect": {
+        "es": "Hace aparecer una lancha rápida cerca de ti.",
+        "en": "Spawns a speedboat near you."
+      },
+      "unlock": {
+        "es": "Completar 5 desafíos de combate.",
+        "en": "Complete 5 combat challenges."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "D",
+        "U",
+        "U"
+      ]
+    },
+    {
+      "id": "airboat",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Airboat 09",
+        "en": "Airboat 09"
+      },
+      "effect": {
+        "es": "Hace aparecer un aerodeslizador de pantano cerca de ti.",
+        "en": "Spawns an airboat near you."
+      },
+      "unlock": {
+        "es": "Completar 5 desafíos de supervivencia.",
+        "en": "Complete 5 survival challenges."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "D",
+        "U",
+        "R"
+      ]
+    },
+    {
+      "id": "flamenco-hinchable",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Inflatable Flamingo",
+        "en": "Inflatable Flamingo"
+      },
+      "effect": {
+        "es": "Hace aparecer un flamenco hinchable cerca de ti.",
+        "en": "Spawns an inflatable flamingo near you."
+      },
+      "unlock": {
+        "es": "Destruir 50 flamencos especiales repartidos por el mapa.",
+        "en": "Destroy 50 of the special flamingos around the map."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "D",
+        "U",
+        "D"
+      ]
+    },
+    {
+      "id": "carbon-rs",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Nagasaki Carbon RS",
+        "en": "Nagasaki Carbon RS"
+      },
+      "effect": {
+        "es": "Hace aparecer una moto deportiva cerca de ti.",
+        "en": "Spawns a sports bike near you."
+      },
+      "unlock": {
+        "es": "Completar todos los desafíos de exploración.",
+        "en": "Complete every exploration challenge."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "L",
+        "U",
+        "U"
+      ]
+    },
+    {
+      "id": "zombie-bobber",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Western Zombie Bobber",
+        "en": "Western Zombie Bobber"
+      },
+      "effect": {
+        "es": "Hace aparecer una moto custom cerca de ti.",
+        "en": "Spawns a custom motorcycle near you."
+      },
+      "unlock": {
+        "es": "Completar todos los desafíos de delincuencia.",
+        "en": "Complete every criminal challenge."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "L",
+        "U",
+        "D"
+      ]
+    },
+    {
+      "id": "sanchez",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Maibatsu Sanchez",
+        "en": "Maibatsu Sanchez"
+      },
+      "effect": {
+        "es": "Hace aparecer una moto de campo cerca de ti.",
+        "en": "Spawns a dirt bike near you."
+      },
+      "unlock": {
+        "es": "Completar 5 desafíos de delincuencia.",
+        "en": "Complete 5 criminal challenges."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "L",
+        "R",
+        "U"
+      ]
+    },
+    {
+      "id": "boomazoom",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Maibatsu Boomazoom",
+        "en": "Maibatsu Boomazoom"
+      },
+      "effect": {
+        "es": "Hace aparecer el vehículo Maibatsu Boomazoom cerca de ti.",
+        "en": "Spawns a Maibatsu Boomazoom near you."
+      },
+      "unlock": {
+        "es": "Completar 5 desafíos de compras.",
+        "en": "Complete 5 shopping challenges."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "L",
+        "U",
+        "L"
+      ]
+    },
+    {
+      "id": "bmx",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Tuff BMX",
+        "en": "Tuff BMX"
+      },
+      "effect": {
+        "es": "Hace aparecer una bicicleta BMX cerca de ti.",
+        "en": "Spawns a BMX bike near you."
+      },
+      "unlock": {
+        "es": "Completar 5 desafíos de forma física.",
+        "en": "Complete 5 fitness challenges."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "L",
+        "U",
+        "R"
+      ]
+    },
+    {
+      "id": "golfer",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Brimstone Golfer",
+        "en": "Brimstone Golfer"
+      },
+      "effect": {
+        "es": "Hace aparecer el vehículo Brimstone Golfer cerca de ti.",
+        "en": "Spawns a Brimstone Golfer near you."
+      },
+      "unlock": {
+        "es": "Completar todos los desafíos de deportes.",
+        "en": "Complete every sports challenge."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "R",
+        "U",
+        "D"
+      ]
+    },
+    {
+      "id": "taxi",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Vapid Stanier G2 Taxi",
+        "en": "Vapid Stanier G2 Taxi"
+      },
+      "effect": {
+        "es": "Hace aparecer un taxi cerca de ti.",
+        "en": "Spawns a taxi near you."
+      },
+      "unlock": {
+        "es": "Completar 5 desafíos de deportes.",
+        "en": "Complete 5 sports challenges."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "R",
+        "R",
+        "L"
+      ]
+    },
+    {
+      "id": "ambulancia",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Interstate Ambulance",
+        "en": "Interstate Ambulance"
+      },
+      "effect": {
+        "es": "Hace aparecer una ambulancia cerca de ti.",
+        "en": "Spawns an ambulance near you."
+      },
+      "unlock": {
+        "es": "Descubrirlo en el menú de progreso.",
+        "en": "Discover it in the Progress menu."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "R",
+        "R",
+        "R"
+      ]
+    },
+    {
+      "id": "bomberos",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "MTL Pumper",
+        "en": "MTL Pumper"
+      },
+      "effect": {
+        "es": "Hace aparecer un camión de bomberos cerca de ti.",
+        "en": "Spawns a fire truck near you."
+      },
+      "unlock": {
+        "es": "Descubrirlo en el menú de progreso.",
+        "en": "Discover it in the Progress menu."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "R",
+        "R",
+        "U"
+      ]
+    },
+    {
+      "id": "bulldozer",
+      "status": "coincide",
+      "cat": "vehicles",
+      "added": "2026-12-22",
+      "name": {
+        "es": "HVY Bulldozer",
+        "en": "HVY Bulldozer"
+      },
+      "effect": {
+        "es": "Hace aparecer un bulldozer cerca de ti.",
+        "en": "Spawns a bulldozer near you."
+      },
+      "unlock": {
+        "es": "Descubrirlo en el menú de progreso.",
+        "en": "Discover it in the Progress menu."
+      },
+      "seq": [
+        "L",
+        "U",
+        "R",
+        "D",
+        "L",
+        "R",
+        "R",
+        "D"
+      ]
+    },
+    {
+      "id": "avanzar-hora",
+      "status": "coincide",
+      "cat": "world",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Adelantar la hora",
+        "en": "Move Time Forward"
+      },
+      "effect": {
+        "es": "Adelanta la hora del día.",
+        "en": "Skips the time of day forward."
+      },
+      "unlock": {
+        "es": "Encontrar 10 relojes coleccionables.",
+        "en": "Find 10 collectible watches."
+      },
+      "seq": [
+        "D",
+        "R",
+        "U",
+        "D",
+        "R",
+        "U",
+        "U"
+      ]
+    },
+    {
+      "id": "parar-hora",
+      "status": "coincide",
+      "cat": "world",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Parar la hora del día",
+        "en": "Pause Time of Day"
+      },
+      "effect": {
+        "es": "Congela la hora: se queda siempre de día o de noche.",
+        "en": "Freezes the clock, so it stays day or night."
+      },
+      "unlock": {
+        "es": "Encontrar 20 relojes coleccionables.",
+        "en": "Find 20 collectible watches."
+      },
+      "seq": [
+        "D",
+        "R",
+        "U",
+        "D",
+        "R",
+        "U",
+        "L"
+      ]
+    },
+    {
+      "id": "cambiar-clima",
+      "status": "coincide",
+      "cat": "world",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Cambiar el clima",
+        "en": "Cycle Weather"
+      },
+      "effect": {
+        "es": "Va cambiando el tiempo que hace.",
+        "en": "Cycles through the weather types."
+      },
+      "unlock": {
+        "es": "Terminar la historia principal.",
+        "en": "Finish the main story."
+      },
+      "seq": [
+        "D",
+        "R",
+        "U",
+        "D",
+        "R",
+        "U",
+        "R"
+      ]
+    },
+    {
+      "id": "hora-dorada",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Hora dorada",
+        "en": "Golden Hour"
+      },
+      "effect": {
+        "es": "Luz dorada y formato panorámico.",
+        "en": "Golden light and a widescreen format."
+      },
+      "unlock": {
+        "es": "Pasar 4 horas de la mano con tu pareja.",
+        "en": "Spend 4 hours holding hands with your partner."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "U",
+        "U"
+      ]
+    },
+    {
+      "id": "azucar-glas",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Azúcar glas",
+        "en": "Powdered Sugar"
+      },
+      "effect": {
+        "es": "Un mundo blanco con destellos.",
+        "en": "A white world with sparkles."
+      },
+      "unlock": {
+        "es": "Escanear con WAiNK todos los restos espaciales.",
+        "en": "Scan all the space debris with WAiNK."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "U",
+        "R"
+      ]
+    },
+    {
+      "id": "estenopeica",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Cámara estenopeica",
+        "en": "Pinhole"
+      },
+      "effect": {
+        "es": "La imagen se ve como en una cámara estenopeica.",
+        "en": "The picture looks like a pinhole camera."
+      },
+      "unlock": {
+        "es": "Desmontar 25 operaciones de bandas con tu pareja.",
+        "en": "Clear 25 gang operations with your partner."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "U",
+        "D"
+      ]
+    },
+    {
+      "id": "jungla-neon",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Jungla de neón",
+        "en": "Neon Jungle"
+      },
+      "effect": {
+        "es": "Colores y brillos de neón.",
+        "en": "Neon colors and highlights."
+      },
+      "unlock": {
+        "es": "Descubrir los 16 vehículos Girlypop.",
+        "en": "Discover all 16 Girlypop vehicles."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "U",
+        "L"
+      ]
+    },
+    {
+      "id": "antano",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Antaño",
+        "en": "Yesteryear"
+      },
+      "effect": {
+        "es": "Televisor antiguo en blanco y negro.",
+        "en": "An old black-and-white TV look."
+      },
+      "unlock": {
+        "es": "Descubrir el Ridgway.",
+        "en": "Discover the Ridgway."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "R",
+        "U"
+      ]
+    },
+    {
+      "id": "cataclismo",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Cataclismo",
+        "en": "Cataclysm"
+      },
+      "effect": {
+        "es": "Ambiente turbio, lleno de humo.",
+        "en": "A murky, smoky look."
+      },
+      "unlock": {
+        "es": "Descubrir el Martha's Vamos en el menú de progreso.",
+        "en": "Discover Martha's Vamos in the Progress menu."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "R",
+        "R"
+      ]
+    },
+    {
+      "id": "cinta-video",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Cinta de vídeo",
+        "en": "Videotape"
+      },
+      "effect": {
+        "es": "Aspecto de cinta VHS.",
+        "en": "A VHS tape look."
+      },
+      "unlock": {
+        "es": "Hacer 50 actividades con tu pareja.",
+        "en": "Complete 50 activities with your partner."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "R",
+        "D"
+      ]
+    },
+    {
+      "id": "espejo-oscuro",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Espejo oscuro",
+        "en": "Dark Mirror"
+      },
+      "effect": {
+        "es": "El mundo se ve oscuro y del revés.",
+        "en": "The world turns dark and upside down."
+      },
+      "unlock": {
+        "es": "Ganar 500.000 $ vendiendo vehículos.",
+        "en": "Make $500,000 selling vehicles."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "R",
+        "L"
+      ]
+    },
+    {
+      "id": "migrana",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Migraña",
+        "en": "Migraine"
+      },
+      "effect": {
+        "es": "Imagen borrosa y distorsionada.",
+        "en": "A blurred, distorted picture."
+      },
+      "unlock": {
+        "es": "Aguantar 6 minutos con 6 estrellas de búsqueda.",
+        "en": "Survive 6 minutes at a 6-star wanted level."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "D",
+        "U"
+      ]
+    },
+    {
+      "id": "casa-munecas",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Casa de muñecas",
+        "en": "Dollhouse"
+      },
+      "effect": {
+        "es": "Colores vivos y formato de imagen estrecho.",
+        "en": "Vivid colors and a narrow aspect ratio."
+      },
+      "unlock": {
+        "es": "Pasar 8 horas con tu pareja.",
+        "en": "Spend 8 hours with your partner."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "D",
+        "R"
+      ]
+    },
+    {
+      "id": "chicle",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Chicle",
+        "en": "Bubblegum"
+      },
+      "effect": {
+        "es": "Tonos morados y amarillos con destellos.",
+        "en": "Purple and yellow tones with sparkles."
+      },
+      "unlock": {
+        "es": "Reunir las 24 cartas de Vice City Flamingos.",
+        "en": "Find all 24 Vice City Flamingos cards."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "D",
+        "D"
+      ]
+    },
+    {
+      "id": "camara-rapida",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Cámara rápida",
+        "en": "Fast Forward"
+      },
+      "effect": {
+        "es": "Desenfoque de movimiento y nubes aceleradas.",
+        "en": "Motion blur and sped-up clouds."
+      },
+      "unlock": {
+        "es": "Completar 50 meditaciones.",
+        "en": "Complete 50 meditations."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "D",
+        "L"
+      ]
+    },
+    {
+      "id": "ojo-de-pez",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Ojo de pez",
+        "en": "Fisheye"
+      },
+      "effect": {
+        "es": "Lente de ojo de pez.",
+        "en": "A fisheye lens."
+      },
+      "unlock": {
+        "es": "Pescar 100 peces.",
+        "en": "Catch 100 fish."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "L",
+        "U"
+      ]
+    },
+    {
+      "id": "gloria-pasada",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Gloria pasada",
+        "en": "Faded Glory"
+      },
+      "effect": {
+        "es": "Televisor antiguo a color.",
+        "en": "An old color TV look."
+      },
+      "unlock": {
+        "es": "Atracar 50 tiendas con tu pareja.",
+        "en": "Rob 50 stores with your partner."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "L",
+        "R"
+      ]
+    },
+    {
+      "id": "pixel-art",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Pixel art",
+        "en": "Pixel Art"
+      },
+      "effect": {
+        "es": "Imagen pixelada, estilo retro.",
+        "en": "A pixelated, retro picture."
+      },
+      "unlock": {
+        "es": "Ganar 250.000 $ vendiendo coleccionables.",
+        "en": "Make $250,000 selling collectibles."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "id": "paisaje-infernal",
+      "status": "coincide",
+      "cat": "filter",
+      "added": "2026-12-22",
+      "name": {
+        "es": "Paisaje infernal",
+        "en": "Hellscape"
+      },
+      "effect": {
+        "es": "Tonos rojos y naranjas con calima.",
+        "en": "Red and orange tones with heat haze."
+      },
+      "unlock": {
+        "es": "Robar 100 vehículos policiales.",
+        "en": "Steal 100 police vehicles."
+      },
+      "seq": [
+        "D",
+        "D",
+        "U",
+        "R",
+        "R",
+        "U",
+        "L",
+        "L",
+        "L",
+        "L"
+      ]
     }
   ],
   "sources": [
@@ -184,6 +1793,14 @@
     {
       "name": "Gamer Tweak",
       "url": "https://gamertweak.com/cheat-codes-gta-6/"
+    },
+    {
+      "name": "Xboxygen",
+      "url": "https://www.xboxygen.com/en/news-en/377153-gta-6-cheat-codes"
+    },
+    {
+      "name": "GAMES.GG",
+      "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-cheat-list/"
     }
   ]
 }
