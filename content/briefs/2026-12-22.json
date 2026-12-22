@@ -20,7 +20,36 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Mundo",
+      "title": "Irán prohíbe vender GTA VI, tras Irak, según PC Games",
+      "change": "Según PC Games, Irán ha prohibido la venta y distribución de GTA VI en todo el país desde el 19 de diciembre, con el argumento de proteger a los menores. Sería el segundo país tras Irak. Rockstar no ha comentado.",
+      "plain": "Si vives en Irán o Irak, el juego no se puede vender oficialmente allí. Es una decisión de esos gobiernos, no de Rockstar.",
+      "sources": [
+        {
+          "name": "PC Games",
+          "url": "https://www.pcgames.de/GTA-6-Spiel-55239/News/Verkaufsverbot-Iran-1563020/"
+        }
+      ],
+      "detail": "El medio apunta que otro país podría sumarse, pero eso es una suposición suya. No hay anuncio de Rockstar sobre la medida. Sin spoilers.",
+      "why": "Aclara de quién es la decisión y evita rumores sobre más prohibiciones."
+    },
+    {
+      "tag": "Aviso",
+      "title": "Si reservaste GTA VI, revisa la renovación automática de GTA+, según PC Games",
+      "change": "Según PC Games, quien reservó GTA VI recibió un mes de GTA+ gratis y, si no lo desactivó, la renovación automática podría empezar a cobrar cada mes. El medio recomienda revisar los ajustes de suscripción.",
+      "plain": "Mira en tu cuenta si tienes una suscripción activa que se renueva sola. Cancelarla a tiempo evita cobros no deseados.",
+      "sources": [
+        {
+          "name": "PC Games",
+          "url": "https://www.pcgames.de/GTA-6-Spiel-55239/News/GTA-Abo-kostenlos-Probemonat-Verlaengerung-automatisch-kuendigen-1563012/"
+        }
+      ],
+      "detail": "Depende de tu plataforma y de cómo canjeaste la oferta. Comprueba las condiciones en tu tienda (PlayStation Store o Xbox) antes de actuar.",
+      "why": "Un consejo práctico para evitar un cobro inesperado."
+    }
+  ],
   "rumors": [],
   "posts": [
     "Un secreto en Manifest Canyon: si fuerzas la puerta de la caseta de una torre en vez de irte cuando te avisan, suena una llamada misteriosa, según PlayStation LifeStyle. Sin spoilers. 📞",
@@ -42,7 +71,24 @@
         "why": "It offers a new secret you can check yourself, without spoiling the story."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "World",
+        "title": "Iran bans sales of GTA VI, after Iraq, per PC Games",
+        "change": "According to PC Games, Iran has banned the sale and distribution of GTA VI nationwide since December 19, citing child protection. It would be the second country after Iraq. Rockstar hasn't commented.",
+        "plain": "If you live in Iran or Iraq, the game can't be officially sold there. It's those governments' decision, not Rockstar's.",
+        "detail": "The outlet notes another country could follow, but that's its own guess. There's no Rockstar announcement on the measure. No spoilers.",
+        "why": "It clarifies whose decision it is and avoids rumors about more bans."
+      },
+      {
+        "tag": "Heads-up",
+        "title": "If you pre-ordered GTA VI, check your GTA+ auto-renewal, per PC Games",
+        "change": "According to PC Games, those who pre-ordered GTA VI got a free month of GTA+ and, if they didn't turn it off, auto-renewal could start charging monthly. The outlet recommends checking your subscription settings.",
+        "plain": "Check your account for a subscription that renews itself. Cancelling in time avoids unwanted charges.",
+        "detail": "It depends on your platform and how you redeemed the offer. Check the terms in your store (PlayStation Store or Xbox) before acting.",
+        "why": "A practical tip to avoid an unexpected charge."
+      }
+    ],
     "rumors": [],
     "posts": [
       "A Manifest Canyon secret: force the door of a tower hut instead of leaving when warned and a mysterious call rings, per PlayStation LifeStyle. No spoilers. 📞",
