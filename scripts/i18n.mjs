@@ -556,7 +556,7 @@ export const LOCALES = {
     <h2>Datos que recogemos</h2>
     <p>No pedimos registro ni guardamos datos personales en nuestros servidores. La web es estática y está alojada en GitHub Pages, que puede registrar datos técnicos de acceso (como la dirección IP) por motivos de seguridad.</p>
     <h2>Preferencias locales</h2>
-    <p>Guardamos en tu navegador (localStorage) tu nivel de lectura, el modo claro u oscuro y tu idioma. No sale de tu dispositivo.</p>
+    <p>Guardamos en tu navegador (localStorage) tu nivel de lectura, el tema de color y los ajustes de vista, y tu idioma. No sale de tu dispositivo.</p>
     <h2>Publicidad</h2>
     <p>Esta web puede mostrar anuncios de Google AdSense. Google y sus socios usan cookies para mostrar anuncios basados en tus visitas a esta y otras webs. Puedes desactivar la publicidad personalizada en <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configuración de anuncios de Google</a> y consultar <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">cómo usa Google los datos de las webs que usan sus servicios</a>.</p>
     <p>Si visitas la web desde el Espacio Económico Europeo, Reino Unido o Suiza, te pediremos tu consentimiento antes de usar cookies publicitarias, mediante una plataforma de gestión de consentimiento certificada por Google.</p>
@@ -1123,7 +1123,7 @@ export const LOCALES = {
     <h2>Data we collect</h2>
     <p>We don't ask you to sign up and we don't store personal data on our servers. The site is static and hosted on GitHub Pages, which may log technical access data (such as your IP address) for security purposes.</p>
     <h2>Local preferences</h2>
-    <p>We store your reading level, light or dark mode and language in your browser (localStorage). It never leaves your device.</p>
+    <p>We store your reading level, color theme and display settings, and language in your browser (localStorage). It never leaves your device.</p>
     <h2>Advertising</h2>
     <p>This site may show Google AdSense ads. Google and its partners use cookies to show ads based on your visits to this and other websites. You can turn off personalized advertising in <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ad Settings</a> and read <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses data from sites that use its services</a>.</p>
     <p>If you visit from the European Economic Area, the UK or Switzerland, we will ask for your consent before using advertising cookies, through a Google-certified consent management platform.</p>
