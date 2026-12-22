@@ -125,3 +125,8 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - **«Lo he encontrado»** en Secretos: cada jugador marca los secretos que ya ha visto (se guarda en su dispositivo), puede ocultarlos y el total aparece también en «Mi 100 %».
 - **Guías más útiles** en la portada: una fila de accesos directos a las guías con más búsquedas.
 
+## Temas de color y ajustes de vista
+- Botón de la **paleta** en la cabecera (también en la portada, «Elige el color de la web», y en el pie). Abre un panel con: tema de color, modo (automático, claro u oscuro), tamaño de letra, noticias amplias o compactas, lectura fácil, más contraste y sin animaciones. Se guarda solo en el dispositivo.
+- **6 temas**, cada uno en claro y oscuro: Neón (el de siempre), Atardecer, Océano, Manglar, Grafito (negro puro en oscuro) y Papel.
+- Los colores y los textos del panel están en `scripts/vista.mjs`. Para añadir un tema basta con copiar un bloque de `PALETTES` y ponerle nombre en español e inglés: el panel, la portada y el CSS salen solos.
+- Al escribir CSS nuevo, usa las variables de color (`--bg-2`, `--text`, `--pink-ink`, `rgba(var(--pink-rgb), 0.3)`…) y `rem`, para que funcione con todos los temas y tamaños de letra.
