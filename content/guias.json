@@ -3,7 +3,6 @@
     {
       "id": "faq",
       "icon": "book",
-      "published": "2026-12-03",
       "updated": "2026-12-15",
       "slug": {
         "es": "preguntas-frecuentes-gta-6",
@@ -25,6 +24,7 @@
         "es": "GTA 6: preguntas frecuentes",
         "en": "GTA 6: frequently asked questions"
       },
+      "published": "2026-12-03",
       "lead": {
         "es": "Las dudas que más se repiten, respondidas en una sola página con lo que se sabe a día de hoy. Si algo no está confirmado, lo decimos.",
         "en": "The questions people ask most, answered on one page with what's known today. If something isn't confirmed, we say so."
@@ -350,7 +350,6 @@
     {
       "id": "consejos",
       "icon": "tips",
-      "published": "2026-11-19",
       "updated": "2026-12-03",
       "slug": {
         "es": "consejos-gta-6",
@@ -368,6 +367,7 @@
         "es": "Consejos para empezar en GTA 6",
         "en": "GTA 6 beginner tips"
       },
+      "published": "2026-11-19",
       "lead": {
         "es": "Lo que más repiten las guías especializadas para no perder dinero ni tiempo en las primeras horas. Sin spoilers de la historia.",
         "en": "What specialist guides repeat most so you don't waste money or time in your first hours. No story spoilers."
@@ -593,7 +593,6 @@
     {
       "id": "dinero",
       "icon": "money",
-      "published": "2026-11-19",
       "updated": "2026-12-03",
       "slug": {
         "es": "como-ganar-dinero-gta-6",
@@ -611,6 +610,7 @@
         "es": "Cómo ganar dinero en GTA 6",
         "en": "How to make money in GTA 6"
       },
+      "published": "2026-11-19",
       "lead": {
         "es": "Los métodos legítimos del modo historia, ordenados según cuándo se desbloquean. Las cantidades son aproximadas y salen de las guías publicadas.",
         "en": "Legit story-mode methods, ordered by when they unlock. Amounts are approximate and come from published guides."
@@ -826,7 +826,6 @@
     {
       "id": "radio",
       "icon": "radio",
-      "published": "2026-11-19",
       "updated": "2026-12-03",
       "slug": {
         "es": "emisoras-radio-gta-6",
@@ -844,6 +843,7 @@
         "es": "Emisoras de radio de GTA 6",
         "en": "GTA 6 radio stations"
       },
+      "published": "2026-11-19",
       "lead": {
         "es": "Las emisoras que Rockstar ha detallado, con su estilo y quién las presenta. Hay más emisoras en el juego: las iremos añadiendo cuando estén confirmadas.",
         "en": "The stations Rockstar has detailed, with their style and who hosts them. There are more stations in the game: we'll add them as they're confirmed."
@@ -1004,7 +1004,6 @@
     {
       "id": "duracion",
       "icon": "clock",
-      "published": "2026-11-19",
       "updated": "2026-12-22",
       "slug": {
         "es": "cuanto-dura-gta-6",
@@ -1022,6 +1021,7 @@
         "es": "¿Cuánto dura GTA 6?",
         "en": "How long is GTA 6?"
       },
+      "published": "2026-11-19",
       "lead": {
         "es": "Rockstar no ha dado una cifra oficial. Estas son las estimaciones que publica la prensa, comparadas con los juegos anteriores.",
         "en": "Rockstar hasn't given an official figure. These are the estimates the press reports, compared with previous games."
@@ -1238,7 +1238,6 @@
     {
       "id": "online",
       "icon": "globe",
-      "published": "2026-11-24",
       "updated": "2026-12-12",
       "slug": {
         "es": "gta-6-online-cuando-sale",
@@ -1260,6 +1259,7 @@
         "es": "GTA 6 Online: cuándo sale",
         "en": "GTA 6 Online: when is it coming?"
       },
+      "published": "2026-11-24",
       "lead": {
         "es": "GTA VI salió el 19 de noviembre de 2026 solo con modo historia. Esto es lo que se sabe del multijugador, separando lo confirmado de lo que solo se comenta.",
         "en": "GTA VI launched on November 19, 2026 with story mode only. Here's what we know about multiplayer, separating what's confirmed from what's only being talked about."
@@ -1431,7 +1431,6 @@
     {
       "id": "trofeos",
       "icon": "trophy",
-      "published": "2026-11-24",
       "updated": "2026-12-03",
       "slug": {
         "es": "trofeos-logros-gta-6",
@@ -1453,6 +1452,7 @@
         "es": "Trofeos y logros de GTA 6",
         "en": "GTA 6 trophies and achievements"
       },
+      "published": "2026-11-24",
       "lead": {
         "es": "Lo esencial para ir a por el platino o los 1.000 puntos de logros, según las guías especializadas. Sin spoilers de la historia.",
         "en": "The essentials for going after the Platinum or the 1,000 Gamerscore, according to specialist guides. No story spoilers."
@@ -1651,7 +1651,6 @@
     {
       "id": "coleccionables",
       "icon": "gem",
-      "published": "2026-11-24",
       "updated": "2026-12-03",
       "slug": {
         "es": "coleccionables-100-gta-6",
@@ -1673,6 +1672,7 @@
         "es": "Coleccionables y 100 % de GTA 6",
         "en": "GTA 6 collectibles and 100%"
       },
+      "published": "2026-11-24",
       "lead": {
         "es": "Qué hay que buscar por Leónida y qué cuenta para completar el juego, según las guías. Las cifras pueden ajustarse: el menú del juego es el que manda.",
         "en": "What to hunt for around Leonida and what counts toward completion, according to guides. Numbers may shift: the in-game menu has the final say."
@@ -1831,7 +1831,6 @@
     {
       "id": "cronologia",
       "icon": "calendar",
-      "published": "2026-12-07",
       "updated": "2026-12-11",
       "slug": {
         "es": "cronologia-gta-6",
@@ -1853,6 +1852,7 @@
         "es": "Cronología de GTA 6",
         "en": "GTA 6 timeline"
       },
+      "published": "2026-12-07",
       "lead": {
         "es": "Del primer anuncio al último parche: lo que ha pasado con GTA VI, fecha a fecha, con lo que se sabe de cada momento.",
         "en": "From the first announcement to the latest patch: what has happened with GTA VI, date by date, with what's known about each moment."
@@ -2265,7 +2265,6 @@
     {
       "id": "comparativa",
       "icon": "versus",
-      "published": "2026-12-07",
       "updated": "2026-12-07",
       "slug": {
         "es": "gta-6-vs-gta-5-diferencias",
@@ -2287,6 +2286,7 @@
         "es": "GTA 6 vs GTA 5: las diferencias",
         "en": "GTA 6 vs GTA 5: the differences"
       },
+      "published": "2026-12-07",
       "lead": {
         "es": "Trece años separan los dos juegos. Esto es lo que cambia, con datos y sin spoilers.",
         "en": "Thirteen years separate the two games. Here's what changes, with data and no spoilers."
@@ -2638,7 +2638,6 @@
       "id": "navidad",
       "icon": "calendar",
       "updated": "2026-12-22",
-      "published": "2026-12-22",
       "slug": {
         "es": "navidad-nieve-gta-6",
         "en": "gta-6-christmas-snow"
@@ -2659,6 +2658,7 @@
         "es": "Navidad en GTA 6: nieve, evento y casa navideña",
         "en": "GTA 6 Christmas: snow, event and the Christmas house"
       },
+      "published": "2026-12-22",
       "lead": {
         "es": "Qué hay de verdad estas fiestas en Leónida, qué es solo de GTA Online y qué es un rumor.",
         "en": "What's really in Leonida this holiday season, what's only in GTA Online and what's just a rumor."
@@ -2870,7 +2870,6 @@
       "id": "coches",
       "icon": "car",
       "updated": "2026-12-22",
-      "published": "2026-12-22",
       "slug": {
         "es": "coches-mas-rapidos-gta-6",
         "en": "gta-6-fastest-cars"
@@ -2891,6 +2890,7 @@
         "es": "Los coches más rápidos de GTA 6",
         "en": "The fastest cars in GTA 6"
       },
+      "published": "2026-12-22",
       "lead": {
         "es": "Ordenados por la velocidad que marca el propio juego, de 0 a 10, y contrastados en dos o más guías.",
         "en": "Ranked by the game's own speed rating, from 0 to 10, and checked against two or more guides."
@@ -3174,7 +3174,6 @@
       "id": "misiones",
       "icon": "map",
       "updated": "2026-12-22",
-      "published": "2026-12-22",
       "slug": {
         "es": "misiones-gta-6-contenido-perdible",
         "en": "gta-6-missions-missables"
@@ -3195,6 +3194,7 @@
         "es": "Misiones de GTA 6: cuántas hay y qué te puedes perder",
         "en": "GTA 6 missions: how many there are and what you can miss"
       },
+      "published": "2026-12-22",
       "lead": {
         "es": "Los números de la historia y los avisos importantes, sin nombres de misiones y sin contar nada de la trama.",
         "en": "The story in numbers and the warnings that matter, with no mission names and nothing about the plot."
