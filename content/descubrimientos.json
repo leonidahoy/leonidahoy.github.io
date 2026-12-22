@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "id": "llamada-torre-manifest-canyon",
+      "date": "2026-12-22",
+      "cat": "secret",
+      "title": {
+        "es": "Una llamada misteriosa al forzar la caseta de una torre en Manifest Canyon",
+        "en": "A mysterious call when forcing a tower hut's door in Manifest Canyon"
+      },
+      "text": {
+        "es": "Según PlayStation LifeStyle, si en la torre de telefonía de Manifest Canyon intentas forzar la puerta de la caseta en vez de irte cuando te avisa un altavoz, suena una llamada misteriosa. Es un hallazgo de jugadores y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to PlayStation LifeStyle, at the Manifest Canyon cell tower, if you try to force the hut's door instead of leaving when a speaker warns you off, a mysterious call rings. It's a player find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://playstationlifestyle.net/2026/12/21/gta-6-manifest-canyon-jason-duval-mystery"
+        }
+      ]
+    },
+    {
+      "id": "cueva-stranger-things",
+      "date": "2026-12-19",
+      "cat": "secret",
+      "title": {
+        "es": "Una cueva en Manifest Canyon parece un guiño a Stranger Things",
+        "en": "A cave in Manifest Canyon looks like a Stranger Things nod"
+      },
+      "text": {
+        "es": "Según Dexerto, al noreste de Port Gellhorn hay una cueva con un campamento improvisado que parece un guiño a Stranger Things. Es un hallazgo de jugadores y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to Dexerto, northeast of Port Gellhorn there's a cave with a makeshift camp that looks like a Stranger Things nod. It's a player find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/stranger-things-easter-egg/"
+        }
+      ]
+    },
+    {
+      "id": "tatuaje-mariposa-recreativa",
+      "date": "2026-12-16",
+      "cat": "secret",
+      "title": {
+        "es": "Un tatuaje de mariposa oculto tras la recreativa de un estudio de tatuajes",
+        "en": "A butterfly tattoo hidden behind a tattoo studio's arcade machine"
+      },
+      "text": {
+        "es": "Según ComingSoon, en el estudio Electric Fang Tattoo hay que interactuar con la recreativa del local para desbloquear un tatuaje de espalda con una mariposa. Es un hallazgo de jugadores y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to ComingSoon, at the Electric Fang Tattoo studio you must interact with the shop's arcade machine to unlock a butterfly back tattoo. It's a player find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "ComingSoon",
+          "url": "https://www.comingsoon.net/games/news/2246015-gta-6-bizarre-tattoo-shop-unexpected-surprise"
+        }
+      ]
+    },
     {
       "id": "instalacion-submarina",
       "date": "2026-12-12",

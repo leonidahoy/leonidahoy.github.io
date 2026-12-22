@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "count": 10,
   "items": [
     {
@@ -621,6 +621,60 @@
       "x": {
         "es": "Es la 1.003.001 (1.0.3.1 en Xbox), un parche pequeño que arregla bloqueos de misiones y el autoguardado. No toca el clima, según ComicBook.",
         "en": "It's 1.003.001 (1.0.3.1 on Xbox), a small patch fixing mission blockers and autosave. It doesn't touch the weather, per ComicBook."
+      }
+    },
+    {
+      "id": "online-fecha",
+      "link": "news",
+      "q": {
+        "es": "¿Ha dado Rockstar fecha oficial para GTA VI Online?",
+        "en": "Has Rockstar given an official date for GTA VI Online?"
+      },
+      "o": {
+        "es": [
+          "No, sigue sin anunciarla",
+          "Sí, el 1 de enero",
+          "Sí, en marzo de 2027",
+          "Sí, ya está disponible"
+        ],
+        "en": [
+          "No, it's still unannounced",
+          "Yes, January 1",
+          "Yes, March 2027",
+          "Yes, it's already out"
+        ]
+      },
+      "a": 0,
+      "x": {
+        "es": "A fecha de hoy Rockstar no ha anunciado fecha ni ventana. Las estimaciones de prensa y mercados no son oficiales.",
+        "en": "As of today Rockstar hasn't announced a date or window. Press and market estimates aren't official."
+      }
+    },
+    {
+      "id": "pc-anuncio",
+      "link": "news",
+      "q": {
+        "es": "¿Ha anunciado Rockstar una versión de GTA VI para PC?",
+        "en": "Has Rockstar announced a PC version of GTA VI?"
+      },
+      "o": {
+        "es": [
+          "No, aún no",
+          "Sí, para marzo de 2027",
+          "Sí, ya salió",
+          "Sí, solo en Steam"
+        ],
+        "en": [
+          "No, not yet",
+          "Yes, for March 2027",
+          "Yes, it's out",
+          "Yes, Steam only"
+        ]
+      },
+      "a": 0,
+      "x": {
+        "es": "Rockstar no ha anunciado PC ni fecha. Las fechas que circulan son rumores, y los ports no oficiales no son seguros.",
+        "en": "Rockstar hasn't announced PC or a date. Dates going around are rumors, and unofficial ports aren't safe."
       }
     }
   ]
