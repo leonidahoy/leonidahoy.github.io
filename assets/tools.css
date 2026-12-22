@@ -1,0 +1,55 @@
+/* Leónida Hoy — estilos de las herramientas (solo se cargan en sus páginas) */
+.pg-total .pg-total__n { display: block; font-weight: 700; margin-bottom: 4px; }
+.pg-tools { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.pg-tools [aria-pressed="true"] { border-color: var(--link); color: var(--link); }
+.pg-next { display: grid; gap: 0.2rem; padding: 0.9rem 1rem; border-radius: 16px; background: var(--bg-2); border: 1px solid var(--link); scroll-margin-top: 6rem; }
+.pg-next[hidden], .pg-import[hidden] { display: none; }
+.pg-next p { margin: 0; color: var(--muted); font-size: 0.88rem; }
+.pg-next b { font-size: 1.1rem; }
+.pg-next a { justify-self: start; padding: 0.4rem 0; font-weight: 800; color: var(--link); }
+.pg-group { min-width: 0; }
+.pg-group h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 0.6rem; margin: 0.6rem 0 0.7rem; font-size: 1.25rem; }
+.pg-group h2 small { color: var(--muted); font: 700 0.9rem var(--font); font-variant-numeric: tabular-nums; }
+.pg { scroll-margin-top: 6rem; }
+.pg:target, .pg.is-hint { border-color: var(--link); }
+.pg__btn { min-width: 44px; height: 44px; }
+.pg__btn--wide { width: auto; padding: 0 0.6rem; font-size: 0.9rem; }
+.pg__val--money input { width: 7ch; }
+.progress-app.hide-done .pg.is-done, .progress-app.hide-done .pg-group.is-done { display: none; }
+.pg-move { border: 1px solid var(--line-2); border-radius: 16px; background: var(--card-bg); }
+.pg-move summary { padding: 0.9rem 1rem; font-weight: 800; cursor: pointer; }
+.pg-move > div { display: grid; gap: 0.8rem; justify-items: start; padding: 0 1rem 1rem; }
+.pg-move p { margin: 0; color: var(--text-soft); }
+.pg-move form, .pg-move > div > input { width: 100%; }
+.pg-move form div { display: flex; gap: 0.5rem; margin-top: 0.4rem; }
+.pg-move label { font-weight: 700; }
+.pg-move input { flex: 1; min-width: 0; padding: 0.7rem 0.8rem; border-radius: 12px; border: 1px solid var(--line-2); background: var(--bg-2); color: var(--text); font: 400 1rem var(--font); }
+.pg-import { margin-bottom: 1rem; padding: 1rem; border-radius: 16px; background: var(--bg-2); border: 1px solid var(--link); }
+.pg-import p { margin: 0 0 0.8rem; }
+.pg-import p:last-child { margin: 0; }
+.pg-import div { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+/* Lista de trofeos */
+.tr-app { display: grid; gap: 0.9rem; min-width: 0; }
+.tr-bar { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.6rem; padding: 0.9rem 1rem; border-radius: 16px; background: var(--card-bg); border: 1px solid var(--line-2); }
+.tr-bar p { margin: 0; font-weight: 700; }
+.tr-bar p b { font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+.tr-bar .pg__bar { grid-column: 1 / -1; }
+.tr-hid { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 44px; font-weight: 700; cursor: pointer; }
+.tr-hid input { width: 1.25rem; height: 1.25rem; accent-color: var(--pink); }
+.tr-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.tr { --tier: #cd8a4f; display: grid; grid-template-columns: 44px minmax(0, 1fr) 24px; gap: 0.8rem; align-items: start; padding: 0.8rem; border-radius: 16px; background: var(--card-bg); border: 1px solid var(--line); scroll-margin-top: 6rem; }
+.tr[hidden] { display: none; }
+.tr--silver { --tier: #a9b4c6; } .tr--gold { --tier: #e6b32e; } .tr--platinum { --tier: #7fc8e8; }
+.tr__ck { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; border: 2px solid var(--line-2); background: var(--bg-2); color: transparent; cursor: pointer; }
+.tr__ck svg { width: 24px; height: 24px; }
+.tr__ck[aria-pressed="true"] { background: #2bd47d; border-color: transparent; color: #06210f; }
+.tr h3 { margin: 0 0 0.2rem; font-size: 1.02rem; }
+.tr__b p { margin: 0; color: var(--text-soft); }
+.tr__b details summary { padding: 0.35rem 0; font-weight: 700; color: var(--link); cursor: pointer; }
+.tr .tr__tags { display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; margin-top: 0.35rem; font-size: 0.82rem; color: var(--muted); }
+.tr__tier { font-weight: 800; color: var(--text); }
+.tr__miss { font-weight: 800; color: var(--orange-ink); }
+.tr__cup { color: var(--tier); }
+.tr__cup svg { width: 24px; height: 24px; }
+.tr.is-got { border-color: color-mix(in srgb, #2bd47d 55%, transparent); }

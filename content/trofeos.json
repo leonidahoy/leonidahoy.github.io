@@ -1,0 +1,602 @@
+{
+ "updated": "2026-12-22",
+ "items": [
+  {
+   "id": "platino",
+   "name": "Vice Got a Price!",
+   "tier": "platinum",
+   "cat": "general",
+   "t": {
+    "es": "Consigue todos los demás trofeos.",
+    "en": "Earn every other trophy."
+   }
+  },
+  {
+   "id": "cien",
+   "name": "A Long Road",
+   "tier": "gold",
+   "cat": "general",
+   "t": {
+    "es": "Completa el juego al 100 %.",
+    "en": "Reach 100% completion."
+   }
+  },
+  {
+   "id": "acrobacias",
+   "name": "Cunning Stunts",
+   "tier": "silver",
+   "cat": "activities",
+   "t": {
+    "es": "Completa 250 acrobacias.",
+    "en": "Complete 250 stunts."
+   }
+  },
+  {
+   "id": "tirador",
+   "name": "The Shootist",
+   "tier": "silver",
+   "cat": "activities",
+   "t": {
+    "es": "Consigue el oro en todos los desafíos del campo de tiro.",
+    "en": "Earn gold in every shooting range challenge."
+   }
+  },
+  {
+   "id": "camaras",
+   "name": "Maximum Withdrawal",
+   "tier": "silver",
+   "cat": "crime",
+   "t": {
+    "es": "Roba 5 cámaras acorazadas y escapa.",
+    "en": "Rob 5 bank vaults and escape."
+   }
+  },
+  {
+   "id": "extranos",
+   "name": "Strangers & Freaks",
+   "tier": "silver",
+   "cat": "activities",
+   "t": {
+    "es": "Completa 8 cadenas de misiones de desconocidos.",
+    "en": "Complete 8 mission strands for strangers."
+   }
+  },
+  {
+   "id": "cartas",
+   "name": "Don't Touch My Deck",
+   "tier": "silver",
+   "cat": "collect",
+   "t": {
+    "es": "Completa 3 colecciones de cartas.",
+    "en": "Complete 3 collectible card sets."
+   }
+  },
+  {
+   "id": "wainker",
+   "name": "You WAiNKer!",
+   "tier": "silver",
+   "cat": "collect",
+   "t": {
+    "es": "Usa WAiNK en 100 lugares.",
+    "en": "Use WAiNK at 100 locations."
+   }
+  },
+  {
+   "id": "aprendiz",
+   "name": "Master of None",
+   "tier": "bronze",
+   "cat": "activities",
+   "t": {
+    "es": "Prueba una vez cada tipo de actividad.",
+    "en": "Try each type of activity once."
+   }
+  },
+  {
+   "id": "carreras",
+   "name": "Earn Cash, Not Kudos",
+   "tier": "bronze",
+   "cat": "activities",
+   "t": {
+    "es": "Gana 20 carreras distintas.",
+    "en": "Win 20 different races."
+   }
+  },
+  {
+   "id": "drones",
+   "name": "Top Fun",
+   "tier": "bronze",
+   "cat": "activities",
+   "t": {
+    "es": "Gana una carrera de drones en cada ubicación.",
+    "en": "Win a drone race at every location."
+   }
+  },
+  {
+   "id": "pesca",
+   "name": "Baited My Tackle",
+   "tier": "bronze",
+   "cat": "activities",
+   "t": {
+    "es": "Gana a Cal en un desafío de pesca.",
+    "en": "Beat Cal in a fishing challenge."
+   }
+  },
+  {
+   "id": "recreativa",
+   "name": "Stick Fiddler",
+   "tier": "bronze",
+   "cat": "activities",
+   "t": {
+    "es": "Complétate un juego de una máquina recreativa.",
+    "en": "Complete an arcade game."
+   }
+  },
+  {
+   "id": "retos",
+   "name": "One Last Thing",
+   "tier": "bronze",
+   "cat": "activities",
+   "t": {
+    "es": "Completa 50 retos.",
+    "en": "Complete 50 challenges."
+   }
+  },
+  {
+   "id": "meditar",
+   "name": "Positive Mental Attitude",
+   "tier": "bronze",
+   "cat": "collect",
+   "t": {
+    "es": "Medita en todos los puntos de Leónida.",
+    "en": "Meditate at every spot in Leonida."
+   },
+   "miss": true
+  },
+  {
+   "id": "vehiculos",
+   "name": "Whip It Good",
+   "tier": "bronze",
+   "cat": "collect",
+   "t": {
+    "es": "Descubre 100 vehículos.",
+    "en": "Discover 100 vehicles."
+   }
+  },
+  {
+   "id": "explorador",
+   "name": "The Goodtime State",
+   "tier": "bronze",
+   "cat": "collect",
+   "t": {
+    "es": "Explora todo el mapa de Leónida.",
+    "en": "Explore all of Leonida."
+   }
+  },
+  {
+   "id": "pareja-huida",
+   "name": "Hot Together",
+   "tier": "bronze",
+   "cat": "crime",
+   "t": {
+    "es": "Con tu pareja, pierde un nivel de búsqueda de 4 estrellas.",
+    "en": "With your partner, lose a 4-star wanted level."
+   }
+  },
+  {
+   "id": "pareja-tiendas",
+   "name": "Retail Therapy",
+   "tier": "bronze",
+   "cat": "crime",
+   "t": {
+    "es": "Con tu pareja, atraca 3 tiendas seguidas sin perder el nivel de búsqueda.",
+    "en": "With your partner, rob 3 stores in a row without losing your wanted level."
+   }
+  },
+  {
+   "id": "concentracion",
+   "name": "Gunslinger",
+   "tier": "bronze",
+   "cat": "crime",
+   "t": {
+    "es": "Acaba con 5 enemigos en un solo uso de la concentración de combate.",
+    "en": "Take down 5 enemies in one use of Combat Focus."
+   }
+  },
+  {
+   "id": "sigilo",
+   "name": "Sneakthief",
+   "tier": "bronze",
+   "cat": "crime",
+   "t": {
+    "es": "Roba una joyería sin que te detecten.",
+    "en": "Rob a jewelry store undetected."
+   }
+  },
+  {
+   "id": "furgon",
+   "name": "A Classic Blitz Play",
+   "tier": "bronze",
+   "cat": "crime",
+   "t": {
+    "es": "Roba un furgón blindado y escapa.",
+    "en": "Rob an armored truck and escape."
+   }
+  },
+  {
+   "id": "plagas",
+   "name": "Pest Control",
+   "tier": "bronze",
+   "cat": "crime",
+   "t": {
+    "es": "Roba una operación ilegal de cada banda.",
+    "en": "Rob an illegal operation from each gang."
+   }
+  },
+  {
+   "id": "blanqueo",
+   "name": "Dime on the Dollar",
+   "tier": "bronze",
+   "cat": "money",
+   "t": {
+    "es": "Blanquea 250.000 $ en billetes marcados.",
+    "en": "Launder $250,000 in marked bills."
+   }
+  },
+  {
+   "id": "compras",
+   "name": "Treat Yo Self",
+   "tier": "bronze",
+   "cat": "money",
+   "t": {
+    "es": "Gasta 100.000 $ en tiendas.",
+    "en": "Spend $100,000 in shops."
+   }
+  },
+  {
+   "id": "garajes",
+   "name": "Little Boxes",
+   "tier": "bronze",
+   "cat": "money",
+   "t": {
+    "es": "Compra todos los garajes.",
+    "en": "Buy every garage property."
+   }
+  },
+  {
+   "id": "scooter",
+   "name": "On the Spot",
+   "tier": "bronze",
+   "cat": "money",
+   "t": {
+    "es": "Registra 10 vehículos en la app Scooter Bros.",
+    "en": "Register 10 vehicles in the Scooter Bros app."
+   }
+  },
+  {
+   "id": "hist-pesca",
+   "name": "Just Like Paradise",
+   "tier": "bronze",
+   "cat": "story",
+   "t": {
+    "es": "Completa la misión «Gone Fishing».",
+    "en": "Complete the mission \"Gone Fishing\"."
+   },
+   "hidden": true
+  },
+  {
+   "id": "capitulo-1",
+   "name": "Paradise Lost",
+   "tier": "bronze",
+   "cat": "story",
+   "t": {
+    "es": "Completa el capítulo 1.",
+    "en": "Complete Chapter 1."
+   },
+   "hidden": true
+  },
+  {
+   "id": "capitulo-2",
+   "name": "T**s Ass Drug Money",
+   "tier": "bronze",
+   "cat": "story",
+   "t": {
+    "es": "Completa el capítulo 2.",
+    "en": "Complete Chapter 2."
+   },
+   "hidden": true
+  },
+  {
+   "id": "capitulo-3",
+   "name": "Vice City, Baby!",
+   "tier": "bronze",
+   "cat": "story",
+   "t": {
+    "es": "Completa el capítulo 3.",
+    "en": "Complete Chapter 3."
+   },
+   "hidden": true
+  },
+  {
+   "id": "capitulo-4",
+   "name": "Top Of The World, Ma",
+   "tier": "bronze",
+   "cat": "story",
+   "t": {
+    "es": "Completa el capítulo 4.",
+    "en": "Complete Chapter 4."
+   },
+   "hidden": true
+  },
+  {
+   "id": "final",
+   "name": "You Gotta Know When to Get Off",
+   "tier": "gold",
+   "cat": "story",
+   "t": {
+    "es": "Completa la última misión de la historia.",
+    "en": "Complete the final story mission."
+   },
+   "hidden": true
+  },
+  {
+   "id": "trust",
+   "name": "Trust",
+   "tier": "bronze",
+   "cat": "story",
+   "t": {
+    "es": "Completa la misión «Breakfast Run».",
+    "en": "Complete the mission \"Breakfast Run\"."
+   },
+   "hidden": true
+  },
+  {
+   "id": "cartel",
+   "name": "Break the Bank",
+   "tier": "bronze",
+   "cat": "story",
+   "t": {
+    "es": "Completa la misión «The Cartel Heist».",
+    "en": "Complete the mission \"The Cartel Heist\"."
+   },
+   "hidden": true
+  },
+  {
+   "id": "familia",
+   "name": "Family Matters",
+   "tier": "bronze",
+   "cat": "story",
+   "t": {
+    "es": "Completa la misión «Child's Play».",
+    "en": "Complete the mission \"Child's Play\"."
+   },
+   "hidden": true
+  },
+  {
+   "id": "dwnfall",
+   "name": "DWNFALL",
+   "tier": "bronze",
+   "cat": "story",
+   "t": {
+    "es": "Completa la misión «Headliners».",
+    "en": "Complete the mission \"Headliners\"."
+   },
+   "hidden": true
+  },
+  {
+   "id": "hijacked",
+   "name": "Hi-Jacked",
+   "tier": "bronze",
+   "cat": "story",
+   "t": {
+    "es": "Completa la misión «VCIA Takedown».",
+    "en": "Complete the mission \"VCIA Takedown\"."
+   },
+   "hidden": true
+  },
+  {
+   "id": "nieve",
+   "name": "Snow Storm",
+   "tier": "bronze",
+   "cat": "story",
+   "t": {
+    "es": "Completa la misión «Operation Savage Glory».",
+    "en": "Complete the mission \"Operation Savage Glory\"."
+   },
+   "hidden": true
+  },
+  {
+   "id": "andy",
+   "name": "Road to Rehabilitation",
+   "tier": "bronze",
+   "cat": "activities",
+   "t": {
+    "es": "Completa la última misión de Andy.",
+    "en": "Complete Andy's final mission."
+   },
+   "hidden": true
+  },
+  {
+   "id": "kenton",
+   "name": "This Was No Boat Accident",
+   "tier": "bronze",
+   "cat": "activities",
+   "t": {
+    "es": "Completa la última misión de Kenton.",
+    "en": "Complete Kenton's final mission."
+   },
+   "hidden": true
+  },
+  {
+   "id": "billy",
+   "name": "The Lone Rider",
+   "tier": "bronze",
+   "cat": "activities",
+   "t": {
+    "es": "Completa la última misión de Billy.",
+    "en": "Complete Billy's final mission."
+   },
+   "hidden": true
+  },
+  {
+   "id": "randy",
+   "name": "Supply & Demand",
+   "tier": "bronze",
+   "cat": "activities",
+   "t": {
+    "es": "Completa la última misión de Randy.",
+    "en": "Complete Randy's final mission."
+   },
+   "hidden": true
+  },
+  {
+   "id": "tyrone",
+   "name": "Spin On This!",
+   "tier": "bronze",
+   "cat": "activities",
+   "t": {
+    "es": "Completa la última misión de Tyrone.",
+    "en": "Complete Tyrone's final mission."
+   },
+   "hidden": true
+  },
+  {
+   "id": "bret",
+   "name": "Fair Game",
+   "tier": "bronze",
+   "cat": "activities",
+   "t": {
+    "es": "Caza un animal único para Bret.",
+    "en": "Hunt a unique animal for Bret."
+   },
+   "hidden": true
+  },
+  {
+   "id": "avion",
+   "name": "Catch Me If You Can",
+   "tier": "bronze",
+   "cat": "secret",
+   "t": {
+    "es": "Llévate un avión de pasajeros del aeropuerto VCIA y despega.",
+    "en": "Steal a passenger jet from VCIA airport and take off."
+   },
+   "hidden": true
+  },
+  {
+   "id": "tanque",
+   "name": "Challenging Tank",
+   "tier": "bronze",
+   "cat": "secret",
+   "t": {
+    "es": "Consigue un tanque Rhino (según las guías, en la base Mile Zero).",
+    "en": "Get hold of a Rhino tank (guides point to Mile Zero Air Station)."
+   },
+   "hidden": true
+  },
+  {
+   "id": "coctel",
+   "name": "In The Beginning…",
+   "tier": "bronze",
+   "cat": "secret",
+   "t": {
+    "es": "Tómate un cóctel con vistas en la azotea del Ocean View, en Ocean Beach.",
+    "en": "Have a cocktail with a view at the Ocean View rooftop in Ocean Beach."
+   },
+   "hidden": true
+  },
+  {
+   "id": "concesionario",
+   "name": "Capital Offense",
+   "tier": "bronze",
+   "cat": "secret",
+   "t": {
+    "es": "Sal de un concesionario atravesando el escaparate con un coche.",
+    "en": "Smash your way out of a vehicle showroom in a car."
+   },
+   "hidden": true
+  },
+  {
+   "id": "bolera",
+   "name": "Let's Go Bowling",
+   "tier": "bronze",
+   "cat": "secret",
+   "t": {
+    "es": "Llévate los objetos de valor de la bolera. Las guías aún no explican igual los pasos.",
+    "en": "Take the valuables from the bowling alley. Guides don't agree on the exact steps yet."
+   },
+   "hidden": true
+  },
+  {
+   "id": "fuerza",
+   "name": "Personal Best",
+   "tier": "bronze",
+   "cat": "secret",
+   "t": {
+    "es": "Sube la Fuerza de Jason y de Lucia al máximo a la vez.",
+    "en": "Max out Strength for both Jason and Lucia at the same time."
+   },
+   "hidden": true
+  },
+  {
+   "id": "decisiones",
+   "name": "Actions Speak Louder",
+   "tier": "bronze",
+   "cat": "secret",
+   "t": {
+    "es": "Toma decisiones que afecten a tu perfil criminal (500, según una guía).",
+    "en": "Make choices that affect your Criminal Profile (500, according to one guide)."
+   },
+   "hidden": true
+  },
+  {
+   "id": "mala-suerte",
+   "name": "Bad Luck, I Guess",
+   "tier": "bronze",
+   "cat": "secret",
+   "t": {
+    "es": "Con Lucia a solas, atraca la casa de préstamos de Little Cuba y escapa a pie.",
+    "en": "As Lucia alone, rob the payday loan shop in Little Cuba and escape on foot."
+   },
+   "hidden": true
+  },
+  {
+   "id": "ovni",
+   "name": "The Truth Is Out There",
+   "tier": "bronze",
+   "cat": "secret",
+   "t": {
+    "es": "Completa de noche el encuentro con el ovni.",
+    "en": "Complete the UFO encounter at night."
+   },
+   "hidden": true
+  },
+  {
+   "id": "bolos",
+   "name": "Ten Pin",
+   "tier": "bronze",
+   "cat": "secret",
+   "t": {
+    "es": "Derriba a 10 peatones con patadas o golpes desde una moto o bici, en poco tiempo.",
+    "en": "Knock down 10 pedestrians with melee hits from a bike in a short time."
+   },
+   "hidden": true
+  }
+ ],
+ "sources": [
+  {
+   "name": "Insider Gaming",
+   "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+  },
+  {
+   "name": "Ultimate Guide 6",
+   "url": "https://ultimateguide6.com/en/guides/gta-6-trophies-and-achievements/"
+  },
+  {
+   "name": "Space4Games",
+   "url": "https://space4games.com/en/games-en/gta-6-trophy-guide/"
+  },
+  {
+   "name": "GTA 6 Basecamp",
+   "url": "https://gta6basecamp.com/guides/gta-6-trophies/"
+  }
+ ]
+}

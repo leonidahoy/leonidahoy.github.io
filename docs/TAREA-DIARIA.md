@@ -139,7 +139,7 @@ Son páginas que no caducan y atraen visitas de Google. Además del mantenimient
 
 - **GTA 6 Online** (guía `online` en `content/guias.json`): si Rockstar anuncia algo del multijugador (fecha, nombre, beta…), actualiza su lista `facts` (`"s": "ok"` confirmado, `"no"` sin anunciar, `"rumor"` rumor con quién lo dice), el `quick`, la `faq` y `updated`, en español e inglés y con la fuente. También es noticia del día.
 - **Trofeos y coleccionables** (guías `trofeos` y `coleccionables`): corrige una cifra solo si **2 guías especializadas** coinciden en el dato nuevo.
-- **«Mi 100 %»** (`content/progreso.json`): cambia un `max` o añade una categoría solo si el dato es oficial o lo confirman 2 guías. **Nunca cambies los `id`**: borrarían el progreso que la gente tiene guardado.
+- **«Mi 100 %»** (`content/progreso.json`): cambia un `goal` o un `max`, o añade una categoría solo si el dato es oficial o lo confirman 2 guías. **Nunca cambies los `id`**: borrarían el progreso que la gente tiene guardado.
 
 ## Test de GTA 6 (`content/quiz.json`) — los lunes, si hay datos nuevos
 
