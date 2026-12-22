@@ -546,17 +546,33 @@ const visibleCrumbs = (L, jsonLd, body) => {
     .join("")}</ol></nav>`;
   return body.replace(/(<section class="page-head[^"]*"><div class="wrap[^"]*">)/, `$1${html}`);
 };
+// Completa los datos estructurados de las guías: imagen, fechas con zona horaria, autor y tema
+const isoDay = (d) => (/^\d{4}-\d{2}-\d{2}$/.test(d || "") ? `${d}T07:00:00+01:00` : d);
+const articleLd = (L, j, url, image) => ({
+  ...j,
+  ...(j.datePublished ? { datePublished: isoDay(j.datePublished) } : {}),
+  dateModified: isoDay(j.dateModified),
+  mainEntityOfPage: url,
+  image: [image],
+  author: { "@type": "Organization", name: cfg.name, url: abs(L.paths.about) },
+  publisher,
+  about: { "@type": "VideoGame", name: "Grand Theft Auto VI", alternateName: ["GTA 6", "GTA VI"] },
+});
 const layout = (L, { title, description, key, body, active, type = "website", jsonLd = [], published, noindex = false }) => {
   body = visibleCrumbs(L, jsonLd, body);
   const alts = counterparts(key);
   const pathName = alts[L.code];
   const canonical = abs(pathName);
-  const fullTitle = title === cfg.name ? `${cfg.name} · ${L.t.tagline}` : `${title} · ${cfg.name}`;
+  // La marca solo se añade si el título cabe en Google (unos 60 caracteres); og:site_name ya la lleva siempre
+  const withBrand = `${title} · ${cfg.name}`;
+  const fullTitle = title === cfg.name ? `${cfg.name} · ${L.t.tagline}` : withBrand.length <= 62 ? withBrand : title;
   const hreflang = Object.entries(alts)
     .map(([c, p]) => `<link rel="alternate" hreflang="${c}" href="${abs(p)}">`)
     .concat(alts.es ? [`<link rel="alternate" hreflang="x-default" href="${abs(alts.es)}">`] : [])
     .join("\n");
   const image = L.code === "es" ? "/assets/og.png" : `/assets/og-${L.code}.png`;
+  jsonLd = jsonLd.map((j) => (j["@type"] === "Article" ? articleLd(L, j, canonical, abs(image)) : j));
+  const modified = jsonLd.find((j) => j["@type"] === "Article" || j["@type"] === "NewsArticle")?.dateModified;
   return `<!doctype html>
 <html lang="${L.code}">
 <head>
@@ -588,6 +604,7 @@ ${ACTIVE.filter((c) => c !== L.code && alts[c]).map((c) => `<meta property="og:l
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 ${published ? `<meta property="article:published_time" content="${published}">` : ""}
+${type === "article" && modified ? `<meta property="article:modified_time" content="${modified}">` : ""}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
@@ -795,7 +812,7 @@ const briefBody = (L, b) => {
     <div class="cta-row"><a class="quiz-cta" href="${u(P.progress)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${gIcon.trophy}</span><span class="quiz-cta__txt"><b>${esc(L.t.prog.h1)}</b><small>${esc(L.t.prog.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.prog.cta)} →</span></a>
     <a class="quiz-cta" href="${u(P.quiz)}"><span class="quiz-cta__ic" aria-hidden="true">${uiIcon.spark}</span><span class="quiz-cta__txt"><b>${esc(L.t.quiz.h1)}</b><small>${esc(L.t.quiz.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.quiz.cta)} →</span></a></div>
     ${(() => {
-      const ids = ["faq", "comparativa", "cronologia", "consejos", "dinero", "trofeos", "coleccionables", "online"];
+      const ids = ["navidad", "coches", "misiones", "dinero", "online", "faq", "consejos", "duracion", "trofeos", "coleccionables", "comparativa", "cronologia"];
       const list = ids.map((id) => GUIAS.find((x) => x.id === id)).filter(Boolean);
       return list.length ? `<p class="home-intro">${L.t.homeIntro(u(P.guides), u(P.about))}</p><nav class="gchips" aria-label="${esc(L.t.gd.popular)}"><h2 class="gchips__h">${esc(L.t.gd.popular)}</h2><div class="gchips__row">${list.map((x) => `<a class="gchip" href="${u(P.guideItem(x.slug[L.code]))}"><span aria-hidden="true">${gIcon[x.icon] || gIcon.book}</span>${esc(x.h1[L.code])}</a>`).join("")}</div></nav>` : "";
     })()}
@@ -1026,7 +1043,7 @@ fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 fs.cpSync(path.join(ROOT, "assets"), path.join(OUT, "assets"), { recursive: true });
 
-const sitemap = []; // [clave, ruta, lastmod, changefreq, priority]
+const sitemap = []; // [clave, ruta, lastmod ("" si no hay fecha real), changefreq, priority]
 
 // Firmas de contenido por sección (para el punto de «novedades» en las pestañas)
 for (const code of ACTIVE) {
@@ -1055,7 +1072,7 @@ for (const code of ACTIVE) {
       active: "home",
       body: briefBody(L, latest),
       jsonLd: [
-        { "@context": "https://schema.org", "@type": "WebSite", name: cfg.name, url: abs(P.home), inLanguage: code, description: L.t.description, publisher },
+        { "@context": "https://schema.org", "@type": "WebSite", name: cfg.name, alternateName: ["Leonida Hoy", "leonidahoy.github.io"], url: abs(P.home), inLanguage: code, description: L.t.description, publisher },
         briefJsonLd(L, latest),
       ],
     })
@@ -1252,6 +1269,8 @@ for (const code of ACTIVE) {
     const pending = TRUCOS.cheats.filter((c) => !c.seq);
     const holdL = '<span class="btn-ps">L1</span><span class="btn-xb">LB</span>';
     const holdR = '<span class="btn-ps">R1</span><span class="btn-xb">RB</span>';
+    const groups = Object.entries(T.groups).map(([id, [h, cats]]) => ({ id, h, list: withCode.filter((c) => cats.includes(c.cat)) })).filter((x) => x.list.length);
+    if (groups.reduce((n, x) => n + x.list.length, 0) !== withCode.length) fail(`[${code}] hay trucos con una categoría que no está en ningún grupo (i18n: cheats.groups)`);
     const steps = TRUCOS.howTo[code] || TRUCOS.howTo.es;
     const stepIc = [cheatIcon.phone, cheatIcon.hold, cheatIcon.dpad];
     const card = (c) => `
@@ -1280,7 +1299,7 @@ for (const code of ACTIVE) {
         active: "cheats",
         type: "article",
         jsonLd: [
-          { "@context": "https://schema.org", "@type": "Article", inLanguage: code, headline: T.title, description: T.desc, dateModified: TRUCOS.updated, author: { "@type": "Organization", name: cfg.name }, publisher: { "@type": "Organization", name: cfg.name } },
+          { "@context": "https://schema.org", "@type": "Article", inLanguage: code, headline: T.title, description: T.desc, datePublished: "2026-11-19", dateModified: TRUCOS.updated, author: { "@type": "Organization", name: cfg.name }, publisher: { "@type": "Organization", name: cfg.name } },
           { "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: T.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
           crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.cheats]]),
         ],
@@ -1296,8 +1315,10 @@ for (const code of ACTIVE) {
         <ol class="steps steps--how">${steps.map((t, i) => `<li><span class="steps__n">${i + 1}</span><span class="steps__ic">${stepIc[i] || cheatIcon.dpad}</span><span class="steps__t">${t.replace("{L}", holdL).replace("{R}", holdR)}</span></li>`).join("")}</ol>
       </section>
       <section class="block" aria-labelledby="lista"><div class="block__head"><h2 id="lista">${esc(T.listTitle)}</h2><span class="muted small">${esc(T.count(withCode.length, pending.length))}</span></div>
-        <div class="cheat-grid">${withCode.map(card).join("")}${pending.map(card).join("")}</div>
+        <nav class="cheat-jump" aria-label="${esc(T.jump)}">${groups.map((x) => `<a class="gchip" href="#${x.id}">${esc(x.h)} <small>${x.list.length}</small></a>`).join("")}</nav>
       </section>
+      ${groups.map((x) => `<section class="block cheat-group" aria-labelledby="${x.id}"><div class="block__head"><h2 id="${x.id}">${esc(x.h)}</h2></div><div class="cheat-grid">${x.list.map(card).join("")}</div></section>`).join("")}
+      ${pending.length ? `<section class="block cheat-group"><div class="cheat-grid">${pending.map(card).join("")}</div></section>` : ""}
       <aside class="callout callout--warn"><h2>⚠︎ ${esc(T.warnTitle)}</h2><ul>${T.warn.map((w) => `<li>${esc(w)}</li>`).join("")}</ul></aside>
       ${adUnit(L, "bottom")}
       <section class="block" aria-labelledby="faq"><div class="block__head"><h2 id="faq">${esc(L.t.faq)}</h2></div>
@@ -1405,7 +1426,7 @@ for (const code of ACTIVE) {
         active: "",
         type: "article",
         jsonLd: [
-          { "@context": "https://schema.org", "@type": "Article", inLanguage: code, headline: T.title, description: T.desc, dateModified: PATCHES.updated, author: { "@type": "Organization", name: cfg.name }, publisher: { "@type": "Organization", name: cfg.name } },
+          { "@context": "https://schema.org", "@type": "Article", inLanguage: code, headline: T.title, description: T.desc, datePublished: "2026-11-19", dateModified: PATCHES.updated, author: { "@type": "Organization", name: cfg.name }, publisher: { "@type": "Organization", name: cfg.name } },
           { "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: T.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
           crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.patches]]),
         ],
@@ -1500,7 +1521,7 @@ for (const code of ACTIVE) {
           active: "guide",
           type: "article",
           jsonLd: [
-            { "@context": "https://schema.org", "@type": "Article", inLanguage: code, headline: g.title[code], description: g.desc[code], dateModified: g.updated, author: { "@type": "Organization", name: cfg.name }, publisher: { "@type": "Organization", name: cfg.name } },
+            { "@context": "https://schema.org", "@type": "Article", inLanguage: code, headline: g.title[code], description: g.desc[code], datePublished: g.published, dateModified: g.updated, author: { "@type": "Organization", name: cfg.name }, publisher: { "@type": "Organization", name: cfg.name } },
             ...(faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] : []),
             crumbsLd([[L.t.crumbHome, P.home], [G.indexH1, P.guides], [g.h1[code], href]]),
           ],
@@ -1533,8 +1554,8 @@ for (const code of ACTIVE) {
         { href: P.clips, ic: tabIcon.community, t: L.t.clips.h1, d: L.t.clips.tileSub(CLIPS.items.length) },
         { href: P.progress, ic: gIcon.trophy, t: L.t.prog.h1, d: L.t.prog.tileSub },
         { href: P.quiz, ic: uiIcon.spark, t: L.t.quiz.tile, d: L.t.quiz.tileSub },
-        gItem(gi("consejos")), gItem(gi("dinero")), gItem(gi("duracion")), gItem(gi("radio")),
-        ...GUIAS.filter((x) => !["consejos", "dinero", "duracion", "radio", "faq", "cronologia", "comparativa"].includes(x.id)).map(gItem),
+        gItem(gi("navidad")), gItem(gi("coches")), gItem(gi("misiones")), gItem(gi("consejos")), gItem(gi("dinero")), gItem(gi("duracion")), gItem(gi("radio")),
+        ...GUIAS.filter((x) => !["navidad", "coches", "misiones", "consejos", "dinero", "duracion", "radio", "faq", "cronologia", "comparativa"].includes(x.id)).map(gItem),
       ]],
       [L.t.ux.groups.status, [
         { href: P.patches, ic: findIcon.update, t: L.t.patch.h1, d: L.t.patch.level[PATCHES.status.level] || L.t.patch.tileSub },
@@ -1746,7 +1767,7 @@ for (const code of ACTIVE) {
   </div>`,
     })
   );
-  sitemap.push(["app", P.app, latest.date, "monthly", "0.6"]);
+  sitemap.push(["app", P.app, "", "monthly", "0.6"]);
 
   // Archivo
   write(
@@ -1830,7 +1851,7 @@ for (const code of ACTIVE) {
   </div>`,
     })
   );
-  sitemap.push(["about", P.about, latest.date, "yearly", "0.3"]);
+  sitemap.push(["about", P.about, "", "yearly", "0.3"]);
 
   // Contacto
   write(
@@ -1847,7 +1868,7 @@ for (const code of ACTIVE) {
   </div>`,
     })
   );
-  sitemap.push(["contact", P.contact, latest.date, "yearly", "0.3"]);
+  sitemap.push(["contact", P.contact, "", "yearly", "0.3"]);
 
   // Privacidad (necesaria para AdSense)
   write(
@@ -1863,7 +1884,7 @@ for (const code of ACTIVE) {
   </div>`,
     })
   );
-  sitemap.push(["privacy", P.privacy, latest.date, "yearly", "0.2"]);
+  sitemap.push(["privacy", P.privacy, "", "yearly", "0.2"]);
 
   // Aviso legal
   write(
@@ -1879,7 +1900,7 @@ for (const code of ACTIVE) {
   </div>`,
     })
   );
-  sitemap.push(["legal", P.legal, latest.date, "yearly", "0.2"]);
+  sitemap.push(["legal", P.legal, "", "yearly", "0.2"]);
 
   // RSS por idioma
   const rfc822 = (d) => new Date(d + "T06:00:00Z").toUTCString();
@@ -1942,7 +1963,7 @@ write(
   `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${sitemap
-  .map(([key, p, d, f, pr]) => `  <url><loc>${abs(p)}</loc>${altLinks(key)}<lastmod>${d}</lastmod><changefreq>${f}</changefreq><priority>${pr}</priority></url>`)
+  .map(([key, p, d, f, pr]) => `  <url><loc>${abs(p)}</loc>${altLinks(key)}${d ? `<lastmod>${d}</lastmod>` : ""}<changefreq>${f}</changefreq><priority>${pr}</priority></url>`)
   .join("\n")}
 </urlset>
 `
