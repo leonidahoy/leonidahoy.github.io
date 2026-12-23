@@ -23,7 +23,7 @@ El dueño del repositorio autoriza **commit y push directo a `main`** (así se p
    **Objetivo: que la web tenga movimiento cada día.** Publica siempre que tengas al menos 1 noticia o 1 rumor nuevos para la web (ver «Qué cuenta como nuevo»). Solo si de verdad no hay nada nuevo, no publiques y explica qué buscaste.
 5. **Escribe** `content/briefs/$HOY.json` siguiendo el esquema de abajo.
 6. **Verifica:** `node scripts/check-brief.mjs content/briefs/$HOY.json`. Si da errores, corrige exactamente lo que dice y repite hasta que diga «✓ … listo». Los avisos «⚠» no bloquean, pero léelos.
-7. **Construye:** `node scripts/build.mjs`. Debe decir `idiomas: es, en` y no `sin inglés`.
+7. **Construye:** `node scripts/build.mjs`. Debe decir `idiomas: es, en` y no `sin inglés`. Después, `node scripts/check-site.mjs` debe decir «✓ web lista»: si da un error, corrígelo, porque con errores no se publica.
 8. **Guía del turno (cada mañana, solo modo MAÑANA, obligatorio):** ejecuta `node scripts/guia-del-turno.mjs` y mejora **esa** guía siguiendo «Mantenimiento de guías» (en «Calidad», más abajo). Si hoy has tocado otra guía por una noticia (por ejemplo, una pregunta nueva en `faq`), eso **no** cuenta como turno: la guía del turno se mejora igualmente. Si de verdad no hay nada que la mejore, dilo en la respuesta («Guía del turno: X, sin cambios porque…»). En la respuesta, di siempre qué guía era y qué le has añadido.
 8b. **Ficha de lanzamiento (rara vez):** solo si cambió un dato confirmado (fecha, precio, plataformas, PC, tamaño, FPS), actualiza `content/guide.json` y `content/guide.en.json` (y su `updated`), con fuente.
 9. **Publica:** `git add content && git commit -m "Resumen GTA VI $HOY" && git push origin main`. Si da 403, vuelve a llamar a `add_repo` y reintenta; si persiste, dilo claramente. Si es error de red, reintenta hasta 4 veces esperando 2, 4, 8 y 16 s.
@@ -255,3 +255,8 @@ Límites que comprueba el verificador: `title` ≤110 caracteres, `summary` ≤2
 En `en` van **los mismos elementos en el mismo orden**, sin `sources`, `date` ni `reliability` (se reutilizan del español).
 
 `tag` habituales: Actualización, Lanzamiento, Evento, Tráiler, Jugabilidad, Mapa, Música, Negocio, Estudio, Polémica, Aviso, Impacto · en inglés: Update, Launch, Event, Trailer, Gameplay, Map, Music, Business, Studio, Controversy, Heads-up, Impact.
+
+## Guías y datos que hay que mantener al día
+- **PC** (`pc` en `content/guias.json`): si Rockstar o Take-Two dicen algo de la versión de PC, o un medio identificable da una fecha nueva, actualízala con su fuente. Un rumor va como `"s": "rumor"`, nunca como `ok`.
+- **Errores** (`errores`): si las notas de un parche mencionan CE-108255-1 u otro código de la lista, corrige la respuesta rápida y la pregunta «¿Lo ha arreglado algún parche?».
+- **Precios y vehículos, los lunes por la mañana:** `node scripts/update-precios.mjs` y `node scripts/update-vehiculos.mjs`. Si fallan por la red o la licencia, no toques esos archivos, sigue con lo demás y dilo en la respuesta.

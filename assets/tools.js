@@ -219,7 +219,8 @@
       return { li: li, c: li.getAttribute("data-c"), p: +li.getAttribute("data-p") || 0, x: norm([].map.call(li.querySelectorAll("h3, .vh__c, dd"), function (e) { return e.textContent; }).join(" ")) };
     });
     function filter() {
-      var words = norm(q.value).split(/\s+/).filter(Boolean), n = 0;
+      // Entre comillas se busca la frase exacta: "Port Gellhorn"
+      var v = norm(q.value).trim(), exact = /^"(.+)"$/.exec(v), words = exact ? [exact[1]] : v.split(/\s+/).filter(Boolean), n = 0;
       items.forEach(function (i) {
         var ok = (!cls.value || i.c === cls.value) && words.every(function (w) { return i.x.indexOf(w) > -1; });
         i.li.hidden = !ok; if (ok) n++;
@@ -239,8 +240,112 @@
     q.addEventListener("input", function () { clearTimeout(t); t = setTimeout(filter, 80); });
     cls.addEventListener("change", filter);
     sort.addEventListener("change", order);
+    // Enlaces directos a una búsqueda: /vehiculos-gta-6/?q=Ambrosia
+    try { var pre = new URLSearchParams(location.search).get("q"); if (pre) q.value = pre.slice(0, 60); } catch (e) {}
     // Al volver atrás, el navegador puede restaurar lo que estaba escrito
     if (q.value || cls.value) filter();
     if (sort.value !== "name") order();
+  })();
+
+  // ================= Precio por país =================
+  (function () {
+    var app = document.querySelector("[data-prices]");
+    if (!app) return;
+    var sel = app.querySelector("[data-pr-c]"), sort = app.querySelector("[data-pr-s]"), body = app.querySelector("tbody");
+    var rows = Array.prototype.slice.call(body.rows), ed = "std";
+    var rowOf = function (id) { return rows.filter(function (r) { return r.getAttribute("data-id") === id; })[0]; };
+    function show() {
+      var r = rowOf(sel.value);
+      ["ps5", "xbox"].forEach(function (k, i) {
+        ["std", "ult"].forEach(function (e) { app.querySelector('[data-pr-v="' + k + "-" + e + '"]').innerHTML = r.cells[i + 1].querySelector(".pr-" + e).innerHTML; });
+      });
+      rows.forEach(function (x) { x.classList.toggle("is-me", x === r); });
+    }
+    function order() {
+      var k = sort.value, arr = rows.slice();
+      if (k !== "name") arr.sort(function (a, b) { return (a.getAttribute("data-" + ed) - b.getAttribute("data-" + ed)) * (k === "low" ? 1 : -1); });
+      arr.forEach(function (r) { body.appendChild(r); });
+    }
+    // País elegido otras veces o, si no, el del idioma del navegador (no se consulta la ubicación)
+    var saved = store.get("lh-country"), guess = ((navigator.languages || [navigator.language || ""]).map(function (l) { return (/-([A-Z]{2})$/.exec(l) || [])[1]; }).filter(Boolean))[0];
+    var id = [saved, guess, app.getAttribute("data-def")].filter(function (x) { return x && rowOf(x); })[0];
+    sel.value = id; show();
+    sel.addEventListener("change", function () { store.set("lh-country", sel.value); show(); });
+    sort.addEventListener("change", order);
+    app.querySelectorAll("[data-pr-e]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        ed = b.getAttribute("data-pr-e");
+        app.classList.toggle("is-ult", ed === "ult");
+        app.querySelectorAll("[data-pr-e]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        order();
+      });
+    });
+  })();
+
+  // ================= Retos =================
+  (function () {
+    var app = document.querySelector("[data-dares]");
+    if (!app) return;
+    var KEY = "lh-dares", q = function (s) { return app.querySelector(s); };
+    var T = parse(q("[data-dr-x]").textContent, {});
+    var items = Array.prototype.map.call(q("[data-dr-list]").children, function (li) { return { id: li.id, li: li, c: li.getAttribute("data-c"), m: +li.getAttribute("data-m") }; });
+    var cat = q("[data-dr-c]"), time = q("[data-dr-m]"), ok = q("[data-dr-ok]"), share = q("[data-dr-share]");
+    // Un reto por día del calendario, igual para todos. El salto de 7 evita que salgan seguidos los del mismo tipo
+    var now = new Date(), day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5);
+    var step = 7; while (gcd(step, items.length) !== 1) step++;
+    function gcd(a, b) { return b ? gcd(b, a % b) : a; }
+    var daily = items[(day * step) % items.length], cur = daily;
+    var fits = function (i) { return (!cat.value || i.c === cat.value) && (!time.value || i.m <= +time.value); };
+    function paint() {
+      var done = list(KEY), n = 0;
+      items.forEach(function (i) {
+        var on = done.indexOf(i.id) > -1; if (on) n++;
+        i.li.classList.toggle("is-got", on);
+        i.li.querySelector("[data-dr-ck]").setAttribute("aria-pressed", String(on));
+      });
+      var isOn = done.indexOf(cur.id) > -1;
+      ok.setAttribute("aria-pressed", String(isOn));
+      ok.querySelector("span").textContent = isOn ? T.undone : T.done;
+      q("[data-dr-n]").textContent = T.count.replace("{n}", n).replace("{t}", items.length);
+    }
+    function show(i) {
+      cur = i;
+      q("[data-dr-k]").textContent = i === daily ? T.today : T.random;
+      q("[data-dr-t]").textContent = i.li.querySelector("h3").textContent;
+      q("[data-dr-d]").textContent = i.li.querySelector("h3 + p").textContent;
+      q("[data-dr-g]").innerHTML = i.li.querySelector(".dr-tags").innerHTML;
+      q("[data-dr-back]").hidden = i === daily;
+      paint();
+    }
+    function toggle(id) {
+      var d = list(KEY), at = d.indexOf(id);
+      if (at > -1) d.splice(at, 1); else d.push(id);
+      store.set(KEY, JSON.stringify(d)); buzz(); paint();
+    }
+    function filter() {
+      var n = 0;
+      items.forEach(function (i) { var y = fits(i); i.li.hidden = !y; if (y) n++; });
+      q("[data-dr-none]").hidden = n > 0;
+    }
+    q("[data-dr-next]").addEventListener("click", function () {
+      var done = list(KEY), pool = items.filter(function (i) { return i !== cur && fits(i); });
+      var fresh = pool.filter(function (i) { return done.indexOf(i.id) < 0; });
+      if (fresh.length) pool = fresh;
+      if (pool.length) show(pool[Math.floor(Math.random() * pool.length)]);
+    });
+    q("[data-dr-back]").addEventListener("click", function () { show(daily); q("[data-dr-next]").focus(); });
+    ok.addEventListener("click", function () { toggle(cur.id); });
+    items.forEach(function (i) { i.li.querySelector("[data-dr-ck]").addEventListener("click", function () { toggle(i.id); }); });
+    [cat, time].forEach(function (s) { s.addEventListener("change", filter); });
+    share.addEventListener("click", function () {
+      var url = app.getAttribute("data-url") + "#" + cur.id, text = T.share.replace("{t}", q("[data-dr-t]").textContent), span = share.querySelector("span"), old = span.textContent;
+      if (navigator.share) { navigator.share({ text: text, url: url }).catch(function () {}); return; }
+      copy(text + " " + url, function () { span.textContent = T.copied; setTimeout(function () { span.textContent = old; }, 1800); }, function () { window.prompt("", text + " " + url); });
+    });
+    // Enlace compartido: abre ese mismo reto arriba
+    var shared = items.filter(function (i) { return "#" + i.id === location.hash; })[0];
+    show(shared || daily);
+    if (shared) q(".dr-card").scrollIntoView({ block: "center" });
+    window.addEventListener("storage", function (e) { if (e.key === KEY) paint(); });
   })();
 })();

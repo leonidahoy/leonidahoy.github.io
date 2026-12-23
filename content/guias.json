@@ -3,7 +3,7 @@
     {
       "id": "faq",
       "icon": "book",
-      "updated": "2026-12-15",
+      "updated": "2026-12-23",
       "slug": {
         "es": "preguntas-frecuentes-gta-6",
         "en": "gta-6-faq"
@@ -174,7 +174,7 @@
           ],
           [
             "¿Cuánto cuesta GTA 6?",
-            "En Estados Unidos salió a 79,99 dólares la edición estándar y a 99,99 la Ultimate. En España el precio en euros depende de cada tienda."
+            "En España, 79,99 € la edición estándar y 99,99 € la Ultimate en las tiendas oficiales de PS5 y Xbox. En Estados Unidos, lo mismo en dólares. En nuestra página de precios están los de 63 países."
           ],
           [
             "¿GTA 6 va a 60 fps?",
@@ -232,7 +232,7 @@
           ],
           [
             "How much does GTA 6 cost?",
-            "In the US it launched at $79.99 for the standard edition and $99.99 for Ultimate. Prices in other currencies depend on each store."
+            "In the United States, $79.99 for the standard edition and $99.99 for the Ultimate on the official PS5 and Xbox stores, plus tax. Our price page lists 63 countries."
           ],
           [
             "Does GTA 6 run at 60 fps?",
@@ -3440,6 +3440,943 @@
         {
           "name": "GTA Scoop",
           "url": "https://gtascoop.com/guides/gta-6-missables/"
+        }
+      ]
+    },
+    {
+      "id": "pc",
+      "icon": "focus",
+      "updated": "2026-12-23",
+      "slug": {
+        "es": "gta-6-pc-cuando-sale",
+        "en": "gta-6-pc-release-date"
+      },
+      "short": {
+        "es": "Lo confirmado, los rumores y los plazos",
+        "en": "What's confirmed, the rumors and the timing"
+      },
+      "title": {
+        "es": "GTA 6 para PC: cuándo sale y qué se sabe de verdad",
+        "en": "GTA 6 on PC: release date and what we really know"
+      },
+      "desc": {
+        "es": "¿Cuándo sale GTA 6 en PC? Lo que han dicho Take-Two y Rockstar, el rumor de principios de 2027, cuánto tardaron los juegos anteriores y qué pasa con los requisitos.",
+        "en": "When is GTA 6 coming to PC? What Take-Two and Rockstar have said, the early 2027 rumor, how long earlier games took and what about system requirements."
+      },
+      "h1": {
+        "es": "GTA 6 para PC: cuándo sale",
+        "en": "GTA 6 on PC: when is it coming?"
+      },
+      "published": "2026-12-23",
+      "lead": {
+        "es": "GTA VI está en PS5 y Xbox Series X|S desde el 19 de noviembre de 2026. Aquí separamos lo que se sabe de la versión de PC de lo que solo se comenta.",
+        "en": "GTA VI has been out on PS5 and Xbox Series X|S since November 19, 2026. Here we separate what's known about the PC version from what's only being talked about."
+      },
+      "quick": {
+        "es": "GTA 6 no tiene fecha para PC y Rockstar ni siquiera ha anunciado esa versión. El rumor con más peso, de GamesBeat, apunta al primer trimestre de 2027, pero cita fuentes anónimas. Tampoco hay requisitos oficiales: las tablas que circulan son estimaciones.",
+        "en": "GTA 6 has no PC date, and Rockstar hasn't even announced that version. The strongest rumor, from GamesBeat, points to the first quarter of 2027, but it cites anonymous sources. There are no official system requirements either: the tables going around are estimates."
+      },
+      "sections": [
+        {
+          "type": "facts",
+          "title": {
+            "es": "Lo que se sabe",
+            "en": "What we know"
+          },
+          "items": [
+            {
+              "s": "no",
+              "t": {
+                "es": "Sin anuncio ni fecha oficial",
+                "en": "No announcement or official date"
+              },
+              "d": {
+                "es": "Rockstar no ha hablado de una versión de PC. Los resultados de Take-Two del 9 de noviembre solo citan PS5 y Xbox Series X|S.",
+                "en": "Rockstar hasn't talked about a PC version. Take-Two's November 9 results only list PS5 and Xbox Series X|S."
+              }
+            },
+            {
+              "s": "ok",
+              "t": {
+                "es": "Take-Two explica por qué primero en consola",
+                "en": "Take-Two explains why consoles come first"
+              },
+              "d": {
+                "es": "Su director, Strauss Zelnick, dijo a Bloomberg en mayo de 2026 que Rockstar siempre empieza en consola para atender antes a su público principal.",
+                "en": "CEO Strauss Zelnick told Bloomberg in May 2026 that Rockstar always starts on console to serve its core audience first."
+              }
+            },
+            {
+              "s": "ok",
+              "t": {
+                "es": "El PC pesa mucho en las ventas",
+                "en": "PC is a big share of sales"
+              },
+              "d": {
+                "es": "En esa misma entrevista dijo que, en un gran lanzamiento, el PC puede suponer entre el 45 y el 50 % de las ventas.",
+                "en": "In the same interview he said PC can make up 45 to 50% of a big title's sales."
+              }
+            },
+            {
+              "s": "rumor",
+              "t": {
+                "es": "«Primer trimestre de 2027», según GamesBeat",
+                "en": "\"First quarter of 2027\", per GamesBeat"
+              },
+              "d": {
+                "es": "Lo publicó en octubre de 2026 citando a cuatro personas sin nombre. Ni Rockstar ni Take-Two lo han confirmado.",
+                "en": "It reported this in October 2026 citing four unnamed people. Neither Rockstar nor Take-Two has confirmed it."
+              }
+            },
+            {
+              "s": "no",
+              "t": {
+                "es": "Sin requisitos oficiales",
+                "en": "No official requirements"
+              },
+              "d": {
+                "es": "Mientras no se anuncie la versión de PC, cualquier lista de gráfica, procesador o memoria es una estimación de quien la publica.",
+                "en": "Until a PC version is announced, any list of graphics card, processor or memory is a guess by whoever publishes it."
+              }
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": {
+            "es": "Cuántos meses tardaron en llegar a PC los juegos anteriores",
+            "en": "How many months earlier games took to reach PC"
+          },
+          "max": 20,
+          "items": [
+            {
+              "t": {
+                "es": "GTA IV (2008)",
+                "en": "GTA IV (2008)"
+              },
+              "v": 7,
+              "label": {
+                "es": "7",
+                "en": "7"
+              }
+            },
+            {
+              "t": {
+                "es": "Red Dead Redemption 2 (2018-2019)",
+                "en": "Red Dead Redemption 2 (2018-2019)"
+              },
+              "v": 12,
+              "label": {
+                "es": "12",
+                "en": "12"
+              }
+            },
+            {
+              "t": {
+                "es": "GTA V (2013-2015)",
+                "en": "GTA V (2013-2015)"
+              },
+              "v": 19,
+              "label": {
+                "es": "19",
+                "en": "19"
+              },
+              "hl": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Qué fechas tendrían sentido",
+            "en": "Which dates would make sense"
+          },
+          "body": {
+            "es": [
+              "Con esos plazos se puede hacer una cuenta sencilla desde el 19 de noviembre de 2026. Es una cuenta nuestra, no una previsión de Rockstar.",
+              "## Si repite lo de GTA IV",
+              "Siete meses llevan a junio de 2027.",
+              "## Si repite lo de Red Dead Redemption 2",
+              "Doce meses llevan a noviembre de 2027.",
+              "## Si repite lo de GTA V",
+              "Diecinueve meses llevan a junio de 2028.",
+              "El primer trimestre de 2027 del que habla GamesBeat sería, por tanto, el salto a PC más rápido de los tres. No es imposible, pero conviene esperar al anuncio."
+            ],
+            "en": [
+              "Those gaps allow a simple calculation from November 19, 2026. It's our own arithmetic, not a Rockstar forecast.",
+              "## If it follows GTA IV",
+              "Seven months lead to June 2027.",
+              "## If it follows Red Dead Redemption 2",
+              "Twelve months lead to November 2027.",
+              "## If it follows GTA V",
+              "Nineteen months lead to June 2028.",
+              "GamesBeat's first quarter of 2027 would therefore be a faster jump to PC than any of the three. It isn't impossible, but it's worth waiting for the announcement."
+            ]
+          }
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Mientras esperas",
+            "en": "While you wait"
+          },
+          "items": [
+            {
+              "ic": "save",
+              "t": {
+                "es": "No descargues «GTA 6 para PC»",
+                "en": "Don't download \"GTA 6 for PC\""
+              },
+              "d": {
+                "es": "Take-Two está retirando las versiones no oficiales. Son ilegales y pueden llevar malware.",
+                "en": "Take-Two is taking down unofficial versions. They're illegal and can carry malware."
+              }
+            },
+            {
+              "ic": "money",
+              "t": {
+                "es": "No pagues por reservas ni acceso anticipado",
+                "en": "Don't pay for preorders or early access"
+              },
+              "d": {
+                "es": "Si no hay versión anunciada, no hay nada que reservar. Una tienda que venda una clave de PC está vendiendo algo que no existe.",
+                "en": "If no version has been announced, there's nothing to preorder. A store selling a PC key is selling something that doesn't exist."
+              }
+            },
+            {
+              "ic": "focus",
+              "t": {
+                "es": "No cambies de ordenador todavía",
+                "en": "Don't upgrade your computer yet"
+              },
+              "d": {
+                "es": "Espera a los requisitos oficiales. Como referencia, en consola el juego ocupa unos 212 GB.",
+                "en": "Wait for the official requirements. For reference, the game takes up about 212 GB on console."
+              }
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Cuándo sale GTA 6 en PC?",
+            "No hay fecha. Rockstar no ha anunciado la versión de PC. GamesBeat habla del primer trimestre de 2027 con fuentes anónimas."
+          ],
+          [
+            "¿Qué requisitos tendrá GTA 6 en PC?",
+            "No se conocen. Las tablas que circulan son estimaciones, no datos de Rockstar."
+          ],
+          [
+            "¿Por qué GTA 6 no salió en PC?",
+            "Según Strauss Zelnick, de Take-Two, Rockstar empieza siempre por las consolas para atender antes a su público principal."
+          ],
+          [
+            "¿Está GTA 6 en Steam?",
+            "No hay ficha oficial para comprarlo. En noviembre apareció una ficha con ese nombre que no era la versión de PC."
+          ]
+        ],
+        "en": [
+          [
+            "When is GTA 6 coming to PC?",
+            "There's no date. Rockstar hasn't announced a PC version. GamesBeat mentions the first quarter of 2027, citing anonymous sources."
+          ],
+          [
+            "What will the GTA 6 PC requirements be?",
+            "They aren't known. The tables going around are estimates, not Rockstar data."
+          ],
+          [
+            "Why didn't GTA 6 launch on PC?",
+            "According to Take-Two's Strauss Zelnick, Rockstar always starts on console to serve its core audience first."
+          ],
+          [
+            "Is GTA 6 on Steam?",
+            "There's no official listing to buy it. In November a listing with that name appeared, but it wasn't the PC version."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/pc-players-arent-grand-theft-auto-6s-core-audience-take-two-ceo-says-and-thats-why-we-have-to-wait-for-it/"
+        },
+        {
+          "name": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/gta-vi-pc-release-early-2027-report-1833680"
+        },
+        {
+          "name": "Outsider Gaming",
+          "url": "https://outsidergaming.com/gta-6-pc-release-date/"
+        },
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/int-en/gta-6-release-guide"
+        }
+      ]
+    },
+    {
+      "id": "errores",
+      "icon": "save",
+      "updated": "2026-12-23",
+      "slug": {
+        "es": "errores-gta-6-ce-108255-1-soluciones",
+        "en": "gta-6-error-codes-ce-108255-1-fix"
+      },
+      "short": {
+        "es": "CE-108255-1 y otros códigos, paso a paso",
+        "en": "CE-108255-1 and other codes, step by step"
+      },
+      "title": {
+        "es": "Error CE-108255-1 en GTA 6 y otros códigos: soluciones",
+        "en": "GTA 6 error CE-108255-1 and other codes: how to fix them"
+      },
+      "desc": {
+        "es": "Qué significa el error CE-108255-1 de GTA 6 en PS5 y qué hacer, en orden y sin perder la partida. También los códigos más comunes de PS5 y Xbox.",
+        "en": "What GTA 6 error CE-108255-1 means on PS5 and what to do, in order and without losing your save. Plus the most common PS5 and Xbox codes."
+      },
+      "h1": {
+        "es": "Errores de GTA 6: qué significan y qué hacer",
+        "en": "GTA 6 error codes: what they mean and what to do"
+      },
+      "published": "2026-12-23",
+      "lead": {
+        "es": "Los pasos van de lo más rápido a lo más pesado. Prueba el juego después de cada uno y para cuando funcione.",
+        "en": "The steps go from quickest to most involved. Test the game after each one and stop when it works."
+      },
+      "quick": {
+        "es": "CE-108255-1 es el código general de PS5 para «la aplicación ha fallado»: no dice la causa. Actualiza el juego y la consola, apágala del todo unos minutos y, si sigue, reconstruye la base de datos en modo seguro. Ni Sony ni Rockstar han publicado un arreglo definitivo.",
+        "en": "CE-108255-1 is the PS5's general code for \"the app has failed\": it doesn't say why. Update the game and the console, turn it fully off for a few minutes and, if it continues, rebuild the database in Safe Mode. Neither Sony nor Rockstar has published a definitive fix."
+      },
+      "sections": [
+        {
+          "type": "tips",
+          "title": {
+            "es": "CE-108255-1 en PS5: qué hacer, en orden",
+            "en": "CE-108255-1 on PS5: what to do, in order"
+          },
+          "items": [
+            {
+              "ic": "save",
+              "t": {
+                "es": "Pon a salvo tu partida",
+                "en": "Protect your save first"
+              },
+              "d": {
+                "es": "Guarda a mano y súbela a la nube si tienes PlayStation Plus. Así ningún paso posterior te hará perder progreso.",
+                "en": "Save manually and upload it to the cloud if you have PlayStation Plus. That way no later step can cost you progress."
+              }
+            },
+            {
+              "ic": "phone",
+              "t": {
+                "es": "Actualiza el juego y la consola",
+                "en": "Update the game and the console"
+              },
+              "d": {
+                "es": "Sobre el icono de GTA 6, pulsa Options y busca actualizaciones. Después mira en Ajustes > Sistema > Software del sistema. Es lo único que Sony recomienda en su página de este error.",
+                "en": "On the GTA 6 icon, press Options and check for updates. Then look in Settings > System > System Software. It's the only thing Sony recommends on its page for this error."
+              }
+            },
+            {
+              "ic": "clock",
+              "t": {
+                "es": "Apágala del todo cinco minutos",
+                "en": "Turn it fully off for five minutes"
+              },
+              "d": {
+                "es": "No vale el modo de reposo. Apaga, desenchufa el cable, espera cinco minutos y vuelve a encender.",
+                "en": "Rest mode doesn't count. Turn it off, unplug the cable, wait five minutes and turn it back on."
+              }
+            },
+            {
+              "ic": "tips",
+              "t": {
+                "es": "Reconstruye la base de datos",
+                "en": "Rebuild the database"
+              },
+              "d": {
+                "es": "Con la consola apagada, mantén el botón de encendido hasta el segundo pitido, unos siete segundos. Conecta el mando por USB y elige «Borrar caché y reconstruir base de datos». No borra juegos ni partidas. No elijas las opciones de restablecer.",
+                "en": "With the console off, hold the power button until the second beep, about seven seconds. Connect the controller by USB and choose \"Clear Cache and Rebuild Database\". It doesn't delete games or saves. Don't pick the reset options."
+              }
+            },
+            {
+              "ic": "store",
+              "t": {
+                "es": "Cambia el juego de disco o reinstálalo",
+                "en": "Move the game to another drive, or reinstall it"
+              },
+              "d": {
+                "es": "Si lo tienes en un M.2, muévelo al disco interno y prueba. Si sigue, bórralo y descárgalo otra vez: son unos 212 GB, así que deja este paso para el final.",
+                "en": "If it's on an M.2 drive, move it to internal storage and test. If it continues, delete it and download it again: that's about 212 GB, so leave this step for last."
+              }
+            },
+            {
+              "ic": "focus",
+              "t": {
+                "es": "Comprueba el calor",
+                "en": "Check for overheating"
+              },
+              "d": {
+                "es": "Si solo falla en escenas cargadas o se apaga la consola entera, limpia las rejillas y sácala de muebles cerrados. Si te pasa con varios juegos, contacta con PlayStation.",
+                "en": "If it only fails in busy scenes, or the whole console shuts down, clean the vents and take it out of closed cabinets. If it happens in several games, contact PlayStation."
+              }
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "title": {
+            "es": "Otros códigos frecuentes",
+            "en": "Other common codes"
+          },
+          "cols": {
+            "es": [
+              "Qué significa",
+              "Qué hacer"
+            ],
+            "en": [
+              "What it means",
+              "What to do"
+            ]
+          },
+          "items": [
+            {
+              "t": {
+                "es": "PS5 · CE-107750-0",
+                "en": "PS5 · CE-107750-0"
+              },
+              "a": {
+                "es": "Error mientras jugabas.",
+                "en": "An error while you were playing."
+              },
+              "b": {
+                "es": "Los mismos pasos: apagado completo, actualizar, reinstalar y reconstruir la base de datos.",
+                "en": "The same steps: full power-off, update, reinstall and rebuild the database."
+              }
+            },
+            {
+              "t": {
+                "es": "PS5 · CE-109573-5",
+                "en": "PS5 · CE-109573-5"
+              },
+              "a": {
+                "es": "Error al arrancar el juego.",
+                "en": "An error starting the game."
+              },
+              "b": {
+                "es": "Reinicia. Si sigue, reinstala el juego y reconstruye la base de datos.",
+                "en": "Restart. If it continues, reinstall the game and rebuild the database."
+              }
+            },
+            {
+              "t": {
+                "es": "PS5 · CE-100028-1",
+                "en": "PS5 · CE-100028-1"
+              },
+              "a": {
+                "es": "No hay espacio suficiente en el disco.",
+                "en": "Not enough free space on the SSD."
+              },
+              "b": {
+                "es": "Libera espacio en Ajustes > Almacenamiento.",
+                "en": "Free up space in Settings > Storage."
+              }
+            },
+            {
+              "t": {
+                "es": "PS5 · CE-105638-3",
+                "en": "PS5 · CE-105638-3"
+              },
+              "a": {
+                "es": "No se ha podido activar el contenido.",
+                "en": "Content activation failed."
+              },
+              "b": {
+                "es": "Reinicia, prueba la conexión y activa «Compartir consola y juego offline» en tu PS5.",
+                "en": "Restart, test your connection and turn on \"Console Sharing and Offline Play\" on your PS5."
+              }
+            },
+            {
+              "t": {
+                "es": "PS5 · WS-116449-5",
+                "en": "PS5 · WS-116449-5"
+              },
+              "a": {
+                "es": "El servicio está en mantenimiento.",
+                "en": "The service is under maintenance."
+              },
+              "b": {
+                "es": "Mira el estado de PlayStation Network y espera. Si no hay avería, reinicia el rúter.",
+                "en": "Check PlayStation Network's status and wait. If there's no outage, restart your router."
+              }
+            },
+            {
+              "t": {
+                "es": "Xbox · 0x803F8001",
+                "en": "Xbox · 0x803F8001"
+              },
+              "a": {
+                "es": "La consola no puede comprobar que el juego es tuyo.",
+                "en": "The console can't check that you own the game."
+              },
+              "b": {
+                "es": "Entra con la cuenta que lo compró y marca la consola como «Mi Xbox principal».",
+                "en": "Sign in with the account that bought it and set the console as \"My home Xbox\"."
+              }
+            },
+            {
+              "t": {
+                "es": "Xbox · 0x87E5002B",
+                "en": "Xbox · 0x87E5002B"
+              },
+              "a": {
+                "es": "Suele faltar una actualización de la consola.",
+                "en": "The console usually needs an update."
+              },
+              "b": {
+                "es": "Instala la última actualización del sistema y reinicia.",
+                "en": "Install the latest system update and restart."
+              }
+            },
+            {
+              "t": {
+                "es": "Xbox · 0x87E00017",
+                "en": "Xbox · 0x87E00017"
+              },
+              "a": {
+                "es": "La descarga se ha parado por un problema de red.",
+                "en": "The download stopped because of a network problem."
+              },
+              "b": {
+                "es": "Reinicia la consola y el rúter, y reanúdala desde la cola de descargas.",
+                "en": "Restart the console and router, then resume it from the download queue."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Lo que no hace falta que pruebes",
+            "en": "What you don't need to try"
+          },
+          "body": {
+            "es": [
+              "## Restablecer la consola a la primera",
+              "Borra todo lo que tienes en ella. Sony lo deja como último recurso, y solo tiene sentido si te fallan varios juegos.",
+              "## Programas que prometen arreglarlo",
+              "En consola no se instalan programas de reparación. Si una web te pide descargar algo o meter tu contraseña, ciérrala.",
+              "## Repetir pasos sin parar",
+              "Si el juego se cierra siempre en el mismo punto, lo más probable es que sea un fallo del propio juego. Envíalo al soporte de Rockstar y mira nuestra página de parches: ahí apuntamos lo que arregla cada actualización."
+            ],
+            "en": [
+              "## Resetting the console right away",
+              "It erases everything on it. Sony leaves it as a last resort, and it only makes sense if several games are failing.",
+              "## Programs that promise a fix",
+              "You don't install repair programs on a console. If a website asks you to download something or enter your password, close it.",
+              "## Repeating the steps over and over",
+              "If the game always closes at the same point, it's most likely a bug in the game itself. Report it to Rockstar Support and check our patches page, where we note what each update fixes."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Qué es el error CE-108255-1 de GTA 6?",
+            "Es el código general de PS5 para un juego que se ha cerrado por un fallo. No indica la causa concreta."
+          ],
+          [
+            "¿Lo ha arreglado algún parche?",
+            "Las notas de la 1.003.000, con 117 arreglos, no lo mencionan. Los parches sí han corregido otros cierres, así que conviene tener siempre la última versión."
+          ],
+          [
+            "¿Reconstruir la base de datos borra mis partidas?",
+            "No borra juegos ni partidas guardadas. Aun así, súbelas antes a la nube si puedes."
+          ],
+          [
+            "¿Pierdo la partida si reinstalo GTA 6?",
+            "En PS5 las partidas se guardan aparte del juego. No borres los datos guardados y haz antes una copia en la nube."
+          ]
+        ],
+        "en": [
+          [
+            "What is GTA 6 error CE-108255-1?",
+            "It's the PS5's general code for a game that closed because of a failure. It doesn't point to a specific cause."
+          ],
+          [
+            "Has any patch fixed it?",
+            "The notes for 1.003.000, with 117 fixes, don't mention it. Patches have fixed other crashes, though, so always keep the latest version."
+          ],
+          [
+            "Does rebuilding the database delete my saves?",
+            "It doesn't delete games or saves. Even so, upload them to the cloud first if you can."
+          ],
+          [
+            "Do I lose my save if I reinstall GTA 6?",
+            "On PS5, saves are kept separately from the game. Don't delete your saved data, and make a cloud backup first."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "PlayStation (CE-108255-1)",
+          "url": "https://www.playstation.com/en-us/support/error-codes/ps5/ce-108255-1/"
+        },
+        {
+          "name": "PlayStation (CE-107750-0)",
+          "url": "https://www.playstation.com/en-us/support/error-codes/ps5/ce-107750-0/"
+        },
+        {
+          "name": "PlayStation (CE-109573-5)",
+          "url": "https://www.playstation.com/en-us/support/error-codes/ps5/ce-109573-5/"
+        },
+        {
+          "name": "PlayStation (CE-105638-3)",
+          "url": "https://www.playstation.com/en-us/support/error-codes/ps5/ce-105638-3/"
+        },
+        {
+          "name": "TheTechHacker",
+          "url": "https://thetechhacker.com/2026/11/30/fix-gta-6-error-ce-108255-1-ps5/"
+        },
+        {
+          "name": "XboxPlay",
+          "url": "https://xboxplay.games/gta-6/gta-6-error-codes-ps5-amp-xbox-all-meanings-amp-fixes-77914"
+        }
+      ]
+    },
+    {
+      "id": "ajustes",
+      "icon": "dpad",
+      "updated": "2026-12-23",
+      "slug": {
+        "es": "mejores-ajustes-gta-6",
+        "en": "gta-6-best-settings"
+      },
+      "short": {
+        "es": "Cámara, mando, imagen y sonido",
+        "en": "Camera, controller, picture and sound"
+      },
+      "title": {
+        "es": "Mejores ajustes de GTA 6 en PS5 y Xbox: cámara y puntería",
+        "en": "Best GTA 6 settings for PS5 and Xbox: camera and aiming"
+      },
+      "desc": {
+        "es": "Los ajustes de GTA 6 que merece la pena cambiar primero: desenfoque, cámara, sensibilidad, zonas muertas, sonido y tele. Con el valor de serie y el recomendado.",
+        "en": "The GTA 6 settings worth changing first: motion blur, camera, sensitivity, deadzones, sound and TV. With the default and recommended values."
+      },
+      "h1": {
+        "es": "Los mejores ajustes de GTA 6",
+        "en": "The best GTA 6 settings"
+      },
+      "published": "2026-12-23",
+      "lead": {
+        "es": "Un punto de partida en el que coinciden varias guías. Cambia dos o tres cosas, juega un rato y ajusta a tu gusto.",
+        "en": "A starting point several guides agree on. Change two or three things, play for a while and adjust to taste."
+      },
+      "quick": {
+        "es": "Si solo vas a tocar tres cosas: quita el desenfoque de movimiento, desactiva la sacudida de la cámara y baja el balanceo a 5 o menos. En la tele, activa el modo juego y apaga el suavizado de movimiento. Ningún ajuste sube el juego de 30 fps.",
+        "en": "If you only change three things: turn off motion blur, disable camera shake and lower camera bob to 5 or less. On your TV, turn on game mode and switch off motion smoothing. No setting takes the game above 30 fps."
+      },
+      "sections": [
+        {
+          "type": "compare",
+          "title": {
+            "es": "De serie y recomendado",
+            "en": "Default and recommended"
+          },
+          "cols": {
+            "es": [
+              "De serie",
+              "Recomendado"
+            ],
+            "en": [
+              "Default",
+              "Recommended"
+            ]
+          },
+          "items": [
+            {
+              "t": {
+                "es": "Desenfoque de movimiento (Motion Blur Strength)",
+                "en": "Motion Blur Strength"
+              },
+              "a": {
+                "es": "3",
+                "en": "3"
+              },
+              "b": {
+                "es": "0. Entre 1 y 2 si lo notas a tirones",
+                "en": "0. Use 1 to 2 if it feels choppy"
+              }
+            },
+            {
+              "t": {
+                "es": "Sacudida de la cámara (Camera Shake)",
+                "en": "Camera Shake"
+              },
+              "a": {
+                "es": "—",
+                "en": "—"
+              },
+              "b": {
+                "es": "Desactivada",
+                "en": "Off"
+              }
+            },
+            {
+              "t": {
+                "es": "Balanceo de la cámara (Camera Bob)",
+                "en": "Camera Bob"
+              },
+              "a": {
+                "es": "10",
+                "en": "10"
+              },
+              "b": {
+                "es": "5 o menos",
+                "en": "5 or less"
+              }
+            },
+            {
+              "t": {
+                "es": "Sensibilidad al mirar (Look Sensitivity)",
+                "en": "Look Sensitivity"
+              },
+              "a": {
+                "es": "7",
+                "en": "7"
+              },
+              "b": {
+                "es": "7 a 9",
+                "en": "7 to 9"
+              }
+            },
+            {
+              "t": {
+                "es": "Sensibilidad al apuntar (Aim Sensitivity)",
+                "en": "Aim Sensitivity"
+              },
+              "a": {
+                "es": "7",
+                "en": "7"
+              },
+              "b": {
+                "es": "5 o 6",
+                "en": "5 or 6"
+              }
+            },
+            {
+              "t": {
+                "es": "Zonas muertas de los sticks (Deadzone)",
+                "en": "Stick deadzones"
+              },
+              "a": {
+                "es": "4 en PS5, 5 en Xbox",
+                "en": "4 on PS5, 5 on Xbox"
+              },
+              "b": {
+                "es": "2 o 3, mientras no se mueva sola",
+                "en": "2 or 3, as long as there's no drift"
+              }
+            },
+            {
+              "t": {
+                "es": "Tipo de apuntado (Targeting)",
+                "en": "Targeting"
+              },
+              "a": {
+                "es": "—",
+                "en": "—"
+              },
+              "b": {
+                "es": "Parcial (Partial)",
+                "en": "Partial"
+              }
+            },
+            {
+              "t": {
+                "es": "Fuerza de la ayuda (Aim Assist Strength)",
+                "en": "Aim Assist Strength"
+              },
+              "a": {
+                "es": "4",
+                "en": "4"
+              },
+              "b": {
+                "es": "4",
+                "en": "4"
+              }
+            },
+            {
+              "t": {
+                "es": "Velocidad a pie (Movement Speed)",
+                "en": "Movement Speed"
+              },
+              "a": {
+                "es": "Andar (Walk)",
+                "en": "Walk"
+              },
+              "b": {
+                "es": "Correr (Run)",
+                "en": "Run"
+              }
+            }
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Seis cambios que se notan",
+            "en": "Six changes you'll notice"
+          },
+          "items": [
+            {
+              "ic": "focus",
+              "t": {
+                "es": "Prepara la tele antes que el juego",
+                "en": "Set up your TV before the game"
+              },
+              "d": {
+                "es": "Activa el modo juego y apaga el suavizado de movimiento. Reduce el retardo al pulsar los botones, y ningún menú de GTA 6 puede hacerlo por ti.",
+                "en": "Turn on game mode and switch off motion smoothing. It cuts the delay when you press buttons, and no GTA 6 menu can do that for you."
+              }
+            },
+            {
+              "ic": "tips",
+              "t": {
+                "es": "Calibra el HDR en la consola",
+                "en": "Calibrate HDR on the console"
+              },
+              "d": {
+                "es": "Hazlo primero en los ajustes de PS5 o Xbox y luego en el juego. No copies los números de otra persona: cada tele es distinta.",
+                "en": "Do it first in the PS5 or Xbox settings, then in the game. Don't copy someone else's numbers: every TV is different."
+              }
+            },
+            {
+              "ic": "radio",
+              "t": {
+                "es": "Baja un poco la música",
+                "en": "Turn the music down a little"
+              },
+              "d": {
+                "es": "Deja las voces altas y pon la música y los efectos en torno a 7 u 8. Las conversaciones dejan de perderse entre la radio y los disparos.",
+                "en": "Keep voices high and set music and effects around 7 or 8. Conversations stop getting lost under the radio and gunfire."
+              }
+            },
+            {
+              "ic": "map",
+              "t": {
+                "es": "Minimapa siempre visible",
+                "en": "Keep the minimap always visible"
+              },
+              "d": {
+                "es": "En «Dinámico» desaparece en algunos momentos. Fijo te ahorra abrir el mapa cada dos calles.",
+                "en": "On \"Dynamic\" it disappears at times. Fixed, it saves you opening the map every couple of streets."
+              }
+            },
+            {
+              "ic": "car",
+              "t": {
+                "es": "Conducción automática, en modo prudente",
+                "en": "Auto Drive, on the careful setting"
+              },
+              "d": {
+                "es": "Si la usas, elige «Restricted». La versión sin límites puede acabar en choque.",
+                "en": "If you use it, choose \"Restricted\". The unrestricted version can end in a crash."
+              }
+            },
+            {
+              "ic": "phone",
+              "t": {
+                "es": "Si vas a grabar o emitir",
+                "en": "If you're going to record or stream"
+              },
+              "d": {
+                "es": "Activa «Mute Licensed Music» para evitar avisos por derechos de autor. Reduce el riesgo, pero no lo quita del todo.",
+                "en": "Turn on \"Mute Licensed Music\" to avoid copyright claims. It lowers the risk but doesn't remove it entirely."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Si te mareas o te cansas",
+            "en": "If you get motion sick or tired"
+          },
+          "body": {
+            "es": [
+              "## Contra el mareo",
+              "Quita la sacudida, baja el balanceo a entre 0 y 2 y activa el punto central fijo («Persistent Center Dot»). Tener algo quieto en pantalla ayuda a la vista.",
+              "## Contra el cansancio de manos",
+              "«Tap Assist» cambia pulsar muchas veces por mantener o pulsar menos. «Simplified Mini Games» hace más fáciles el gimnasio, el baloncesto y los puentes a los coches. En la pesca, elige «Hold» para no girar el stick.",
+              "## Para leer mejor",
+              "Pon el texto en mediano o grande y los subtítulos con fondo y nombre de quien habla.",
+              "## Sobre los nombres",
+              "Dejamos entre paréntesis el nombre en inglés, que es el que usan las guías que hemos consultado. En tu consola puede aparecer traducido de otra manera."
+            ],
+            "en": [
+              "## For motion sickness",
+              "Turn off shake, lower camera bob to between 0 and 2 and enable the \"Persistent Center Dot\". Having something still on screen helps your eyes.",
+              "## For tired hands",
+              "\"Tap Assist\" replaces repeated tapping with fewer presses. \"Simplified Mini Games\" makes the gym, basketball and hot-wiring easier. For fishing, choose \"Hold\" so you don't have to rotate the stick.",
+              "## For easier reading",
+              "Set text to medium or large, and give subtitles a background and speaker names."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Se puede jugar a GTA 6 a 60 fps cambiando los ajustes?",
+            "No. El juego va a 30 fps en todas las consolas. Activar los 120 Hz o el VRR no añade fotogramas."
+          ],
+          [
+            "¿Qué sensibilidad es mejor para apuntar?",
+            "Empieza con 5 o 6 al apuntar y de 7 a 9 al mirar. Si te pasas del objetivo, baja un punto."
+          ],
+          [
+            "¿Qué hago si la cámara se mueve sola?",
+            "Sube la zona muerta del stick derecho punto a punto hasta que pare."
+          ],
+          [
+            "¿La ayuda al apuntar desactiva los trofeos?",
+            "Las guías consultadas no dicen que lo haga. Lo que sí los desactiva son los trucos."
+          ]
+        ],
+        "en": [
+          [
+            "Can I play GTA 6 at 60 fps by changing the settings?",
+            "No. The game runs at 30 fps on every console. Turning on 120 Hz or VRR doesn't add frames."
+          ],
+          [
+            "What's the best sensitivity for aiming?",
+            "Start with 5 or 6 for aiming and 7 to 9 for looking around. If you overshoot targets, go down one point."
+          ],
+          [
+            "What if the camera moves on its own?",
+            "Raise the right stick's deadzone one point at a time until it stops."
+          ],
+          [
+            "Does aim assist disable trophies?",
+            "The guides we checked don't say it does. What does disable them is using cheats."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/us-en/gta-6-best-settings-ps5-xbox"
+        },
+        {
+          "name": "GamerBolt",
+          "url": "https://www.gamerbolt.com/gta-6-best-settings-ps5-xbox/"
+        },
+        {
+          "name": "GAMES.GG",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-best-controller-settings/"
         }
       ]
     }
