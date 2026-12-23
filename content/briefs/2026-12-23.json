@@ -52,6 +52,20 @@
       ],
       "detail": "El hallazgo salió de un clip en X de un jugador. Los detalles pueden variar entre guías; compruébalo tú mismo en tu partida.",
       "why": "Un secreto nuevo y fácil de visitar sin avanzar en la historia."
+    },
+    {
+      "tag": "Premios",
+      "title": "TIME elige GTA VI como el mejor videojuego de 2026",
+      "change": "Según Vice, la lista de TIME de los 10 mejores videojuegos de 2026 pone a GTA VI en primer lugar, por delante de 007 First Light y Cairn. Es una selección editorial de la revista, publicada el 1 de diciembre.",
+      "plain": "Una revista importante ha puesto a GTA VI como su juego del año. Es una opinión editorial, no una cifra ni un premio de la industria.",
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/time-just-named-the-10-best-video-games-of-2026-heres-where-your-favorite-games-landed/"
+        }
+      ],
+      "detail": "Según los resúmenes, TIME destaca el mundo abierto, las relaciones entre personajes y el aspecto fotorreal. Lo cuenta Vice; no hemos leído la lista original de TIME. Sin spoilers.",
+      "why": "Suma una distinción más al recorrido de premios del juego."
     }
   ],
   "rumors": [
@@ -107,6 +121,14 @@
         "plain": "A corner of the map for the curious. No spoilers: we don't say what all the notes say.",
         "detail": "The find came from a player's clip on X. Details may vary between guides; check it yourself in your save.",
         "why": "A new secret that's easy to visit without advancing the story."
+      },
+      {
+        "tag": "Awards",
+        "title": "TIME names GTA VI the best video game of 2026",
+        "change": "According to Vice, TIME's list of the 10 best video games of 2026 puts GTA VI first, ahead of 007 First Light and Cairn. It's the magazine's editorial pick, published December 1.",
+        "plain": "A major magazine named GTA VI its game of the year. It's an editorial opinion, not a figure or an industry award.",
+        "detail": "According to summaries, TIME highlights the open world, character relationships and photoreal look. This is Vice's account; we haven't read TIME's original list. No spoilers.",
+        "why": "It adds one more distinction to the game's awards run."
       }
     ],
     "rumors": [
