@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "id": "tablon-conspiracion-belville",
+      "date": "2026-12-23",
+      "cat": "secret",
+      "title": {
+        "es": "Un tablón de conspiración en el garaje de una casa de Belville",
+        "en": "A conspiracy board in a Belville house's garage"
+      },
+      "text": {
+        "es": "Según PlayStation LifeStyle, en una casa de Belville, al norte de Vice City, el garaje esconde un tablón de conspiración con notas sobre si el mundo es una simulación. Es un hallazgo de jugadores y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to PlayStation LifeStyle, a house in Belville, north of Vice City, hides a conspiracy board in its garage with notes about whether the world is a simulation. It's a player find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/22/gta-6-creepiest-npc-easter-egg-location"
+        }
+      ]
+    },
     {
       "id": "casa-navidad-key-lento",
       "date": "2026-12-22",

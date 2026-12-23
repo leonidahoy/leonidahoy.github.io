@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-23",
+  "title": "Un fallo de inicio de sesión de Xbox dejó a jugadores sin poder abrir GTA VI el 22 de diciembre",
+  "summary": "Según Vice y The Hill, una caída de Xbox impidió a algunos jugadores abrir GTA VI el 22 de diciembre. Microsoft ya la ha resuelto; no fue un fallo del juego.",
+  "lead": "Una caída de Xbox, el mayor lanzamiento de EE. UU. según Circana y un rumor de ampliación sin confirmar.",
+  "stories": [
+    {
+      "tag": "Aviso",
+      "title": "Una caída de Xbox impidió abrir GTA VI a algunos jugadores el 22 de diciembre",
+      "change": "Según Vice y The Hill, un fallo de inicio de sesión de Xbox, que Microsoft atribuyó a servidores desincronizados, impidió a algunos jugadores abrir GTA VI el 22 de diciembre. Microsoft anunció que ya lo ha resuelto. No fue un fallo del juego y Rockstar no tiene que arreglar nada.",
+      "plain": "Si no podías abrir el juego en Xbox ese día, era Xbox y no GTA VI. Ya funciona; si te vuelve a pasar, el modo sin conexión funcionó a algunos.",
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/is-gta-6-down-right-now-xbox-outage/"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/technology/6296863-xbox-service-outage-grand-theft-auto/"
+        }
+      ],
+      "detail": "Los medios cuentan que el servicio se restableció de forma gradual y que a algunos jugadores les sirvió poner la consola sin conexión. El juego es de un jugador, por eso la caída afectó al inicio de sesión y no a las partidas. En otras consolas se podía jugar con normalidad.",
+      "why": "Aclara que el problema fue de la plataforma, no del juego, y qué hacer si se repite."
+    },
+    {
+      "tag": "Negocio",
+      "title": "GTA VI, el mayor lanzamiento de la historia de EE. UU., según Circana",
+      "change": "Según Nintendo Life, la lista provisional de noviembre de Circana pone a GTA VI en el primer puesto y lo describe como el mayor lanzamiento de videojuegos en la historia de EE. UU. Circana mide ventas en EE. UU. y es una proyección, no una cifra oficial de Rockstar.",
+      "plain": "Una consultora que mide ventas en EE. UU. sitúa a GTA VI como el mayor estreno del país. Son datos de esa empresa, no de Rockstar.",
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns"
+        }
+      ],
+      "detail": "La lista es una proyección de noviembre y puede cambiar. Rockstar y Take-Two solo han dado cifras del primer día. Cuando publiquen datos oficiales de copias, los contaremos aquí.",
+      "why": "Da el contexto de EE. UU. sin confundir una proyección con una cifra oficial."
+    }
+  ],
+  "biggest": 1,
+  "more": [
+    {
+      "tag": "Secretos",
+      "title": "Un secreto en una casa de Belville: un tablón de conspiración en el garaje",
+      "change": "Según PlayStation LifeStyle, en una casa de Belville, al norte de Vice City, hay un tablón de conspiración en el garaje con notas que preguntan si el mundo es una simulación. Es un hallazgo de jugadores y Rockstar no lo ha comentado.",
+      "plain": "Un rincón del mapa para curiosos. Sin spoilers: no contamos qué dicen todas las notas.",
+      "sources": [
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/22/gta-6-creepiest-npc-easter-egg-location"
+        }
+      ],
+      "detail": "El hallazgo salió de un clip en X de un jugador. Los detalles pueden variar entre guías; compruébalo tú mismo en tu partida.",
+      "why": "Un secreto nuevo y fácil de visitar sin avanzar en la historia."
+    }
+  ],
+  "rumors": [
+    {
+      "title": "Un rumor habla de cinco capítulos más y Nico Bellic; Rockstar no ha anunciado ampliación",
+      "change": "Según PlayStation LifeStyle, circula un rumor de que Rockstar añadiría cinco capítulos más a GTA VI y a Nico Bellic como jugable. Rockstar no lo ha confirmado y no hizo ampliaciones de historia para GTA V ni RDR2.",
+      "plain": "Es un rumor repetido, sin anuncio ni pruebas. Trátalo como no confirmado.",
+      "reliability": "baja",
+      "who": "GTA 6 Insider y Just a Nerd, según PlayStation LifeStyle",
+      "sources": [
+        {
+          "name": "PlayStation LifeStyle",
+          "url": "https://playstationlifestyle.net/2026/12/22/gta-6-major-expansion-rumor-rockstar"
+        }
+      ],
+      "detail": "Es una versión del bulo de los capítulos de enero que ya desmentimos. Rockstar no ha anunciado ninguna ampliación de historia. No damos detalles de la trama.",
+      "why": "Evita dar por hecha una ampliación que nadie ha anunciado."
+    }
+  ],
+  "posts": [
+    "Una caída de inicio de sesión de Xbox impidió abrir GTA VI a algunos jugadores el 22 de diciembre, según Vice y The Hill. Microsoft ya lo resolvió; no fue un fallo del juego. 🛠️",
+    "Circana pone a GTA VI como el mayor lanzamiento de la historia de EE. UU., según Nintendo Life. Es una proyección, no una cifra de Rockstar. 📈",
+    "Un rumor de cinco capítulos más y Nico Bellic circula, pero Rockstar no ha anunciado ninguna ampliación. Fiabilidad baja. 🚫"
+  ],
+  "context": [],
+  "en": {
+    "title": "An Xbox sign-in failure kept some players from opening GTA VI on December 22",
+    "summary": "According to Vice and The Hill, an Xbox outage kept some players from opening GTA VI on December 22. Microsoft has resolved it; it wasn't a game bug.",
+    "lead": "An Xbox outage, the biggest US launch per Circana, and an unconfirmed expansion rumor.",
+    "stories": [
+      {
+        "tag": "Heads-up",
+        "title": "An Xbox outage kept some players from opening GTA VI on December 22",
+        "change": "According to Vice and The Hill, an Xbox sign-in failure, which Microsoft blamed on out-of-sync servers, kept some players from opening GTA VI on December 22. Microsoft announced it has resolved it. It wasn't a game bug and Rockstar has nothing to fix.",
+        "plain": "If you couldn't open the game on Xbox that day, it was Xbox and not GTA VI. It works now; if it happens again, offline mode worked for some.",
+        "detail": "Outlets say service was restored gradually and that putting the console offline helped some players. The game is single-player, so the outage hit sign-in, not play sessions. On other consoles you could play normally.",
+        "why": "It clarifies the problem was the platform's, not the game's, and what to do if it repeats."
+      },
+      {
+        "tag": "Business",
+        "title": "GTA VI is the biggest launch in US history, per Circana",
+        "change": "According to Nintendo Life, Circana's projected November chart puts GTA VI first and describes it as the biggest video game launch in US history. Circana tracks US sales and this is a projection, not an official Rockstar figure.",
+        "plain": "A firm that tracks US sales ranks GTA VI as the country's biggest launch. It's that company's data, not Rockstar's.",
+        "detail": "The chart is a November projection and may change. Rockstar and Take-Two have only given day-one figures. When they publish official copy numbers, we'll cover them here.",
+        "why": "It gives the US context without mistaking a projection for an official figure."
+      }
+    ],
+    "more": [
+      {
+        "tag": "Secrets",
+        "title": "A Belville house secret: a conspiracy board in the garage",
+        "change": "According to PlayStation LifeStyle, a house in Belville, north of Vice City, has a conspiracy board in its garage with notes asking whether the world is a simulation. It's a player find and Rockstar hasn't commented.",
+        "plain": "A corner of the map for the curious. No spoilers: we don't say what all the notes say.",
+        "detail": "The find came from a player's clip on X. Details may vary between guides; check it yourself in your save.",
+        "why": "A new secret that's easy to visit without advancing the story."
+      }
+    ],
+    "rumors": [
+      {
+        "title": "A rumor claims five more chapters and Niko Bellic; Rockstar hasn't announced an expansion",
+        "change": "According to PlayStation LifeStyle, a rumor says Rockstar would add five more chapters to GTA VI and Niko Bellic as playable. Rockstar hasn't confirmed it and skipped story expansions for GTA V and RDR2.",
+        "plain": "It's a repeated rumor with no announcement or proof. Treat it as unconfirmed.",
+        "detail": "It's a version of the January chapters hoax we already debunked. Rockstar hasn't announced any story expansion. We give no plot details.",
+        "why": "It keeps you from taking an expansion nobody has announced as fact.",
+        "who": "GTA 6 Insider and Just a Nerd, per PlayStation LifeStyle"
+      }
+    ],
+    "posts": [
+      "An Xbox sign-in outage kept some players from opening GTA VI on December 22, per Vice and The Hill. Microsoft resolved it; it wasn't a game bug. 🛠️",
+      "Circana ranks GTA VI as the biggest launch in US history, per Nintendo Life. It's a projection, not a Rockstar figure. 📈",
+      "A rumor of five more chapters and Niko Bellic is going around, but Rockstar hasn't announced any expansion. Low reliability. 🚫"
+    ],
+    "context": []
+  }
+}

@@ -617,7 +617,7 @@
     {
       "id": "dinero",
       "icon": "money",
-      "updated": "2026-12-03",
+      "updated": "2026-12-23",
       "slug": {
         "es": "como-ganar-dinero-gta-6",
         "en": "gta-6-money-guide"
@@ -807,6 +807,14 @@
           [
             "¿Hay truco de dinero en GTA 6?",
             "Sí: según varias guías, da 250.000 $ y se desbloquea al terminar la historia principal."
+          ],
+          [
+            "¿Puedo usar el truco de dinero y seguir ganando trofeos?",
+            "No mientras está activo: se desactivan los trofeos y el guardado. Guarda a mano antes de usarlo."
+          ],
+          [
+            "¿Por qué no hay glitches de dinero en esta guía?",
+            "Suelen desaparecer con el siguiente parche y pueden estropear tu partida; en el modo online van contra las normas de Rockstar. Aquí solo hay métodos normales del modo historia."
           ]
         ],
         "en": [
@@ -821,6 +829,14 @@
           [
             "Is there a money cheat in GTA 6?",
             "Yes: according to several guides it gives $250,000 and unlocks after the main story."
+          ],
+          [
+            "Can I use the money cheat and still earn trophies?",
+            "Not while it's active: trophies and saving are disabled. Save manually before using it."
+          ],
+          [
+            "Why are there no money glitches in this guide?",
+            "They usually vanish with the next patch and can damage your save; in online they go against Rockstar's rules. Here there are only normal story-mode methods."
           ]
         ]
       },
