@@ -123,6 +123,10 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - **Lista de los 55 trofeos** (dentro de la guía de trofeos): cada uno se marca al conseguirlo, y los 28 ocultos salen tapados. Los datos están en `content/trofeos.json`: no cambies los `id`.
 - **Pasar a otro dispositivo:** un enlace lleva el progreso, los trofeos y los secretos marcados a otro móvil o a la app instalada. Va detrás de `#`, así que no llega a ningún servidor.
 - **Buscador de vehículos** (`/vehiculos-gta-6/`, `/en/gta-6-vehicles/`): nombre, marca, coche real en el que se inspira, precio de matrícula y zonas. Los datos son de Leonida Bay (CC BY 4.0) y la licencia obliga a mantener el crédito de la página. Para actualizarlos: `node scripts/update-vehiculos.mjs`, que se detiene si cambia la licencia.
+- **Coches reales** (`/coches-reales-gta-6/`, `/en/gta-6-real-cars/`): marcas reales y su equivalente en el juego. Sale sola de `content/vehiculos.json`; las marcas y las traducciones al español están en `scripts/reales.mjs`.
+- **«Tu partida»** en la portada: progreso, trofeos, secretos, retos y el reto del día. Solo aparece si ya se ha marcado algo en ese dispositivo.
+- **Índice de cada guía:** se genera solo con los títulos de sus apartados.
+- **Imagen para compartir** (`assets/social/`): una por guía y herramienta. Si añades una guía o cambias su título, ejecuta `node scripts/build.mjs && node scripts/make-social.mjs`. Mientras no lo hagas, esa página usa la imagen general.
 - **Precio por país** (`/precio-gta-6/`, `/en/gta-6-price/`): 63 países, PS5 y Xbox, edición estándar y Ultimate. Los datos son de Leonida Bay (CC BY 4.0) y la licencia obliga a mantener el crédito. Para actualizarlos: `node scripts/update-precios.mjs`, que se detiene si cambia la licencia o el archivo llega incompleto.
 - **Retos** (`/retos-gta-6/`, `/en/gta-6-challenges/`): uno al día, igual para todos, y otros al azar. Son textos propios, en `content/retos.json`: no cambies los `id` y añade los nuevos al final.
 - **Zonas del mapa** (`/leonida-mapa-personajes/`): cada zona enlaza sola a los vehículos y secretos que se han visto allí.

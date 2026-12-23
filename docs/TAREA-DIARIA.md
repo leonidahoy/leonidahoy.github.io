@@ -259,4 +259,5 @@ En `en` van **los mismos elementos en el mismo orden**, sin `sources`, `date` ni
 ## Guías y datos que hay que mantener al día
 - **PC** (`pc` en `content/guias.json`): si Rockstar o Take-Two dicen algo de la versión de PC, o un medio identificable da una fecha nueva, actualízala con su fuente. Un rumor va como `"s": "rumor"`, nunca como `ok`.
 - **Errores** (`errores`): si las notas de un parche mencionan CE-108255-1 u otro código de la lista, corrige la respuesta rápida y la pregunta «¿Lo ha arreglado algún parche?».
+- **Si creas una guía o cambias su `h1`:** después de construir la web, ejecuta `node scripts/make-social.mjs` e incluye `assets/social/` en el commit. Si falla, sigue: la página usará la imagen general.
 - **Precios y vehículos, los lunes por la mañana:** `node scripts/update-precios.mjs` y `node scripts/update-vehiculos.mjs`. Si fallan por la red o la licencia, no toques esos archivos, sigue con lo demás y dilo en la respuesta.

@@ -1,6 +1,8 @@
 // Herramientas para jugar: «Mi 100 %» y lista de trofeos. Las usa scripts/build.mjs.
 // Su JS y su CSS (assets/tools.js y assets/tools.css) solo se cargan en estas páginas.
 
+import { realName } from "./reales.mjs";
+
 export const TOOLS_T = {
   es: {
     veh: {
@@ -172,7 +174,7 @@ export const vehiclesApp = ({ L, vehicles, esc }) => {
   const X = TOOLS_T[L.code].veh;
   const nf = (n) => new Intl.NumberFormat(L.intl, { useGrouping: "always" }).format(n);
   const money = (n) => (L.code === "es" ? `${nf(n)} $` : `$${nf(n)}`);
-  const real = (v) => (v.real ? v.real[L.code] || v.real : "");
+  const real = (v) => realName(L.code, v);
   const used = Object.keys(X.cls).filter((c) => vehicles.items.some((v) => v.cls === c));
   const row = (v) => {
     const facts = [[X.real, real(v)], [X.where, v.where]].filter(([, t]) => t).map(([k, t]) => `<div><dt>${esc(k)}</dt><dd>${esc(t)}</dd></div>`).join("");

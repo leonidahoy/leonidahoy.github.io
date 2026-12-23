@@ -1903,3 +1903,19 @@ html[data-read="easy"] :is(.story__text, .prose, .faq__a, .hero__lead) { line-he
 html[data-motion="off"] { scroll-behavior: auto; }
 html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="off"] *::after { animation: none !important; transition: none !important; }
 html[data-motion="off"]::view-transition-group(*), html[data-motion="off"]::view-transition-old(*), html[data-motion="off"]::view-transition-new(*) { animation: none !important; }
+
+/* Índice dentro de cada guía */
+.gtoc { margin: 0 0 26px; padding: 1rem 1.15rem; border-radius: 16px; background: var(--card-bg); border: 1px solid var(--line-2); }
+.gtoc b { display: block; margin-bottom: 0.3rem; }
+.gtoc ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 0 1.2rem; }
+.gtoc a { display: block; padding: 0.45rem 0; color: var(--link); }
+.col-main > .block[id] { scroll-margin-top: 6rem; }
+
+/* Portada: tu partida */
+.mine { margin: 14px 0; padding: 1rem; border-radius: 16px; background: var(--card-bg); border: 1px solid var(--line-2); }
+.mine h2 { margin: 0 0 0.7rem; font-size: 1.2rem; }
+.mine__row { display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); gap: 0.6rem; }
+.mine__row a { padding: 0.7rem; border-radius: 12px; background: var(--bg-2); color: var(--text); text-decoration: none; }
+.mine__row b { display: block; font-size: 1.3rem; font-variant-numeric: tabular-nums; }
+.mine__row span { color: var(--muted); font-size: 0.85rem; }
+.mine__today { display: inline-block; margin-top: 0.6rem; padding: 0.4rem 0; color: var(--link); }
