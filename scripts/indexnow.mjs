@@ -6,7 +6,16 @@ const site = (process.env.SITE_URL || cfg.siteUrl).replace(/\/$/, "");
 const key = cfg.indexNowKey;
 if (!key) process.exit(0);
 const sitemap = fs.readFileSync("_site/sitemap.xml", "utf8");
-const urlList = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+// Solo las páginas que han cambiado hace poco: es lo que pide IndexNow, y así los avisos conservan su valor
+const since = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
+const urlList = [...sitemap.matchAll(/<url>.*?<\/url>/g)]
+  .map(([x]) => ({ url: x.match(/<loc>([^<]+)<\/loc>/)[1], mod: x.match(/<lastmod>([^<]+)</)?.[1] || "" }))
+  .filter((x) => x.mod >= since)
+  .map((x) => x.url);
+if (!urlList.length) {
+  console.log("IndexNow: ninguna página ha cambiado en los últimos 2 días");
+  process.exit(0);
+}
 const body = { host: new URL(site).host, key, keyLocation: `${site}/${key}.txt`, urlList };
 try {
   const r = await fetch("https://api.indexnow.org/indexnow", {

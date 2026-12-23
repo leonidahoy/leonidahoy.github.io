@@ -5,6 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import crypto from "node:crypto";
 import { LOCALES } from "./i18n.mjs";
+import { TOOLS_T, checkTools, progressApp, trophiesApp, vehiclesApp } from "./tools.mjs";
 import { paletteCss, THEME_COLORS, TXT as VISTA, paletteIcon, viewButton, viewSheet, homePalettes } from "./vista.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -27,7 +28,10 @@ const assetVer = (f) => crypto.createHash("sha1").update(fs.readFileSync(path.jo
 const CSS = fs.readFileSync(path.join(ROOT, "assets/styles.css"), "utf8") + paletteCss();
 const CSS_V = crypto.createHash("sha1").update(CSS).digest("hex").slice(0, 8);
 const JS_V = assetVer("app.js");
-const FONTS_V = assetVer("fonts.css");
+const TOOLS_CSS_V = assetVer("tools.css");
+const TOOLS_JS_V = assetVer("tools.js");
+// Las fuentes van en el propio HTML: una petición menos antes de pintar la página
+const FONTS_CSS = fs.readFileSync(path.join(ROOT, "assets/fonts.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s+/g, " ").replace(/ ?([{}:;,]) ?/g, "$1").trim();
 
 // ---------- utilidades ----------
 const esc = (s = "") =>
@@ -197,7 +201,9 @@ const pageInfoLd = (L, key) => {
   return faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", inLanguage: L.code, mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] : [];
 };
 const PROG = JSON.parse(fs.readFileSync(path.join(ROOT, "content/progreso.json"), "utf8"));
-for (const it of PROG.items) { if (!/^[a-z0-9-]+$/.test(it.id || "") || !["check", "count"].includes(it.kind) || (it.kind === "count" && !(Number.isInteger(it.max) && it.max > 0)) || !it.t?.es || !it.t?.en || !it.d?.es || !it.d?.en) throw new Error(`content/progreso.json: revisa «${it.id}» (id, kind check|count, max entero, t y d en es/en)`); }
+const TROPHIES = JSON.parse(fs.readFileSync(path.join(ROOT, "content/trofeos.json"), "utf8"));
+const VEHICLES = JSON.parse(fs.readFileSync(path.join(ROOT, "content/vehiculos.json"), "utf8"));
+checkTools(PROG, TROPHIES, VEHICLES);
 const QUIZ = JSON.parse(fs.readFileSync(path.join(ROOT, "content/quiz.json"), "utf8"));
 const GUIAS = JSON.parse(fs.readFileSync(path.join(ROOT, "content/guias.json"), "utf8")).guides;
 for (const g of GUIAS) for (const k of ["slug", "title", "desc", "h1", "lead", "quick"]) for (const c of ["es", "en"]) if (!g[k]?.[c]) throw new Error(`content/guias.json: a la guía «${g.id}» le falta ${k}.${c}`);
@@ -551,17 +557,33 @@ const visibleCrumbs = (L, jsonLd, body) => {
     .join("")}</ol></nav>`;
   return body.replace(/(<section class="page-head[^"]*"><div class="wrap[^"]*">)/, `$1${html}`);
 };
-const layout = (L, { title, description, key, body, active, type = "website", jsonLd = [], published, noindex = false }) => {
+// Completa los datos estructurados de las guías: imagen, fechas con zona horaria, autor y tema
+const isoDay = (d) => (/^\d{4}-\d{2}-\d{2}$/.test(d || "") ? `${d}T07:00:00+01:00` : d);
+const articleLd = (L, j, url, image) => ({
+  ...j,
+  ...(j.datePublished ? { datePublished: isoDay(j.datePublished) } : {}),
+  dateModified: isoDay(j.dateModified),
+  mainEntityOfPage: url,
+  image: [image],
+  author: { "@type": "Organization", name: cfg.name, url: abs(L.paths.about) },
+  publisher,
+  about: { "@type": "VideoGame", name: "Grand Theft Auto VI", alternateName: ["GTA 6", "GTA VI"] },
+});
+const layout = (L, { title, description, key, body, active, type = "website", jsonLd = [], published, noindex = false, tools = false }) => {
   body = visibleCrumbs(L, jsonLd, body);
   const alts = counterparts(key);
   const pathName = alts[L.code];
   const canonical = abs(pathName);
-  const fullTitle = title === cfg.name ? `${cfg.name} · ${L.t.tagline}` : `${title} · ${cfg.name}`;
+  // La marca solo se añade si el título cabe en Google (unos 60 caracteres); og:site_name ya la lleva siempre
+  const withBrand = `${title} · ${cfg.name}`;
+  const fullTitle = title === cfg.name ? `${cfg.name} · ${L.t.tagline}` : withBrand.length <= 62 ? withBrand : title;
   const hreflang = Object.entries(alts)
     .map(([c, p]) => `<link rel="alternate" hreflang="${c}" href="${abs(p)}">`)
     .concat(alts.es ? [`<link rel="alternate" hreflang="x-default" href="${abs(alts.es)}">`] : [])
     .join("\n");
   const image = L.code === "es" ? "/assets/og.png" : `/assets/og-${L.code}.png`;
+  jsonLd = jsonLd.map((j) => (j["@type"] === "Article" ? articleLd(L, j, canonical, abs(image)) : j));
+  const modified = jsonLd.find((j) => j["@type"] === "Article" || j["@type"] === "NewsArticle")?.dateModified;
   return `<!doctype html>
 <html lang="${L.code}">
 <head>
@@ -593,6 +615,7 @@ ${ACTIVE.filter((c) => c !== L.code && alts[c]).map((c) => `<meta property="og:l
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 ${published ? `<meta property="article:published_time" content="${published}">` : ""}
+${type === "article" && modified ? `<meta property="article:modified_time" content="${modified}">` : ""}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
@@ -604,9 +627,11 @@ ${published ? `<meta property="article:published_time" content="${published}">` 
 <link rel="alternate" type="application/rss+xml" title="${esc(cfg.name)} (${L.label})" href="${u(L.paths.feed)}">
 <link rel="preload" href="${u("/assets/fonts/inter-latin.woff2")}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${u("/assets/fonts/anton-latin.woff2")}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${u("/assets/fonts.css")}?v=${FONTS_V}">
+<style>${FONTS_CSS.replace(/url\(fonts\//g, `url(${u("/assets/fonts/")}`)}</style>
 <script>(function(){var r=document.documentElement,t=null;r.className+=" js";try{var d=sessionStorage.getItem("lh-vt");if(d){r.className+=" vt-"+d;sessionStorage.removeItem("lh-vt")}}catch(e){}try{if(Date.now()>=new Date("${esc(cfg.launchDate)}").getTime())r.className+=" launched"}catch(e){}try{if(localStorage.getItem("lh-aud")==="nuevos")r.setAttribute("data-reader","nuevos");localStorage.removeItem("lh-theme");t=localStorage.getItem("lh-tema")}catch(e){}var y=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";if(t!=="light"&&t!=="dark")t=null;if(t)r.setAttribute("data-theme",t);var n=t||y,c=${JSON.stringify(THEME_COLORS)},p="neon";r.setAttribute("data-theme-now",n);try{var o=JSON.parse(localStorage.getItem("lh-vista")||"{}"),k={p:"palette",s:"size",l:"layout",r:"read",c:"contrast",m:"motion"};for(var q in k)if(/^[a-z]{1,12}$/.test(o[q]||""))r.setAttribute("data-"+k[q],o[q]);if(c[o.p])p=o.p}catch(e){}var m=document.querySelector("[data-theme-color]");if(m)m.setAttribute("content",c[p][n==="light"?0:1]);try{if(sessionStorage.getItem("lh-seen"))r.className+=" warm";sessionStorage.setItem("lh-seen","1")}catch(e){}addEventListener("pagereveal",function(e){var v=e.viewTransition;if(!v)return;try{var a=window.navigation&&navigation.activation;if(a&&a.navigationType==="traverse"&&a.from&&a.entry&&!/vt-/.test(r.className))r.classList.add(a.from.index>a.entry.index?"vt-prev":"vt-next")}catch(x){}var f=function(){r.classList.remove("vt-next","vt-prev")};v.ready.catch(f);v.finished.then(f,f)})})()</script>
 <link rel="stylesheet" href="${u("/assets/styles.css")}?v=${CSS_V}">
+${tools ? `<link rel="stylesheet" href="${u("/assets/tools.css")}?v=${TOOLS_CSS_V}">
+<script src="${u("/assets/tools.js")}?v=${TOOLS_JS_V}" defer></script>` : ""}
 ${ADS ? `<meta name="google-adsense-account" content="${esc(ADS)}">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS)}" crossorigin="anonymous"></script>` : ""}
 ${GA ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(GA)}"></script>
@@ -801,7 +826,7 @@ const briefBody = (L, b) => {
     <div class="cta-row"><a class="quiz-cta" href="${u(P.progress)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${gIcon.trophy}</span><span class="quiz-cta__txt"><b>${esc(L.t.prog.h1)}</b><small>${esc(L.t.prog.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.prog.cta)} →</span></a>
     <a class="quiz-cta" href="${u(P.quiz)}"><span class="quiz-cta__ic" aria-hidden="true">${uiIcon.spark}</span><span class="quiz-cta__txt"><b>${esc(L.t.quiz.h1)}</b><small>${esc(L.t.quiz.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.quiz.cta)} →</span></a></div>
     ${(() => {
-      const ids = ["faq", "comparativa", "cronologia", "consejos", "dinero", "trofeos", "coleccionables", "online"];
+      const ids = ["navidad", "coches", "misiones", "dinero", "online", "faq", "consejos", "duracion", "trofeos", "coleccionables", "comparativa", "cronologia"];
       const list = ids.map((id) => GUIAS.find((x) => x.id === id)).filter(Boolean);
       return list.length ? `<p class="home-intro">${L.t.homeIntro(u(P.guides), u(P.about))}</p><nav class="gchips" aria-label="${esc(L.t.gd.popular)}"><h2 class="gchips__h">${esc(L.t.gd.popular)}</h2><div class="gchips__row">${list.map((x) => `<a class="gchip" href="${u(P.guideItem(x.slug[L.code]))}"><span aria-hidden="true">${gIcon[x.icon] || gIcon.book}</span>${esc(x.h1[L.code])}</a>`).join("")}</div></nav>` : "";
     })()}
@@ -1034,7 +1059,7 @@ fs.mkdirSync(OUT, { recursive: true });
 fs.cpSync(path.join(ROOT, "assets"), path.join(OUT, "assets"), { recursive: true });
 fs.writeFileSync(path.join(OUT, "assets/styles.css"), CSS);
 
-const sitemap = []; // [clave, ruta, lastmod, changefreq, priority]
+const sitemap = []; // [clave, ruta, lastmod ("" si no hay fecha real), changefreq, priority]
 
 // Firmas de contenido por sección (para el punto de «novedades» en las pestañas)
 for (const code of ACTIVE) {
@@ -1063,7 +1088,7 @@ for (const code of ACTIVE) {
       active: "home",
       body: briefBody(L, latest),
       jsonLd: [
-        { "@context": "https://schema.org", "@type": "WebSite", name: cfg.name, url: abs(P.home), inLanguage: code, description: L.t.description, publisher },
+        { "@context": "https://schema.org", "@type": "WebSite", name: cfg.name, alternateName: ["Leonida Hoy", "leonidahoy.github.io"], url: abs(P.home), inLanguage: code, description: L.t.description, publisher },
         briefJsonLd(L, latest),
       ],
     })
@@ -1260,6 +1285,8 @@ for (const code of ACTIVE) {
     const pending = TRUCOS.cheats.filter((c) => !c.seq);
     const holdL = '<span class="btn-ps">L1</span><span class="btn-xb">LB</span>';
     const holdR = '<span class="btn-ps">R1</span><span class="btn-xb">RB</span>';
+    const groups = Object.entries(T.groups).map(([id, [h, cats]]) => ({ id, h, list: withCode.filter((c) => cats.includes(c.cat)) })).filter((x) => x.list.length);
+    if (groups.reduce((n, x) => n + x.list.length, 0) !== withCode.length) fail(`[${code}] hay trucos con una categoría que no está en ningún grupo (i18n: cheats.groups)`);
     const steps = TRUCOS.howTo[code] || TRUCOS.howTo.es;
     const stepIc = [cheatIcon.phone, cheatIcon.hold, cheatIcon.dpad];
     const card = (c) => `
@@ -1288,7 +1315,7 @@ for (const code of ACTIVE) {
         active: "cheats",
         type: "article",
         jsonLd: [
-          { "@context": "https://schema.org", "@type": "Article", inLanguage: code, headline: T.title, description: T.desc, dateModified: TRUCOS.updated, author: { "@type": "Organization", name: cfg.name }, publisher: { "@type": "Organization", name: cfg.name } },
+          { "@context": "https://schema.org", "@type": "Article", inLanguage: code, headline: T.title, description: T.desc, datePublished: "2026-11-19", dateModified: TRUCOS.updated, author: { "@type": "Organization", name: cfg.name }, publisher: { "@type": "Organization", name: cfg.name } },
           { "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: T.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
           crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.cheats]]),
         ],
@@ -1304,8 +1331,10 @@ for (const code of ACTIVE) {
         <ol class="steps steps--how">${steps.map((t, i) => `<li><span class="steps__n">${i + 1}</span><span class="steps__ic">${stepIc[i] || cheatIcon.dpad}</span><span class="steps__t">${t.replace("{L}", holdL).replace("{R}", holdR)}</span></li>`).join("")}</ol>
       </section>
       <section class="block" aria-labelledby="lista"><div class="block__head"><h2 id="lista">${esc(T.listTitle)}</h2><span class="muted small">${esc(T.count(withCode.length, pending.length))}</span></div>
-        <div class="cheat-grid">${withCode.map(card).join("")}${pending.map(card).join("")}</div>
+        <nav class="cheat-jump" aria-label="${esc(T.jump)}">${groups.map((x) => `<a class="gchip" href="#${x.id}">${esc(x.h)} <small>${x.list.length}</small></a>`).join("")}</nav>
       </section>
+      ${groups.map((x) => `<section class="block cheat-group" aria-labelledby="${x.id}"><div class="block__head"><h2 id="${x.id}">${esc(x.h)}</h2></div><div class="cheat-grid">${x.list.map(card).join("")}</div></section>`).join("")}
+      ${pending.length ? `<section class="block cheat-group"><div class="cheat-grid">${pending.map(card).join("")}</div></section>` : ""}
       <aside class="callout callout--warn"><h2>⚠︎ ${esc(T.warnTitle)}</h2><ul>${T.warn.map((w) => `<li>${esc(w)}</li>`).join("")}</ul></aside>
       ${adUnit(L, "bottom")}
       <section class="block" aria-labelledby="faq"><div class="block__head"><h2 id="faq">${esc(L.t.faq)}</h2></div>
@@ -1413,7 +1442,7 @@ for (const code of ACTIVE) {
         active: "",
         type: "article",
         jsonLd: [
-          { "@context": "https://schema.org", "@type": "Article", inLanguage: code, headline: T.title, description: T.desc, dateModified: PATCHES.updated, author: { "@type": "Organization", name: cfg.name }, publisher: { "@type": "Organization", name: cfg.name } },
+          { "@context": "https://schema.org", "@type": "Article", inLanguage: code, headline: T.title, description: T.desc, datePublished: "2026-11-19", dateModified: PATCHES.updated, author: { "@type": "Organization", name: cfg.name }, publisher: { "@type": "Organization", name: cfg.name } },
           { "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: T.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
           crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.patches]]),
         ],
@@ -1505,10 +1534,11 @@ for (const code of ACTIVE) {
           title: g.title[code],
           description: g.desc[code],
           key: `g:${g.id}`,
+          tools: g.id === "trofeos",
           active: "guide",
           type: "article",
           jsonLd: [
-            { "@context": "https://schema.org", "@type": "Article", inLanguage: code, headline: g.title[code], description: g.desc[code], dateModified: g.updated, author: { "@type": "Organization", name: cfg.name }, publisher: { "@type": "Organization", name: cfg.name } },
+            { "@context": "https://schema.org", "@type": "Article", inLanguage: code, headline: g.title[code], description: g.desc[code], datePublished: g.published, dateModified: g.updated, author: { "@type": "Organization", name: cfg.name }, publisher: { "@type": "Organization", name: cfg.name } },
             ...(faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] : []),
             crumbsLd([[L.t.crumbHome, P.home], [G.indexH1, P.guides], [g.h1[code], href]]),
           ],
@@ -1517,6 +1547,7 @@ for (const code of ACTIVE) {
   <div class="wrap layout">
     <div class="col-main">
       <div class="quick"><span class="quick__ic" aria-hidden="true">${gIcon[g.icon] || gIcon.tips}</span><div><b>${esc(G.quick)}</b><p>${esc(g.quick[code])}</p></div></div>
+      ${g.id === "trofeos" ? trophiesApp({ L, trophies: TROPHIES, esc, I, icons: { g: gIcon, ui: uiIcon, share: tabIcon.share }, url: abs(href), sources: sourcesHtml(L, TROPHIES.sources) }) : ""}
       ${g.sections.map(section).join("")}
       ${g.note ? `<aside class="callout callout--warn"><p>⚠︎ ${esc(g.note[code])}</p></aside>` : ""}
       ${adUnit(L, "bottom")}
@@ -1540,9 +1571,10 @@ for (const code of ACTIVE) {
         { href: P.finds, ic: findIcon.easter, t: L.t.finds.h1, d: L.t.finds.tileSub(FINDS.items.length) },
         { href: P.clips, ic: tabIcon.community, t: L.t.clips.h1, d: L.t.clips.tileSub(CLIPS.items.length) },
         { href: P.progress, ic: gIcon.trophy, t: L.t.prog.h1, d: L.t.prog.tileSub },
+        { href: P.vehicles, ic: gIcon.car, t: TOOLS_T[code].veh.h1, d: TOOLS_T[code].veh.tile(VEHICLES.items.length) },
         { href: P.quiz, ic: uiIcon.spark, t: L.t.quiz.tile, d: L.t.quiz.tileSub },
-        gItem(gi("consejos")), gItem(gi("dinero")), gItem(gi("duracion")), gItem(gi("radio")),
-        ...GUIAS.filter((x) => !["consejos", "dinero", "duracion", "radio", "faq", "cronologia", "comparativa"].includes(x.id)).map(gItem),
+        gItem(gi("navidad")), gItem(gi("coches")), gItem(gi("misiones")), gItem(gi("consejos")), gItem(gi("dinero")), gItem(gi("duracion")), gItem(gi("radio")),
+        ...GUIAS.filter((x) => !["navidad", "coches", "misiones", "consejos", "dinero", "duracion", "radio", "faq", "cronologia", "comparativa"].includes(x.id)).map(gItem),
       ]],
       [L.t.ux.groups.status, [
         { href: P.patches, ic: findIcon.update, t: L.t.patch.h1, d: L.t.patch.level[PATCHES.status.level] || L.t.patch.tileSub },
@@ -1604,6 +1636,8 @@ for (const code of ACTIVE) {
     add("page", L.t.clips.h1, L.t.clips.desc, P.clips, null, "videos youtube tiktok shorts");
     add("page", L.t.quiz.h1, L.t.quiz.desc, P.quiz, null, "test quiz trivial preguntas");
     add("page", L.t.prog.h1, L.t.prog.desc, P.progress, null, "100 % completar progreso contador trofeos cartas escaneos carreras drones platino");
+    add("page", TOOLS_T[code].veh.h1, TOOLS_T[code].veh.desc(VEHICLES.items.length), P.vehicles, VEHICLES.updated, "coches cars motos bikes barcos boats aviones helicópteros vehicles lista list modelo real precio price Ferrari Lamborghini Mustang Porsche BMW");
+    for (const t of TROPHIES.items) if (!t.hidden) add("guide", t.name, `${TOOLS_T[code].tiers[t.tier]} · ${t.t[code]}`, `${P.guideItem(GUIAS.find((g) => g.id === "trofeos").slug[code])}#t-${t.id}`, null, `${TOOLS_T[code].trophies}`);
     for (const c of CLIPS.items) add("clip", c.title, `${c.author} · ${PLATFORM[c.platform]} · ${c.note?.[code] || c.note?.es || ""}`, `${P.clips}#clip-${c.id}`, c.date, L.t.clips.cats[c.cat] || "");
     for (const f of FINDS.items) add("find", f.title[code] || f.title.es, f.text[code] || f.text.es, `${P.finds}#${f.id}`, f.date, L.t.finds.cats[f.cat] || "");
     for (const e of PATCHES.entries) add("patch", e.title[code] || e.title.es, e.text[code] || e.text.es, `${P.patches}#${e.id}`, e.date);
@@ -1633,42 +1667,21 @@ for (const code of ACTIVE) {
   // Mi 100 %: contador de progreso personal (se guarda en el dispositivo)
   {
     const T = L.t.prog;
-    const linkOf = (k) => (k && k.startsWith("g:") ? (GUIAS.find((g) => g.id === k.slice(2)) ? P.guideItem(GUIAS.find((g) => g.id === k.slice(2)).slug[code]) : "") : "");
-    const row = (it) => {
-      const max = it.goal || it.max || 1;
-      const lk = linkOf(it.link);
-      return `<li class="pg" data-pg="${esc(it.id)}" data-kind="${it.kind}" data-max="${it.max || 1}" data-goal="${max}">
-        <span class="pg__ic" aria-hidden="true">${gIcon[it.ic] || gIcon.map}</span>
-        <div class="pg__body">
-          <div class="pg__top"><h3>${esc(it.t[code])}</h3>${lk ? `<a class="pg__guide" href="${u(lk)}">${esc(T.guide)}</a>` : ""}</div>
-          <p class="pg__d">${esc(it.d[code])}</p>
-          ${
-            it.kind === "check"
-              ? `<button type="button" class="pg__check" data-pg-check aria-pressed="false" data-on="${esc(T.done)}" data-off="${esc(T.todo)}">${I(uiIcon.check)}<span>${esc(T.todo)}</span></button>`
-              : `<div class="pg__ctl"><button type="button" class="pg__btn" data-pg-step="-1" aria-label="${esc(T.minus)}">−</button><label class="pg__val"><input type="number" inputmode="numeric" min="0" max="${it.max}" value="0" data-pg-input aria-label="${esc(T.edit)}: ${esc(it.t[code])}"><span>/ ${it.goal ? `${it.goal} (${it.max})` : it.max}</span></label><button type="button" class="pg__btn" data-pg-step="1" aria-label="${esc(T.plus)}">+</button></div>
-          <div class="pg__bar"><span style="width:0%"></span></div>`
-          }
-        </div>
-      </li>`;
-    };
+    const linkOf = (k) => k === "vehicles" ? P.vehicles : (k && k.startsWith("g:") ? (GUIAS.find((g) => g.id === k.slice(2)) ? P.guideItem(GUIAS.find((g) => g.id === k.slice(2)).slug[code]) : "") : "");
     write(
       P.progress,
       layout(L, {
         title: T.title,
         description: T.desc,
         key: "progress",
+        tools: true,
         active: "guide",
         jsonLd: [crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.progress]]), ...pageInfoLd(L, "progress")],
         body: `
   <section class="page-head page-head--progress"><div class="wrap"><p class="eyebrow">${esc(T.eyebrow)}</p><h1>${esc(T.h1)}</h1><p class="lead-text">${esc(T.lead)}</p></div></section>
   <div class="wrap layout">
     <div class="col-main">
-      <div class="progress-app" data-progress-app data-ask="${esc(T.resetAsk)}">
-        <div class="pg-total"><div class="score-ring pg-total__ring" style="--p:0"><b data-pg-total>0</b><small>%</small></div><div><h2>${esc(T.total)}</h2><p class="muted small">${I(bookmarkSvg)} ${esc(T.saved)}</p></div></div>
-        <ul class="pg-list">${PROG.items.map(row).join("")}</ul>
-        <a class="pg-finds" href="${u(P.finds)}" data-pg-finds="${esc(FINDS.items.map((f) => f.id).join(" "))}"><span class="pg__ic" aria-hidden="true">${findIcon.easter}</span><span class="pg-finds__t"><b>${esc(T.findsTitle)}</b><small>${esc(T.findsSub)}</small></span><span class="pg-finds__n"><b data-pg-finds-n>0</b> / ${FINDS.items.length}</span></a>
-        <button type="button" class="btn btn--ghost pg-reset" data-pg-reset>${esc(T.reset)}</button>
-      </div>
+      ${progressApp({ L, T, prog: PROG, trophies: TROPHIES, finds: FINDS.items.map((f) => f.id), esc, u, I, icons: { g: gIcon, ui: uiIcon, find: findIcon, bookmark: bookmarkSvg }, linkOf, trophiesUrl: linkOf("g:trofeos") + "#trofeos", shareUrl: abs(P.progress) })}
       <p class="muted small">${esc(T.note)}</p>
       ${pageInfo(L, "progress")}
       ${sourcesHtml(L, PROG.sources)}
@@ -1679,6 +1692,39 @@ for (const code of ACTIVE) {
       })
     );
     sitemap.push(["progress", P.progress, PROG.updated, "weekly", "0.7"]);
+  }
+
+  // Buscador de vehículos
+  {
+    const T = TOOLS_T[code].veh;
+    const n = VEHICLES.items.length;
+    const faq = T.faq(n);
+    write(
+      P.vehicles,
+      layout(L, {
+        title: T.title,
+        description: T.desc(n),
+        key: "vehicles",
+        tools: true,
+        active: "guide",
+        jsonLd: [
+          crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.vehicles]]),
+          { "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+        ],
+        body: `
+  <section class="page-head page-head--guide"><div class="wrap"><p class="eyebrow">${esc(T.eyebrow)}</p><h1>${esc(T.h1)}</h1><p class="lead-text">${esc(T.lead)}</p></div></section>
+  <div class="wrap layout">
+    <div class="col-main">
+      ${vehiclesApp({ L, vehicles: VEHICLES, esc })}
+      <section class="block"><div class="block__head"><h2>${esc(T.faqT)}</h2></div><div class="faq">${faq.map(([q, a], i) => `<details${i < 1 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div></section>
+      <p class="muted small">${esc(L.t.gd.updated(fmtDate(L, VEHICLES.updated, { day: "numeric", month: "long", year: "numeric" })))}</p>
+      ${adUnit(L, "bottom")}
+    </div>
+    <aside class="col-side">${sideCards(L)}</aside>
+  </div>`,
+      })
+    );
+    sitemap.push(["vehicles", P.vehicles, VEHICLES.updated, "weekly", "0.9"]);
   }
 
   // Test: ¿cuánto sabes de GTA 6?
@@ -1754,7 +1800,7 @@ for (const code of ACTIVE) {
   </div>`,
     })
   );
-  sitemap.push(["app", P.app, latest.date, "monthly", "0.6"]);
+  sitemap.push(["app", P.app, "", "monthly", "0.6"]);
 
   // Archivo
   write(
@@ -1838,7 +1884,7 @@ for (const code of ACTIVE) {
   </div>`,
     })
   );
-  sitemap.push(["about", P.about, latest.date, "yearly", "0.3"]);
+  sitemap.push(["about", P.about, "", "yearly", "0.3"]);
 
   // Contacto
   write(
@@ -1855,7 +1901,7 @@ for (const code of ACTIVE) {
   </div>`,
     })
   );
-  sitemap.push(["contact", P.contact, latest.date, "yearly", "0.3"]);
+  sitemap.push(["contact", P.contact, "", "yearly", "0.3"]);
 
   // Privacidad (necesaria para AdSense)
   write(
@@ -1871,7 +1917,7 @@ for (const code of ACTIVE) {
   </div>`,
     })
   );
-  sitemap.push(["privacy", P.privacy, latest.date, "yearly", "0.2"]);
+  sitemap.push(["privacy", P.privacy, "", "yearly", "0.2"]);
 
   // Aviso legal
   write(
@@ -1887,7 +1933,7 @@ for (const code of ACTIVE) {
   </div>`,
     })
   );
-  sitemap.push(["legal", P.legal, latest.date, "yearly", "0.2"]);
+  sitemap.push(["legal", P.legal, "", "yearly", "0.2"]);
 
   // RSS por idioma
   const rfc822 = (d) => new Date(d + "T06:00:00Z").toUTCString();
@@ -1950,7 +1996,7 @@ write(
   `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${sitemap
-  .map(([key, p, d, f, pr]) => `  <url><loc>${abs(p)}</loc>${altLinks(key)}<lastmod>${d}</lastmod><changefreq>${f}</changefreq><priority>${pr}</priority></url>`)
+  .map(([key, p, d, f, pr]) => `  <url><loc>${abs(p)}</loc>${altLinks(key)}${d ? `<lastmod>${d}</lastmod>` : ""}<changefreq>${f}</changefreq><priority>${pr}</priority></url>`)
   .join("\n")}
 </urlset>
 `
@@ -2036,7 +2082,7 @@ write("version.json", JSON.stringify({ build: BUILD_ID, time: BUILD_TIME }) + "\
 {
   const core = [
     u("/"), ...ACTIVE.filter((c) => c !== "es").map((c) => u(LOCALES[c].paths.home)), u("/offline.html"),
-    `${u("/assets/styles.css")}?v=${CSS_V}`, `${u("/assets/app.js")}?v=${JS_V}`, `${u("/assets/fonts.css")}?v=${FONTS_V}`,
+    `${u("/assets/styles.css")}?v=${CSS_V}`, `${u("/assets/app.js")}?v=${JS_V}`,
     u("/assets/fonts/inter-latin.woff2"), u("/assets/fonts/anton-latin.woff2"), u("/assets/fonts/yellowtail-latin.woff2"),
     u("/assets/favicon.svg"), u("/assets/icon-192.png"), u("/assets/icon-maskable-192.png"),
   ];

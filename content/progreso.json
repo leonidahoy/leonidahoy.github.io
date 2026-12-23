@@ -1,139 +1,615 @@
 {
-  "updated": "2026-11-24",
-  "items": [
+ "updated": "2026-12-22",
+ "groups": [
+  {
+   "id": "historia",
+   "t": {
+    "es": "Historia y golpes",
+    "en": "Story and jobs"
+   },
+   "items": [
     {
-      "id": "historia",
-      "kind": "check",
-      "ic": "map",
-      "t": {
-        "es": "Historia principal",
-        "en": "Main story"
-      },
-      "d": {
-        "es": "Márcala cuando veas los créditos. Desbloquea la lista del 100 %.",
-        "en": "Tick it when the credits roll. It unlocks the 100% checklist."
-      }
+     "id": "historia",
+     "kind": "check",
+     "ic": "map",
+     "t": {
+      "es": "Historia principal",
+      "en": "Main story"
+     },
+     "d": {
+      "es": "Márcala cuando veas los créditos. Es lo que abre la lista del 100 % en el juego.",
+      "en": "Tick it when the credits roll. That's what opens the 100% checklist in the game."
+     }
     },
     {
-      "id": "trofeos",
-      "kind": "count",
-      "max": 55,
-      "ic": "trophy",
-      "t": {
-        "es": "Trofeos o logros",
-        "en": "Trophies or achievements"
-      },
-      "d": {
-        "es": "55 en total, incluido el platino.",
-        "en": "55 in total, including the Platinum."
-      },
-      "link": "g:trofeos"
+     "id": "opcionales",
+     "kind": "count",
+     "max": 100,
+     "ic": "map",
+     "t": {
+      "es": "Tareas opcionales",
+      "en": "Optional tasks"
+     },
+     "d": {
+      "es": "Encargos y tareas que no son de la historia principal.",
+      "en": "Jobs and tasks outside the main story."
+     }
     },
     {
-      "id": "cartas",
-      "kind": "count",
-      "max": 480,
-      "ic": "gem",
-      "t": {
-        "es": "Cartas coleccionables",
-        "en": "Collectible cards"
-      },
-      "d": {
-        "es": "480 en 18 colecciones; el 100 % pide 15 completas.",
-        "en": "480 across 18 sets; 100% needs 15 complete."
-      },
-      "link": "g:coleccionables"
+     "id": "bandas",
+     "kind": "count",
+     "max": 39,
+     "ic": "combat",
+     "t": {
+      "es": "Operaciones de bandas",
+      "en": "Gang operations"
+     },
+     "d": {
+      "es": "Los negocios ilegales de las bandas. Cuentan todos.",
+      "en": "The gangs' illegal businesses. All of them count."
+     }
     },
     {
-      "id": "colecciones",
-      "kind": "count",
-      "max": 18,
-      "ic": "gem",
-      "t": {
-        "es": "Colecciones de cartas completas",
-        "en": "Complete card sets"
-      },
-      "d": {
-        "es": "Completar 3 da un trofeo; para el 100 % hacen falta 15.",
-        "en": "Completing 3 earns a trophy; 100% needs 15."
-      },
-      "goal": 15,
-      "link": "g:coleccionables"
+     "id": "bancos",
+     "kind": "count",
+     "max": 22,
+     "ic": "vault",
+     "t": {
+      "es": "Golpes a bancos",
+      "en": "Bank jobs"
+     },
+     "d": {
+      "es": "Completados del todo, no solo empezados.",
+      "en": "Fully completed, not just started."
+     }
     },
     {
-      "id": "escaneos",
-      "kind": "count",
-      "max": 100,
-      "ic": "focus",
-      "t": {
-        "es": "Escaneos",
-        "en": "Scans"
-      },
-      "d": {
-        "es": "100 para el 100 % y su trofeo.",
-        "en": "100 for 100% and its trophy."
-      },
-      "link": "g:coleccionables"
+     "id": "prestamos",
+     "kind": "count",
+     "max": 7,
+     "ic": "money",
+     "t": {
+      "es": "Golpes a casas de préstamos",
+      "en": "Payday loan jobs"
+     },
+     "d": {
+      "es": "Los 7 locales, completados del todo.",
+      "en": "All 7 shops, fully completed."
+     }
     },
     {
-      "id": "carreras",
-      "kind": "count",
-      "max": 40,
-      "ic": "car",
-      "t": {
-        "es": "Carreras callejeras ganadas",
-        "en": "Street races won"
-      },
-      "d": {
-        "es": "40 carreras distintas.",
-        "en": "40 different races."
-      }
+     "id": "alunizajes",
+     "kind": "count",
+     "max": 35,
+     "goal": 34,
+     "ic": "gem",
+     "t": {
+      "es": "Atracos rápidos a tiendas",
+      "en": "Smash 'n' grabs"
+     },
+     "d": {
+      "es": "Los «smash 'n' grabs». Puedes dejarte uno.",
+      "en": "You can skip one."
+     }
     },
     {
-      "id": "desafios",
-      "kind": "count",
-      "max": 13,
-      "ic": "car",
-      "t": {
-        "es": "Desafíos de carreras",
-        "en": "Race challenges"
-      },
-      "d": {
-        "es": "13 en total.",
-        "en": "13 in total."
-      }
+     "id": "atracos",
+     "kind": "count",
+     "max": 91,
+     "goal": 50,
+     "ic": "store",
+     "t": {
+      "es": "Atracos a mano armada",
+      "en": "Stick ups"
+     },
+     "d": {
+      "es": "En locales distintos.",
+      "en": "At different locations."
+     }
     },
     {
-      "id": "drones",
-      "kind": "count",
-      "max": 42,
-      "ic": "focus",
-      "t": {
-        "es": "Pruebas de dron",
-        "en": "Drone trials"
-      },
-      "d": {
-        "es": "42 pruebas contrarreloj.",
-        "en": "42 time trials."
-      }
+     "id": "camaras",
+     "kind": "count",
+     "max": 8,
+     "ic": "vault",
+     "t": {
+      "es": "Cámaras acorazadas",
+      "en": "Vaults hit"
+     },
+     "d": {
+      "es": "Las 8 cámaras de los bancos grandes.",
+      "en": "The 8 vaults in the big banks."
+     }
     }
-  ],
-  "sources": [
+   ]
+  },
+  {
+   "id": "ventas",
+   "t": {
+    "es": "Ventas en el mercado negro",
+    "en": "Fencing"
+   },
+   "items": [
     {
-      "name": "GameLeap",
-      "url": "https://www.gameleap.com/articles/gta-6-all-collectibles-and-what-you-need-for-100-completion"
+     "id": "narcoticos",
+     "kind": "count",
+     "max": 100000,
+     "step": 5000,
+     "money": true,
+     "ic": "money",
+     "t": {
+      "es": "Mercancía ilegal vendida",
+      "en": "Narcotics fenced"
+     },
+     "d": {
+      "es": "Total acumulado, en dólares del juego.",
+      "en": "Running total, in in-game dollars."
+     }
     },
     {
-      "name": "Push Square",
-      "url": "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist"
+     "id": "joyas",
+     "kind": "count",
+     "max": 100000,
+     "step": 5000,
+     "money": true,
+     "ic": "gem",
+     "t": {
+      "es": "Joyas vendidas",
+      "en": "Jewelry fenced"
+     },
+     "d": {
+      "es": "Total acumulado, en dólares del juego.",
+      "en": "Running total, in in-game dollars."
+     }
     },
     {
-      "name": "Insider Gaming",
-      "url": "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+     "id": "billetes",
+     "kind": "count",
+     "max": 250000,
+     "step": 10000,
+     "money": true,
+     "ic": "money",
+     "t": {
+      "es": "Billetes marcados blanqueados",
+      "en": "Marked bills fenced"
+     },
+     "d": {
+      "es": "También da un trofeo.",
+      "en": "Also earns a trophy."
+     }
     },
     {
-      "name": "Timesaver",
-      "url": "https://timesaver.gg/blog/gta-6-side-activities"
+     "id": "coches-vendidos",
+     "kind": "count",
+     "max": 200000,
+     "step": 10000,
+     "money": true,
+     "ic": "car",
+     "t": {
+      "es": "Vehículos vendidos",
+      "en": "Vehicles fenced"
+     },
+     "d": {
+      "es": "Total acumulado, en dólares del juego.",
+      "en": "Running total, in in-game dollars."
+     }
     }
-  ]
+   ]
+  },
+  {
+   "id": "explorar",
+   "t": {
+    "es": "Coleccionables y exploración",
+    "en": "Collectibles and exploration"
+   },
+   "items": [
+    {
+     "id": "colecciones",
+     "kind": "count",
+     "max": 18,
+     "ic": "gem",
+     "t": {
+      "es": "Colecciones de cartas completas",
+      "en": "Complete card sets"
+     },
+     "d": {
+      "es": "Completar 3 da un trofeo; para el 100 % hacen falta 15 de las 18.",
+      "en": "Completing 3 earns a trophy; 100% needs 15 of the 18."
+     },
+     "link": "g:coleccionables",
+     "goal": 15
+    },
+    {
+     "id": "escaneos",
+     "kind": "count",
+     "max": 108,
+     "ic": "focus",
+     "t": {
+      "es": "Escaneos con WAiNK",
+      "en": "WAiNK scans"
+     },
+     "d": {
+      "es": "Lugares y curiosidades que se escanean con el móvil. También dan un trofeo.",
+      "en": "Places and curiosities you scan with your phone. Also earns a trophy."
+     },
+     "link": "g:coleccionables",
+     "goal": 100
+    },
+    {
+     "id": "kenton",
+     "kind": "count",
+     "max": 7,
+     "goal": 5,
+     "ic": "gem",
+     "t": {
+      "es": "Colecciones de Kenton",
+      "en": "Kenton sets"
+     },
+     "d": {
+      "es": "Los conjuntos de piezas que pide Kenton.",
+      "en": "The sets of pieces Kenton asks for."
+     }
+    },
+    {
+     "id": "submarinos",
+     "kind": "count",
+     "max": 33,
+     "ic": "world",
+     "t": {
+      "es": "Hallazgos bajo el agua",
+      "en": "Underwater discoveries"
+     },
+     "d": {
+      "es": "Cuentan los 33.",
+      "en": "All 33 count."
+     },
+     "link": "g:coleccionables"
+    },
+    {
+     "id": "revistas",
+     "kind": "count",
+     "max": 34,
+     "goal": 30,
+     "ic": "book",
+     "t": {
+      "es": "Revistas, libros y cómics",
+      "en": "Magazines, books and comics"
+     },
+     "d": {
+      "es": "Puedes dejarte 4.",
+      "en": "You can skip 4."
+     },
+     "link": "g:coleccionables"
+    },
+    {
+     "id": "meditacion",
+     "kind": "count",
+     "max": 18,
+     "goal": 15,
+     "ic": "focus",
+     "t": {
+      "es": "Puntos de meditación",
+      "en": "Meditation spots"
+     },
+     "d": {
+      "es": "Para el trofeo hacen falta todos; ojo con el del capítulo 1.",
+      "en": "The trophy needs every spot; watch out for the one in Chapter 1."
+     }
+    },
+    {
+     "id": "flamencos",
+     "kind": "count",
+     "max": 125,
+     "goal": 100,
+     "ic": "world",
+     "t": {
+      "es": "Flamencos destruidos",
+      "en": "Flamingos destroyed"
+     },
+     "d": {
+      "es": "Los flamencos de plástico rellenos repartidos por el mapa.",
+      "en": "The stuffed plastic flamingos around the map."
+     },
+     "link": "g:coleccionables"
+    },
+    {
+     "id": "listas",
+     "kind": "count",
+     "max": 2,
+     "ic": "radio",
+     "t": {
+      "es": "Listas de música únicas",
+      "en": "Unique playlists"
+     },
+     "d": {
+      "es": "Son 2 y cuentan las dos.",
+      "en": "There are 2 and both count."
+     }
+    },
+    {
+     "id": "estilos",
+     "kind": "count",
+     "max": 79,
+     "goal": 70,
+     "ic": "store",
+     "t": {
+      "es": "Estilos descubiertos",
+      "en": "Styles discovered"
+     },
+     "d": {
+      "es": "Ropa y aspecto que descubres por el mapa.",
+      "en": "Clothing and looks you discover around the map."
+     }
+    }
+   ]
+  },
+  {
+   "id": "actividades",
+   "t": {
+    "es": "Actividades y retos",
+    "en": "Activities and challenges"
+   },
+   "items": [
+    {
+     "id": "carreras",
+     "kind": "count",
+     "max": 40,
+     "ic": "car",
+     "t": {
+      "es": "Carreras callejeras ganadas",
+      "en": "Street races won"
+     },
+     "d": {
+      "es": "Carreras distintas. Con 20 ya tienes el trofeo.",
+      "en": "Different races. 20 already earns the trophy."
+     },
+     "goal": 30
+    },
+    {
+     "id": "desafios",
+     "kind": "count",
+     "max": 13,
+     "ic": "car",
+     "t": {
+      "es": "Oros en desafíos de carreras",
+      "en": "Race challenge golds"
+     },
+     "d": {
+      "es": "Medallas de oro: valen 10 cualesquiera de las 13.",
+      "en": "Gold medals: any 10 of the 13 will do."
+     },
+     "goal": 10
+    },
+    {
+     "id": "tiro",
+     "kind": "count",
+     "max": 42,
+     "ic": "focus",
+     "t": {
+      "es": "Oros en el campo de tiro",
+      "en": "Shooting range golds"
+     },
+     "d": {
+      "es": "Hacen falta los 42. También dan un trofeo.",
+      "en": "You need all 42. Also earns a trophy."
+     }
+    },
+    {
+     "id": "drones",
+     "kind": "count",
+     "max": 42,
+     "ic": "focus",
+     "t": {
+      "es": "Pruebas de dron",
+      "en": "Drone trials"
+     },
+     "d": {
+      "es": "42 pruebas contrarreloj.",
+      "en": "42 time trials."
+     }
+    },
+    {
+     "id": "saltos",
+     "kind": "count",
+     "max": 397,
+     "goal": 300,
+     "ic": "car",
+     "t": {
+      "es": "Acrobacias",
+      "en": "Stunts"
+     },
+     "d": {
+      "es": "Con 250 tienes el trofeo; el 100 % pide 300.",
+      "en": "250 earns the trophy; 100% needs 300."
+     }
+    },
+    {
+     "id": "retos",
+     "kind": "count",
+     "max": 80,
+     "goal": 70,
+     "ic": "trophy",
+     "t": {
+      "es": "Retos completados",
+      "en": "Challenges completed"
+     },
+     "d": {
+      "es": "Con 50 tienes el trofeo; el 100 % pide 70.",
+      "en": "50 earns the trophy; 100% needs 70."
+     }
+    },
+    {
+     "id": "canastas",
+     "kind": "count",
+     "max": 100,
+     "goal": 90,
+     "ic": "world",
+     "t": {
+      "es": "Canastas de baloncesto",
+      "en": "Basketball hoops"
+     },
+     "d": {
+      "es": "Encesta en canastas distintas.",
+      "en": "Score at different hoops."
+     }
+    },
+    {
+     "id": "billar",
+     "kind": "count",
+     "max": 7,
+     "goal": 5,
+     "ic": "trophy",
+     "t": {
+      "es": "Rivales de billar",
+      "en": "Pool opponents"
+     },
+     "d": {
+      "es": "Gana a rivales distintos.",
+      "en": "Beat different opponents."
+     }
+    },
+    {
+     "id": "minigolf",
+     "kind": "count",
+     "max": 3,
+     "goal": 2,
+     "ic": "trophy",
+     "t": {
+      "es": "Campos de minigolf",
+      "en": "Mini golf locations"
+     },
+     "d": {
+      "es": "Juega en 2 de los 3.",
+      "en": "Play at 2 of the 3."
+     }
+    },
+    {
+     "id": "recreativas",
+     "kind": "count",
+     "max": 4,
+     "ic": "cheat",
+     "t": {
+      "es": "Videojuegos dentro del juego",
+      "en": "In-game video games"
+     },
+     "d": {
+      "es": "Juega a los 4.",
+      "en": "Play all 4."
+     }
+    },
+    {
+     "id": "bret",
+     "kind": "count",
+     "max": 15,
+     "ic": "map",
+     "t": {
+      "es": "Encargos de caza de Bret",
+      "en": "Bret's target decks"
+     },
+     "d": {
+      "es": "Las 15 barajas de objetivos.",
+      "en": "All 15 target decks."
+     }
+    }
+   ]
+  },
+  {
+   "id": "descubrir",
+   "t": {
+    "es": "Descubrimientos",
+    "en": "Discovery"
+   },
+   "items": [
+    {
+     "id": "vehiculos",
+     "kind": "count",
+     "max": 277,
+     "goal": 200,
+     "ic": "car",
+     "t": {
+      "es": "Vehículos descubiertos",
+      "en": "Vehicles discovered"
+     },
+     "d": {
+      "es": "Modelos base distintos. Con 100 tienes un trofeo.",
+      "en": "Different base models. 100 earns a trophy."
+     },
+      "link": "vehicles"
+    },
+    {
+     "id": "armas",
+     "kind": "count",
+     "max": 66,
+     "goal": 50,
+     "ic": "ammo",
+     "t": {
+      "es": "Armas encontradas",
+      "en": "Weapons found"
+     },
+     "d": {
+      "es": "Solo cuentan las armas estándar.",
+      "en": "Only standard issue weapons count."
+     }
+    },
+    {
+     "id": "animales",
+     "kind": "count",
+     "max": 255,
+     "goal": 100,
+     "ic": "world",
+     "t": {
+      "es": "Animales estudiados",
+      "en": "Animals studied"
+     },
+     "d": {
+      "es": "Especies distintas.",
+      "en": "Different species."
+     }
+    }
+   ]
+  },
+  {
+   "id": "extra",
+   "t": {
+    "es": "Extra (no cuenta para el 100 %)",
+    "en": "Extra (doesn't count for 100%)"
+   },
+   "items": [
+    {
+     "id": "cartas",
+     "kind": "count",
+     "max": 480,
+     "ic": "gem",
+     "t": {
+      "es": "Cartas coleccionables",
+      "en": "Collectible cards"
+     },
+     "d": {
+      "es": "Hay 480 en 18 colecciones. Para el 100 % cuentan las colecciones completas, no las cartas sueltas.",
+      "en": "There are 480 in 18 sets. 100% counts complete sets, not single cards."
+     },
+     "link": "g:coleccionables"
+    }
+   ],
+   "extra": true
+  }
+ ],
+ "sources": [
+  {
+   "name": "Push Square",
+   "url": "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist"
+  },
+  {
+   "name": "ShowGamer",
+   "url": "https://showgamer.com/en/guides/7786-kak-proyti-gta-6-na-100-polnyy-spisok-trebovaniy-i-vseh-aktivnostey"
+  },
+  {
+   "name": "Conquest Capped",
+   "url": "https://conquestcapped.com/guides/gta-6/100-percent-completion/"
+  },
+  {
+   "name": "Vice Tally",
+   "url": "https://vicetally.com/completion/gta-6-100-percent-completion/"
+  }
+ ]
 }

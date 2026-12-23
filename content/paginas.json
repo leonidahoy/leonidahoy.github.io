@@ -4,22 +4,26 @@
     "title": { "es": "Cómo funciona «Mi 100 %»", "en": "How \"My 100%\" works" },
     "body": {
       "es": [
-        "«Mi 100 %» es una libreta para tu partida. Apuntas lo que vas consiguiendo y te dice cuánto te falta, tanto de cada cosa como en total. Está pensado para tenerlo abierto en el móvil mientras juegas en la consola.",
+        "«Mi 100 %» es una libreta para tu partida, con los 35 requisitos que pide el juego para el 100 %. Apuntas lo que vas consiguiendo y te dice cuánto te falta de cada cosa y en total. Está pensada para tenerla abierta en el móvil mientras juegas en la consola.",
         "## Cómo se calcula el total",
-        "Cada fila cuenta lo mismo. El porcentaje de una fila es lo que llevas dividido entre lo que hace falta: por ejemplo, 50 de 100 escaneos es un 50 %. El total es la media de todas las filas. En las colecciones de cartas el objetivo es 15, porque es lo que pide el 100 % del juego según las guías, aunque haya 18.",
-        "## Dónde se guarda",
-        "Todo se queda en este navegador, en tu dispositivo. No hay cuentas ni enviamos tu progreso a ningún servidor. Por eso, si cambias de móvil o borras los datos del navegador, el contador empieza de cero. Si lo tienes abierto en dos pestañas, se sincroniza solo.",
+        "Los 35 requisitos cuentan lo mismo y el total es la media de todos. Si llevas 50 de 100 escaneos, esa fila va al 50 %. El juego da mucho más peso a la historia, así que su porcentaje no coincidirá con este: aquí ves cuánto trabajo te queda.",
+        "## Por qué salen dos cifras",
+        "En muchos casos no hace falta conseguirlo todo. «30 (40)» quiere decir que el 100 % pide 30 y que en el juego hay 40.",
+        "## Dónde se guarda y cómo pasarlo a otro móvil",
+        "Todo se queda en este navegador, sin cuentas ni servidores. Para llevarlo a otro dispositivo, o de Safari a la app instalada, usa «Pasar a otro dispositivo»: copia un enlace con tu progreso, ábrelo allí y confirma.",
         "## Cuándo cambian las cifras",
-        "Los máximos salen de las guías especializadas que enlazamos abajo. Si un parche o una lista oficial cambia alguna cifra y lo confirman al menos dos fuentes, la actualizamos aquí sin borrar lo que ya tienes apuntado."
+        "Las cifras coinciden en las cuatro guías que enlazamos abajo, salvo alguna diferencia puntual. Si un parche las cambia y lo confirman al menos dos fuentes, las actualizamos sin borrar lo que ya tienes apuntado."
       ],
       "en": [
-        "\"My 100%\" is a notebook for your playthrough. You note down what you've done and it tells you how much is left, for each category and overall. It's designed to sit open on your phone while you play on your console.",
+        "\"My 100%\" is a notebook for your playthrough, with the 35 requirements the game sets for 100%. Note down what you've done and it tells you how much is left, for each one and overall. It's designed to sit open on your phone while you play on your console.",
         "## How the total is worked out",
-        "Every row counts the same. A row's percentage is what you've done divided by what's needed: for example, 50 of 100 scans is 50%. The total is the average of all rows. For card sets the target is 15, because that's what the game's 100% requires according to the guides, even though there are 18.",
-        "## Where it's saved",
-        "Everything stays in this browser, on your device. There are no accounts and we don't send your progress to any server. So if you switch phones or clear your browser data, the counter starts from zero. If you have it open in two tabs, it syncs on its own.",
+        "All 35 requirements count the same and the total is their average. If you have 50 of 100 scans, that row is at 50%. The game gives the story much more weight, so its percentage won't match this one: here you see how much work is left.",
+        "## Why there are two numbers",
+        "Often you don't need everything. \"30 (40)\" means 100% needs 30 and the game has 40.",
+        "## Where it's saved and how to move it to another phone",
+        "Everything stays in this browser, with no accounts or servers. To take it to another device, or from Safari to the installed app, use \"Move to another device\": copy a link with your progress, open it there and confirm.",
         "## When the numbers change",
-        "The maximums come from the specialist guides linked below. If a patch or an official list changes a figure and at least two sources confirm it, we update it here without erasing what you've already logged."
+        "The figures match across the four guides linked below, apart from the odd difference. If a patch changes them and at least two sources confirm it, we update them without erasing what you've already logged."
       ]
     },
     "faq": {

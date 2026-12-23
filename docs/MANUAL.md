@@ -27,7 +27,8 @@
 
 ## Buscadores
 
-- **Bing, Yandex y otros (IndexNow):** automático. Cada publicación avisa de todas las URLs del sitemap.
+- **Títulos:** el nombre de la web solo se añade al título si cabe en unos 60 caracteres. Las fechas del sitemap son las reales de cada contenido; las páginas fijas (acerca, contacto, legales) van sin fecha.
+- **Bing, Yandex y otros (IndexNow):** automático. Cada publicación avisa de las páginas que han cambiado en los últimos 2 días.
 - **Google Search Console:** añade una propiedad «Prefijo de la URL» con `https://leonidahoy.github.io/`, elige verificación «Etiqueta HTML», copia el valor de `content="…"` en `googleSiteVerification` de `site.config.json`, publica, pulsa «Verificar» y envía `sitemap.xml` en «Sitemaps».
 
 ## Resumen automático
@@ -113,7 +114,11 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - **Test «¿Cuánto sabes de GTA 6?»** (`/test-gta-6/`, `/en/gta-6-quiz/`): 10 preguntas al azar de `content/quiz.json`, con las opciones barajadas, explicación y enlace a la página con el dato. Al final muestra la nota, la mejor marca y botones para compartir (X, WhatsApp, Telegram o el menú del móvil). Se valida con `node scripts/check-quiz.mjs`.
 
 ## Para jugadores: «Mi 100 %» y guías de trofeos, coleccionables y Online
-- **«Mi 100 %»** (`/progreso-gta-6/`, `/en/gta-6-progress/`): contador personal de historia, trofeos (55), cartas (480 / 18 colecciones), escaneos (100), carreras (40), desafíos (13) y pruebas de dron (42). Tiene botones de sumar y restar, se puede escribir la cantidad, y muestra barras y el porcentaje total. Se guarda en el dispositivo. Los datos están en `content/progreso.json`: no cambies los `id`.
+- **«Mi 100 %»** (`/progreso-gta-6/`, `/en/gta-6-progress/`): los 35 requisitos que pide el juego para el 100 %, por grupos, con botones de sumar y restar, «¿Qué hago ahora?» y «Ocultar lo completado». Se guarda en el dispositivo. Los datos están en `content/progreso.json` (`goal` = lo que pide el 100 %, `max` = lo que hay en el juego): no cambies los `id`.
+- **Lista de los 55 trofeos** (dentro de la guía de trofeos): cada uno se marca al conseguirlo, y los 28 ocultos salen tapados. Los datos están en `content/trofeos.json`: no cambies los `id`.
+- **Pasar a otro dispositivo:** un enlace lleva el progreso, los trofeos y los secretos marcados a otro móvil o a la app instalada. Va detrás de `#`, así que no llega a ningún servidor.
+- **Buscador de vehículos** (`/vehiculos-gta-6/`, `/en/gta-6-vehicles/`): nombre, marca, coche real en el que se inspira, precio de matrícula y zonas. Los datos son de Leonida Bay (CC BY 4.0) y la licencia obliga a mantener el crédito de la página. Para actualizarlos: `node scripts/update-vehiculos.mjs`, que se detiene si cambia la licencia.
+- El código de estas herramientas está en `scripts/tools.mjs`, `assets/tools.js` y `assets/tools.css`, que solo se cargan en sus páginas.
 - **Guías nuevas:** «GTA 6 Online: cuándo sale» (con etiquetas Confirmado / Sin anunciar / Rumor), «Trofeos y logros» y «Coleccionables y 100 %».
 - En la portada, «Mi 100 %» y el test aparecen como dos accesos destacados bajo las tarjetas.
 
