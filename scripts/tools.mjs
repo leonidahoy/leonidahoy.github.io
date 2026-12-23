@@ -183,7 +183,7 @@ export const vehiclesApp = ({ L, vehicles, esc }) => {
   return `<div class="vh-app" data-vehicles data-count="${esc(X.count)}" data-one="${esc(X.one)}">
         <div class="vh-bar"><label for="vh-q">${esc(X.label)}</label><input id="vh-q" type="search" placeholder="${esc(X.ph)}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" data-vh-q>
         <div class="vh-sel"><label>${esc(X.type)}<select data-vh-c><option value="">${esc(X.all)}</option>${used.map((c) => `<option value="${c}">${esc(X.cls[c])}</option>`).join("")}</select></label><label>${esc(X.sort)}<select data-vh-s>${Object.entries(X.sorts).map(([k, t]) => `<option value="${k}">${esc(t)}</option>`).join("")}</select></label></div></div>
-        <p class="vh-n" role="status" data-vh-n>${esc(X.count.replace("{n}", vehicles.items.length))}</p>
+        <h2 class="sr-only">${esc(X.h1)}</h2><p class="vh-n" role="status" data-vh-n>${esc(X.count.replace("{n}", vehicles.items.length))}</p>
         <ul class="vh-list" data-vh-list>${vehicles.items.map(row).join("")}</ul>
         <p class="muted" data-vh-none hidden>${esc(X.none)}</p>
       </div>

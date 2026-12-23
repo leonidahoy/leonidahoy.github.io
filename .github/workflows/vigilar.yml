@@ -1,0 +1,45 @@
+name: Vigilar la web
+
+# Cada 6 horas abre todas las páginas públicas. Si algo falla, vuelve a publicar la web una vez
+# y la comprueba de nuevo. Si sigue mal, esta ejecución falla y GitHub avisa por correo.
+on:
+  schedule:
+    - cron: "23 1,7,13,19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: vigilar
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Comprobar la web
+        id: web
+        continue-on-error: true
+        run: node scripts/vigilar.mjs
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+      - name: Volver a publicar si está rota
+        if: steps.web.outputs.broken == 'true'
+        run: |
+          gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
+          sleep 420
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Comprobar de nuevo
+        if: steps.web.outcome == 'failure'
+        run: node scripts/vigilar.mjs
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}

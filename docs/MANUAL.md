@@ -31,6 +31,11 @@
 - **Bing, Yandex y otros (IndexNow):** automático. Cada publicación avisa de las páginas que han cambiado en los últimos 2 días.
 - **Google Search Console:** añade una propiedad «Prefijo de la URL» con `https://leonidahoy.github.io/`, elige verificación «Etiqueta HTML», copia el valor de `content="…"` en `googleSiteVerification` de `site.config.json`, publica, pulsa «Verificar» y envía `sitemap.xml` en «Sitemaps».
 
+## Para que la web no se rompa
+- **Antes de publicar**, `node scripts/check-site.mjs` repasa la web construida: enlaces, datos, código, títulos y sitemap. Si algo está mal, no se publica y se queda la versión anterior.
+- **Cada 6 horas**, «Vigilar la web» (`.github/workflows/vigilar.yml`) abre todas las páginas públicas. Si algo falla, vuelve a publicar una vez y lo comprueba de nuevo. Si sigue mal, o si llevamos más de 3 días sin resumen nuevo, la ejecución falla y GitHub puede avisar por correo a quien tenga activados esos avisos.
+- GitHub pausa las tareas programadas si el repositorio pasa 60 días sin cambios.
+
 ## Resumen automático
 
 Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GTA VI de las últimas 24 horas, crea `content/briefs/<fecha>.json`, comprueba que la web se construye y lo sube a `main`.
@@ -118,7 +123,11 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - **Lista de los 55 trofeos** (dentro de la guía de trofeos): cada uno se marca al conseguirlo, y los 28 ocultos salen tapados. Los datos están en `content/trofeos.json`: no cambies los `id`.
 - **Pasar a otro dispositivo:** un enlace lleva el progreso, los trofeos y los secretos marcados a otro móvil o a la app instalada. Va detrás de `#`, así que no llega a ningún servidor.
 - **Buscador de vehículos** (`/vehiculos-gta-6/`, `/en/gta-6-vehicles/`): nombre, marca, coche real en el que se inspira, precio de matrícula y zonas. Los datos son de Leonida Bay (CC BY 4.0) y la licencia obliga a mantener el crédito de la página. Para actualizarlos: `node scripts/update-vehiculos.mjs`, que se detiene si cambia la licencia.
-- El código de estas herramientas está en `scripts/tools.mjs`, `assets/tools.js` y `assets/tools.css`, que solo se cargan en sus páginas.
+- **Precio por país** (`/precio-gta-6/`, `/en/gta-6-price/`): 63 países, PS5 y Xbox, edición estándar y Ultimate. Los datos son de Leonida Bay (CC BY 4.0) y la licencia obliga a mantener el crédito. Para actualizarlos: `node scripts/update-precios.mjs`, que se detiene si cambia la licencia o el archivo llega incompleto.
+- **Retos** (`/retos-gta-6/`, `/en/gta-6-challenges/`): uno al día, igual para todos, y otros al azar. Son textos propios, en `content/retos.json`: no cambies los `id` y añade los nuevos al final.
+- **Zonas del mapa** (`/leonida-mapa-personajes/`): cada zona enlaza sola a los vehículos y secretos que se han visto allí.
+- El código de precios y retos está en `scripts/extras.mjs`.
+- El código de las demás herramientas está en `scripts/tools.mjs`, `assets/tools.js` y `assets/tools.css`, que solo se cargan en sus páginas.
 - **Guías nuevas:** «GTA 6 Online: cuándo sale» (con etiquetas Confirmado / Sin anunciar / Rumor), «Trofeos y logros» y «Coleccionables y 100 %».
 - En la portada, «Mi 100 %» y el test aparecen como dos accesos destacados bajo las tarjetas.
 

@@ -351,7 +351,7 @@
     });
   });
 
-  // Aparición suave al hacer scroll
+  // Aparición suave al hacer scroll. Solo se mueve: el contenido se lee siempre, aunque se baje muy rápido
   if ("IntersectionObserver" in window && !reduced) {
     var targets = document.querySelectorAll(".story, .mini-story, .post, .col-side .card, .block__head, .ctx, .faq details, .archive li, .fact-grid li, .legend, .plainbox, .rumor-banner, .day__title");
     var vh = window.innerHeight;
