@@ -245,6 +245,45 @@
     // Al volver atrás, el navegador puede restaurar lo que estaba escrito
     if (q.value || cls.value) filter();
     if (sort.value !== "name") order();
+    // Enlace a una ficha (/vehiculos-gta-6/#cheetah): la lista mide las fichas según aparecen, así que se salta sin animación y se corrige al medirlas
+    function jump() {
+      var id = ""; try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
+      var hit = items.filter(function (i) { return i.li.id === id; })[0];
+      if (!hit) return;
+      if (hit.li.hidden) { q.value = ""; cls.value = ""; filter(); }
+      items.forEach(function (i) { i.li.classList.toggle("is-target", i === hit); });
+      var tries = 0;
+      (function go() { hit.li.scrollIntoView({ behavior: "instant", block: "center" }); if (++tries < 4) requestAnimationFrame(go); })();
+    }
+    window.addEventListener("hashchange", jump);
+    if (location.hash.length > 1) { if (document.readyState === "complete") jump(); else window.addEventListener("load", jump); }
+  })();
+
+  // ================= Coches reales =================
+  (function () {
+    var app = document.querySelector("[data-reals]");
+    if (!app) return;
+    var q = app.querySelector("[data-rl-q]"), out = app.querySelector("[data-rl-n]"), none = app.querySelector("[data-rl-none]"), nav = app.querySelector(".rl-nav");
+    var norm = function (s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); };
+    var groups = Array.prototype.map.call(app.querySelectorAll("[data-rl-b]"), function (g) {
+      var name = g.querySelector("h2").firstChild.textContent;
+      return { el: g, items: Array.prototype.map.call(g.querySelectorAll("li"), function (li) { return { li: li, x: norm(name + " " + li.textContent) }; }) };
+    });
+    function filter() {
+      var words = norm(q.value).trim().split(/\s+/).filter(Boolean), n = 0;
+      groups.forEach(function (g) {
+        var k = 0;
+        g.items.forEach(function (i) { var ok = words.every(function (w) { return i.x.indexOf(w) > -1; }); i.li.hidden = !ok; if (ok) k++; });
+        g.el.hidden = !k; n += k;
+      });
+      nav.hidden = words.length > 0;
+      out.textContent = n === 1 ? app.getAttribute("data-one") : app.getAttribute("data-count").replace("{n}", n);
+      none.hidden = n > 0;
+    }
+    var t;
+    q.addEventListener("input", function () { clearTimeout(t); t = setTimeout(filter, 80); });
+    try { var pre = new URLSearchParams(location.search).get("q"); if (pre) q.value = pre.slice(0, 60); } catch (e) {}
+    if (q.value) filter();
   })();
 
   // ================= Precio por país =================

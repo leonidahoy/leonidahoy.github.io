@@ -6,6 +6,7 @@ import { fileURLToPath } from "node:url";
 import crypto from "node:crypto";
 import { LOCALES } from "./i18n.mjs";
 import { EXTRA_T, checkExtras, creditLine, daresApp, priceFacts, pricesApp } from "./extras.mjs";
+import { REAL_T, realApp, realBrands, realFaq } from "./reales.mjs";
 import { TOOLS_T, checkTools, progressApp, trophiesApp, vehiclesApp } from "./tools.mjs";
 import { paletteCss, THEME_COLORS, TXT as VISTA, paletteIcon, viewButton, viewSheet, homePalettes } from "./vista.mjs";
 
@@ -473,9 +474,9 @@ const header = (L, active, alts) => {
   return `
   <header class="site-header">
     <div class="wrap site-header__inner">
-      <a class="brand" href="${u(P.home)}" aria-label="${esc(cfg.name)}, ${esc(L.t.home)}">
+      <a class="brand" href="${u(P.home)}" aria-label="LEÓNIDA Hoy, ${esc(L.t.home)}">
         ${markSvg}
-        <span class="brand__text"><span class="brand__name">LEÓNIDA<em>Hoy</em></span><span class="brand__tag">${esc(L.t.tagline)}</span></span>
+        <span class="brand__text"><span class="brand__name">LEÓNIDA <em>Hoy</em></span><span class="brand__tag">${esc(L.t.tagline)}</span></span>
       </a>
       <nav class="nav" aria-label="${esc(L.t.mainNav)}">
         ${nav.map(([href, label, key]) => `<a href="${u(href)}"${key === tabKey(active) ? ' aria-current="page"' : ""}${SECTION_SIG[L.code]?.[key] ? ` data-sig="${key}:${SECTION_SIG[L.code][key]}"` : ""}>${esc(label)}</a>`).join("")}
@@ -534,6 +535,7 @@ const footer = (L) => {
           <a href="${u(P.cheats)}">${esc(L.t.tabs.cheats)}</a>
           <a href="${u(P.patches)}">${esc(L.t.patch.tile)}</a>
           <a href="${u(P.vehicles)}">${esc(TOOLS_T[L.code].veh.h1)}</a>
+          <a href="${u(P.reals)}">${esc(REAL_T[L.code].h1)}</a>
           <a href="${u(P.prices)}">${esc(EXTRA_T[L.code].price.h1)}</a>
           <a href="${u(P.guides)}">${esc(L.t.nav.guide)}</a>
           <a href="${u(P.reviews)}">${esc(L.t.tabs.reviews)}</a>
@@ -579,6 +581,16 @@ const articleLd = (L, j, url, image) => ({
   publisher,
   about: { "@type": "VideoGame", name: "Grand Theft Auto VI", alternateName: ["GTA 6", "GTA VI"] },
 });
+// Imagen para redes y Google Discover: la propia de la página si existe y su título no ha cambiado (scripts/make-social.mjs); si no, la general
+const SOCIAL_FILE = path.join(ROOT, "assets/social/textos.json");
+const SOCIAL = fs.existsSync(SOCIAL_FILE) ? JSON.parse(fs.readFileSync(SOCIAL_FILE, "utf8")) : {};
+const socialImage = (L, pathName, body) => {
+  const name = (pathName || "").replace(/^\/|\/$/g, "").replace(/\//g, "-");
+  const h1 = body.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1].replace(/<[^>]+>/g, "").trim();
+  if (name && SOCIAL[name] === h1 && fs.existsSync(path.join(ROOT, `assets/social/${name}.jpg`))) return `/assets/social/${name}.jpg`;
+  return L.code === "es" ? "/assets/og.png" : `/assets/og-${L.code}.png`;
+};
+
 const layout = (L, { title, description, key, body, active, type = "website", jsonLd = [], published, noindex = false, tools = false }) => {
   body = visibleCrumbs(L, jsonLd, body);
   const alts = counterparts(key);
@@ -591,7 +603,7 @@ const layout = (L, { title, description, key, body, active, type = "website", js
     .map(([c, p]) => `<link rel="alternate" hreflang="${c}" href="${abs(p)}">`)
     .concat(alts.es ? [`<link rel="alternate" hreflang="x-default" href="${abs(alts.es)}">`] : [])
     .join("\n");
-  const image = L.code === "es" ? "/assets/og.png" : `/assets/og-${L.code}.png`;
+  const image = socialImage(L, pathName, body);
   jsonLd = jsonLd.map((j) => (j["@type"] === "Article" ? articleLd(L, j, canonical, abs(image)) : j));
   const modified = jsonLd.find((j) => j["@type"] === "Article" || j["@type"] === "NewsArticle")?.dateModified;
   return `<!doctype html>
@@ -653,10 +665,10 @@ ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j).repl
 <a class="skip" href="#main">${esc(L.t.skip)}</a>
 ${header(L, active, alts)}
 ${langHint(L, alts)}
-<div class="launch-bar" data-launch-bar data-launch="${esc(cfg.launchDate)}">
+<div class="launch-bar" data-launch-bar data-launch="${esc(cfg.launchDate)}"${Date.now() > new Date(cfg.launchDate).getTime() + 10 * 864e5 ? " hidden" : ""}>
   <div class="wrap launch-bar__inner">
-    <span data-lb="pre">${I(uiIcon.calendar)} ${esc(L.t.launchBarPre(""))} <a href="${u(L.paths.release)}">${esc(L.t.launchBarPreCta)}</a></span>
-    <span data-lb="out" hidden>${I(PATCHES.status.level === "ok" ? uiIcon.spark : PATCHES.status.level === "bad" ? uiIcon.warn : findIcon.shield)} ${esc(L.t.ux.lb[PATCHES.status.level] || L.t.ux.lb.ok)} <a href="${u(PATCHES.status.level === "ok" ? L.paths.guides : L.paths.patches)}">${esc(L.t.ux.lbCta[PATCHES.status.level] || L.t.ux.lbCta.ok)}</a></span>
+    <span data-lb="pre"${LAUNCHED ? " hidden" : ""}>${I(uiIcon.calendar)} ${esc(L.t.launchBarPre(""))} <a href="${u(L.paths.release)}">${esc(L.t.launchBarPreCta)}</a></span>
+    <span data-lb="out"${LAUNCHED ? "" : " hidden"}>${I(PATCHES.status.level === "ok" ? uiIcon.spark : PATCHES.status.level === "bad" ? uiIcon.warn : findIcon.shield)} ${esc(L.t.ux.lb[PATCHES.status.level] || L.t.ux.lb.ok)} <a href="${u(PATCHES.status.level === "ok" ? L.paths.guides : L.paths.patches)}">${esc(L.t.ux.lbCta[PATCHES.status.level] || L.t.ux.lbCta.ok)}</a></span>
   </div>
 </div>
 <main id="main">
@@ -833,11 +845,20 @@ const briefBody = (L, b) => {
       ${tile("rumors", P.rumors, tabIcon.rumors, L.t.nav.rumors, L.t.hubRumorsSub(rumors.length))}
       ${tile("patches", P.patches, findIcon.update, L.t.patch.tile, L.t.patch.level[PATCHES.status.level] || L.t.patch.tileSub)}
     </nav>
+    ${(() => {
+      const M = EXTRA_T[L.code].mine;
+      const cell = (k, href, t) => `<a href="${u(href)}" data-mine-${k}><b></b> <span>${esc(t)}</span></a>`;
+      const data = {
+        p: PROG.groups.filter((g) => !g.extra).flatMap((g) => g.items.map((it) => [it.id, it.goal || it.max || 1])),
+        t: TROPHIES.items.map((x) => x.id), f: FINDS.items.map((x) => x.id), d: DARES.items.map((x) => [x.id, x.t[L.code]]),
+      };
+      return `<section class="mine" data-mine aria-labelledby="mine-h" hidden><h2 id="mine-h">${esc(M.h)}</h2><div class="mine__row">${cell("p", P.progress, M.prog)}${cell("t", P.guideItem(GUIAS.find((g) => g.id === "trofeos").slug[L.code]), M.tr)}${cell("f", P.finds, M.finds)}${cell("d", P.dares, M.dares)}</div><a class="mine__today" href="${u(P.dares)}">${esc(M.today)} <b data-mine-today></b></a><script type="application/json" data-mine-x>${JSON.stringify(data).replace(/</g, "\\u003c")}</script></section>`;
+    })()}
     <div class="cta-row"><a class="quiz-cta" href="${u(P.progress)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${gIcon.trophy}</span><span class="quiz-cta__txt"><b>${esc(L.t.prog.h1)}</b><small>${esc(L.t.prog.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.prog.cta)} →</span></a>
     <a class="quiz-cta" href="${u(P.quiz)}"><span class="quiz-cta__ic" aria-hidden="true">${uiIcon.spark}</span><span class="quiz-cta__txt"><b>${esc(L.t.quiz.h1)}</b><small>${esc(L.t.quiz.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.quiz.cta)} →</span></a>
     ${[[P.dares, gIcon.focus, EXTRA_T[L.code].dare.h1, EXTRA_T[L.code].dare.tile, EXTRA_T[L.code].dare.cta], [P.prices, gIcon.store, EXTRA_T[L.code].price.h1, EXTRA_T[L.code].price.tile(PRICES.items.length), EXTRA_T[L.code].price.tileCta]].map(([href, ic, t, d, go]) => `<a class="quiz-cta" href="${u(href)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${ic}</span><span class="quiz-cta__txt"><b>${esc(t)}</b><small>${esc(d)}</small></span><span class="quiz-cta__go">${esc(go)} →</span></a>`).join("\n    ")}</div>
     ${(() => {
-      const ids = ["navidad", "coches", "misiones", "dinero", "pc", "errores", "ajustes", "online", "faq", "consejos", "duracion", "trofeos", "coleccionables", "comparativa", "cronologia"];
+      const ids = ["navidad", "coches", "misiones", "dinero", "pc", "consola", "ediciones", "errores", "ajustes", "online", "faq", "consejos", "duracion", "trofeos", "coleccionables", "comparativa", "cronologia"];
       const list = ids.map((id) => GUIAS.find((x) => x.id === id)).filter(Boolean);
       return list.length ? `<p class="home-intro">${L.t.homeIntro(u(P.guides), u(P.about))}</p><nav class="gchips" aria-label="${esc(L.t.gd.popular)}"><h2 class="gchips__h">${esc(L.t.gd.popular)}</h2><div class="gchips__row">${list.map((x) => `<a class="gchip" href="${u(P.guideItem(x.slug[L.code]))}"><span aria-hidden="true">${gIcon[x.icon] || gIcon.book}</span>${esc(x.h1[L.code])}</a>`).join("")}</div></nav>` : "";
     })()}
@@ -1357,7 +1378,7 @@ for (const code of ACTIVE) {
       </section>
       ${groups.map((x) => `<section class="block cheat-group" aria-labelledby="${x.id}"><div class="block__head"><h2 id="${x.id}">${esc(x.h)}</h2></div><div class="cheat-grid">${x.list.map(card).join("")}</div></section>`).join("")}
       ${pending.length ? `<section class="block cheat-group"><div class="cheat-grid">${pending.map(card).join("")}</div></section>` : ""}
-      <aside class="callout callout--warn"><h2>⚠︎ ${esc(T.warnTitle)}</h2><ul>${T.warn.map((w) => `<li>${esc(w)}</li>`).join("")}</ul></aside>
+      <div class="callout callout--warn" role="note"><h2>⚠︎ ${esc(T.warnTitle)}</h2><ul>${T.warn.map((w) => `<li>${esc(w)}</li>`).join("")}</ul></div>
       ${adUnit(L, "bottom")}
       <section class="block" aria-labelledby="faq"><div class="block__head"><h2 id="faq">${esc(L.t.faq)}</h2></div>
         <div class="faq">${T.faq.map(([q, a], i) => `<details${i < 1 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div>
@@ -1514,9 +1535,9 @@ for (const code of ACTIVE) {
     const section = (sec) => {
       const title = `<div class="block__head"><h2>${esc(sec.title[code])}</h2></div>`;
       if (sec.type === "tips")
-        return `<section class="block">${title}<ol class="tips">${sec.items.map((it) => `<li class="tip"><span class="tip__ic" aria-hidden="true">${gIcon[it.ic] || gIcon.tips}</span><div><h3>${esc(it.t[code])}</h3><p>${esc(it.d[code])}</p>${it.link === "cheats" ? `<a class="tip__more" href="${u(P.cheats)}">${esc(G.seeCheats)}</a>` : it.link === "progress" ? `<a class="tip__more" href="${u(P.progress)}">${esc(G.seeProgress)}</a>` : ""}</div></li>`).join("")}</ol></section>`;
+        return `<section class="block">${title}<ol class="tips">${sec.items.map((it) => `<li class="tip"><span class="tip__ic" aria-hidden="true">${gIcon[it.ic] || gIcon.tips}</span><div><h3>${esc(it.t[code])}</h3><p>${esc(it.d[code])}</p>${it.link === "cheats" ? `<a class="tip__more" href="${u(P.cheats)}">${esc(G.seeCheats)}</a>` : it.link === "progress" ? `<a class="tip__more" href="${u(P.progress)}">${esc(G.seeProgress)}</a>` : EXTRA_T[code].see[it.link] ? `<a class="tip__more" href="${u(P[it.link])}">${esc(EXTRA_T[code].see[it.link])}</a>` : ""}</div></li>`).join("")}</ol></section>`;
       if (sec.type === "methods")
-        return `<section class="block">${title}<ol class="methods">${sec.items.map((it) => `<li class="method method--s${it.stage}"><span class="method__dot" aria-hidden="true">${gIcon[it.ic] || gIcon.money}</span><div class="method__body"><div class="method__top"><h3>${esc(it.t[code])}</h3><span class="method__pay">${esc(it.pay[code])}</span></div><p class="method__when"><span class="method__stage">${esc(G.stage[it.stage] || "")}</span> ${esc(it.when[code])}</p><p>${esc(it.d[code])}</p>${it.link === "cheats" ? `<a class="tip__more" href="${u(P.cheats)}">${esc(G.seeCheats)}</a>` : it.link === "progress" ? `<a class="tip__more" href="${u(P.progress)}">${esc(G.seeProgress)}</a>` : ""}</div></li>`).join("")}</ol></section>`;
+        return `<section class="block">${title}<ol class="methods">${sec.items.map((it) => `<li class="method method--s${it.stage}"><span class="method__dot" aria-hidden="true">${gIcon[it.ic] || gIcon.money}</span><div class="method__body"><div class="method__top"><h3>${esc(it.t[code])}</h3><span class="method__pay">${esc(it.pay[code])}</span></div><p class="method__when"><span class="method__stage">${esc(G.stage[it.stage] || "")}</span> ${esc(it.when[code])}</p><p>${esc(it.d[code])}</p>${it.link === "cheats" ? `<a class="tip__more" href="${u(P.cheats)}">${esc(G.seeCheats)}</a>` : it.link === "progress" ? `<a class="tip__more" href="${u(P.progress)}">${esc(G.seeProgress)}</a>` : EXTRA_T[code].see[it.link] ? `<a class="tip__more" href="${u(P[it.link])}">${esc(EXTRA_T[code].see[it.link])}</a>` : ""}</div></li>`).join("")}</ol></section>`;
       if (sec.type === "stations")
         return `<section class="block">${title}<div class="stations">${sec.items.map((it) => `<article class="station" style="--h:${Number(it.hue) || 0}"><span class="station__ic" aria-hidden="true">${gIcon.radio}</span><div><h3>${esc(it.name)}</h3><span class="station__genre">${esc(it.genre[code])}</span><p><b>${esc(G.hosts)}:</b> ${esc(it.hosts)}</p></div></article>`).join("")}</div></section>`;
       if (sec.type === "facts")
@@ -1550,7 +1571,11 @@ for (const code of ACTIVE) {
         return `<section class="block">${title}<ul class="hbars">${sec.items.map((it) => `<li class="${it.hl ? "is-hl" : ""}"><span class="hbars__t">${esc(it.t[code])}</span><span class="hbars__track"><span class="hbars__fill" style="--w:${Math.min(100, Math.round((it.v / (sec.max || 100)) * 100))}%"></span></span><b class="hbars__v">${esc(it.label[code])}</b></li>`).join("")}</ul></section>`;
       return "";
     };
+    // Índice de la guía: enlaza cada apartado con un nombre legible (también sirve para los «ir a» de Google)
+    const anchor = (t) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
     for (const g of GUIAS) {
+      const parts = [...(g.id === "trofeos" ? [[TOOLS_T[code].trTitle, "trofeos"]] : []), ...g.sections.map((s) => [s.title[code], anchor(s.title[code])]), ...(g.faq?.[code]?.length ? [[G.faqTitle, "faq"]] : [])];
+      const toc = parts.length > 3 ? `<nav class="gtoc" aria-label="${esc(EXTRA_T[code].toc)}"><b>${esc(EXTRA_T[code].toc)}</b><ul>${parts.map(([t, id]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join("")}</ul></nav>` : "";
       const href = P.guideItem(g.slug[code]);
       const faq = g.faq?.[code] || [];
       write(
@@ -1572,11 +1597,12 @@ for (const code of ACTIVE) {
   <div class="wrap layout">
     <div class="col-main">
       <div class="quick"><span class="quick__ic" aria-hidden="true">${gIcon[g.icon] || gIcon.tips}</span><div><b>${esc(G.quick)}</b><p>${esc(g.quick[code])}</p></div></div>
+      ${toc}
       ${g.id === "trofeos" ? trophiesApp({ L, trophies: TROPHIES, esc, I, icons: { g: gIcon, ui: uiIcon, share: tabIcon.share }, url: abs(href), sources: sourcesHtml(L, TROPHIES.sources) }) : ""}
-      ${g.sections.map(section).join("")}
+      ${g.sections.map((s) => section(s).replace('<section class="block"', `<section class="block" id="${anchor(s.title[code])}"`)).join("")}
       ${g.note ? `<div class="callout callout--warn" role="note"><p>⚠︎ ${esc(g.note[code])}</p></div>` : ""}
       ${adUnit(L, "bottom")}
-      ${faq.length ? `<section class="block"><div class="block__head"><h2>${esc(G.faqTitle)}</h2></div><div class="faq">${faq.map(([q, a], i) => `<details${i < 1 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div></section>` : ""}
+      ${faq.length ? `<section class="block" id="faq"><div class="block__head"><h2>${esc(G.faqTitle)}</h2></div><div class="faq">${faq.map(([q, a], i) => `<details${i < 1 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div></section>` : ""}
       <p class="muted small">${esc(G.updated(fmtDate(L, g.updated, { day: "numeric", month: "long", year: "numeric" })))}</p>
       ${sourcesHtml(L, g.sources)}
       <section class="block"><div class="block__head"><h2>${esc(G.related)}</h2></div><div class="gcards">${others(g.id).map(gcard).join("")}</div></section>
@@ -1597,14 +1623,15 @@ for (const code of ACTIVE) {
         { href: P.clips, ic: tabIcon.community, t: L.t.clips.h1, d: L.t.clips.tileSub(CLIPS.items.length) },
         { href: P.progress, ic: gIcon.trophy, t: L.t.prog.h1, d: L.t.prog.tileSub },
         { href: P.vehicles, ic: gIcon.car, t: TOOLS_T[code].veh.h1, d: TOOLS_T[code].veh.tile(VEHICLES.items.length) },
+        { href: P.reals, ic: gIcon.versus, t: REAL_T[code].h1, d: REAL_T[code].tile },
         { href: P.dares, ic: gIcon.focus, t: EXTRA_T[code].dare.h1, d: EXTRA_T[code].dare.tile },
         { href: P.quiz, ic: uiIcon.spark, t: L.t.quiz.tile, d: L.t.quiz.tileSub },
         gItem(gi("navidad")), gItem(gi("coches")), gItem(gi("misiones")), gItem(gi("consejos")), gItem(gi("dinero")), gItem(gi("duracion")), gItem(gi("radio")),
-        ...GUIAS.filter((x) => !["navidad", "coches", "misiones", "consejos", "dinero", "duracion", "radio", "faq", "cronologia", "comparativa", "pc", "errores"].includes(x.id)).map(gItem),
+        ...GUIAS.filter((x) => !["navidad", "coches", "misiones", "consejos", "dinero", "duracion", "radio", "faq", "cronologia", "comparativa", "pc", "errores", "consola", "ediciones"].includes(x.id)).map(gItem),
       ]],
       [L.t.ux.groups.status, [
         { href: P.patches, ic: findIcon.update, t: L.t.patch.h1, d: L.t.patch.level[PATCHES.status.level] || L.t.patch.tileSub },
-        gItem(gi("errores")), gItem(gi("pc")),
+        gItem(gi("errores")), gItem(gi("pc")), gItem(gi("consola")), gItem(gi("ediciones")),
         { href: P.prices, ic: gIcon.store, t: EXTRA_T[code].price.h1, d: EXTRA_T[code].price.tile(PRICES.items.length) },
         { href: P.reviews, ic: gIcon.trophy, t: L.t.tiles.reviews[0], d: L.t.tiles.reviews[1] },
         ...(LAUNCHED ? [] : [{ href: P.release, ic: gIcon.clock, t: L.t.tiles.release[0], d: L.t.tiles.release[1] }]),
@@ -1665,6 +1692,7 @@ for (const code of ACTIVE) {
     add("page", L.t.quiz.h1, L.t.quiz.desc, P.quiz, null, "test quiz trivial preguntas");
     add("page", L.t.prog.h1, L.t.prog.desc, P.progress, null, "100 % completar progreso contador trofeos cartas escaneos carreras drones platino");
     add("page", TOOLS_T[code].veh.h1, TOOLS_T[code].veh.desc(VEHICLES.items.length), P.vehicles, VEHICLES.updated, "coches cars motos bikes barcos boats aviones helicópteros vehicles lista list modelo real precio price Ferrari Lamborghini Mustang Porsche BMW");
+    add("page", REAL_T[code].h1, REAL_T[code].lead, P.reals, VEHICLES.updated, `equivalente equivalencia real car lookalike marca brand ${realBrands(code, VEHICLES).brands.map((b) => b.name).join(" ")}`);
     add("page", EXTRA_T[code].price.h1, EXTRA_T[code].price.desc(PRICES.items.length), P.prices, PRICES.updated, `precio price cuánto cuesta how much euros dólares pesos ${PRICES.items.map((c) => c[code]).join(" ")}`);
     add("page", EXTRA_T[code].dare.h1, EXTRA_T[code].dare.desc(DARES.items.length), P.dares, DARES.updated, "retos challenges desafíos aburrido bored qué hacer ideas reto del día daily");
     for (const t of TROPHIES.items) if (!t.hidden) add("guide", t.name, `${TOOLS_T[code].tiers[t.tier]} · ${t.t[code]}`, `${P.guideItem(GUIAS.find((g) => g.id === "trofeos").slug[code])}#t-${t.id}`, null, `${TOOLS_T[code].trophies}`);
@@ -1755,6 +1783,39 @@ for (const code of ACTIVE) {
       })
     );
     sitemap.push(["vehicles", P.vehicles, VEHICLES.updated, "weekly", "0.9"]);
+  }
+
+  // Coches reales y su equivalente
+  {
+    const T = REAL_T[code];
+    const data = realBrands(code, VEHICLES);
+    const faq = realFaq(code, data);
+    write(
+      P.reals,
+      layout(L, {
+        title: T.title,
+        description: T.desc(data.total, data.brands.length),
+        key: "reals",
+        tools: true,
+        active: "guide",
+        jsonLd: [
+          crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.reals]]),
+          { "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+        ],
+        body: `
+  <section class="page-head page-head--guide"><div class="wrap"><p class="eyebrow">${esc(T.eyebrow)}</p><h1>${esc(T.h1)}</h1><p class="lead-text">${esc(T.lead)}</p></div></section>
+  <div class="wrap layout">
+    <div class="col-main">
+      ${realApp({ L, data, vehicles: VEHICLES, esc, vehUrl: u(P.vehicles) })}
+      <section class="block"><div class="block__head"><h2>${esc(T.faqT)}</h2></div><div class="faq">${faq.map(([q, a], i) => `<details${i < 1 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div></section>
+      <p class="muted small">${esc(L.t.gd.updated(fmtDate(L, VEHICLES.updated, { day: "numeric", month: "long", year: "numeric" })))}</p>
+      ${adUnit(L, "bottom")}
+    </div>
+    <aside class="col-side">${sideCards(L)}</aside>
+  </div>`,
+      })
+    );
+    sitemap.push(["reals", P.reals, VEHICLES.updated, "weekly", "0.9"]);
   }
 
   // Precio por país

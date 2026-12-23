@@ -1313,6 +1313,31 @@
     if (document.prerendering) document.addEventListener("prerenderingchange", refresh, { once: true });
   })();
 
+  // Portada: resumen de tu partida (solo si ya has marcado algo en este dispositivo)
+  (function () {
+    var box = document.querySelector("[data-mine]");
+    if (!box) return;
+    var X = JSON.parse(box.querySelector("[data-mine-x]").textContent);
+    var read = function (k, def) { try { var v = JSON.parse(store.get(k)); return v && typeof v === "object" && Array.isArray(v) === Array.isArray(def) ? v : def; } catch (e) { return def; } };
+    var put = function (k, v) { box.querySelector("[data-mine-" + k + "] b").textContent = v; };
+    var got = function (key, ids) { var l = read(key, []); return ids.filter(function (id) { return l.indexOf(id) > -1; }).length; };
+    function paint() {
+      var st = read("lh-progress", {}), sum = 0, full = 0;
+      X.p.forEach(function (i) { var v = Math.max(0, Math.min(1, (+st[i[0]] || 0) / i[1])); sum += v; if (v >= 1) full++; });
+      var t = got("lh-trophies", X.t), f = got("lh-found", X.f), d = got("lh-dares", X.d.map(function (i) { return i[0]; }));
+      put("p", (full === X.p.length ? 100 : Math.min(99, Math.round((sum / X.p.length) * 100))) + " %");
+      put("t", t + "/" + X.t.length); put("f", f + "/" + X.f.length); put("d", d + "/" + X.d.length);
+      // El mismo reto del día que en su página (assets/tools.js)
+      var gcd = function (a, b) { return b ? gcd(b, a % b) : a; }, step = 7, now = new Date(), day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5);
+      while (gcd(step, X.d.length) !== 1) step++;
+      box.querySelector("[data-mine-today]").textContent = X.d[(day * step) % X.d.length][1];
+      box.hidden = !(sum || t || f || d);
+    }
+    paint();
+    window.addEventListener("pageshow", function (e) { if (e.persisted) paint(); });
+    window.addEventListener("storage", paint);
+  })();
+
   // AdSense: activa cada bloque manual presente en la página
   var ads = document.querySelectorAll("ins.adsbygoogle");
   if (ads.length) {

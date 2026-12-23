@@ -4379,6 +4379,502 @@
           "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-best-controller-settings/"
         }
       ]
+    },
+    {
+      "id": "ediciones",
+      "icon": "store",
+      "updated": "2026-12-23",
+      "slug": {
+        "es": "gta-6-edicion-estandar-o-ultimate",
+        "en": "gta-6-standard-vs-ultimate-edition"
+      },
+      "short": {
+        "es": "Qué trae cada una y si compensa",
+        "en": "What each one has and whether it's worth it"
+      },
+      "title": {
+        "es": "GTA 6: edición Estándar o Ultimate, diferencias y cuál comprar",
+        "en": "GTA 6 Standard vs Ultimate Edition: which one to buy"
+      },
+      "desc": {
+        "es": "Qué trae la edición Ultimate de GTA 6, qué diferencia hay con la Estándar, cuánto cuesta mejorarla después y para quién merece la pena pagar 20 € más.",
+        "en": "What the GTA 6 Ultimate Edition includes, how it differs from Standard, how much it costs to upgrade later and who should pay the extra $20."
+      },
+      "h1": {
+        "es": "GTA 6: ¿edición Estándar o Ultimate?",
+        "en": "GTA 6: Standard or Ultimate Edition?"
+      },
+      "published": "2026-12-23",
+      "lead": {
+        "es": "La diferencia son 20 € y un montón de extras. La historia y el mapa son los mismos en las dos.",
+        "en": "The difference is $20 and a lot of extras. The story and the map are the same in both."
+      },
+      "quick": {
+        "es": "Si solo quieres jugar a la historia, compra la Estándar: trae el juego completo por 79,99 €. La Ultimate, a 99,99 €, añade vehículos, armas, ropa y negocios. Puedes empezar con la Estándar y pagar la mejora más tarde, por unos 20 €.",
+        "en": "If you just want to play the story, buy Standard: it has the full game for $79.99. Ultimate, at $99.99, adds vehicles, weapons, clothing and shops. You can start with Standard and pay for the upgrade later, for about $20."
+      },
+      "sections": [
+        {
+          "type": "compare",
+          "title": {
+            "es": "Qué trae cada una",
+            "en": "What each one includes"
+          },
+          "cols": {
+            "es": [
+              "Estándar",
+              "Ultimate"
+            ],
+            "en": [
+              "Standard",
+              "Ultimate"
+            ]
+          },
+          "items": [
+            {
+              "t": {
+                "es": "Precio oficial",
+                "en": "Official price"
+              },
+              "a": {
+                "es": "79,99 €",
+                "en": "$79.99"
+              },
+              "b": {
+                "es": "99,99 €",
+                "en": "$99.99"
+              }
+            },
+            {
+              "t": {
+                "es": "Historia, mapa y actividades",
+                "en": "Story, map and activities"
+              },
+              "a": {
+                "es": "Completos",
+                "en": "Complete"
+              },
+              "b": {
+                "es": "Completos",
+                "en": "Complete"
+              }
+            },
+            {
+              "t": {
+                "es": "Vehículos extra",
+                "en": "Extra vehicles"
+              },
+              "a": {
+                "es": "No",
+                "en": "No"
+              },
+              "b": {
+                "es": "'95 Grotti Cheetah, '67 Vapid Dominator, Dinka Enduro, Shitzu Squalo y un kayak",
+                "en": "'95 Grotti Cheetah, '67 Vapid Dominator, Dinka Enduro, Shitzu Squalo and a kayak"
+              }
+            },
+            {
+              "t": {
+                "es": "Armas extra",
+                "en": "Extra weapons"
+              },
+              "a": {
+                "es": "No",
+                "en": "No"
+              },
+              "b": {
+                "es": "Dos revólveres y una pistola personalizada para cada protagonista",
+                "en": "Two revolvers and a personalized pistol for each lead"
+              }
+            },
+            {
+              "t": {
+                "es": "Ropa y peinados",
+                "en": "Clothing and hairstyles"
+              },
+              "a": {
+                "es": "Los del juego",
+                "en": "The game's own"
+              },
+              "b": {
+                "es": "Además, los conjuntos Vice City Style y Goodtime Gear",
+                "en": "Plus the Vice City Style and Goodtime Gear outfits"
+              }
+            },
+            {
+              "t": {
+                "es": "Negocios exclusivos",
+                "en": "Exclusive shops"
+              },
+              "a": {
+                "es": "No",
+                "en": "No"
+              },
+              "b": {
+                "es": "Dos talleres, peluquería, tienda de ropa, tatuajes y una tienda ilegal",
+                "en": "Two mod shops, a salon, a clothing store, a tattoo parlor and an illegal goods store"
+              }
+            }
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Cuál te conviene",
+            "en": "Which one suits you"
+          },
+          "items": [
+            {
+              "ic": "tips",
+              "t": {
+                "es": "Estándar, si dudas",
+                "en": "Standard, if you're unsure"
+              },
+              "d": {
+                "es": "Tiene toda la historia y el mapa entero. No te deja fuera de las misiones principales.",
+                "en": "It has the whole story and the entire map. It doesn't lock you out of the main missions."
+              }
+            },
+            {
+              "ic": "car",
+              "t": {
+                "es": "Ultimate, si te gusta personalizar",
+                "en": "Ultimate, if you love customizing"
+              },
+              "d": {
+                "es": "Casi todo lo que añade es para coches, ropa y tatuajes. Si pasas horas en el taller, lo vas a usar.",
+                "en": "Almost everything it adds is for cars, clothes and tattoos. If you spend hours in the mod shop, you'll use it."
+              }
+            },
+            {
+              "ic": "money",
+              "t": {
+                "es": "Empieza barato y mejora luego",
+                "en": "Start cheap and upgrade later"
+              },
+              "d": {
+                "es": "La mejora a Ultimate se vende aparte, por 19,99 € en PlayStation Store y 20 € en Xbox. No pierdes dinero por esperar.",
+                "en": "The Ultimate upgrade is sold separately, for about $20. You don't lose money by waiting."
+              },
+              "link": "prices"
+            },
+            {
+              "ic": "save",
+              "t": {
+                "es": "Antes de pagar, mira los fallos abiertos",
+                "en": "Before paying, check the open bugs"
+              },
+              "d": {
+                "es": "Hay jugadores que cuentan que les desaparece ropa y otros objetos de la Ultimate. Lo seguimos en Parches.",
+                "en": "Some players report Ultimate clothing and other items vanishing. We track it on our Patches page."
+              },
+              "link": "patches"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Lo que ya no viene de regalo",
+            "en": "What no longer comes free"
+          },
+          "body": {
+            "es": [
+              "## El pack Vintage Vice City",
+              "Era un regalo para quien comprara antes del 20 de noviembre de 2026, en cualquiera de las dos ediciones. Trae un coche con garaje, ropa y un diseño de arma. Red Bull cuenta que ahora se vende suelto en la tienda de Xbox.",
+              "## El mes de GTA+",
+              "También iba con las compras digitales de los primeros días. Mira la ficha de la tienda antes de pagar, por si la oferta ha cambiado.",
+              "## La versión en caja",
+              "La caja trae un código de descarga, no un disco. No podrás revenderla ni prestarla una vez canjeado."
+            ],
+            "en": [
+              "## The Vintage Vice City Pack",
+              "It was a gift for anyone buying before November 20, 2026, with either edition. It has a car with a garage, clothing and a weapon design. Red Bull says it's now sold on its own on the Xbox store.",
+              "## The free month of GTA+",
+              "It also came with digital purchases in the first days. Check the store page before paying in case the offer has changed.",
+              "## The boxed version",
+              "The box has a download code, not a disc. Once redeemed, you can't resell or lend it."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Qué diferencia hay entre la edición Estándar y la Ultimate?",
+            "La Ultimate cuesta 20 € más y añade vehículos, armas, ropa y negocios. La historia y el mapa son iguales."
+          ],
+          [
+            "¿Se puede pasar de Estándar a Ultimate?",
+            "Sí. La mejora se vende aparte por 19,99 € en PlayStation Store y 20 € en la tienda de Xbox."
+          ],
+          [
+            "¿Me pierdo parte de la historia con la Estándar?",
+            "No. Las misiones principales están en las dos ediciones."
+          ],
+          [
+            "¿GTA 6 en caja trae disco?",
+            "No. Trae un código para descargarlo."
+          ]
+        ],
+        "en": [
+          [
+            "What's the difference between Standard and Ultimate?",
+            "Ultimate costs $20 more and adds vehicles, weapons, clothing and shops. The story and map are the same."
+          ],
+          [
+            "Can I upgrade from Standard to Ultimate?",
+            "Yes. The upgrade is sold separately for about $20."
+          ],
+          [
+            "Do I miss any of the story with Standard?",
+            "No. The main missions are in both editions."
+          ],
+          [
+            "Does the boxed version of GTA 6 have a disc?",
+            "No. It has a download code."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/guides/grand-theft-auto-6/gta-6-ultimate-edition-versus-standard-edition-whats-the-difference/"
+        },
+        {
+          "name": "GTAboom",
+          "url": "https://www.gtaboom.com/gta-6-locked-in-game-content-what-you-are-missing-and-what-you-are-not-82a4"
+        },
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/int-en/gta-6-release-guide"
+        }
+      ]
+    },
+    {
+      "id": "consola",
+      "icon": "versus",
+      "updated": "2026-12-23",
+      "slug": {
+        "es": "mejor-consola-gta-6-ps5-xbox",
+        "en": "best-console-gta-6-ps5-xbox"
+      },
+      "short": {
+        "es": "PS5, PS5 Pro, Series X y Series S",
+        "en": "PS5, PS5 Pro, Series X and Series S"
+      },
+      "title": {
+        "es": "GTA 6 en PS5, PS5 Pro, Xbox Series X o Series S: cuál es mejor",
+        "en": "GTA 6 on PS5, PS5 Pro, Xbox Series X or Series S: which is best"
+      },
+      "desc": {
+        "es": "Cómo va GTA 6 en cada consola según las pruebas de Digital Foundry: resolución, fps y caídas en PS5, PS5 Pro, Xbox Series X y Series S. Y cuál te conviene.",
+        "en": "How GTA 6 runs on each console according to Digital Foundry's tests: resolution, fps and drops on PS5, PS5 Pro, Xbox Series X and Series S. And which to pick."
+      },
+      "h1": {
+        "es": "¿En qué consola se ve mejor GTA 6?",
+        "en": "Which console is best for GTA 6?"
+      },
+      "published": "2026-12-23",
+      "lead": {
+        "es": "Todas ejecutan el mismo juego a 30 fps. Cambian la nitidez y lo bien que aguantan cuando hay mucho jaleo.",
+        "en": "They all run the same game at 30 fps. What changes is how sharp it looks and how well it holds up in the chaos."
+      },
+      "quick": {
+        "es": "La PS5 Pro es donde mejor va: 30 fps casi clavados, imagen más nítida y sombras con trazado de rayos. PS5 y Xbox Series X están muy igualadas. La Series S es la que más sufre, con menos resolución y bajadas frecuentes. Ninguna llega a 60 fps.",
+        "en": "PS5 Pro runs it best: a near-locked 30 fps, a sharper image and ray-traced shadows. PS5 and Xbox Series X are very close. Series S struggles most, with lower resolution and frequent drops. None of them reaches 60 fps."
+      },
+      "sections": [
+        {
+          "type": "bars",
+          "title": {
+            "es": "Resolución interna aproximada (líneas)",
+            "en": "Approximate internal resolution (lines)"
+          },
+          "max": 1440,
+          "items": [
+            {
+              "t": {
+                "es": "PS5 Pro",
+                "en": "PS5 Pro"
+              },
+              "v": 1440,
+              "label": {
+                "es": "1440p",
+                "en": "1440p"
+              },
+              "hl": true
+            },
+            {
+              "t": {
+                "es": "PS5",
+                "en": "PS5"
+              },
+              "v": 1440,
+              "label": {
+                "es": "1440p",
+                "en": "1440p"
+              }
+            },
+            {
+              "t": {
+                "es": "Xbox Series X",
+                "en": "Xbox Series X"
+              },
+              "v": 1440,
+              "label": {
+                "es": "1440p",
+                "en": "1440p"
+              }
+            },
+            {
+              "t": {
+                "es": "Xbox Series S",
+                "en": "Xbox Series S"
+              },
+              "v": 720,
+              "label": {
+                "es": "720p",
+                "en": "720p"
+              }
+            }
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Cómo va en cada una",
+            "en": "How it runs on each"
+          },
+          "items": [
+            {
+              "ic": "trophy",
+              "t": {
+                "es": "PS5 Pro: la mejor",
+                "en": "PS5 Pro: the best"
+              },
+              "d": {
+                "es": "Parte de la misma resolución que la PS5, pero la reconstruye con más nitidez. Se mantiene casi siempre en 30 fps y añade sombras con trazado de rayos.",
+                "en": "It starts from the same resolution as PS5 but reconstructs it more sharply. It stays at 30 fps almost all the time and adds ray-traced shadows."
+              }
+            },
+            {
+              "ic": "save",
+              "t": {
+                "es": "PS5: muy bien, con algún tirón",
+                "en": "PS5: very good, with some stutter"
+              },
+              "d": {
+                "es": "Tiene bajadas pequeñas al jugar y llega a unos 23 fps cuando se acumulan las explosiones.",
+                "en": "It has small drops in normal play and falls to around 23 fps when explosions pile up."
+              }
+            },
+            {
+              "ic": "vault",
+              "t": {
+                "es": "Xbox Series X: a la par de la PS5",
+                "en": "Xbox Series X: on par with PS5"
+              },
+              "d": {
+                "es": "Se mantiene en 30 fps la mayor parte del tiempo. En las peleas más grandes puede caer a unos 20.",
+                "en": "It holds 30 fps most of the time. In the biggest fights it can drop to about 20."
+              }
+            },
+            {
+              "ic": "focus",
+              "t": {
+                "es": "Xbox Series S: solo si ya la tienes",
+                "en": "Xbox Series S: only if you already own it"
+              },
+              "d": {
+                "es": "Se ve más borroso y suele ir entre 25 y 29 fps, con mínimos de 18 o 19. También recorta sombras, texturas, nubes y agua.",
+                "en": "It looks blurrier and usually runs in the mid to upper 20s, with lows of 18 or 19. Shadows, textures, clouds and water are cut back too."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "¿Compensa cambiar de consola por GTA 6?",
+            "en": "Is it worth changing console for GTA 6?"
+          },
+          "body": {
+            "es": [
+              "## Si tienes una PS5 o una Series X",
+              "No. Vas a jugar al mismo juego, y ni siquiera la PS5 Pro lo pone a 60 fps. La mejora está en la nitidez y en que da menos tirones.",
+              "## Si tienes una Series S",
+              "Se puede jugar y tiene todo el contenido. Si notas la imagen borrosa o las bajadas, quita la sacudida de la cámara y baja su balanceo: ayuda más que cualquier otro ajuste.",
+              "## Si vas a comprar una ahora",
+              "Entre PS5 y Series X, elige por el mando, los amigos y los juegos que ya tengas. La diferencia en GTA 6 es pequeña. En las dos necesitas unos 212 GB libres, así que cuenta con ese espacio.",
+              "## De dónde salen los datos",
+              "Las cifras son de las pruebas de Digital Foundry con la versión de lanzamiento, contadas por los medios que enlazamos. Los parches posteriores pueden haberlas movido un poco."
+            ],
+            "en": [
+              "## If you have a PS5 or Series X",
+              "No. You'll be playing the same game, and not even PS5 Pro takes it to 60 fps. The gain is in sharpness and fewer stutters.",
+              "## If you have a Series S",
+              "It's playable and has all the content. If the blurry image or the drops bother you, turn off camera shake and lower camera bob: it helps more than any other setting.",
+              "## If you're buying one now",
+              "Between PS5 and Series X, choose based on the controller, your friends and the games you already own. The difference in GTA 6 is small. You need about 212 GB free on either one, so plan for that space.",
+              "## Where the data comes from",
+              "The figures come from Digital Foundry's tests of the launch version, as reported by the outlets we link. Later patches may have shifted them slightly."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Dónde se ve mejor GTA 6?",
+            "En PS5 Pro, según las pruebas de Digital Foundry: imagen más nítida y 30 fps casi constantes."
+          ],
+          [
+            "¿GTA 6 va mejor en PS5 o en Xbox Series X?",
+            "Están muy igualadas. Las dos parten de unos 1440p y apuntan a 30 fps, con bajadas cuando hay mucha acción."
+          ],
+          [
+            "¿Merece la pena GTA 6 en Xbox Series S?",
+            "Si ya la tienes, sí: el contenido es el mismo. Se ve menos nítido y baja de 30 fps a menudo."
+          ],
+          [
+            "¿Alguna consola lo mueve a 60 fps?",
+            "No. Todas apuntan a 30 fps, incluida la PS5 Pro."
+          ]
+        ],
+        "en": [
+          [
+            "Where does GTA 6 look best?",
+            "On PS5 Pro, according to Digital Foundry's tests: a sharper image and near-constant 30 fps."
+          ],
+          [
+            "Does GTA 6 run better on PS5 or Xbox Series X?",
+            "They're very close. Both start from about 1440p and target 30 fps, with drops when there's a lot going on."
+          ],
+          [
+            "Is GTA 6 worth it on Xbox Series S?",
+            "If you already own one, yes: the content is the same. It looks less sharp and often drops below 30 fps."
+          ],
+          [
+            "Does any console run it at 60 fps?",
+            "No. They all target 30 fps, PS5 Pro included."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "Gizmo Times",
+          "url": "https://www.gizmotimes.com/gaming/gta-6-ps5-pro-xbox-graphics-performance-comparison/53155"
+        },
+        {
+          "name": "GTA Base",
+          "url": "https://www.gtabase.com/gta-6/articles/best-platform-for-gta-6-ps5-vs-ps5-pro-vs-xbox-series-s-x"
+        },
+        {
+          "name": "The GTA 6 Map",
+          "url": "https://thegta6map.com/articles/gta-6-digital-foundry-ps5-pro-performance"
+        }
+      ]
     }
   ]
 }

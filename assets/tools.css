@@ -66,6 +66,7 @@
 .vh { padding: 0.8rem 1rem; border-radius: 14px; background: var(--card-bg); border: 1px solid var(--line); scroll-margin-top: 6rem; content-visibility: auto; contain-intrinsic-size: auto 130px; }
 .vh[hidden] { display: none; }
 .vh__top { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; }
+.vh.is-target { border-color: var(--pink); }
 .vh h3 { margin: 0; font-size: 1.05rem; }
 .vh p { margin: 0; }
 .vh .vh__p { font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nums; }
@@ -85,7 +86,9 @@
 .pr-box dl { margin: 0; display: grid; gap: 0.5rem; }
 .pr-box dl div { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.2rem 0.8rem; }
 .pr-box dt { color: var(--text-soft); }
-.pr-box dd { margin: 0; text-align: right; }
+/* min-height reserva la línea del cambio: así la página no salta al elegir país */
+.pr-box dd { margin: 0; text-align: right; min-height: 3.1rem; }
+.pr-box dd small { display: block; }
 .pr-box dd b { font-size: 1.25rem; font-variant-numeric: tabular-nums; }
 .pr-app small { color: var(--muted); font-size: 0.82rem; }
 .pr-ctl { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.8rem; }
@@ -119,3 +122,18 @@
 .dr p { margin: 0; color: var(--text-soft); }
 .dr .dr-tags { margin-top: 0.35rem; color: var(--muted); }
 .dr.is-got { border-color: color-mix(in srgb, #2bd47d 55%, transparent); }
+
+/* Coches reales */
+.rl-app { display: grid; gap: 1rem; min-width: 0; }
+.rl-nav { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.rl-nav[hidden], .rl-b[hidden], .rl[hidden] { display: none; }
+.rl-nav a { padding: 0.45rem 0.8rem; border-radius: 999px; background: var(--card-bg); border: 1px solid var(--line-2); color: var(--text); font-weight: 700; font-size: 0.88rem; text-decoration: none; }
+.rl-nav a:hover { border-color: var(--pink); }
+.rl-b { scroll-margin-top: 6rem; }
+.rl-b h2 { margin: 0.6rem 0 0.5rem; font-size: 1.35rem; }
+.rl-b h2 small { color: var(--muted); font: 700 0.85rem var(--font); }
+.rl-b ul { list-style: none; margin: 0; padding: 0; border-radius: 16px; background: var(--card-bg); border: 1px solid var(--line-2); }
+.rl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.2rem 1rem; align-items: center; padding: 0.55rem 1rem; }
+.rl + .rl { border-top: 1px solid var(--line); }
+.rl__r { color: var(--text-soft); overflow-wrap: anywhere; }
+.rl__g { display: block; padding: 0.35rem 0; font-weight: 700; color: var(--link); overflow-wrap: anywhere; }
