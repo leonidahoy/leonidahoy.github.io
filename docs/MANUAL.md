@@ -172,6 +172,9 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - El aspecto de toda la web está en `assets/diseno.css`, que se publica dentro de `styles.css`, detrás de él. `styles.css` conserva la estructura de cada pieza. El CSS nuevo de aspecto va en `diseno.css`.
 - **Criterio:** todas las tarjetas son la misma pieza (fondo liso, un borde fino y sombra suave), el color solo donde informa y un único degradado: el botón principal. Sin bordes de colores, brillos de neón ni etiquetas en mayúsculas.
 - **Transiciones:** al cambiar de página, la cabecera, las pestañas y la nieve se quedan quietas, la página vieja se va antes de que se lea la nueva, solo se desliza el contenido (nunca los fondos) y la marca de la sección activa viaja de una pestaña a otra (`nav-ind` y `tab-ind`). Si la red va lenta, sale una línea fina de carga.
+- **Ritmo:** el aire entre secciones es siempre el mismo y lo pone el final de `diseno.css` («pulido fino»), no cada página. Los iconos son dibujos propios de trazo (`gIcon`, `uiIcon`, `zoneIcon` en `scripts/build.mjs`), nunca emojis.
+- **Ojo:** `tools.css` se carga después de `diseno.css`. Para cambiar el aspecto de una herramienta desde `diseno.css`, la regla empieza por `main`.
+- **`content-visibility` solo en Chromium** (clase `cr` en `<html>`): en el motor de Safari las fichas salen vacías al bajar deprisa. En Trucos, `app.js` mide antes cada ficha (`.cheat.medida`). Si algo cambia el alto de las fichas, hay que volver a medirlas o los saltos a cada sección se descolocan.
 - **Noticias y rumores:** se abren con los 6 últimos días; «Ver días anteriores» añade 6 más y, al volver atrás, siguen abiertos. Sin JavaScript se ven todos.
 
 ## Tema «Invierno»

@@ -1059,7 +1059,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 /* Las capas que se mueven van a la GPU solo mientras se mueven */
 .sheet.is-open .sheet__panel, .app-toast.is-on { will-change: transform; }
 /* Pintar más tarde lo que está muy abajo (carga y transición más rápidas) */
-.site-footer { content-visibility: auto; contain-intrinsic-size: auto 420px; }
+.cr .site-footer { content-visibility: auto; contain-intrinsic-size: auto 420px; }
 
 /* ================= trucos ================= */
 .sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
