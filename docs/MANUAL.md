@@ -143,6 +143,16 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - **«Lo he encontrado»** en Secretos: cada jugador marca los secretos que ya ha visto (se guarda en su dispositivo), puede ocultarlos y el total aparece también en «Mi 100 %».
 - **Guías más útiles** en la portada: una fila de accesos directos a las guías con más búsquedas.
 
+## Guías de juego, descarga y bingo (24 de diciembre de 2026)
+- **Ocho guías nuevas**: policía, garajes y casas, guardar partida, viaje rápido, actividades, caza y pesca, gimnasios, y gasolina y talleres. Están en `content/guias.json`, como las demás.
+- **Enlaces dentro del texto:** en los párrafos y consejos de una guía escribe `[[texto que se ve|clave]]`. La clave es `g:<id de guía>` (por ejemplo `[[perder a la policía|g:policia]]`) o una página (`cheats`, `progress`, `patches`, `reals`, `vehicles`, `prices`, `dares`, `download`, `bingo`…). Si la clave no existe, la web no se construye. No valen en `quick`, `lead` ni `faq`.
+- **Tablas:** sección `"type": "table"` con `head`, `rows`, `num` (columnas de cifras, contando desde 0) y `note` opcional. Google las puede mostrar como respuesta.
+- **Guías relacionadas:** cada guía enlaza a seis, elegidas en `RELATED` (`scripts/build.mjs`). Al crear una guía, añádela ahí y en las listas de las que se le parecen.
+- **Calculadora de descarga** (`/descarga-gta-6/`, `/en/gta-6-download-time/`): tamaño, tiempo según la conexión y si cabe en la consola. Los datos están en `content/descarga.json`.
+- **Bingo** (`/bingo-gta-6/`, `/en/gta-6-bingo/`): cartones para jugar o ver directos. El enlace lleva el número del cartón. Las casillas están en `content/bingo.json`: añade las nuevas al final y no cambies el orden, o cambiarían los cartones ya compartidos.
+- El código de las dos está en `scripts/jugar.mjs` y al final de `assets/tools.js`.
+- **Armas:** no hay guía de armas a propósito, por las normas de AdSense que seguimos.
+
 ## Temas de color y ajustes de vista
 - Botón de la **paleta** en la cabecera (también en la portada, «Elige el color de la web», y en el pie). Abre un panel con: tema de color, modo (automático, claro u oscuro), tamaño de letra, noticias amplias o compactas, lectura fácil, más contraste y sin animaciones. Se guarda solo en el dispositivo.
 - **6 temas**, cada uno en claro y oscuro: Neón (el de siempre), Atardecer, Océano, Manglar, Grafito (negro puro en oscuro) y Papel.

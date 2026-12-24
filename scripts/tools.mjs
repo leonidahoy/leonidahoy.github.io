@@ -6,7 +6,7 @@ import { realName } from "./reales.mjs";
 export const TOOLS_T = {
   es: {
     veh: {
-      title: "Vehículos de GTA 6: lista de coches, motos y barcos con su modelo real", h1: "Vehículos de GTA 6", eyebrow: "Buscador",
+      title: "Vehículos de GTA 6: lista de coches, motos, barcos y aviones", h1: "Vehículos de GTA 6", eyebrow: "Buscador",
       desc: (n) => `Busca entre ${n} vehículos de GTA 6 por nombre, marca o coche real en el que se inspiran. Con el precio de matricularlos y las zonas donde aparecen.`,
       lead: "Escribe un coche del juego o uno real, como Ferrari o Mustang, y encuentra su equivalente en Leónida.",
       tile: (n) => `${n} coches, motos, barcos y más, con su modelo real`,
@@ -37,7 +37,7 @@ export const TOOLS_T = {
   },
   en: {
     veh: {
-      title: "GTA 6 vehicles: list of cars, bikes and boats with their real-life models", h1: "GTA 6 vehicles", eyebrow: "Finder",
+      title: "GTA 6 vehicles: full list of cars, bikes, boats and planes", h1: "GTA 6 vehicles", eyebrow: "Finder",
       desc: (n) => `Search ${n} GTA 6 vehicles by name, maker or the real car they're based on. With registration prices and the areas where they show up.`,
       lead: "Type a car from the game or a real one, like Ferrari or Mustang, and find its match in Leonida.",
       tile: (n) => `${n} cars, bikes, boats and more, with their real models`,

@@ -5,6 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import crypto from "node:crypto";
 import { LOCALES } from "./i18n.mjs";
+import { JUGAR_T, bingoApp, checkJugar, downloadApp, downloadFaq } from "./jugar.mjs";
 import { EXTRA_T, checkExtras, creditLine, daresApp, priceFacts, pricesApp } from "./extras.mjs";
 import { REAL_T, realApp, realBrands, realFaq } from "./reales.mjs";
 import { TOOLS_T, checkTools, progressApp, trophiesApp, vehiclesApp } from "./tools.mjs";
@@ -210,6 +211,9 @@ const VEHICLES = JSON.parse(fs.readFileSync(path.join(ROOT, "content/vehiculos.j
 checkTools(PROG, TROPHIES, VEHICLES);
 const PRICES = JSON.parse(fs.readFileSync(path.join(ROOT, "content/precios.json"), "utf8"));
 const DARES = JSON.parse(fs.readFileSync(path.join(ROOT, "content/retos.json"), "utf8"));
+const DOWNLOAD = JSON.parse(fs.readFileSync(path.join(ROOT, "content/descarga.json"), "utf8"));
+const BINGO = JSON.parse(fs.readFileSync(path.join(ROOT, "content/bingo.json"), "utf8"));
+checkJugar(DOWNLOAD, BINGO);
 checkExtras(PRICES, DARES);
 // Cuántos vehículos se han visto en cada lugar del mapa
 const PLACES = new Map();
@@ -217,6 +221,47 @@ for (const v of VEHICLES.items) for (const w of new Set((v.where || "").split(",
 const QUIZ = JSON.parse(fs.readFileSync(path.join(ROOT, "content/quiz.json"), "utf8"));
 const GUIAS = JSON.parse(fs.readFileSync(path.join(ROOT, "content/guias.json"), "utf8")).guides;
 for (const g of GUIAS) for (const k of ["slug", "title", "desc", "h1", "lead", "quick"]) for (const c of ["es", "en"]) if (!g[k]?.[c]) throw new Error(`content/guias.json: a la guía «${g.id}» le falta ${k}.${c}`);
+// Guías relacionadas: las que de verdad siguen el hilo de cada una (las demás están en el índice)
+const RELATED = {
+  faq: ["pc", "online", "ediciones", "consola", "duracion", "consejos"],
+  consejos: ["guardar", "dinero", "policia", "gimnasio", "viajes", "misiones"],
+  dinero: ["policia", "garajes", "actividades", "caza", "consejos", "misiones"],
+  radio: ["coches", "viajes", "talleres", "actividades", "comparativa", "faq"],
+  duracion: ["misiones", "trofeos", "coleccionables", "actividades", "guardar", "comparativa"],
+  online: ["pc", "faq", "cronologia", "ediciones", "actividades", "comparativa"],
+  trofeos: ["coleccionables", "misiones", "actividades", "garajes", "caza", "duracion"],
+  coleccionables: ["trofeos", "misiones", "actividades", "viajes", "duracion", "caza"],
+  cronologia: ["faq", "comparativa", "online", "pc", "errores", "ediciones"],
+  comparativa: ["cronologia", "consola", "duracion", "policia", "pc", "faq"],
+  navidad: ["online", "actividades", "radio", "garajes", "consejos", "faq"],
+  coches: ["talleres", "garajes", "dinero", "viajes", "policia", "radio"],
+  misiones: ["guardar", "duracion", "coleccionables", "trofeos", "consejos", "garajes"],
+  pc: ["consola", "online", "ajustes", "ediciones", "faq", "cronologia"],
+  errores: ["guardar", "ajustes", "consola", "pc", "faq", "cronologia"],
+  ajustes: ["consola", "errores", "consejos", "viajes", "pc", "policia"],
+  ediciones: ["consola", "garajes", "pc", "online", "faq", "talleres"],
+  consola: ["ajustes", "ediciones", "errores", "pc", "comparativa", "faq"],
+  policia: ["dinero", "talleres", "guardar", "viajes", "consejos", "coches"],
+  garajes: ["coches", "talleres", "dinero", "trofeos", "ediciones", "viajes"],
+  guardar: ["misiones", "errores", "consejos", "duracion", "policia", "trofeos"],
+  viajes: ["garajes", "talleres", "policia", "radio", "coleccionables", "guardar"],
+  actividades: ["caza", "gimnasio", "trofeos", "coleccionables", "dinero", "radio"],
+  caza: ["actividades", "gimnasio", "dinero", "coleccionables", "trofeos", "viajes"],
+  gimnasio: ["actividades", "caza", "consejos", "policia", "trofeos", "dinero"],
+  talleres: ["coches", "garajes", "policia", "viajes", "radio", "dinero"],
+};
+for (const [id, list] of Object.entries(RELATED)) for (const k of [id, ...list]) if (!GUIAS.some((g) => g.id === k)) throw new Error(`scripts/build.mjs: RELATED nombra una guía que no existe: «${k}»`);
+// Dirección de una página por su clave («cheats», «progress»…) o de una guía («g:<id>»)
+const keyHref = (code, key) => {
+  const P = LOCALES[code].paths;
+  if (key.startsWith("g:")) {
+    const g = GUIAS.find((x) => x.id === key.slice(2));
+    if (g) return P.guideItem(g.slug[code]);
+  } else if (typeof P[key] === "string") return P[key];
+  throw new Error(`content/guias.json: enlace a una página que no existe: «${key}»`);
+};
+// Texto de una guía con enlaces internos: [[texto visible|clave]]
+const rich = (code, s) => esc(s).replace(/\[\[([^|\]]+)\|([a-z:]+)\]\]/g, (_, t, key) => `<a href="${u(keyHref(code, key))}">${t}</a>`);
 (REVIEWS.reviews || []).forEach((r, i) => {
   const w = `content/reviews.json: reviews[${i}]`;
   if (!r.outlet || typeof r.score !== "number" || typeof r.max !== "number" || r.max <= 0 || r.score < 0 || r.score > r.max) fail(`${w}: necesita outlet, score y max (número, score ≤ max)`);
@@ -531,6 +576,7 @@ const footer = (L) => {
           <a href="${u(P.clips)}">${esc(L.t.clips.tile)}</a>
           <a href="${u(P.quiz)}">${esc(L.t.quiz.tile)}</a>
           <a href="${u(P.dares)}">${esc(EXTRA_T[L.code].dare.h1)}</a>
+          <a href="${u(P.bingo)}">${esc(JUGAR_T[L.code].bingo.h1)}</a>
           <a href="${u(P.progress)}">${esc(L.t.prog.tile)}</a>
           <a href="${u(P.finds)}">${esc(L.t.tabs.finds)}</a>
         </div>
@@ -540,6 +586,8 @@ const footer = (L) => {
           <a href="${u(P.vehicles)}">${esc(TOOLS_T[L.code].veh.h1)}</a>
           <a href="${u(P.reals)}">${esc(REAL_T[L.code].h1)}</a>
           <a href="${u(P.prices)}">${esc(EXTRA_T[L.code].price.h1)}</a>
+          <a href="${u(P.download)}">${esc(JUGAR_T[L.code].dl.h1)}</a>
+          <a href="${u(P.leonida)}">${esc(L.t.tiles.leonida[0])}</a>
           <a href="${u(P.guides)}">${esc(L.t.nav.guide)}</a>
           <a href="${u(P.reviews)}">${esc(L.t.tabs.reviews)}</a>
         </div>
@@ -861,9 +909,9 @@ const briefBody = (L, b) => {
     })()}
     <div class="cta-row"><a class="quiz-cta" href="${u(P.progress)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${gIcon.trophy}</span><span class="quiz-cta__txt"><b>${esc(L.t.prog.h1)}</b><small>${esc(L.t.prog.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.prog.cta)} →</span></a>
     <a class="quiz-cta" href="${u(P.quiz)}"><span class="quiz-cta__ic" aria-hidden="true">${uiIcon.spark}</span><span class="quiz-cta__txt"><b>${esc(L.t.quiz.h1)}</b><small>${esc(L.t.quiz.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.quiz.cta)} →</span></a>
-    ${[[P.dares, gIcon.focus, EXTRA_T[L.code].dare.h1, EXTRA_T[L.code].dare.tile, EXTRA_T[L.code].dare.cta], [P.prices, gIcon.store, EXTRA_T[L.code].price.h1, EXTRA_T[L.code].price.tile(PRICES.items.length), EXTRA_T[L.code].price.tileCta]].map(([href, ic, t, d, go]) => `<a class="quiz-cta" href="${u(href)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${ic}</span><span class="quiz-cta__txt"><b>${esc(t)}</b><small>${esc(d)}</small></span><span class="quiz-cta__go">${esc(go)} →</span></a>`).join("\n    ")}</div>
+    ${[[P.dares, gIcon.focus, EXTRA_T[L.code].dare.h1, EXTRA_T[L.code].dare.tile, EXTRA_T[L.code].dare.cta], [P.prices, gIcon.store, EXTRA_T[L.code].price.h1, EXTRA_T[L.code].price.tile(PRICES.items.length), EXTRA_T[L.code].price.tileCta], [P.bingo, uiIcon.spark, JUGAR_T[L.code].bingo.h1, JUGAR_T[L.code].bingo.tile, JUGAR_T[L.code].bingo.cta], [P.download, gIcon.clock, JUGAR_T[L.code].dl.h1, JUGAR_T[L.code].dl.tile, JUGAR_T[L.code].dl.cta]].map(([href, ic, t, d, go]) => `<a class="quiz-cta" href="${u(href)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${ic}</span><span class="quiz-cta__txt"><b>${esc(t)}</b><small>${esc(d)}</small></span><span class="quiz-cta__go">${esc(go)} →</span></a>`).join("\n    ")}</div>
     ${(() => {
-      const ids = ["navidad", "coches", "misiones", "dinero", "pc", "consola", "ediciones", "errores", "ajustes", "online", "faq", "consejos", "duracion", "trofeos", "coleccionables", "comparativa", "cronologia"];
+      const ids = ["navidad", "policia", "garajes", "coches", "misiones", "dinero", "guardar", "viajes", "gimnasio", "talleres", "actividades", "caza", "pc", "consola", "errores", "ajustes", "online", "faq", "consejos", "duracion", "trofeos", "coleccionables", "radio", "ediciones", "comparativa", "cronologia"];
       const list = ids.map((id) => GUIAS.find((x) => x.id === id)).filter(Boolean);
       return list.length ? `<p class="home-intro">${L.t.homeIntro(u(P.guides), u(P.about))}</p><nav class="gchips" aria-label="${esc(L.t.gd.popular)}"><h2 class="gchips__h">${esc(L.t.gd.popular)}</h2><div class="gchips__row">${list.map((x) => `<a class="gchip" href="${u(P.guideItem(x.slug[L.code]))}"><span aria-hidden="true">${gIcon[x.icon] || gIcon.book}</span>${esc(x.h1[L.code])}</a>`).join("")}</div></nav>` : "";
     })()}
@@ -1532,17 +1580,19 @@ for (const code of ACTIVE) {
   {
     const G = L.t.gd;
     const others = (id) => [
-      ...GUIAS.filter((x) => x.id !== id).map((x) => ({ href: P.guideItem(x.slug[code]), ic: gIcon[x.icon] || gIcon.book, t: x.h1[code], d: x.short[code] })),
+      ...(RELATED[id] ? RELATED[id].map((k) => GUIAS.find((x) => x.id === k)) : GUIAS.filter((x) => x.id !== id).slice(0, 6)).map((x) => ({ href: P.guideItem(x.slug[code]), ic: gIcon[x.icon] || gIcon.book, t: x.h1[code], d: x.short[code] })),
       { href: P.cheats, ic: gIcon.cheat, t: L.t.cheats.h1, d: L.t.cheats.tileSub(TRUCOS.cheats.filter((c) => c.seq).length) },
-      { href: P.guide, ic: gIcon.book, t: G.basics, d: G.basicsSub },
+      { href: P.guides, ic: gIcon.book, t: L.t.ux.allGuides, d: G.indexTitle },
     ];
+    // Enlace al pie de un consejo: una herramienta con nombre propio u otra guía («g:<id>»)
+    const more = (k) => k?.startsWith("g:") ? `<a class="tip__more" href="${u(keyHref(code, k))}">${esc(GUIAS.find((x) => x.id === k.slice(2)).h1[code])}</a>` : k === "cheats" ? `<a class="tip__more" href="${u(P.cheats)}">${esc(G.seeCheats)}</a>` : k === "progress" ? `<a class="tip__more" href="${u(P.progress)}">${esc(G.seeProgress)}</a>` : EXTRA_T[code].see[k] ? `<a class="tip__more" href="${u(P[k])}">${esc(EXTRA_T[code].see[k])}</a>` : "";
     const gcard = (x) => `<a class="gcard" href="${u(x.href)}"><span class="gcard__ic" aria-hidden="true">${x.ic}</span><span class="gcard__txt"><b>${esc(x.t)}</b><small>${esc(x.d)}</small></span><span class="gcard__go" aria-hidden="true">→</span></a>`;
     const section = (sec) => {
       const title = `<div class="block__head"><h2>${esc(sec.title[code])}</h2></div>`;
       if (sec.type === "tips")
-        return `<section class="block">${title}<ol class="tips">${sec.items.map((it) => `<li class="tip"><span class="tip__ic" aria-hidden="true">${gIcon[it.ic] || gIcon.tips}</span><div><h3>${esc(it.t[code])}</h3><p>${esc(it.d[code])}</p>${it.link === "cheats" ? `<a class="tip__more" href="${u(P.cheats)}">${esc(G.seeCheats)}</a>` : it.link === "progress" ? `<a class="tip__more" href="${u(P.progress)}">${esc(G.seeProgress)}</a>` : EXTRA_T[code].see[it.link] ? `<a class="tip__more" href="${u(P[it.link])}">${esc(EXTRA_T[code].see[it.link])}</a>` : ""}</div></li>`).join("")}</ol></section>`;
+        return `<section class="block">${title}<ol class="tips">${sec.items.map((it) => `<li class="tip"><span class="tip__ic" aria-hidden="true">${gIcon[it.ic] || gIcon.tips}</span><div><h3>${esc(it.t[code])}</h3><p>${rich(code, it.d[code])}</p>${more(it.link)}</div></li>`).join("")}</ol></section>`;
       if (sec.type === "methods")
-        return `<section class="block">${title}<ol class="methods">${sec.items.map((it) => `<li class="method method--s${it.stage}"><span class="method__dot" aria-hidden="true">${gIcon[it.ic] || gIcon.money}</span><div class="method__body"><div class="method__top"><h3>${esc(it.t[code])}</h3><span class="method__pay">${esc(it.pay[code])}</span></div><p class="method__when"><span class="method__stage">${esc(G.stage[it.stage] || "")}</span> ${esc(it.when[code])}</p><p>${esc(it.d[code])}</p>${it.link === "cheats" ? `<a class="tip__more" href="${u(P.cheats)}">${esc(G.seeCheats)}</a>` : it.link === "progress" ? `<a class="tip__more" href="${u(P.progress)}">${esc(G.seeProgress)}</a>` : EXTRA_T[code].see[it.link] ? `<a class="tip__more" href="${u(P[it.link])}">${esc(EXTRA_T[code].see[it.link])}</a>` : ""}</div></li>`).join("")}</ol></section>`;
+        return `<section class="block">${title}<ol class="methods">${sec.items.map((it) => `<li class="method method--s${it.stage}"><span class="method__dot" aria-hidden="true">${gIcon[it.ic] || gIcon.money}</span><div class="method__body"><div class="method__top"><h3>${esc(it.t[code])}</h3><span class="method__pay">${esc(it.pay[code])}</span></div><p class="method__when"><span class="method__stage">${esc(G.stage[it.stage] || "")}</span> ${esc(it.when[code])}</p><p>${rich(code, it.d[code])}</p>${more(it.link)}</div></li>`).join("")}</ol></section>`;
       if (sec.type === "stations")
         return `<section class="block">${title}<div class="stations">${sec.items.map((it) => `<article class="station" style="--h:${Number(it.hue) || 0}"><span class="station__ic" aria-hidden="true">${gIcon.radio}</span><div><h3>${esc(it.name)}</h3><span class="station__genre">${esc(it.genre[code])}</span><p><b>${esc(G.hosts)}:</b> ${esc(it.hosts)}</p></div></article>`).join("")}</div></section>`;
       if (sec.type === "facts")
@@ -1571,7 +1621,13 @@ for (const code of ACTIVE) {
       }
       // Texto propio de análisis: párrafos (y subtítulos opcionales) escritos por la redacción
       if (sec.type === "text")
-        return `<section class="block">${title}<div class="prose gtext">${sec.body[code].map((p) => (p.startsWith("## ") ? `<h3>${esc(p.slice(3))}</h3>` : `<p>${esc(p)}</p>`)).join("")}</div></section>`;
+        return `<section class="block">${title}<div class="prose gtext">${sec.body[code].map((p) => (p.startsWith("## ") ? `<h3>${esc(p.slice(3))}</h3>` : `<p>${rich(code, p)}</p>`)).join("")}</div></section>`;
+      // Tabla de datos: `num` son las columnas de cifras (se alinean a la derecha)
+      if (sec.type === "table") {
+        const n = (i) => ((sec.num || []).includes(i) ? ' class="n"' : "");
+        const cell = (c) => esc(typeof c === "string" ? c : c[code]);
+        return `<section class="block">${title}<div class="gtable" tabindex="0" role="region" aria-label="${esc(sec.title[code])}"><table><thead><tr>${sec.head[code].map((h, i) => (h ? `<th scope="col"${n(i)}>${esc(h)}</th>` : "<td></td>")).join("")}</tr></thead><tbody>${sec.rows.map((row) => `<tr><th scope="row">${cell(row[0])}</th>${row.slice(1).map((c, i) => `<td${n(i + 1)}>${cell(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${sec.note ? `<p class="muted small">${esc(sec.note[code])}</p>` : ""}</section>`;
+      }
       if (sec.type === "bars")
         return `<section class="block">${title}<ul class="hbars">${sec.items.map((it) => `<li class="${it.hl ? "is-hl" : ""}"><span class="hbars__t">${esc(it.t[code])}</span><span class="hbars__track"><span class="hbars__fill" style="--w:${Math.min(100, Math.round((it.v / (sec.max || 100)) * 100))}%"></span></span><b class="hbars__v">${esc(it.label[code])}</b></li>`).join("")}</ul></section>`;
       return "";
@@ -1625,18 +1681,22 @@ for (const code of ACTIVE) {
       [L.t.ux.groups.play, [
         { href: P.cheats, ic: gIcon.cheat, t: L.t.cheats.h1, d: L.t.cheats.tileSub(TRUCOS.cheats.filter((c) => c.seq).length) },
         { href: P.finds, ic: findIcon.easter, t: L.t.finds.h1, d: L.t.finds.tileSub(FINDS.items.length) },
-        { href: P.clips, ic: tabIcon.community, t: L.t.clips.h1, d: L.t.clips.tileSub(CLIPS.items.length) },
+        ...["navidad", "consejos", "dinero", "policia", "guardar", "viajes", "garajes", "coches", "talleres", "gimnasio", "actividades", "caza", "misiones", "duracion", "radio"].map((id) => gItem(gi(id))),
+        ...GUIAS.filter((x) => !["navidad", "consejos", "dinero", "policia", "guardar", "viajes", "garajes", "coches", "talleres", "gimnasio", "actividades", "caza", "misiones", "duracion", "radio", "faq", "cronologia", "comparativa", "pc", "errores", "consola", "ediciones"].includes(x.id)).map(gItem),
+      ]],
+      [L.t.ux.groups.tools, [
         { href: P.progress, ic: gIcon.trophy, t: L.t.prog.h1, d: L.t.prog.tileSub },
         { href: P.vehicles, ic: gIcon.car, t: TOOLS_T[code].veh.h1, d: TOOLS_T[code].veh.tile(VEHICLES.items.length) },
         { href: P.reals, ic: gIcon.versus, t: REAL_T[code].h1, d: REAL_T[code].tile },
         { href: P.dares, ic: gIcon.focus, t: EXTRA_T[code].dare.h1, d: EXTRA_T[code].dare.tile },
+        { href: P.bingo, ic: uiIcon.spark, t: JUGAR_T[code].bingo.h1, d: JUGAR_T[code].bingo.tile },
         { href: P.quiz, ic: uiIcon.spark, t: L.t.quiz.tile, d: L.t.quiz.tileSub },
-        gItem(gi("navidad")), gItem(gi("coches")), gItem(gi("misiones")), gItem(gi("consejos")), gItem(gi("dinero")), gItem(gi("duracion")), gItem(gi("radio")),
-        ...GUIAS.filter((x) => !["navidad", "coches", "misiones", "consejos", "dinero", "duracion", "radio", "faq", "cronologia", "comparativa", "pc", "errores", "consola", "ediciones"].includes(x.id)).map(gItem),
+        { href: P.clips, ic: tabIcon.community, t: L.t.clips.h1, d: L.t.clips.tileSub(CLIPS.items.length) },
       ]],
       [L.t.ux.groups.status, [
         { href: P.patches, ic: findIcon.update, t: L.t.patch.h1, d: L.t.patch.level[PATCHES.status.level] || L.t.patch.tileSub },
         gItem(gi("errores")), gItem(gi("pc")), gItem(gi("consola")), gItem(gi("ediciones")),
+        { href: P.download, ic: gIcon.clock, t: JUGAR_T[code].dl.h1, d: JUGAR_T[code].dl.tile },
         { href: P.prices, ic: gIcon.store, t: EXTRA_T[code].price.h1, d: EXTRA_T[code].price.tile(PRICES.items.length) },
         { href: P.reviews, ic: gIcon.trophy, t: L.t.tiles.reviews[0], d: L.t.tiles.reviews[1] },
         ...(LAUNCHED ? [] : [{ href: P.release, ic: gIcon.clock, t: L.t.tiles.release[0], d: L.t.tiles.release[1] }]),
@@ -1700,6 +1760,8 @@ for (const code of ACTIVE) {
     add("page", REAL_T[code].h1, REAL_T[code].lead, P.reals, VEHICLES.updated, `equivalente equivalencia real car lookalike marca brand ${realBrands(code, VEHICLES).brands.map((b) => b.name).join(" ")}`);
     add("page", EXTRA_T[code].price.h1, EXTRA_T[code].price.desc(PRICES.items.length), P.prices, PRICES.updated, `precio price cuánto cuesta how much euros dólares pesos ${PRICES.items.map((c) => c[code]).join(" ")}`);
     add("page", EXTRA_T[code].dare.h1, EXTRA_T[code].dare.desc(DARES.items.length), P.dares, DARES.updated, "retos challenges desafíos aburrido bored qué hacer ideas reto del día daily");
+    add("page", JUGAR_T[code].bingo.h1, JUGAR_T[code].bingo.desc, P.bingo, BINGO.updated, "bingo cartón card directo stream twitch amigos friends");
+    add("page", JUGAR_T[code].dl.h1, JUGAR_T[code].dl.desc(DOWNLOAD.gb), P.download, DOWNLOAD.updated, "descarga download tamaño size gb gigas espacio storage instalar install peso cuánto ocupa mbps");
     for (const t of TROPHIES.items) if (!t.hidden) add("guide", t.name, `${TOOLS_T[code].tiers[t.tier]} · ${t.t[code]}`, `${P.guideItem(GUIAS.find((g) => g.id === "trofeos").slug[code])}#t-${t.id}`, null, `${TOOLS_T[code].trophies}`);
     for (const c of CLIPS.items) add("clip", c.title, `${c.author} · ${PLATFORM[c.platform]} · ${c.note?.[code] || c.note?.es || ""}`, `${P.clips}#clip-${c.id}`, c.date, L.t.clips.cats[c.cat] || "");
     for (const f of FINDS.items) add("find", f.title[code] || f.title.es, f.text[code] || f.text.es, `${P.finds}#${f.id}`, f.date, L.t.finds.cats[f.cat] || "");
@@ -1884,6 +1946,42 @@ for (const code of ACTIVE) {
       })
     );
     sitemap.push(["dares", P.dares, DARES.updated, "weekly", "0.8"]);
+  }
+
+  // Calculadora de descarga y bingo
+  {
+    const day = (d) => fmtDate(L, d, { day: "numeric", month: "long", year: "numeric" });
+    const faqLd = (faq) => ({ "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
+    const appLd = (T, href, desc) => ({ "@context": "https://schema.org", "@type": "WebApplication", name: T.h1, url: abs(href), description: desc, inLanguage: code, applicationCategory: "GameApplication", operatingSystem: "Any", isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" }, publisher });
+    const page = (key, T, desc, lead, faq, app, updated, rel) => {
+      const href = P[key];
+      write(
+        href,
+        layout(L, {
+          title: T.title,
+          description: desc,
+          key,
+          tools: true,
+          active: "guide",
+          jsonLd: [crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, href]]), appLd(T, href, desc), faqLd(faq)],
+          body: `
+  <section class="page-head page-head--guide"><div class="wrap"><p class="eyebrow">${esc(T.eyebrow)}</p><h1>${esc(T.h1)}</h1><p class="lead-text">${esc(lead)}</p></div></section>
+  <div class="wrap layout">
+    <div class="col-main">
+      ${app}
+      <p class="muted small">${esc(L.t.gd.updated(day(updated)))}</p>
+      <section class="block"><div class="block__head"><h2>${esc(L.t.gd.related)}</h2></div><div class="gcards">${rel.map((id) => GUIAS.find((x) => x.id === id)).map((x) => `<a class="gcard" href="${u(P.guideItem(x.slug[code]))}"><span class="gcard__ic" aria-hidden="true">${gIcon[x.icon] || gIcon.book}</span><span class="gcard__txt"><b>${esc(x.h1[code])}</b><small>${esc(x.short[code])}</small></span><span class="gcard__go" aria-hidden="true">→</span></a>`).join("")}</div></section>
+      ${adUnit(L, "bottom")}
+    </div>
+    <aside class="col-side">${sideCards(L)}</aside>
+  </div>`,
+        })
+      );
+      sitemap.push([key, href, updated, "weekly", "0.9"]);
+    };
+    const { dl, bingo } = JUGAR_T[code];
+    page("download", dl, dl.desc(DOWNLOAD.gb), dl.lead(DOWNLOAD.gb), downloadFaq(L, DOWNLOAD), downloadApp({ L, down: DOWNLOAD, esc, date: day, sources: sourcesHtml(L, DOWNLOAD.sources) }), DOWNLOAD.updated, ["consola", "errores", "ajustes", "ediciones", "pc", "consejos"]);
+    page("bingo", bingo, bingo.desc, bingo.lead, bingo.faq, bingoApp({ L, bingo: BINGO, esc, I, icons: { spark: uiIcon.spark, share: tabIcon.share }, url: abs(P.bingo) }), BINGO.updated, ["actividades", "policia", "caza", "viajes", "radio", "coleccionables"]);
   }
 
   // Test: ¿cuánto sabes de GTA 6?

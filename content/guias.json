@@ -360,7 +360,7 @@
         "en": "GTA 6 beginner tips: 10 things worth knowing"
       },
       "desc": {
-        "es": "Los mejores consejos para tus primeras horas en GTA 6: dónde guardar el dinero, cómo escapar de la policía, guardados, gimnasio y modo concentración. Sin spoilers.",
+        "es": "Consejos para tus primeras horas en GTA 6: dónde guardar el dinero, cómo escapar de la policía, guardar, gimnasio y concentración. Sin spoilers.",
         "en": "The best tips for your first hours in GTA 6: where to keep your money, how to lose the police, saving, the gym and Focus mode. No spoilers."
       },
       "h1": {
@@ -507,30 +507,30 @@
             "es": [
               "Los consejos de arriba sirven para toda la partida. Si acabas de empezar, este es el orden en que te recomendamos aplicarlos.",
               "## Primera sesión: hábitos que te ahorran disgustos",
-              "Acostúmbrate desde el principio a guardar a mano antes de cada misión importante: según las guías no se pueden repetir misiones ya jugadas, y tras el lanzamiento hubo cierres que hicieron perder progreso. Y no vayas con mucho dinero encima, porque si te matan puedes perder una parte.",
+              "Acostúmbrate desde el principio a [[guardar a mano|g:guardar]] antes de cada misión importante: según las guías no se pueden repetir misiones ya jugadas, y tras el lanzamiento hubo cierres que hicieron perder progreso. Y no vayas con mucho dinero encima, porque si te matan puedes perder una parte.",
               "## Primeros días: invierte en tu personaje",
-              "Dedica un rato al gimnasio cuando puedas. Más fuerza significa más vida y más cardio, más aguante, y se nota en cada persecución y tiroteo. Practica también el modo concentración fuera de las misiones para entender qué te deja ver.",
+              "Dedica un rato al [[gimnasio|g:gimnasio]] cuando puedas. Más fuerza significa más vida y más cardio, más aguante, y se nota en cada persecución y tiroteo. Practica también el modo concentración fuera de las misiones para entender qué te deja ver.",
               "## Cuando la policía te persiga",
-              "Antes de liarte a tiros, prueba a perderla: cambia de coche, cámbiate de ropa y aléjate de la zona. Sale más barato y es más rápido. Y fíjate en si el coche que robas lleva localizador.",
+              "Antes de liarte a tiros, prueba a perderla: cambia de coche, [[cámbiate de ropa y aléjate de la zona|g:policia]]. Sale más barato y es más rápido. Y fíjate en si el coche que robas lleva localizador.",
               "## Lo que puede esperar",
               "Los trucos, el 100 % y los coleccionables más escondidos pueden esperar al final. Disfruta primero de la historia y del mapa: muchas cosas se desbloquean solas avanzando.",
               "## Errores típicos de quien empieza",
-              "Cruzar el mapa con el depósito casi vacío, ir a una misión grande con el coche dañado, olvidar guardar después de una sesión larga y activar trucos sin saber que bloquean trofeos y guardado mientras están activos.",
+              "Cruzar el mapa con [[el depósito casi vacío|g:talleres]], ir a una misión grande con el coche dañado, olvidar guardar después de una sesión larga y activar trucos sin saber que bloquean trofeos y guardado mientras están activos.",
               "## Antes de cada sesión: actualiza y guarda",
               "Rockstar sigue publicando parches. La actualización 01.003.001, del 8 de diciembre, arregló según sus notas el autoguardado y varios bloqueos de misiones, así que conviene tener el juego al día antes de jugar. Aun así, el autoguardado solo salta en ciertos momentos: guarda a mano al terminar cada sesión y antes de apagar la consola. Si una misión no avanza, mira primero en Parches y problemas si es un fallo conocido antes de repetirla una y otra vez."
             ],
             "en": [
               "The tips above apply to the whole game. If you're just starting, this is the order we recommend putting them into practice.",
               "## First session: habits that save you trouble",
-              "Get used to saving manually before every major mission from the start: according to the guides you can't replay missions you've already done, and after launch there were crashes that lost progress. And don't carry lots of cash, because if you die you can lose part of it.",
+              "Get used to [[saving manually|g:guardar]] before every major mission from the start: according to the guides you can't replay missions you've already done, and after launch there were crashes that lost progress. And don't carry lots of cash, because if you die you can lose part of it.",
               "## First days: invest in your character",
-              "Spend some time at the gym when you can. More strength means more health and more cardio means more stamina, which you'll feel in every chase and shootout. Also practise Focus mode outside missions to learn what it shows you.",
+              "Spend some time at [[the gym|g:gimnasio]] when you can. More strength means more health and more cardio means more stamina, which you'll feel in every chase and shootout. Also practise Focus mode outside missions to learn what it shows you.",
               "## When the police are after you",
-              "Before you start shooting, try to lose them: switch cars, change clothes and leave the area. It's cheaper and faster. And check whether the car you steal has a tracker.",
+              "Before you start shooting, try to lose them: switch cars, [[change clothes and leave the area|g:policia]]. It's cheaper and faster. And check whether the car you steal has a tracker.",
               "## What can wait",
               "Cheats, 100% and the most hidden collectibles can wait until the end. Enjoy the story and the map first: lots of things unlock on their own as you progress.",
               "## Common beginner mistakes",
-              "Crossing the map with an almost empty tank, heading into a big mission with a damaged car, forgetting to save after a long session and turning on cheats without knowing they block trophies and saving while active.",
+              "Crossing the map with [[an almost empty tank|g:talleres]], heading into a big mission with a damaged car, forgetting to save after a long session and turning on cheats without knowing they block trophies and saving while active.",
               "## Before each session: update and save",
               "Rockstar is still releasing patches. Update 01.003.001, from December 8, fixed autosave and several mission blockers according to its notes, so it's worth having the game up to date before you play. Even so, autosave only kicks in at certain points: save manually at the end of every session and before turning off your console. If a mission won't progress, check Patches and issues to see whether it's a known bug before retrying it over and over."
             ]
@@ -766,7 +766,7 @@
               "## Al principio: poco riesgo y repetible",
               "Vende coches robados sin localizador y deja los atracos a tiendas para cuando necesites algo de dinero rápido. Pagan poco, pero no requieren preparación.",
               "## A mitad de la historia: planifica",
-              "Las joyerías son el primer gran salto. Antes de entrar, piensa la huida: dónde vas a cambiar de coche y de ropa para perder a la policía. Guarda a mano antes de empezar.",
+              "Las joyerías son el primer gran salto. Antes de entrar, piensa la huida: dónde vas a cambiar de coche y de ropa para [[perder a la policía|g:policia]]. Guarda a mano antes de empezar.",
               "## Más adelante: los golpes grandes",
               "Las cámaras acorazadas de los bancos son lo que más paga, según la mayoría de guías. Se desbloquean tarde, así que no te agobies si al principio vas justo de dinero.",
               "## Protege lo que ganas",
@@ -779,7 +779,7 @@
               "## Early on: low risk and repeatable",
               "Sell stolen cars without trackers and save store robberies for when you need some quick cash. They pay little, but need no preparation.",
               "## Mid-story: plan ahead",
-              "Jewelry stores are the first big jump. Before going in, plan your escape: where you'll switch cars and clothes to lose the police. Save manually before you start.",
+              "Jewelry stores are the first big jump. Before going in, plan your escape: where you'll switch cars and clothes to [[lose the police|g:policia]]. Save manually before you start.",
               "## Later: the big scores",
               "Bank vaults pay the most, according to most guides. They unlock late, so don't worry if money is tight at first.",
               "## Protect what you earn",
@@ -1054,8 +1054,8 @@
         "en": "How long is GTA 6? Story length and time to 100%"
       },
       "desc": {
-        "es": "Cuánto se tarda en terminar GTA 6: unas 50 horas la historia, unas 80 con misiones secundarias y cerca de 200 para el 100 %. Comparado con GTA V y Red Dead Redemption 2.",
-        "en": "How long it takes to beat GTA 6: about 50 hours for the story, around 80 with side content and close to 200 for 100%. Compared with GTA V and Red Dead Redemption 2."
+        "es": "Cuánto dura GTA 6: unas 50 horas la historia, unas 80 con secundarias y cerca de 200 para el 100 %. Comparado con GTA V y Red Dead Redemption 2.",
+        "en": "How long GTA 6 takes: about 50 hours for the story, around 80 with side content and close to 200 for 100%. Compared with GTA V and Red Dead 2."
       },
       "h1": {
         "es": "¿Cuánto dura GTA 6?",
@@ -1292,8 +1292,8 @@
         "en": "GTA 6 Online: release date and what we know about multiplayer"
       },
       "desc": {
-        "es": "¿Cuándo sale el modo online de GTA 6? Lo que ha confirmado Rockstar, lo que no y las fechas que circulan, separando hechos de rumores. Se actualiza cuando hay noticias.",
-        "en": "When is GTA 6's online mode coming? What Rockstar has confirmed, what it hasn't and the dates going around, separating facts from rumors. Updated as news breaks."
+        "es": "¿Cuándo sale el modo online de GTA 6? Lo que ha confirmado Rockstar, lo que no y las fechas que circulan, separando los hechos de los rumores.",
+        "en": "When is GTA 6's online mode coming? What Rockstar has confirmed, what it hasn't and the dates going around, separating facts from rumors."
       },
       "h1": {
         "es": "GTA 6 Online: cuándo sale",
@@ -1801,7 +1801,7 @@
               "## No hace falta todo",
               "Para el 100 % cuentan 15 de las 18 colecciones de cartas, según las guías. Si te atascas con las últimas, no te obsesiones: puedes dejar tres sin completar.",
               "## Apunta lo que llevas",
-              "El juego te da algunos contadores, pero es fácil perder la cuenta entre sesiones. En «Mi 100 %» puedes anotar cuántas cartas, escaneos y colecciones llevas; se guarda en tu móvil u ordenador, sin cuentas.",
+              "El juego te da algunos contadores, pero es fácil perder la cuenta entre sesiones. En [[Mi 100 %|progress]] puedes anotar cuántas cartas, escaneos y colecciones llevas; se guarda en tu móvil u ordenador, sin cuentas.",
               "## Los parches pueden mover cosas",
               "Las ubicaciones que publican las guías pueden cambiar con actualizaciones. Si algo no está donde debería, mira la fecha de la guía que sigues y si ha salido un parche después."
             ],
@@ -1812,7 +1812,7 @@
               "## You don't need everything",
               "Only 15 of the 18 card sets count for 100%, according to the guides. If you're stuck on the last ones, don't obsess: you can leave three incomplete.",
               "## Keep track",
-              "The game gives you some counters, but it's easy to lose track between sessions. In \"My 100%\" you can note how many cards, scans and sets you have; it's saved on your phone or computer, no account needed.",
+              "The game gives you some counters, but it's easy to lose track between sessions. In [[My 100%|progress]] you can note how many cards, scans and sets you have; it's saved on your phone or computer, no account needed.",
               "## Patches can move things",
               "Locations published by guides can change with updates. If something isn't where it should be, check the date of the guide you're following and whether a patch came out after it."
             ]
@@ -2319,8 +2319,8 @@
         "en": "GTA 6 vs GTA 5: every difference (map, leads, price and sales)"
       },
       "desc": {
-        "es": "Comparamos GTA 6 y GTA 5 punto por punto: escenario, protagonistas, plataformas, precio, duración, online, notas y ventas. Y qué cambia al jugar si vienes de GTA V.",
-        "en": "We compare GTA 6 and GTA 5 point by point: setting, protagonists, platforms, price, length, online, scores and sales. Plus what changes in play if you're coming from GTA V."
+        "es": "GTA 6 y GTA 5 punto por punto: mapa, protagonistas, plataformas, precio, duración, online, notas y ventas. Y qué cambia si vienes de GTA V.",
+        "en": "GTA 6 and GTA 5 point by point: map, protagonists, platforms, price, length, online, scores and sales. Plus what changes if you're coming from GTA V."
       },
       "h1": {
         "es": "GTA 6 vs GTA 5: las diferencias",
@@ -3382,7 +3382,7 @@
           },
           "body": {
             "es": [
-              "No hace falta jugar con una lista delante. Con dos costumbres evitas casi todos los disgustos: guardar a mano y no dejar para luego los encargos con límite de tiempo.",
+              "No hace falta jugar con una lista delante. Con dos costumbres evitas casi todos los disgustos: [[guardar a mano|g:guardar]] y no dejar para luego los encargos con límite de tiempo.",
               "## Guarda antes de cada misión grande",
               "El juego no deja repetir misiones ya terminadas. Ten al menos dos partidas guardadas a mano y alterna entre ellas: si algo se te escapa, puedes volver atrás.",
               "## Las armas especiales",
@@ -3391,7 +3391,7 @@
               "Al terminar vuelves al mundo abierto para acabar lo pendiente. Los coleccionables, las carreras y casi todos los personajes secundarios siguen ahí, así que el 100 % puede esperar."
             ],
             "en": [
-              "You don't need to play with a checklist in front of you. Two habits avoid almost every regret: save manually and don't put off time-limited jobs.",
+              "You don't need to play with a checklist in front of you. Two habits avoid almost every regret: [[save manually|g:guardar]] and don't put off time-limited jobs.",
               "## Save before every big mission",
               "The game doesn't let you replay finished missions. Keep at least two manual saves and alternate between them: if you miss something, you can go back.",
               "## Special weapons",
@@ -3476,7 +3476,7 @@
         "en": "GTA 6 on PC: release date and what we really know"
       },
       "desc": {
-        "es": "¿Cuándo sale GTA 6 en PC? Lo que han dicho Take-Two y Rockstar, el rumor de principios de 2027, cuánto tardaron los juegos anteriores y qué pasa con los requisitos.",
+        "es": "¿Cuándo sale GTA 6 en PC? Lo que han dicho Take-Two y Rockstar, el rumor de principios de 2027 y cuánto tardaron en llegar los juegos anteriores.",
         "en": "When is GTA 6 coming to PC? What Take-Two and Rockstar have said, the early 2027 rumor, how long earlier games took and what about system requirements."
       },
       "h1": {
@@ -4822,7 +4822,7 @@
               "## Si tienes una Series S",
               "Se puede jugar y tiene todo el contenido. Si notas la imagen borrosa o las bajadas, quita la sacudida de la cámara y baja su balanceo: ayuda más que cualquier otro ajuste.",
               "## Si vas a comprar una ahora",
-              "Entre PS5 y Series X, elige por el mando, los amigos y los juegos que ya tengas. La diferencia en GTA 6 es pequeña. En las dos necesitas unos 212 GB libres, así que cuenta con ese espacio.",
+              "Entre PS5 y Series X, elige por el mando, los amigos y los juegos que ya tengas. La diferencia en GTA 6 es pequeña. En las dos necesitas [[unos 212 GB libres|download]], así que cuenta con ese espacio.",
               "## De dónde salen los datos",
               "Las cifras son de las pruebas de Digital Foundry con la versión de lanzamiento, contadas por los medios que enlazamos. Los parches posteriores pueden haberlas movido un poco."
             ],
@@ -4832,7 +4832,7 @@
               "## If you have a Series S",
               "It's playable and has all the content. If the blurry image or the drops bother you, turn off camera shake and lower camera bob: it helps more than any other setting.",
               "## If you're buying one now",
-              "Between PS5 and Series X, choose based on the controller, your friends and the games you already own. The difference in GTA 6 is small. You need about 212 GB free on either one, so plan for that space.",
+              "Between PS5 and Series X, choose based on the controller, your friends and the games you already own. The difference in GTA 6 is small. You need [[about 212 GB free|download]] on either one, so plan for that space.",
               "## Where the data comes from",
               "The figures come from Digital Foundry's tests of the launch version, as reported by the outlets we link. Later patches may have shifted them slightly."
             ]
@@ -4889,6 +4889,2738 @@
         {
           "name": "The GTA 6 Map",
           "url": "https://thegta6map.com/articles/gta-6-digital-foundry-ps5-pro-performance"
+        }
+      ]
+    },
+    {
+      "id": "policia",
+      "icon": "police",
+      "updated": "2026-12-24",
+      "slug": {
+        "es": "policia-gta-6-perder-estrellas",
+        "en": "gta-6-wanted-level-lose-police"
+      },
+      "short": {
+        "es": "Estrellas, zona roja y cómo despistarla",
+        "en": "Stars, Heat and how to shake them"
+      },
+      "title": {
+        "es": "Policía en GTA 6: cómo perder las estrellas de búsqueda",
+        "en": "GTA 6 wanted level: how to lose the police and clear Heat"
+      },
+      "desc": {
+        "es": "Qué significa cada color de las estrellas en GTA 6, qué es la zona roja, qué recuerda la policía de ti y los pasos para perderla. Incluye las 6 estrellas.",
+        "en": "What each star color means in GTA 6, how Heat works, what the police remember about you and the steps to lose them. Includes the 6-star level."
+      },
+      "h1": {
+        "es": "Cómo perder a la policía en GTA 6",
+        "en": "How to lose the police in GTA 6"
+      },
+      "published": "2026-12-24",
+      "lead": {
+        "es": "Salir de su vista ya no basta. La policía recuerda tu ropa, tu coche y hasta con quién ibas.",
+        "en": "Breaking line of sight is no longer enough. Police remember your clothes, your car and even who you were with."
+      },
+      "quick": {
+        "es": "Rompe la línea de visión, sal de la zona marcada en el mapa y cambia lo que la policía sabe de ti: ropa, aspecto y coche. Los iconos rojos bajo las estrellas te dicen qué tienes que cambiar. Hasta 5 estrellas se puede escapar. Con 6, según las guías, no.",
+        "en": "Break line of sight, leave the area marked on the map and change what the police know about you: outfit, looks and car. The red icons under the stars tell you what to change. You can escape up to 5 stars. At 6, according to guides, you can't."
+      },
+      "sections": [
+        {
+          "type": "table",
+          "title": {
+            "es": "Qué significa cada estrella",
+            "en": "What each star means"
+          },
+          "head": {
+            "es": [
+              "Cómo se ve",
+              "Qué pasa",
+              "Qué hacer"
+            ],
+            "en": [
+              "How it looks",
+              "What's happening",
+              "What to do"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "es": "Gris fija",
+                "en": "Solid gray"
+              },
+              {
+                "es": "Alguien ha avisado y la policía va de camino. Aún no sabe que has sido tú.",
+                "en": "Someone reported it and police are on the way. They don't know it was you yet."
+              },
+              {
+                "es": "Vete ya, sin correr delante de nadie.",
+                "en": "Leave now, without rushing past anyone."
+              }
+            ],
+            [
+              {
+                "es": "Contorno blanco",
+                "en": "White outline"
+              },
+              {
+                "es": "Buscan a un sospechoso sin identificar.",
+                "en": "They're looking for an unknown suspect."
+              },
+              {
+                "es": "Pasa desapercibido y aléjate.",
+                "en": "Keep a low profile and move away."
+              }
+            ],
+            [
+              {
+                "es": "Blanca fija",
+                "en": "Solid white"
+              },
+              {
+                "es": "Te han identificado y te persiguen.",
+                "en": "They've identified you and are in pursuit."
+              },
+              {
+                "es": "Rompe la línea de visión.",
+                "en": "Break line of sight."
+              }
+            ],
+            [
+              {
+                "es": "Gris parpadeando",
+                "en": "Flashing gray"
+              },
+              {
+                "es": "Te han perdido de vista, pero siguen buscando.",
+                "en": "They've lost sight of you but keep searching."
+              },
+              {
+                "es": "Sigue escondido o sal de la zona.",
+                "en": "Stay hidden or leave the area."
+              }
+            ],
+            [
+              {
+                "es": "Roja fija",
+                "en": "Solid red"
+              },
+              {
+                "es": "Estás en una zona donde te recuerdan.",
+                "en": "You're in an area where they remember you."
+              },
+              {
+                "es": "Sal de allí o cambia lo que marcan los iconos.",
+                "en": "Get out or change what the icons show."
+              }
+            ],
+            [
+              {
+                "es": "Contorno rojo",
+                "en": "Red outline"
+              },
+              {
+                "es": "Estás en la zona, pero no reconocen tu aspecto actual.",
+                "en": "You're in the area, but they don't recognize your current look."
+              },
+              {
+                "es": "No llames la atención.",
+                "en": "Don't draw attention."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Los iconos rojos y cómo quitarlos",
+            "en": "The red icons and how to clear them"
+          },
+          "items": [
+            {
+              "ic": "stealth",
+              "t": {
+                "es": "Cara: conocen tu aspecto",
+                "en": "Face: they know your looks"
+              },
+              "d": {
+                "es": "Ponte o quítate gorra, gafas o mascarilla. Un cambio de peinado también sirve. La mascarilla funciona mejor si la llevas antes y te la quitas al desaparecer.",
+                "en": "Put on or take off a hat, sunglasses or mask. A new hairstyle works too. A mask works best if you wear it beforehand and remove it once out of sight."
+              }
+            },
+            {
+              "ic": "store",
+              "t": {
+                "es": "Percha: conocen tu ropa",
+                "en": "Hanger: they know your outfit"
+              },
+              "d": {
+                "es": "Cámbiate en una tienda o lleva un conjunto de repuesto en el maletero de tu coche personal. Hazlo donde no te vean: si te cambias delante de ellos no sirve.",
+                "en": "Change at a clothing store or keep a spare outfit in the trunk of your personal vehicle. Do it out of view: changing in front of them does nothing."
+              }
+            },
+            {
+              "ic": "car",
+              "t": {
+                "es": "Coche: buscan tu vehículo",
+                "en": "Car: they're looking for your vehicle"
+              },
+              "d": {
+                "es": "Píntalo en un Pay 'n' Spray o cambia de coche sin que te vean. Tener otro aparcado cerca antes de empezar es lo más rápido.",
+                "en": "Respray it at a Pay 'n' Spray or switch cars unseen. Having another one parked nearby before you start is the fastest option."
+              }
+            },
+            {
+              "ic": "focus",
+              "t": {
+                "es": "Arma: la llevas a la vista",
+                "en": "Gun: it's in plain view"
+              },
+              "d": {
+                "es": "Guárdala. Las armas largas se siguen viendo aunque las enfundes, así que déjalas en el maletero.",
+                "en": "Put it away. Long guns stay visible even when holstered, so leave them in the trunk."
+              }
+            },
+            {
+              "ic": "gym",
+              "t": {
+                "es": "Dos caras: reconocen a tu pareja",
+                "en": "Two faces: they recognize your partner"
+              },
+              "d": {
+                "es": "Separa a Jason y Lucia. Cada uno por su lado llama menos la atención, y uno puede distraer mientras el otro se va.",
+                "en": "Split up Jason and Lucia. They draw less attention apart, and one can distract while the other leaves."
+              }
+            },
+            {
+              "ic": "save",
+              "t": {
+                "es": "Cámara: te han grabado",
+                "en": "Camera: you were recorded"
+              },
+              "d": {
+                "es": "Si el equipo está en el local, se puede destruir la grabación. Si el icono es una nube, está en internet y no se puede borrar: toca esperar o marcharse.",
+                "en": "If the equipment is on site, the footage can be destroyed. If the icon is a cloud, it's stored online and can't be erased: wait it out or leave."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Cómo escapar, paso a paso",
+            "en": "How to escape, step by step"
+          },
+          "body": {
+            "es": [
+              "## 1. Vete antes de que lleguen",
+              "En GTA 6 la policía no aparece por arte de magia: alguien tiene que avisar. Un testigo, una alarma o el localizador de un coche robado. Los segundos entre el aviso y la llegada son tu mejor ventaja.",
+              "## 2. Rompe la línea de visión",
+              "Los giros cerrados y los callejones funcionan mejor que una autopista recta. También puedes bajarte del coche y seguir a pie. En el campo, los árboles y los arbustos te ocultan. Dentro de un coche aparcado, mantén pulsado círculo (B en Xbox) para agacharte.",
+              "## 3. Mira el mapa, no los coches",
+              "A diferencia de GTA V, los agentes no salen en el minimapa. Usa la concentración (L3 y R3 a la vez) para localizarlos. El mapa se pone rojo mientras te ven y deja de estarlo cuando te pierden.",
+              "## 4. Cambia y espera",
+              "Cuando desaparecen las estrellas, la zona del delito sigue en rojo un tiempo. Con 1 o 2 estrellas son unos minutos. Con más, puede durar hasta un día del juego. Si te ven allí, recuperas el nivel de búsqueda que tenías.",
+              "## Y antes de empezar, guarda el dinero",
+              "Si te detienen o te matan pierdes todo el efectivo que lleves encima. Pásate por un cajero antes. Lo contamos en [[la guía de dinero|g:dinero]]."
+            ],
+            "en": [
+              "## 1. Leave before they arrive",
+              "In GTA 6 police don't appear out of thin air: someone has to report you. A witness, an alarm or a stolen car's tracker. The seconds between the report and their arrival are your best advantage.",
+              "## 2. Break line of sight",
+              "Tight turns and alleys work better than a straight freeway. You can also ditch the car and continue on foot. In the countryside, trees and bushes hide you. Inside a parked car, hold Circle (B on Xbox) to duck.",
+              "## 3. Watch the map, not the cars",
+              "Unlike GTA V, officers don't show on the minimap. Use Focus (L3 and R3 together) to spot them. The map turns red while they can see you and clears when they lose you.",
+              "## 4. Change and wait",
+              "Once the stars disappear, the crime area stays red for a while. At 1 or 2 stars it's a few minutes. Higher up, it can last as long as one in-game day. If they spot you there, your previous wanted level comes back.",
+              "## And before you start, bank your cash",
+              "If you're arrested or killed you lose all the cash you're carrying. Stop at an ATM first. We explain it in [[the money guide|g:dinero]]."
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Las 6 estrellas y otros errores comunes",
+            "en": "Six stars and other common mistakes"
+          },
+          "body": {
+            "es": [
+              "Con 6 estrellas la zona de búsqueda cubre todo el mapa. Cambiarte de ropa o de coche ya no ayuda. Las guías coinciden en que solo termina cuando te detienen, te matan o cargas una partida guardada. Se llega sobre todo entrando en zonas de alta seguridad, como el aeropuerto o la base aérea.",
+              "Plantar cara a la policía lo empeora: suben las estrellas y también tu perfil criminal. Con los dos perfiles más violentos disparan nada más verte, y con el peor ni siquiera puedes rendirte.",
+              "Rendirse no sale más barato: pierdes el efectivo igual. Las armas que sean tuyas se recuperan en una taquilla de Ammu-Nation o en el maletero de tu coche personal.",
+              "Tampoco hay un truco para bajar las estrellas. El que existe las sube. Míralo en [[la lista de trucos|cheats]]."
+            ],
+            "en": [
+              "At 6 stars the search area covers the whole map. Changing clothes or cars no longer helps. Guides agree it only ends when you're arrested, killed or load a save. You mostly get there by entering high-security areas such as the airport or the air base.",
+              "Fighting the police makes it worse: your stars go up, and so does your criminal profile. With the two most violent profiles they shoot on sight, and with the worst one you can't even surrender.",
+              "Surrendering isn't cheaper: you lose your cash just the same. Weapons you own can be recovered from an Ammu-Nation locker or your personal vehicle's trunk.",
+              "There's no cheat to lower the stars either. The one that exists raises them. See it in [[the cheats list|cheats]]."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Cuántas estrellas hay en GTA 6?",
+            "Seis, una más que en GTA V. Hasta cinco se puede escapar. Con seis, según las guías, solo termina si te detienen, te matan o cargas una partida."
+          ],
+          [
+            "¿Por qué las estrellas se ponen rojas?",
+            "Porque estás en una zona donde la policía te recuerda. Si te reconocen, vuelves a tener el nivel de búsqueda de antes. Sal de la zona o cambia lo que marcan los iconos."
+          ],
+          [
+            "¿Hay algún truco para quitar la policía?",
+            "No. En la lista oficial hay uno que sube el nivel de búsqueda, pero ninguno que lo baje."
+          ],
+          [
+            "¿Qué pierdo si me detienen?",
+            "El efectivo que lleves, una pequeña comisión de tu cuenta, las armas que no sean tuyas y, casi siempre, las bolsas con botín."
+          ],
+          [
+            "¿Salen los policías en el minimapa?",
+            "No. Usa la concentración para localizarlos."
+          ]
+        ],
+        "en": [
+          [
+            "How many wanted stars are in GTA 6?",
+            "Six, one more than GTA V. You can escape up to five. At six, according to guides, it only ends if you're arrested, killed or load a save."
+          ],
+          [
+            "Why do my stars turn red?",
+            "Because you're in an area where the police remember you. If they recognize you, your previous wanted level returns. Leave the area or change what the icons show."
+          ],
+          [
+            "Is there a cheat to remove the police?",
+            "No. There's one that raises your wanted level, but none that lowers it."
+          ],
+          [
+            "What do I lose if I get busted?",
+            "The cash you're carrying, a small fee from your account, weapons you don't own and, almost always, any loot bags."
+          ],
+          [
+            "Do cops show on the minimap?",
+            "No. Use Focus to spot them."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/guides/gta-6-wanted-level-and-heat-explained"
+        },
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+        },
+        {
+          "name": "Overgear",
+          "url": "https://overgear.com/guides/gta-6/wanted-level-guide/"
+        }
+      ]
+    },
+    {
+      "id": "garajes",
+      "icon": "store",
+      "updated": "2026-12-24",
+      "slug": {
+        "es": "garajes-casas-gta-6-precios",
+        "en": "gta-6-garages-safehouses-prices"
+      },
+      "short": {
+        "es": "Los 8 que se compran, los gratis y cómo pagar menos",
+        "en": "The 8 you can buy, the free ones and how to pay less"
+      },
+      "title": {
+        "es": "Garajes de GTA 6: precios, dónde están y si se compran casas",
+        "en": "GTA 6 garages: prices, locations and can you buy houses?"
+      },
+      "desc": {
+        "es": "Los 8 garajes que se compran en GTA 6 con su precio y zona, los que salen gratis, cómo conseguir un 20 % de descuento y cómo guardar un coche para siempre.",
+        "en": "The 8 garages you can buy in GTA 6 with price and area, the free ones, how to get 20% off and how to keep a car for good."
+      },
+      "h1": {
+        "es": "Garajes y casas en GTA 6",
+        "en": "Garages and houses in GTA 6"
+      },
+      "published": "2026-12-24",
+      "lead": {
+        "es": "Las casas llegan con la historia y no se venden. Lo que sí puedes comprar son ocho garajes.",
+        "en": "Houses come with the story and aren't for sale. What you can buy is eight garages."
+      },
+      "quick": {
+        "es": "En GTA 6 no se pueden comprar casas, solo garajes. Hay 8 a la venta, de 5.000 a 50.000 $, y cada uno guarda un coche. Se compran desde el móvil a partir del capítulo 2. Si ingresas 100.000 $ en el ahorro familiar de BuckMe, cuestan un 20 % menos.",
+        "en": "You can't buy houses in GTA 6, only garages. There are 8 for sale, from $5,000 to $50,000, and each holds one car. You buy them on your phone from Chapter 2. Deposit $100,000 in BuckMe's Family Savings and they cost 20% less."
+      },
+      "sections": [
+        {
+          "type": "table",
+          "title": {
+            "es": "Los 8 garajes en venta",
+            "en": "The 8 garages for sale"
+          },
+          "num": [
+            2,
+            3
+          ],
+          "head": {
+            "es": [
+              "Garaje",
+              "Zona",
+              "Precio",
+              "Con descuento"
+            ],
+            "en": [
+              "Garage",
+              "Area",
+              "Price",
+              "With discount"
+            ]
+          },
+          "rows": [
+            [
+              "Mitchell Auto Center",
+              {
+                "es": "Condado de Kelly",
+                "en": "Kelly County"
+              },
+              {
+                "es": "5.000 $",
+                "en": "$5,000"
+              },
+              {
+                "es": "4.000 $",
+                "en": "$4,000"
+              }
+            ],
+            [
+              "Persistence Road",
+              {
+                "es": "Belville, condado de Leonard",
+                "en": "Belville, Leonard County"
+              },
+              {
+                "es": "9.500 $",
+                "en": "$9,500"
+              },
+              {
+                "es": "7.600 $",
+                "en": "$7,600"
+              }
+            ],
+            [
+              "7th Avenue",
+              {
+                "es": "Salton, cerca del aeropuerto",
+                "en": "Salton, near the airport"
+              },
+              {
+                "es": "15.000 $",
+                "en": "$15,000"
+              },
+              {
+                "es": "12.000 $",
+                "en": "$12,000"
+              }
+            ],
+            [
+              "Store n' Bolt",
+              "Ambrosia",
+              {
+                "es": "21.000 $",
+                "en": "$21,000"
+              },
+              {
+                "es": "16.800 $",
+                "en": "$16,800"
+              }
+            ],
+            [
+              "Wyatt Motors",
+              "Ambrosia",
+              {
+                "es": "27.000 $",
+                "en": "$27,000"
+              },
+              {
+                "es": "21.600 $",
+                "en": "$21,600"
+              }
+            ],
+            [
+              "Vela Rota Drive",
+              {
+                "es": "Capri, condado de Mariana",
+                "en": "Capri, Mariana County"
+              },
+              {
+                "es": "30.000 $",
+                "en": "$30,000"
+              },
+              {
+                "es": "24.000 $",
+                "en": "$24,000"
+              }
+            ],
+            [
+              "Bonita Court",
+              "Vice Beach",
+              {
+                "es": "42.500 $",
+                "en": "$42,500"
+              },
+              {
+                "es": "34.000 $",
+                "en": "$34,000"
+              }
+            ],
+            [
+              "Atlantic Court",
+              "Ocean Beach, Vice Beach",
+              {
+                "es": "50.000 $",
+                "en": "$50,000"
+              },
+              {
+                "es": "40.000 $",
+                "en": "$40,000"
+              }
+            ]
+          ],
+          "note": {
+            "es": "Los ocho suman 200.000 $, o 160.000 $ con el descuento. Por eso unas guías dan unos precios y otras, otros: el tuyo es el que ves en la aplicación.",
+            "en": "All eight add up to $200,000, or $160,000 with the discount. That's why guides quote different prices: yours is the one shown in the app."
+          }
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Cómo comprar uno y pagar menos",
+            "en": "How to buy one and pay less"
+          },
+          "items": [
+            {
+              "ic": "phone",
+              "t": {
+                "es": "Abre Vice City Real Estate",
+                "en": "Open Vice City Real Estate"
+              },
+              "d": {
+                "es": "La aplicación aparece en el móvil durante el capítulo 2. Desde ella compras cualquiera de los ocho sin ir hasta allí.",
+                "en": "The app appears on your phone during Chapter 2. You can buy any of the eight from it without going there."
+              }
+            },
+            {
+              "ic": "money",
+              "t": {
+                "es": "Consigue el 20 % de descuento",
+                "en": "Get the 20% discount"
+              },
+              "d": {
+                "es": "Llega con el nivel Gold de BuckMe, al ingresar 100.000 $ en el ahorro familiar. Ese dinero no se puede sacar, pero tampoco se pierde. Si piensas comprarlos todos, ahorras 40.000 $.",
+                "en": "It comes with BuckMe's Gold tier, once you've put $100,000 into Family Savings. That money can't be withdrawn, but it can't be lost either. If you plan to buy them all, you save $40,000."
+              }
+            },
+            {
+              "ic": "map",
+              "t": {
+                "es": "Pagas por el sitio",
+                "en": "You're paying for the location"
+              },
+              "d": {
+                "es": "El de 5.000 $ y el de 50.000 $ guardan lo mismo: un coche. Compra primero el que tengas cerca de donde juegas.",
+                "en": "The $5,000 one and the $50,000 one hold the same: one car. Buy first whichever is near where you play."
+              }
+            },
+            {
+              "ic": "trophy",
+              "t": {
+                "es": "Hay trofeo por comprarlos todos",
+                "en": "There's a trophy for buying them all"
+              },
+              "d": {
+                "es": "«Little Boxes» pide los ocho que se venden. Los que regala la historia no cuentan.",
+                "en": "\"Little Boxes\" asks for the eight on sale. The ones the story gives you don't count."
+              },
+              "link": "g:trofeos"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": {
+            "es": "Garajes que no se pagan",
+            "en": "Garages you don't pay for"
+          },
+          "num": [
+            2
+          ],
+          "head": {
+            "es": [
+              "Garaje",
+              "Cuándo",
+              "Plazas"
+            ],
+            "en": [
+              "Garage",
+              "When",
+              "Spaces"
+            ]
+          },
+          "rows": [
+            [
+              "Port Gellhorn Station",
+              {
+                "es": "Capítulo 2",
+                "en": "Chapter 2"
+              },
+              "1"
+            ],
+            [
+              "Thompson Court",
+              {
+                "es": "Capítulo 4",
+                "en": "Chapter 4"
+              },
+              "2"
+            ],
+            [
+              "NE 15th Street",
+              {
+                "es": "Capítulo 5",
+                "en": "Chapter 5"
+              },
+              "2"
+            ],
+            [
+              "Pegassi Residences",
+              {
+                "es": "Capítulo 5",
+                "en": "Chapter 5"
+              },
+              "3"
+            ],
+            [
+              "Paradise Garage",
+              {
+                "es": "Edición Ultimate",
+                "en": "Ultimate Edition"
+              },
+              "1"
+            ],
+            [
+              "Shore Court",
+              {
+                "es": "Contenido de reserva",
+                "en": "Pre-order content"
+              },
+              "1"
+            ],
+            [
+              "Crosstown",
+              {
+                "es": "Suscripción GTA+, desde el capítulo 3",
+                "en": "GTA+ membership, from Chapter 3"
+              },
+              "1"
+            ]
+          ],
+          "note": {
+            "es": "Hay algún garaje más como premio de encargos secundarios. No los desvelamos aquí.",
+            "en": "A few more garages come as side job rewards. We won't spoil them here."
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Cómo guardar un coche para siempre",
+            "en": "How to keep a car for good"
+          },
+          "body": {
+            "es": [
+              "Aparcar un coche robado en tu garaje no lo hace tuyo. Para no perderlo hay que registrarlo.",
+              "## Regístralo primero",
+              "Se hace en el taller de Port Gellhorn que conoces en el capítulo 2 y, más adelante, en cualquier Pay 'n' Spray. Cuanto peor es el coche, menos cuesta. Los que llevan un localizador avanzado no se pueden registrar tal cual.",
+              "## Qué ganas",
+              "Un coche registrado vuelve a su garaje aunque lo destroces o lo pierdas de vista. También puedes pedirlo desde la aplicación Scooter Bros y te lo llevan a donde estés.",
+              "## Cuántos caben",
+              "Con los garajes del juego base se pueden tener unos 18 vehículos, según las guías. No hace falta comprar nada para empezar: el primero llega gratis con la historia.",
+              "Si buscas qué merece una plaza, mira [[los coches más rápidos|g:coches]] o [[qué coche real es cada uno|reals]]."
+            ],
+            "en": [
+              "Parking a stolen car in your garage doesn't make it yours. To keep it, you have to register it.",
+              "## Register it first",
+              "You do it at the Port Gellhorn shop you visit in Chapter 2 and, later, at any Pay 'n' Spray. The worse the car, the less it costs. Cars with an advanced tracker can't be registered as they are.",
+              "## What you get",
+              "A registered car returns to its garage even if you wreck it or lose sight of it. You can also request it through the Scooter Bros app and have it delivered to you.",
+              "## How many fit",
+              "With the base game's garages you can own around 18 vehicles, according to guides. You don't need to buy anything to begin with: the first one comes free with the story.",
+              "Wondering what deserves a space? See [[the fastest cars|g:coches]] or [[which real car each one is|reals]]."
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Dónde vives en cada capítulo",
+            "en": "Where you live in each chapter"
+          },
+          "body": {
+            "es": [
+              "Las casas cambian con la historia y sirven para dormir, cambiarte y pasar el tiempo. No dan plazas de garaje.",
+              "Empiezas en casa de Jason, en Key Lento. Después pasas por un motel en Port Gellhorn, un piso en Bayside y una habitación en Ocean Beach. La del último capítulo no la contamos para no estropearte nada.",
+              "Tampoco hay negocios que den dinero solos, como en GTA Online. Para ganar dinero, mira [[los mejores métodos|g:dinero]]."
+            ],
+            "en": [
+              "Homes change with the story and are for sleeping, changing clothes and passing time. They don't come with garage spaces.",
+              "You start at Jason's place in Key Lento. Then come a motel in Port Gellhorn, an apartment in Bayside and a room in Ocean Beach. We're leaving out the last chapter's so we don't spoil anything.",
+              "There are no businesses that earn money on their own either, like in GTA Online. To make money, see [[the best methods|g:dinero]]."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Se pueden comprar casas en GTA 6?",
+            "No. Las casas se desbloquean con la historia. Lo único que se compra son garajes."
+          ],
+          [
+            "¿Cuál es el garaje más barato de GTA 6?",
+            "Mitchell Auto Center, en el condado de Kelly: 5.000 $, o 4.000 $ con el descuento de BuckMe Gold."
+          ],
+          [
+            "¿Cuántos coches caben en cada garaje?",
+            "Uno en cada garaje que compras. Algunos de los que regala la historia tienen dos o tres plazas."
+          ],
+          [
+            "¿Pierdo un coche si lo dejo en la calle?",
+            "Si no está registrado, puedes perderlo. Si lo está, reaparece en su garaje."
+          ]
+        ],
+        "en": [
+          [
+            "Can you buy houses in GTA 6?",
+            "No. Homes unlock with the story. Garages are the only property you can buy."
+          ],
+          [
+            "What's the cheapest garage in GTA 6?",
+            "Mitchell Auto Center, in Kelly County: $5,000, or $4,000 with the BuckMe Gold discount."
+          ],
+          [
+            "How many cars fit in each garage?",
+            "One in each garage you buy. Some of the ones the story gives you have two or three spaces."
+          ],
+          [
+            "Will I lose a car if I leave it on the street?",
+            "If it isn't registered, you can. If it is, it reappears in its garage."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "Red Bull",
+          "url": "https://www.redbull.com/us-en/gta-6-garages"
+        },
+        {
+          "name": "GTA Culture",
+          "url": "https://gtaculture.com/guides/gta-6-safehouses-properties"
+        },
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-safehouses-properties"
+        },
+        {
+          "name": "GTABites",
+          "url": "https://www.gtabites.com/properties"
+        },
+        {
+          "name": "T-Minus Countdown",
+          "url": "https://www.t-minuscountdown.com/how-to-buy-garages-in-gta-6/"
+        }
+      ]
+    },
+    {
+      "id": "guardar",
+      "icon": "save",
+      "updated": "2026-12-24",
+      "slug": {
+        "es": "como-guardar-partida-gta-6",
+        "en": "how-to-save-gta-6"
+      },
+      "short": {
+        "es": "A mano, autoguardado y por qué sale en gris",
+        "en": "Manual, autosave and why it's grayed out"
+      },
+      "title": {
+        "es": "Cómo guardar la partida en GTA 6 y no perder progreso",
+        "en": "How to save in GTA 6: manual saves, autosave and slots"
+      },
+      "desc": {
+        "es": "Cómo guardar a mano en GTA 6, cuántas ranuras hay, cuándo salta el autoguardado, por qué la opción sale en gris y la rutina para no perder horas de juego.",
+        "en": "How to save manually in GTA 6, how many slots there are, when autosave kicks in, why the option is grayed out and a routine to avoid losing hours."
+      },
+      "h1": {
+        "es": "Cómo guardar la partida en GTA 6",
+        "en": "How to save your game in GTA 6"
+      },
+      "published": "2026-12-24",
+      "lead": {
+        "es": "No hace falta volver a casa ni dormir. Pero el autoguardado solo tiene una ranura, y no siempre salta cuando crees.",
+        "en": "You don't need to go home or sleep. But autosave has a single slot, and it doesn't always trigger when you think."
+      },
+      "quick": {
+        "es": "Pulsa pausa, entra en «Juego», elige «Guardar partida» y escoge una de las 15 ranuras. Puedes hacerlo casi en cualquier sitio, pero no en mitad de una misión, con la policía detrás ni con un truco activo. El autoguardado tiene una sola ranura, que se sobrescribe.",
+        "en": "Pause, open Game, choose Save Game and pick one of the 15 slots. You can do it almost anywhere, but not mid-mission, while wanted or with a cheat active. Autosave has a single slot that gets overwritten."
+      },
+      "sections": [
+        {
+          "type": "tips",
+          "title": {
+            "es": "Por qué no te deja guardar",
+            "en": "Why it won't let you save"
+          },
+          "items": [
+            {
+              "ic": "map",
+              "t": {
+                "es": "Estás en una misión",
+                "en": "You're on a mission"
+              },
+              "d": {
+                "es": "La opción sale en gris hasta que la terminas. Guarda antes de empezarla.",
+                "en": "The option is grayed out until you finish. Save before starting it."
+              }
+            },
+            {
+              "ic": "police",
+              "t": {
+                "es": "Te busca la policía",
+                "en": "The police are after you"
+              },
+              "d": {
+                "es": "Piérdela primero. Tampoco se puede en mitad de una pelea.",
+                "en": "Lose them first. You can't save mid-fight either."
+              }
+            },
+            {
+              "ic": "cheat",
+              "t": {
+                "es": "Tienes un truco activo",
+                "en": "You have a cheat on"
+              },
+              "d": {
+                "es": "Los trucos bloquean el guardado y los trofeos. Para volver a guardar hay que cargar una partida anterior, así que guarda antes de probarlos.",
+                "en": "Cheats block saving and trophies. To save again you have to load an earlier save, so save before trying them."
+              },
+              "link": "cheats"
+            },
+            {
+              "ic": "clock",
+              "t": {
+                "es": "Acabas de empezar",
+                "en": "You've just started"
+              },
+              "d": {
+                "es": "El guardado a mano se abre al terminar el prólogo.",
+                "en": "Manual saving opens once the prologue is over."
+              }
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": {
+            "es": "Guardado a mano y autoguardado",
+            "en": "Manual save vs autosave"
+          },
+          "head": {
+            "es": [
+              "",
+              "A mano",
+              "Autoguardado"
+            ],
+            "en": [
+              "",
+              "Manual",
+              "Autosave"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "es": "Ranuras",
+                "en": "Slots"
+              },
+              "15",
+              {
+                "es": "1, se sobrescribe",
+                "en": "1, overwritten"
+              }
+            ],
+            [
+              {
+                "es": "Cuándo",
+                "en": "When"
+              },
+              {
+                "es": "Cuando quieras, fuera de las misiones",
+                "en": "Whenever you like, outside missions"
+              },
+              {
+                "es": "Al terminar misiones y algunos eventos",
+                "en": "After missions and some events"
+              }
+            ],
+            [
+              {
+                "es": "Sirve para volver atrás",
+                "en": "Lets you go back"
+              },
+              {
+                "es": "Sí, si usas varias ranuras",
+                "en": "Yes, if you use several slots"
+              },
+              {
+                "es": "No",
+                "en": "No"
+              }
+            ],
+            [
+              {
+                "es": "Si vas por libre entre misiones",
+                "en": "While roaming between missions"
+              },
+              {
+                "es": "Guarda todo lo que has hecho",
+                "en": "Saves everything you've done"
+              },
+              {
+                "es": "Puede no cubrirlo",
+                "en": "May not cover it"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Una rutina que evita disgustos",
+            "en": "A routine that saves you grief"
+          },
+          "body": {
+            "es": [
+              "Las misiones de la historia no se pueden repetir. Un guardado antiguo es la única forma de volver a un punto anterior, así que merece la pena tener varios.",
+              "## Dos ranuras que se turnan",
+              "Usa siempre dos ranuras y ve alternándolas al terminar cada sesión. Si una se estropea o guardas en mal momento, te queda la otra.",
+              "## Una ranura por capítulo",
+              "Al empezar cada capítulo, guarda en una ranura nueva y no la toques más. Es muy útil sobre todo antes de cerrar el capítulo 1: hay cosas que ya no se pueden hacer después. Lo explicamos sin spoilers en [[qué te puedes perder|g:misiones]].",
+              "## Antes de apagar",
+              "Guarda a mano y cierra el juego en vez de dejar la consola en reposo. En diciembre, algunos jugadores de Xbox contaron que perdían ropa y vehículos al retomar una sesión suspendida.",
+              "## Cuidado al cargar una partida vieja",
+              "Según una de las guías que hemos consultado, cargarla también sobrescribe el autoguardado. Guarda antes lo que tengas ahora en otra ranura."
+            ],
+            "en": [
+              "Story missions can't be replayed. An older save is the only way back to an earlier point, so it's worth keeping several.",
+              "## Two slots that take turns",
+              "Always use two slots and alternate between them at the end of each session. If one goes bad or you save at the wrong time, you still have the other.",
+              "## One slot per chapter",
+              "At the start of each chapter, save to a new slot and leave it alone. It matters most before closing Chapter 1: some things can't be done afterwards. We explain it without spoilers in [[what you can miss|g:misiones]].",
+              "## Before you switch off",
+              "Save manually and close the game rather than leaving the console in rest mode. In December, some Xbox players reported losing clothes and vehicles when resuming a suspended session.",
+              "## Careful when loading an old save",
+              "According to one of the guides we checked, loading one also overwrites the autosave. Save your current progress to another slot first."
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Si has perdido progreso",
+            "en": "If you've lost progress"
+          },
+          "body": {
+            "es": [
+              "Mira primero en «Juego», «Cargar partida»: ahí están tus ranuras y también el autoguardado, que puede ser más reciente de lo que recuerdas.",
+              "Comprueba que tienes la última versión. El parche del 8 de diciembre arregló fallos del autoguardado, según sus notas. En [[parches y problemas|patches]] tienes lo que sigue abierto.",
+              "Si el juego se cierra solo, lee [[las soluciones a los códigos de error|g:errores]] antes de reinstalar."
+            ],
+            "en": [
+              "Look first in Game, Load Game: your slots are there along with the autosave, which may be more recent than you remember.",
+              "Check that you have the latest version. The December 8 patch fixed autosave bugs, according to its notes. [[Patches and problems|patches]] lists what's still open.",
+              "If the game keeps closing, read [[the error code fixes|g:errores]] before reinstalling."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Cuántas partidas se pueden guardar en GTA 6?",
+            "Hay 15 ranuras para guardar a mano, además del autoguardado."
+          ],
+          [
+            "¿Hay que dormir para guardar en GTA 6?",
+            "No. Se guarda desde el menú de pausa. Dormir sirve para pasar el tiempo."
+          ],
+          [
+            "¿Se puede guardar desde el móvil del personaje?",
+            "No. Solo desde el menú de pausa."
+          ],
+          [
+            "¿Se pueden repetir las misiones?",
+            "Las de la historia, no. Por eso conviene conservar varias partidas guardadas."
+          ]
+        ],
+        "en": [
+          [
+            "How many save slots does GTA 6 have?",
+            "There are 15 manual slots, plus the autosave."
+          ],
+          [
+            "Do you have to sleep to save in GTA 6?",
+            "No. You save from the pause menu. Sleeping passes the time."
+          ],
+          [
+            "Can you save from the in-game phone?",
+            "No. Only from the pause menu."
+          ],
+          [
+            "Can you replay missions?",
+            "Not story missions. That's why it's worth keeping several saves."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/articles/how-to-save-your-game-in-gta-6"
+        },
+        {
+          "name": "SixShore",
+          "url": "https://sixshore.com/gta-6/guides/how-to-save/"
+        },
+        {
+          "name": "MeowDB",
+          "url": "https://meowdb.com/gta6/how-to"
+        },
+        {
+          "name": "The Six Brief",
+          "url": "https://thesixbrief.com/guides/gta-6-how-to-quick-answers/"
+        }
+      ]
+    },
+    {
+      "id": "viajes",
+      "icon": "map",
+      "updated": "2026-12-24",
+      "slug": {
+        "es": "viaje-rapido-gta-6",
+        "en": "gta-6-fast-travel"
+      },
+      "short": {
+        "es": "Taxi, RydeMe, trenes, piloto automático y cambio de personaje",
+        "en": "Taxi, RydeMe, trains, auto drive and switching"
+      },
+      "title": {
+        "es": "Viaje rápido en GTA 6: taxi, RydeMe y piloto automático",
+        "en": "GTA 6 fast travel: taxis, RydeMe, trains and auto drive"
+      },
+      "desc": {
+        "es": "Cómo moverte rápido en GTA 6: saltar trayectos en taxi o RydeMe por 100 $, buses y trenes, conducción automática y cómo cambiar entre Jason y Lucia.",
+        "en": "How to get around fast in GTA 6: skip rides by taxi or RydeMe for $100, buses and trains, auto drive and how to switch between Jason and Lucia."
+      },
+      "h1": {
+        "es": "Viaje rápido en GTA 6",
+        "en": "Fast travel in GTA 6"
+      },
+      "published": "2026-12-24",
+      "lead": {
+        "es": "No puedes tocar un punto del mapa y aparecer allí, pero hay cinco formas de ahorrarte el viaje.",
+        "en": "You can't tap a spot on the map and appear there, but there are five ways to skip the trip."
+      },
+      "quick": {
+        "es": "Pide un taxi o un RydeMe, marca el destino, mantén L2 (LT) para hablar con el conductor y pulsa triángulo (Y) para saltarte el viaje por 100 $. Da igual la distancia: el salto cuesta lo mismo. Los buses y los trenes son más baratos, pero solo paran en sus estaciones.",
+        "en": "Get a taxi or a RydeMe, set a destination, hold L2 (LT) to talk to the driver and press Triangle (Y) to skip the trip for $100. Distance doesn't matter: the skip costs the same. Buses and trains are cheaper, but only stop at their stations."
+      },
+      "sections": [
+        {
+          "type": "table",
+          "title": {
+            "es": "Todas las formas de moverte rápido",
+            "en": "Every way to travel fast"
+          },
+          "head": {
+            "es": [
+              "Cómo",
+              "Desde cuándo",
+              "Coste",
+              "Lo mejor"
+            ],
+            "en": [
+              "How",
+              "From when",
+              "Cost",
+              "Best for"
+            ]
+          },
+          "rows": [
+            [
+              "Paradise Taxi",
+              {
+                "es": "Capítulo 1",
+                "en": "Chapter 1"
+              },
+              {
+                "es": "Carrera + 100 $ por saltarla",
+                "en": "Fare + $100 to skip"
+              },
+              {
+                "es": "Se paga en efectivo",
+                "en": "Takes cash"
+              }
+            ],
+            [
+              "RydeMe",
+              {
+                "es": "Capítulo 2",
+                "en": "Chapter 2"
+              },
+              {
+                "es": "Carrera + 100 $ por saltarla",
+                "en": "Fare + $100 to skip"
+              },
+              {
+                "es": "Ves el precio antes de pedirlo",
+                "en": "Shows the fare before booking"
+              }
+            ],
+            [
+              {
+                "es": "Bus y tren",
+                "en": "Bus and train"
+              },
+              {
+                "es": "Pronto",
+                "en": "Early"
+              },
+              {
+                "es": "Mucho menos que un taxi",
+                "en": "Far less than a taxi"
+              },
+              {
+                "es": "Viajes largos sin prisa",
+                "en": "Long trips, no rush"
+              }
+            ],
+            [
+              {
+                "es": "Cambiar de personaje",
+                "en": "Switching character"
+              },
+              {
+                "es": "Capítulo 2",
+                "en": "Chapter 2"
+              },
+              {
+                "es": "Gratis",
+                "en": "Free"
+              },
+              {
+                "es": "Si el otro está cerca del destino",
+                "en": "If the other one is near your destination"
+              }
+            ],
+            [
+              {
+                "es": "Conducción automática",
+                "en": "Auto drive"
+              },
+              {
+                "es": "Pronto",
+                "en": "Early"
+              },
+              {
+                "es": "Gasolina",
+                "en": "Fuel"
+              },
+              {
+                "es": "Descansar y ver el paisaje",
+                "en": "Relaxing and sightseeing"
+              }
+            ]
+          ],
+          "note": {
+            "es": "El momento exacto en que se abre cada opción varía un poco de una guía a otra.",
+            "en": "The exact point at which each option opens varies slightly between guides."
+          }
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Cómo se usa cada una",
+            "en": "How to use each one"
+          },
+          "items": [
+            {
+              "ic": "phone",
+              "t": {
+                "es": "Taxi",
+                "en": "Taxi"
+              },
+              "d": {
+                "es": "Llama a Paradise Taxi desde los contactos del móvil. Lleva efectivo: si no tienes, pasa por un cajero.",
+                "en": "Call Paradise Taxi from your phone contacts. Bring cash: if you have none, stop at an ATM."
+              }
+            },
+            {
+              "ic": "car",
+              "t": {
+                "es": "RydeMe",
+                "en": "RydeMe"
+              },
+              "d": {
+                "es": "Es una aplicación del móvil y cobra de tu cuenta de BuckMe. Tienes que estar cerca de una carretera. Por 5 $ el conductor va más deprisa.",
+                "en": "It's a phone app and charges your BuckMe account. You need to be near a road. For $5 the driver goes faster."
+              }
+            },
+            {
+              "ic": "globe",
+              "t": {
+                "es": "Bus y tren",
+                "en": "Bus and train"
+              },
+              "d": {
+                "es": "Mantén abajo en la cruceta para ver las paradas cercanas. Ya a bordo, elige destino y mantén triángulo (Y) para saltarte el trayecto. El reloj del juego avanza igual.",
+                "en": "Hold down on the D-pad to see nearby stops. Once on board, pick a destination and hold Triangle (Y) to skip the ride. In-game time still passes."
+              }
+            },
+            {
+              "ic": "focus",
+              "t": {
+                "es": "Conducción automática",
+                "en": "Auto drive"
+              },
+              "d": {
+                "es": "Marca un destino y ponte en marcha. Mantén abajo en la cruceta, elige la cámara cinemática con Options (Menú) y mantén círculo (B). Funciona en coches y barcos.",
+                "en": "Set a destination and get moving. Hold down on the D-pad, choose the Cinematic camera with Options (Menu), then hold Circle (B). It works in cars and boats."
+              }
+            },
+            {
+              "ic": "versus",
+              "t": {
+                "es": "Jason y Lucia",
+                "en": "Jason and Lucia"
+              },
+              "d": {
+                "es": "Mantén derecha en la cruceta y pulsa R1 (RB) para cambiar. Con triángulo (Y), en el mismo menú, quedas con tu pareja o te separas.",
+                "en": "Hold right on the D-pad and press R1 (RB) to switch. In the same menu, Triangle (Y) makes you meet up or split up."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Cuál te conviene",
+            "en": "Which one to use"
+          },
+          "body": {
+            "es": [
+              "## Para cruzar el mapa: taxi o RydeMe",
+              "Los 100 $ del salto son fijos, así que compensa en viajes largos. Para dos calles, mejor conduce.",
+              "## Al principio, con poco dinero",
+              "100 $ por viaje se notan. Usa el bus o el tren y aprovecha los trayectos en coche para descubrir sitios.",
+              "## Cuando no te dejan saltar",
+              "Justo después de un delito el conductor no te ofrece el salto. Primero hay que [[perder a la policía|g:policia]]. Y si cambiar de personaje sale en gris, tu pareja está ocupada o la misión no lo permite.",
+              "## Lo que te pierdes",
+              "Muchos secretos y coleccionables solo aparecen si pasas por el sitio. Si vas a por el 100 %, alterna saltos y viajes de verdad. Puedes apuntar lo que llevas en [[Mi 100 %|progress]]."
+            ],
+            "en": [
+              "## To cross the map: taxi or RydeMe",
+              "The $100 skip is a flat fee, so it pays off on long trips. For a couple of blocks, just drive.",
+              "## Early on, with little money",
+              "$100 a trip adds up. Take the bus or train and use your drives to discover places.",
+              "## When you can't skip",
+              "Right after a crime the driver won't offer the skip. You need to [[lose the police|g:policia]] first. And if switching character is grayed out, your partner is busy or the mission doesn't allow it.",
+              "## What you miss",
+              "Many secrets and collectibles only turn up if you pass by. If you're going for 100%, mix skips with real trips. You can track your progress in [[My 100%|progress]]."
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Pasar el tiempo y pedir tu coche",
+            "en": "Passing time and calling your car"
+          },
+          "body": {
+            "es": [
+              "Para avanzar las horas, duerme en la cama de tu casa y elige a qué hora despertar. Un día del juego dura unas 2 horas y 24 minutos reales.",
+              "Si lo que quieres es tu coche, no hace falta volver a por él. La aplicación Scooter Bros te lo lleva si está registrado. En [[garajes y casas|g:garajes]] explicamos cómo registrarlo."
+            ],
+            "en": [
+              "To move the clock forward, sleep in your bed at home and choose when to wake up. One in-game day lasts about 2 hours and 24 real minutes.",
+              "If it's your car you want, you don't have to go back for it. The Scooter Bros app delivers it if it's registered. [[Garages and houses|g:garajes]] explains how to register one."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Hay viaje rápido en GTA 6?",
+            "No desde el mapa. Se hace en taxi, RydeMe, bus o tren, pagando para saltarte el trayecto."
+          ],
+          [
+            "¿Cuánto cuesta el viaje rápido en GTA 6?",
+            "En taxi y RydeMe, 100 $ además de la carrera, sea cual sea la distancia. En bus y tren es bastante menos."
+          ],
+          [
+            "¿Cómo se cambia entre Jason y Lucia?",
+            "Mantén derecha en la cruceta y pulsa R1 en PS5 o RB en Xbox. Se abre durante el capítulo 2."
+          ],
+          [
+            "¿Tiene GTA 6 conducción automática?",
+            "Sí, desde la cámara cinemática y con un destino marcado. No es viaje rápido: tarda lo que tarde el trayecto y gasta gasolina."
+          ]
+        ],
+        "en": [
+          [
+            "Is there fast travel in GTA 6?",
+            "Not from the map. You do it by taxi, RydeMe, bus or train, paying to skip the ride."
+          ],
+          [
+            "How much does fast travel cost in GTA 6?",
+            "By taxi and RydeMe, $100 on top of the fare, whatever the distance. Buses and trains cost quite a bit less."
+          ],
+          [
+            "How do you switch between Jason and Lucia?",
+            "Hold right on the D-pad and press R1 on PS5 or RB on Xbox. It opens during Chapter 2."
+          ],
+          [
+            "Does GTA 6 have auto drive?",
+            "Yes, from the Cinematic camera with a destination set. It isn't fast travel: it takes as long as the trip does and uses fuel."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "GamesRadar",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/"
+        },
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-fast-travel-methods/"
+        },
+        {
+          "name": "GamesRadar (Jason y Lucia)",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/"
+        },
+        {
+          "name": "The Six Brief",
+          "url": "https://thesixbrief.com/guides/gta-6-how-to-quick-answers/"
+        },
+        {
+          "name": "GamesHedge",
+          "url": "https://www.gameshedge.com/gta-6-fast-travel-guide/"
+        }
+      ]
+    },
+    {
+      "id": "actividades",
+      "icon": "gem",
+      "updated": "2026-12-24",
+      "slug": {
+        "es": "actividades-secundarias-gta-6",
+        "en": "gta-6-side-activities"
+      },
+      "short": {
+        "es": "Carreras, drones, minigolf, billar y más",
+        "en": "Races, drones, mini golf, pool and more"
+      },
+      "title": {
+        "es": "Actividades de GTA 6: qué hacer además de la historia",
+        "en": "GTA 6 side activities: everything to do besides the story"
+      },
+      "desc": {
+        "es": "Todas las actividades secundarias de GTA 6: carreras, drones, minigolf, billar, baloncesto, buceo y meditación. Cuántas hay, qué dan y cuántas pide el 100 %.",
+        "en": "Every GTA 6 side activity: races, drones, mini golf, pool, basketball, diving and meditation. How many there are, what they give and what 100% needs."
+      },
+      "h1": {
+        "es": "Qué hacer en GTA 6 además de la historia",
+        "en": "What to do in GTA 6 besides the story"
+      },
+      "published": "2026-12-24",
+      "lead": {
+        "es": "Leónida está llena de cosas que hacer. Aquí ves cuáles son, para qué sirven y cuáles cuentan para el 100 %.",
+        "en": "Leonida is packed with things to do. Here's what they are, what they're for and which ones count towards 100%."
+      },
+      "quick": {
+        "es": "Abre el mapa y filtra por «Actividades»: carreras, drones, campos de tiro, minigolf, billar, baloncesto, buceo, caza, pesca y meditación. Muchas suben la concentración, y casi todas cuentan para el 100 %. Las carreras también dan dinero.",
+        "en": "Open the map and filter by Activities: races, drones, shooting ranges, mini golf, pool, basketball, diving, hunting, fishing and meditation. Many raise your Focus, and almost all count towards 100%. Races also pay cash."
+      },
+      "sections": [
+        {
+          "type": "table",
+          "title": {
+            "es": "Cuántas hay y cuántas pide el 100 %",
+            "en": "How many there are and what 100% needs"
+          },
+          "num": [
+            1,
+            2
+          ],
+          "head": {
+            "es": [
+              "Actividad",
+              "Hay",
+              "Para el 100 %",
+              "Qué dan"
+            ],
+            "en": [
+              "Activity",
+              "Total",
+              "For 100%",
+              "What you get"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "es": "Carreras callejeras",
+                "en": "Street races"
+              },
+              "40",
+              "30",
+              {
+                "es": "Dinero",
+                "en": "Cash"
+              }
+            ],
+            [
+              {
+                "es": "Pruebas de dron",
+                "en": "Drone trials"
+              },
+              "42",
+              "42",
+              {
+                "es": "Dinero y trofeo",
+                "en": "Cash and trophy"
+              }
+            ],
+            [
+              {
+                "es": "Acrobacias",
+                "en": "Stunts"
+              },
+              "397",
+              "300",
+              {
+                "es": "Trofeo a las 250",
+                "en": "Trophy at 250"
+              }
+            ],
+            [
+              {
+                "es": "Campo de tiro (oros)",
+                "en": "Shooting range (golds)"
+              },
+              "42",
+              "42",
+              {
+                "es": "Concentración y trofeo",
+                "en": "Focus and trophy"
+              }
+            ],
+            [
+              {
+                "es": "Canastas",
+                "en": "Basketball hoops"
+              },
+              "100",
+              "90",
+              {
+                "es": "Concentración y trofeo",
+                "en": "Focus and trophy"
+              }
+            ],
+            [
+              {
+                "es": "Rivales de billar",
+                "en": "Pool opponents"
+              },
+              "7",
+              "5",
+              {
+                "es": "Concentración",
+                "en": "Focus"
+              }
+            ],
+            [
+              {
+                "es": "Minigolf",
+                "en": "Mini golf"
+              },
+              "3",
+              "2",
+              {
+                "es": "Concentración",
+                "en": "Focus"
+              }
+            ],
+            [
+              {
+                "es": "Meditación",
+                "en": "Meditation"
+              },
+              "18",
+              "15",
+              {
+                "es": "Concentración y trofeo",
+                "en": "Focus and trophy"
+              }
+            ],
+            [
+              {
+                "es": "Hallazgos bajo el agua",
+                "en": "Underwater discoveries"
+              },
+              "33",
+              "33",
+              {
+                "es": "Exploración",
+                "en": "Exploration"
+              }
+            ],
+            [
+              {
+                "es": "Encargos de caza",
+                "en": "Hunting jobs"
+              },
+              "15",
+              "15",
+              {
+                "es": "Dinero",
+                "en": "Cash"
+              }
+            ],
+            [
+              {
+                "es": "Videojuegos",
+                "en": "Video games"
+              },
+              "4",
+              "4",
+              {
+                "es": "Trofeo",
+                "en": "Trophy"
+              }
+            ]
+          ],
+          "note": {
+            "es": "Cifras de la lista del 100 % del propio juego. Para llevar la cuenta, usa «Mi 100 %».",
+            "en": "Figures from the game's own 100% checklist. To keep count, use My 100%."
+          }
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Las que más merecen la pena al principio",
+            "en": "The ones most worth doing early"
+          },
+          "items": [
+            {
+              "ic": "focus",
+              "t": {
+                "es": "Campo de tiro",
+                "en": "Shooting range"
+              },
+              "d": {
+                "es": "Es la forma más rápida de subir la concentración, y entrar cuesta muy poco. Hay dos: uno cerca de Port Gellhorn y otro en la zona de Vice City.",
+                "en": "It's the fastest way to raise Focus, and entry is cheap. There are two: one near Port Gellhorn and another in the Vice City area."
+              },
+              "link": "g:gimnasio"
+            },
+            {
+              "ic": "trophy",
+              "t": {
+                "es": "Carreras",
+                "en": "Races"
+              },
+              "d": {
+                "es": "Pagan en efectivo y casi todas te dejan alquilar un vehículo, así que no necesitas un cochazo para empezar.",
+                "en": "They pay cash and most let you rent a vehicle, so you don't need a fancy car to start."
+              }
+            },
+            {
+              "ic": "gem",
+              "t": {
+                "es": "Baloncesto",
+                "en": "Basketball"
+              },
+              "d": {
+                "es": "Una canasta en cada aro. Siempre hay un balón al lado, así que hazlo cuando pases por uno.",
+                "en": "One basket at each hoop. There's always a ball nearby, so do it whenever you pass one."
+              }
+            },
+            {
+              "ic": "save",
+              "t": {
+                "es": "Meditación, antes de cerrar el capítulo 1",
+                "en": "Meditation, before Chapter 1 ends"
+              },
+              "d": {
+                "es": "Hay una sesión en la primera casa de Jason que después no se puede repetir. Hazla antes de avanzar.",
+                "en": "There's one session at Jason's first home that can't be done later. Do it before moving on."
+              },
+              "link": "g:misiones"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Según lo que te apetezca",
+            "en": "Depending on your mood"
+          },
+          "body": {
+            "es": [
+              "## Tengo 15 minutos",
+              "Una partida de billar, una prueba de dron o unas canastas. Si quieres algo con más gracia, saca un reto de [[nuestra lista de retos|dares]].",
+              "## Quiero ganar algo de dinero",
+              "Las carreras y la caza pagan. No son [[lo que más dinero da|g:dinero]], pero tampoco te traen a la policía.",
+              "## Quiero mejorar al personaje",
+              "Billar, minigolf, pesca, baloncesto y campo de tiro suben la concentración. Para la vida y el aguante, [[el gimnasio|g:gimnasio]].",
+              "## Quiero relajarme",
+              "Kayak, moto de agua, [[pesca|g:caza]] o la conducción automática por la costa. Pon [[tu emisora|g:radio]] y listo.",
+              "## Quiero jugar con amigos",
+              "Aún no hay modo online, pero podéis competir cada uno en su consola con [[el bingo de GTA 6|bingo]]."
+            ],
+            "en": [
+              "## I have 15 minutes",
+              "A game of pool, a drone trial or a few hoops. For something more fun, draw one from [[our challenge list|dares]].",
+              "## I want to earn some cash",
+              "Races and hunting pay. They're not [[the best earners|g:dinero]], but they don't bring the police either.",
+              "## I want to improve my character",
+              "Pool, mini golf, fishing, basketball and the shooting range raise Focus. For health and stamina, hit [[the gym|g:gimnasio]].",
+              "## I want to relax",
+              "Kayaking, jet skiing, [[fishing|g:caza]] or auto drive along the coast. Put on [[your station|g:radio]] and go.",
+              "## I want to play with friends",
+              "There's no online mode yet, but you can compete on separate consoles with [[GTA 6 bingo|bingo]]."
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Lo que no está en el juego",
+            "en": "What isn't in the game"
+          },
+          "body": {
+            "es": [
+              "Los dos casinos del mapa están cerrados y no se puede apostar en ellos. Tampoco hay dardos ni bolos, según las guías que han repasado la lista completa.",
+              "El tenis salía en listas de antes del lanzamiento, pero no hemos encontrado ninguna guía que lo confirme en el juego final. En los campos de golf grandes las guías no coinciden: el minigolf es lo seguro."
+            ],
+            "en": [
+              "Both casinos on the map are closed and you can't gamble in them. There are no darts or bowling either, according to guides that have gone through the full list.",
+              "Tennis appeared on pre-launch lists, but we haven't found a guide confirming it in the final game. Guides disagree about the full-size golf courses: mini golf is the safe bet."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Dónde se ven las actividades en el mapa?",
+            "Abre el mapa y elige el filtro «Actividades», el del icono de la mancuerna. Los iconos salen cuando has pasado cerca del sitio."
+          ],
+          [
+            "¿Cuántas carreras hay en GTA 6?",
+            "40 carreras callejeras distintas. Para el 100 % hay que ganar 30, y a las 20 cae un trofeo."
+          ],
+          [
+            "¿Se puede jugar en los casinos de GTA 6?",
+            "No. Los dos están cerrados por ahora."
+          ],
+          [
+            "¿Hay que hacer todas las actividades para el 100 %?",
+            "No. Muchas tienen margen: por ejemplo, 90 de 100 canastas o 300 de 397 acrobacias."
+          ]
+        ],
+        "en": [
+          [
+            "Where do activities show on the map?",
+            "Open the map and pick the Activities filter, the one with the dumbbell icon. Icons appear once you've been near the place."
+          ],
+          [
+            "How many races are in GTA 6?",
+            "40 different street races. 100% needs 30 wins, and 20 earns a trophy."
+          ],
+          [
+            "Can you gamble in GTA 6's casinos?",
+            "No. Both are closed for now."
+          ],
+          [
+            "Do you need every activity for 100%?",
+            "No. Many leave some room: for example, 90 of 100 hoops or 300 of 397 stunts."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "TimeSaver",
+          "url": "https://timesaver.gg/blog/gta-6-side-activities"
+        },
+        {
+          "name": "GamerTag Mythras",
+          "url": "https://gamertagmythras.com/blog/gta-6/gta-6-side-activities-hobbies"
+        },
+        {
+          "name": "GAMES.GG",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-activities-how-to-find-and-start-them/"
+        },
+        {
+          "name": "Stealthy Gaming",
+          "url": "https://stealthygaming.com/gta-6-activities/"
+        },
+        {
+          "name": "The Six Brief",
+          "url": "https://thesixbrief.com/guides/gta-6-how-to-quick-answers/"
+        }
+      ]
+    },
+    {
+      "id": "caza",
+      "icon": "world",
+      "updated": "2026-12-24",
+      "slug": {
+        "es": "caza-pesca-gta-6",
+        "en": "gta-6-hunting-fishing"
+      },
+      "short": {
+        "es": "Cómo se desbloquean, controles y qué se vende",
+        "en": "How to unlock them, controls and what sells"
+      },
+      "title": {
+        "es": "Caza y pesca en GTA 6: cómo se desbloquean y qué dan",
+        "en": "GTA 6 hunting and fishing: how to unlock them and what you get"
+      },
+      "desc": {
+        "es": "Cómo empezar a cazar y a pescar en GTA 6, los controles de la caña, por qué no se pueden vender los peces, los animales legendarios y qué pide el 100 %.",
+        "en": "How to start hunting and fishing in GTA 6, rod controls, why you can't sell fish, legendary animals and what 100% asks for."
+      },
+      "h1": {
+        "es": "Caza y pesca en GTA 6",
+        "en": "Hunting and fishing in GTA 6"
+      },
+      "published": "2026-12-24",
+      "lead": {
+        "es": "La pesca está disponible casi desde el principio. La caza llega en el capítulo 2 y solo puede hacerla Jason.",
+        "en": "Fishing is available almost from the start. Hunting comes in Chapter 2, and only Jason can do it."
+      },
+      "quick": {
+        "es": "Para pescar, saca la caña de la rueda de equipo junto al agua. Los peces no se venden, pero suben la concentración. Para cazar, juega con Jason en el capítulo 2 hasta que te escriba Bret: él te enseña, te da un rifle y te paga por cada pieza.",
+        "en": "To fish, take the rod from the equipment wheel next to water. Fish can't be sold, but they raise your Focus. To hunt, play as Jason in Chapter 2 until Bret texts you: he teaches you, gives you a rifle and pays for each animal."
+      },
+      "sections": [
+        {
+          "type": "table",
+          "title": {
+            "es": "Diferencias de un vistazo",
+            "en": "The differences at a glance"
+          },
+          "head": {
+            "es": [
+              "",
+              "Pesca",
+              "Caza"
+            ],
+            "en": [
+              "",
+              "Fishing",
+              "Hunting"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "es": "Desde cuándo",
+                "en": "From when"
+              },
+              {
+                "es": "Capítulo 1",
+                "en": "Chapter 1"
+              },
+              {
+                "es": "Capítulo 2",
+                "en": "Chapter 2"
+              }
+            ],
+            [
+              {
+                "es": "Quién puede",
+                "en": "Who can"
+              },
+              "Jason, Lucia",
+              {
+                "es": "Solo Jason",
+                "en": "Jason only"
+              }
+            ],
+            [
+              {
+                "es": "Da dinero",
+                "en": "Pays cash"
+              },
+              {
+                "es": "No, se devuelve al agua",
+                "en": "No, it's catch and release"
+              },
+              {
+                "es": "Sí, Bret compra las piezas",
+                "en": "Yes, Bret buys the animals"
+              }
+            ],
+            [
+              {
+                "es": "Mejora",
+                "en": "Improves"
+              },
+              {
+                "es": "Concentración",
+                "en": "Focus"
+              },
+              {
+                "es": "Nada directamente",
+                "en": "Nothing directly"
+              }
+            ],
+            [
+              {
+                "es": "Para el 100 %",
+                "en": "For 100%"
+              },
+              {
+                "es": "Solo a través de retos",
+                "en": "Only through challenges"
+              },
+              {
+                "es": "Los 15 encargos de Bret",
+                "en": "Bret's 15 jobs"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Cómo pescar, paso a paso",
+            "en": "How to fish, step by step"
+          },
+          "items": [
+            {
+              "ic": "hold",
+              "t": {
+                "es": "Saca la caña",
+                "en": "Take out the rod"
+              },
+              "d": {
+                "es": "Mantén L1 (LB) y búscala en el mismo hueco que los prismáticos y la linterna. No hay que comprarla.",
+                "en": "Hold L1 (LB) and find it in the same slot as the binoculars and flashlight. You don't need to buy it."
+              }
+            },
+            {
+              "ic": "focus",
+              "t": {
+                "es": "Busca los peces",
+                "en": "Find the fish"
+              },
+              "d": {
+                "es": "Activa la concentración junto al agua con L3 y R3. Se ven como manchas más claras.",
+                "en": "Turn on Focus near the water with L3 and R3. They show as lighter patches."
+              }
+            },
+            {
+              "ic": "map",
+              "t": {
+                "es": "Lanza",
+                "en": "Cast"
+              },
+              "d": {
+                "es": "Mantén L2 (LT) para apuntar. Carga con R2 (RT) y suelta: cuanto más aguantes, más lejos llega.",
+                "en": "Hold L2 (LT) to aim. Charge with R2 (RT) and let go: the longer you hold, the farther it goes."
+              }
+            },
+            {
+              "ic": "tips",
+              "t": {
+                "es": "Espera el tirón",
+                "en": "Wait for the bite"
+              },
+              "d": {
+                "es": "Recoge despacio con el joystick derecho. Cuando el mando vibre fuerte, pulsa R2 (RT).",
+                "en": "Reel slowly with the right stick. When the controller shakes hard, press R2 (RT)."
+              }
+            },
+            {
+              "ic": "gym",
+              "t": {
+                "es": "Cánsalo",
+                "en": "Tire it out"
+              },
+              "d": {
+                "es": "Si tira, mueve el joystick izquierdo hacia el lado contrario. Cuando se calme, gira el derecho para recoger.",
+                "en": "If it pulls, push the left stick the opposite way. When it calms down, spin the right stick to reel in."
+              }
+            }
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Cómo cazar sin estropear la pieza",
+            "en": "How to hunt without ruining the animal"
+          },
+          "items": [
+            {
+              "ic": "phone",
+              "t": {
+                "es": "Espera el mensaje de Bret",
+                "en": "Wait for Bret's message"
+              },
+              "d": {
+                "es": "Llega jugando con Jason, avanzado el capítulo 2. Vive en el condado de Lummox, junto a Mount Kalaga.",
+                "en": "It arrives while playing as Jason, partway through Chapter 2. He lives in Lummox County, by Mount Kalaga."
+              }
+            },
+            {
+              "ic": "focus",
+              "t": {
+                "es": "Sigue el rastro",
+                "en": "Follow the trail"
+              },
+              "d": {
+                "es": "La concentración marca el rastro en el suelo. Con los prismáticos ves qué animal es, cuánto vale y qué arma usar.",
+                "en": "Focus shows the trail on the ground. Binoculars tell you which animal it is, what it's worth and which weapon to use."
+              }
+            },
+            {
+              "ic": "money",
+              "t": {
+                "es": "Un solo disparo",
+                "en": "One clean shot"
+              },
+              "d": {
+                "es": "Una pieza intacta se paga entera. Si está dañada, poco más de la mitad. Si la destrozas, nada.",
+                "en": "A pristine animal pays full price. A damaged one, a little over half. A ruined one, nothing."
+              }
+            },
+            {
+              "ic": "car",
+              "t": {
+                "es": "Lleva una camioneta",
+                "en": "Bring a truck"
+              },
+              "d": {
+                "es": "Los animales pequeños y medianos se cargan en el vehículo. Con los muy grandes basta una foto con el móvil y Bret se encarga.",
+                "en": "Small and medium animals go in your vehicle. For very large ones a phone photo is enough and Bret takes care of it."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Animales legendarios y estudio de fauna",
+            "en": "Legendary animals and wildlife study"
+          },
+          "body": {
+            "es": [
+              "Hay varios animales únicos que solo aparecen si Bret te ha dado antes la pista. Las guías no se ponen de acuerdo en si son ocho o nueve. Una de ellas asegura que no salen cuando llueve, así que prueba con buen tiempo si no das con uno.",
+              "Tres de ellos salen en los encargos de Bret, y son lo que mejor paga de la caza.",
+              "## Si no quieres cazar",
+              "El 100 % pide estudiar 100 de los 255 animales del juego, y eso se hace solo con mirar. Saca los prismáticos, enfoca y mantén el botón de estudiar.",
+              "Llévate la cuenta en [[Mi 100 %|progress]] y mira qué más puedes hacer en [[actividades de GTA 6|g:actividades]]."
+            ],
+            "en": [
+              "There are several unique animals that only appear once Bret has given you the clue. Guides don't agree on whether there are eight or nine. One of them says they don't show up in the rain, so try in good weather if you can't find one.",
+              "Three of them are part of Bret's jobs, and they're the best-paid part of hunting.",
+              "## If you'd rather not hunt",
+              "100% asks you to study 100 of the game's 255 animals, and you do that just by looking. Take out the binoculars, focus and hold the study button.",
+              "Keep count in [[My 100%|progress]] and see what else there is in [[GTA 6 side activities|g:actividades]]."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Se pueden vender los peces en GTA 6?",
+            "No. Se devuelven al agua. Pescar sirve para subir la concentración y para algunos retos y un trofeo."
+          ],
+          [
+            "¿Dónde se consigue la caña de pescar?",
+            "Ya la llevas. Está en la rueda de equipo, junto a los prismáticos y la linterna."
+          ],
+          [
+            "¿Por qué no me sale la caza con Lucia?",
+            "Porque solo puede hacerla Jason. Cambia de personaje y espera el mensaje de Bret, en el capítulo 2."
+          ],
+          [
+            "¿Hace falta licencia de caza?",
+            "Las guías no mencionan ninguna. Basta con el primer encargo de Bret y el rifle que te da."
+          ]
+        ],
+        "en": [
+          [
+            "Can you sell fish in GTA 6?",
+            "No. It's catch and release. Fishing raises your Focus and counts for some challenges and a trophy."
+          ],
+          [
+            "Where do you get the fishing rod?",
+            "You already have it. It's in the equipment wheel, next to the binoculars and flashlight."
+          ],
+          [
+            "Why can't Lucia hunt?",
+            "Only Jason can. Switch character and wait for Bret's message, in Chapter 2."
+          ],
+          [
+            "Do you need a hunting license?",
+            "Guides don't mention one. Bret's first job and the rifle he gives you are enough."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "GameLeap",
+          "url": "https://www.gameleap.com/articles/gta-6-hunting-fishing-animals"
+        },
+        {
+          "name": "Conquest Capped",
+          "url": "https://conquestcapped.com/guides/gta-6/hunting-fishing/"
+        },
+        {
+          "name": "MeowDB",
+          "url": "https://meowdb.com/gta6/how-to"
+        },
+        {
+          "name": "TimeSaver",
+          "url": "https://timesaver.gg/blog/gta-6-side-activities"
+        }
+      ]
+    },
+    {
+      "id": "gimnasio",
+      "icon": "gym",
+      "updated": "2026-12-24",
+      "slug": {
+        "es": "gimnasios-gta-6-salud-resistencia",
+        "en": "gta-6-gyms-health-stamina"
+      },
+      "short": {
+        "es": "Precios de los 9 gimnasios y cómo entrenar",
+        "en": "Prices of all 9 gyms and how to train"
+      },
+      "title": {
+        "es": "Gimnasios de GTA 6: subir salud, resistencia y concentración",
+        "en": "GTA 6 gyms: raise health, stamina and Focus (all 9 prices)"
+      },
+      "desc": {
+        "es": "Los 9 gimnasios de GTA 6 con su precio y zona, qué ejercicios suben la salud y la resistencia, cómo mejorar la concentración y cómo no perder lo ganado.",
+        "en": "All 9 GTA 6 gyms with price and area, which exercises raise health and stamina, how to improve Focus and how not to lose your gains."
+      },
+      "h1": {
+        "es": "Cómo subir salud, resistencia y concentración en GTA 6",
+        "en": "How to raise health, stamina and Focus in GTA 6"
+      },
+      "published": "2026-12-24",
+      "lead": {
+        "es": "Un rato de gimnasio se nota en toda la partida. Y no hace falta pagar el más caro.",
+        "en": "A bit of gym time pays off for the whole game. And you don't need the expensive one."
+      },
+      "quick": {
+        "es": "La fuerza sube la salud máxima: pesas, press de banca, dominadas. El cardio sube la resistencia: cinta, bici, correr o nadar. La concentración no se entrena en el gimnasio, sino en el campo de tiro, pescando o jugando al billar. Hay un gimnasio gratis, Muscle Sands, en Ocean Beach.",
+        "en": "Strength raises max health: weights, bench press, pull-ups. Cardio raises stamina: treadmill, bike, running or swimming. Focus isn't trained at the gym but at the shooting range, fishing or playing pool. There's a free gym, Muscle Sands, in Ocean Beach."
+      },
+      "sections": [
+        {
+          "type": "table",
+          "title": {
+            "es": "Los 9 gimnasios y su precio",
+            "en": "All 9 gyms and their price"
+          },
+          "num": [
+            2
+          ],
+          "head": {
+            "es": [
+              "Gimnasio",
+              "Zona",
+              "Precio"
+            ],
+            "en": [
+              "Gym",
+              "Area",
+              "Price"
+            ]
+          },
+          "rows": [
+            [
+              "Muscle Sands",
+              "Ocean Beach",
+              {
+                "es": "Gratis",
+                "en": "Free"
+              }
+            ],
+            [
+              "Grand Majestic Gym",
+              "Tequesta",
+              {
+                "es": "250 $",
+                "en": "$250"
+              }
+            ],
+            [
+              "Vice Seven Condominiums",
+              "Tequesta",
+              {
+                "es": "450 $",
+                "en": "$450"
+              }
+            ],
+            [
+              "Dynamix Fitness",
+              "Bayside",
+              {
+                "es": "600 $",
+                "en": "$600"
+              }
+            ],
+            [
+              "Venus Fitness",
+              "Ocean Beach",
+              {
+                "es": "600 $",
+                "en": "$600"
+              }
+            ],
+            [
+              "Zenith",
+              "Downtown",
+              {
+                "es": "750 $",
+                "en": "$750"
+              }
+            ],
+            [
+              "Aichi Condominiums",
+              "Washington Beach",
+              {
+                "es": "950 $",
+                "en": "$950"
+              }
+            ],
+            [
+              "Y Hotel Fitness Club",
+              "Washington Beach",
+              {
+                "es": "1.200 $",
+                "en": "$1,200"
+              }
+            ],
+            [
+              "Ajax Gym",
+              "Vice Beach",
+              {
+                "es": "1.800 $",
+                "en": "$1,800"
+              }
+            ]
+          ],
+          "note": {
+            "es": "Es un pago único y vale para Jason y para Lucia. Todos entrenan lo mismo: el precio no hace que subas más rápido.",
+            "en": "It's a one-time payment and covers both Jason and Lucia. They all train the same stats: paying more doesn't make you level up faster."
+          }
+        },
+        {
+          "type": "table",
+          "title": {
+            "es": "Qué sube cada cosa",
+            "en": "What raises what"
+          },
+          "head": {
+            "es": [
+              "Atributo",
+              "Para qué sirve",
+              "Cómo se entrena"
+            ],
+            "en": [
+              "Stat",
+              "What it does",
+              "How to train it"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "es": "Fuerza",
+                "en": "Strength"
+              },
+              {
+                "es": "Más salud máxima",
+                "en": "More max health"
+              },
+              {
+                "es": "Press de banca, sentadillas, peso muerto, dominadas, pesas",
+                "en": "Bench press, squats, deadlifts, pull-ups, weights"
+              }
+            ],
+            [
+              {
+                "es": "Cardio",
+                "en": "Cardio"
+              },
+              {
+                "es": "Más resistencia al correr o nadar",
+                "en": "More stamina to run or swim"
+              },
+              {
+                "es": "Cinta, bici, saco de boxeo, correr, nadar, kayak",
+                "en": "Treadmill, bike, punching bag, running, swimming, kayaking"
+              }
+            ],
+            [
+              {
+                "es": "Concentración",
+                "en": "Focus"
+              },
+              {
+                "es": "Más tiempo a cámara lenta",
+                "en": "More time in slow motion"
+              },
+              {
+                "es": "Campo de tiro, pesca, billar, minigolf, baloncesto, meditación",
+                "en": "Shooting range, fishing, pool, mini golf, basketball, meditation"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Cómo entrenar bien",
+            "en": "How to train well"
+          },
+          "items": [
+            {
+              "ic": "clock",
+              "t": {
+                "es": "Termina el ejercicio",
+                "en": "Finish the exercise"
+              },
+              "d": {
+                "es": "Solo cuenta cuando sale el aviso de completado. Si lo dejas a medias, no sirve.",
+                "en": "It only counts when the completion message appears. Stop halfway and it's wasted."
+              }
+            },
+            {
+              "ic": "gym",
+              "t": {
+                "es": "Tres ejercicios distintos por sesión",
+                "en": "Three different exercises per session"
+              },
+              "d": {
+                "es": "Hay un tope diario. Según una de las guías, con unas tres sesiones completas subes un nivel.",
+                "en": "There's a daily cap. According to one guide, about three full sessions earn you a level."
+              }
+            },
+            {
+              "ic": "store",
+              "t": {
+                "es": "Proteínas después",
+                "en": "Protein afterwards"
+              },
+              "d": {
+                "es": "Un batido o una barrita acorta a la mitad la espera hasta el siguiente entrenamiento. Las barritas cuestan unos 3 $ en las tiendas.",
+                "en": "A shake or a bar halves the wait until your next workout. Bars cost about $3 at stores."
+              }
+            },
+            {
+              "ic": "versus",
+              "t": {
+                "es": "Entrena a los dos",
+                "en": "Train both"
+              },
+              "d": {
+                "es": "Jason y Lucia mejoran por separado. Lo que ganes con uno no le sirve al otro.",
+                "en": "Jason and Lucia improve separately. What one gains doesn't help the other."
+              }
+            },
+            {
+              "ic": "phone",
+              "t": {
+                "es": "Mira la aplicación Fitness",
+                "en": "Check the Fitness app"
+              },
+              "d": {
+                "es": "Está en el móvil del juego y te dice cuándo puedes volver a entrenar.",
+                "en": "It's on your in-game phone and tells you when you can train again."
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Un plan sencillo",
+            "en": "A simple plan"
+          },
+          "body": {
+            "es": [
+              "## Capítulo 1: gratis y en casa",
+              "Jason tiene pesas y un saco en su primera casa. Con eso empiezas a subir fuerza y cardio sin gastar nada.",
+              "## Cuando llegues a Vice City",
+              "Usa Muscle Sands, que es gratis y está en la playa. Si te pilla lejos, compra el que tengas al lado de casa, porque lo que cuenta es ir a menudo.",
+              "## Que no se te pase",
+              "La fuerza y el cardio bajan si dejas de entrenar varios días del juego. La concentración, según las guías, no se pierde, así que es la mejor inversión si vas con poco tiempo.",
+              "## Recuperarte en plena partida",
+              "Comer recupera vida. Las bebidas energéticas y dormir ayudan con la resistencia, y el café con la concentración. Son ayudas temporales: no suben de nivel.",
+              "Para subir la concentración sin aburrirte, mira [[qué actividades la mejoran|g:actividades]] o [[cómo se pesca|g:caza]]."
+            ],
+            "en": [
+              "## Chapter 1: free and at home",
+              "Jason has weights and a punching bag at his first home. That's enough to start raising strength and cardio without spending anything.",
+              "## Once you reach Vice City",
+              "Use Muscle Sands, which is free and right on the beach. If it's too far, buy the one next to home, because what matters is going often.",
+              "## Don't let it slip",
+              "Strength and cardio drop if you skip training for several in-game days. Focus, according to guides, is permanent, so it's the best investment if you're short on time.",
+              "## Recovering mid-game",
+              "Eating restores health. Energy drinks and sleep help with stamina, and coffee with Focus. These are temporary boosts: they don't level you up.",
+              "To raise Focus without getting bored, see [[which activities improve it|g:actividades]] or [[how fishing works|g:caza]]."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Hay gimnasio gratis en GTA 6?",
+            "Sí. Muscle Sands, al aire libre en Ocean Beach. Además, Jason tiene pesas y un saco en su primera casa."
+          ],
+          [
+            "¿Cuál es el mejor gimnasio de GTA 6?",
+            "El que tengas más cerca. Todos entrenan los mismos atributos, así que pagar más no te hace subir antes."
+          ],
+          [
+            "¿Se pierde la fuerza si no entreno?",
+            "Sí, si pasan varios días del juego sin entrenar. Lo mismo ocurre con el cardio."
+          ],
+          [
+            "¿Cómo se sube la concentración más rápido?",
+            "En los campos de tiro. También sube con la pesca, el billar, el minigolf, el baloncesto y la meditación."
+          ]
+        ],
+        "en": [
+          [
+            "Is there a free gym in GTA 6?",
+            "Yes. Muscle Sands, outdoors in Ocean Beach. Jason also has weights and a punching bag at his first home."
+          ],
+          [
+            "What's the best gym in GTA 6?",
+            "The closest one. They all train the same stats, so paying more doesn't level you up sooner."
+          ],
+          [
+            "Do you lose strength if you don't train?",
+            "Yes, after several in-game days without training. The same goes for cardio."
+          ],
+          [
+            "What's the fastest way to raise Focus?",
+            "Shooting ranges. Fishing, pool, mini golf, basketball and meditation raise it too."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "Elite Sports",
+          "url": "https://www.elitesports.com/blogs/news/gta-6-gym-workout-machines-interactions"
+        },
+        {
+          "name": "Space4Games",
+          "url": "https://space4games.com/en/games-en/gta-6-workout-training-strength-cardio-focus-guide/"
+        },
+        {
+          "name": "Leonida Hub",
+          "url": "https://leonidahub.org/en/news/gta-6-gyms-where-they-are-how-much-they-cost-and-what-they-improve"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/como-mejorar-salud-resistencia-concentracion-jason-lucia-gta-6"
+        }
+      ]
+    },
+    {
+      "id": "talleres",
+      "icon": "fuel",
+      "updated": "2026-12-24",
+      "slug": {
+        "es": "gasolina-talleres-tunear-coches-gta-6",
+        "en": "gta-6-fuel-repair-mod-shops"
+      },
+      "short": {
+        "es": "Repostar, reparar y los 13 talleres",
+        "en": "Refueling, repairs and the 13 mod shops"
+      },
+      "title": {
+        "es": "Gasolina y talleres en GTA 6: repostar, reparar y tunear",
+        "en": "GTA 6 fuel, repairs and mod shops: how car upkeep works"
+      },
+      "desc": {
+        "es": "Cómo echar gasolina y cargar un eléctrico en GTA 6, cuánto dura el depósito, dónde reparar y qué taller tunea cada tipo de coche, con su zona.",
+        "en": "How to refuel and charge an EV in GTA 6, how long a tank lasts, where to repair and which mod shop customizes each type of car, with its area."
+      },
+      "h1": {
+        "es": "Gasolina, reparaciones y talleres en GTA 6",
+        "en": "Fuel, repairs and mod shops in GTA 6"
+      },
+      "published": "2026-12-24",
+      "lead": {
+        "es": "Los coches gastan gasolina y se averían. Cuidarlos es fácil si sabes a qué sitio ir.",
+        "en": "Cars burn fuel and break down. Looking after them is easy once you know where to go."
+      },
+      "quick": {
+        "es": "Para junto a un surtidor, mantén X (A en Xbox), elige «Repostar» y mantén R2 (RT) unos 10 segundos. Un depósito lleno da para entre 18 y 30 minutos conduciendo sin parar. En el mismo menú puedes reparar, pero el motor solo queda perfecto en un Pay 'n' Spray o en un taller.",
+        "en": "Stop next to a pump, hold X (A on Xbox), choose Refuel and hold R2 (RT) for about 10 seconds. A full tank lasts between 18 and 30 minutes of nonstop driving. The same menu lets you repair, but the engine is only fully fixed at a Pay 'n' Spray or a mod shop."
+      },
+      "sections": [
+        {
+          "type": "bars",
+          "title": {
+            "es": "Cuánto dura un depósito lleno",
+            "en": "How long a full tank lasts"
+          },
+          "max": 30,
+          "items": [
+            {
+              "t": {
+                "es": "Camioneta antigua",
+                "en": "Older pickup"
+              },
+              "v": 29,
+              "label": {
+                "es": "29 min",
+                "en": "29 min"
+              },
+              "hl": true
+            },
+            {
+              "t": {
+                "es": "Coche eléctrico",
+                "en": "Electric car"
+              },
+              "v": 20,
+              "label": {
+                "es": "20 min",
+                "en": "20 min"
+              }
+            },
+            {
+              "t": {
+                "es": "Deportivo (Bravado Banshee)",
+                "en": "Sports car (Bravado Banshee)"
+              },
+              "v": 18.5,
+              "label": {
+                "es": "18 min",
+                "en": "18 min"
+              }
+            }
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Repostar, cargar y reparar",
+            "en": "Refuel, charge and repair"
+          },
+          "items": [
+            {
+              "ic": "fuel",
+              "t": {
+                "es": "Mira el icono del surtidor",
+                "en": "Watch the pump icon"
+              },
+              "d": {
+                "es": "Sale sobre el minimapa. Verde, vas bien. Amarillo, para pronto. Rojo, casi vacío. Los coches robados suelen venir con poca gasolina.",
+                "en": "It's above the minimap. Green, you're fine. Yellow, stop soon. Red, nearly empty. Stolen cars often come with little fuel."
+              }
+            },
+            {
+              "ic": "map",
+              "t": {
+                "es": "Hay 57 gasolineras",
+                "en": "There are 57 gas stations"
+              },
+              "d": {
+                "es": "Casi la mitad están en la zona de Vice City. En el campo hay menos, así que llena antes de salir.",
+                "en": "Almost half are around Vice City. There are fewer in the countryside, so fill up before leaving."
+              }
+            },
+            {
+              "ic": "focus",
+              "t": {
+                "es": "Los eléctricos no usan surtidor",
+                "en": "EVs don't use pumps"
+              },
+              "d": {
+                "es": "Aparca en un cargador y elige «Cargar vehículo». Tarda más o menos lo mismo.",
+                "en": "Park at a charger and choose Charge Vehicle. It takes about the same time."
+              }
+            },
+            {
+              "ic": "car",
+              "t": {
+                "es": "Reparar en la gasolinera se queda corto",
+                "en": "Gas station repairs fall short"
+              },
+              "d": {
+                "es": "Arregla la carrocería y parte del motor. Cuesta más que llenar el depósito y depende del daño.",
+                "en": "It fixes the bodywork and part of the engine. It costs more than a fill-up and depends on the damage."
+              }
+            },
+            {
+              "ic": "phone",
+              "t": {
+                "es": "Joey lo arregla gratis",
+                "en": "Joey fixes it for free"
+              },
+              "d": {
+                "es": "Es un contacto del capítulo 1. Llámale cuando el coche no pueda más. No está claro si sigue siendo gratis más adelante.",
+                "en": "He's a contact from Chapter 1. Call him when the car's had enough. It isn't clear whether it stays free later on."
+              }
+            },
+            {
+              "ic": "police",
+              "t": {
+                "es": "Pay 'n' Spray",
+                "en": "Pay 'n' Spray"
+              },
+              "d": {
+                "es": "Hay 19. Reparan, pintan el coche para que la policía no lo reconozca y sirven para registrarlo.",
+                "en": "There are 19. They repair, respray your car so the police don't recognize it and can register it."
+              }
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": {
+            "es": "Qué taller tunea cada coche",
+            "en": "Which shop customizes which car"
+          },
+          "head": {
+            "es": [
+              "Taller",
+              "Especialidad",
+              "Zona"
+            ],
+            "en": [
+              "Shop",
+              "Specialty",
+              "Area"
+            ]
+          },
+          "rows": [
+            [
+              "Coastal Auto Care",
+              {
+                "es": "Retro",
+                "en": "Retro"
+              },
+              "Key Lento"
+            ],
+            [
+              "Wasteland Off-Road",
+              {
+                "es": "Todoterreno",
+                "en": "Off-road"
+              },
+              "Port Gellhorn"
+            ],
+            [
+              "Dirt Merchants",
+              {
+                "es": "Motos de tierra",
+                "en": "Dirt bikes"
+              },
+              "Port Gellhorn"
+            ],
+            [
+              "Whistle Motorsport",
+              {
+                "es": "Carreras",
+                "en": "Racing"
+              },
+              "Port Gellhorn"
+            ],
+            [
+              "Capri Classic",
+              "Muscle",
+              "Capri"
+            ],
+            [
+              "Lowballers Customs",
+              "Lowriders",
+              "Balsero"
+            ],
+            [
+              "Vice Auto Customs",
+              "Tuner",
+              "Balsero"
+            ],
+            [
+              "Vice Vinyl",
+              {
+                "es": "Vinilos",
+                "en": "Wraps"
+              },
+              "Stockyard"
+            ],
+            [
+              "Stockyard Speedshop",
+              "Hot rods",
+              "Stockyard"
+            ],
+            [
+              "Euroform Automotive",
+              {
+                "es": "Coches de lujo",
+                "en": "Luxury cars"
+              },
+              "Little Cuba"
+            ],
+            [
+              "Two Wheel Fury",
+              {
+                "es": "Motos deportivas",
+                "en": "Sport bikes"
+              },
+              "Southside"
+            ],
+            [
+              "One-Eyed Willie's",
+              {
+                "es": "Todoterreno (edición Ultimate)",
+                "en": "Off-road (Ultimate Edition)"
+              },
+              {
+                "es": "Condado de Leonard",
+                "en": "Leonard County"
+              }
+            ],
+            [
+              "Rideout Customs",
+              {
+                "es": "Donks (edición Ultimate)",
+                "en": "Donks (Ultimate Edition)"
+              },
+              "Crosstown"
+            ]
+          ],
+          "note": {
+            "es": "3DJuegos cuenta 13 talleres y PowerPyx, según otras guías, 14. Al subirte a un coche, el taller adecuado sale en el mapa con un icono azul.",
+            "en": "3DJuegos counts 13 shops, and PowerPyx, as quoted by other guides, 14. When you get in a car, the right shop shows on the map with a blue icon."
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Antes de gastarte el dinero",
+            "en": "Before you spend your money"
+          },
+          "body": {
+            "es": [
+              "## Registra el coche primero",
+              "Tunear uno robado y perderlo a los diez minutos duele. Regístralo antes: en [[garajes y casas|g:garajes]] te contamos cómo y cuántos puedes tener.",
+              "## No todo se abre a la vez",
+              "Las piezas se van desbloqueando según avanzas en la historia. Si no ves una opción, puede que aún no te toque.",
+              "## Elige bien la base",
+              "Si buscas correr, empieza por [[los coches más rápidos|g:coches]]. Si quieres recrear uno de verdad, busca [[su equivalente en el juego|reals]].",
+              "## ¿Se puede quitar la gasolina?",
+              "No hay ninguna opción para eso. Según TimeSaver, con el truco de nitro ilimitado el depósito no se vacía, pero los trucos bloquean trofeos y guardado. Míralo en [[la lista de trucos|cheats]]."
+            ],
+            "en": [
+              "## Register the car first",
+              "Customizing a stolen car and losing it ten minutes later hurts. Register it first: [[garages and houses|g:garajes]] explains how, and how many you can own.",
+              "## Not everything opens at once",
+              "Parts unlock as you progress through the story. If you can't see an option, it may not be available yet.",
+              "## Pick the right base",
+              "If you want speed, start with [[the fastest cars|g:coches]]. If you want to recreate a real one, look up [[its in-game match|reals]].",
+              "## Can you turn off fuel?",
+              "There's no setting for that. According to TimeSaver, the unlimited nitrous cheat stops the tank from emptying, but cheats block trophies and saving. See it in [[the cheats list|cheats]]."
+            ]
+          }
+        }
+      ],
+      "faq": {
+        "es": [
+          [
+            "¿Hay que echar gasolina en GTA 6?",
+            "Sí. Si te quedas sin combustible, el coche se para. Un depósito lleno dura entre 18 y 30 minutos de conducción seguida."
+          ],
+          [
+            "¿Cómo se carga un coche eléctrico en GTA 6?",
+            "Aparca en un cargador, abre el menú de servicios y elige «Cargar vehículo». En las gasolineras normales no se puede."
+          ],
+          [
+            "¿Dónde se reparan los coches?",
+            "En gasolineras, Pay 'n' Spray y talleres. Para dejar el motor perfecto, usa los dos últimos."
+          ],
+          [
+            "¿Los barcos también gastan gasolina?",
+            "Los barcos no usan surtidores, según las guías."
+          ]
+        ],
+        "en": [
+          [
+            "Do you need to refuel in GTA 6?",
+            "Yes. If you run out, the car stops. A full tank lasts between 18 and 30 minutes of continuous driving."
+          ],
+          [
+            "How do you charge an electric car in GTA 6?",
+            "Park at a charger, open the Services menu and choose Charge Vehicle. Regular gas stations won't work."
+          ],
+          [
+            "Where do you repair cars?",
+            "At gas stations, Pay 'n' Spray and mod shops. To fully fix the engine, use one of the last two."
+          ],
+          [
+            "Do boats use fuel too?",
+            "Boats don't use pumps, according to guides."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "name": "TimeSaver",
+          "url": "https://timesaver.gg/blog/gta-6-fuel"
+        },
+        {
+          "name": "gta.guide",
+          "url": "https://gta.guide/gta-6/guides/fuel-charging-car-wash"
+        },
+        {
+          "name": "NeuralBoost",
+          "url": "https://neuralboost.gg/blog/gta-6-gas-repairs-and-mod-shops-car-upkeep"
+        },
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/todos-talleres-gta-6-que-ofrece-cada-uno"
         }
       ]
     }

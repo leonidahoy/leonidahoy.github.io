@@ -123,7 +123,7 @@ Verifica con `node scripts/check-clips.mjs` hasta que diga «✓ clips.json list
 
 ## Guías (`content/guias.json`): preguntas frecuentes, consejos, dinero, radio, duración…
 
-Secciones admitidas: `tips`, `methods`, `stations`, `bars`, `facts`, `timeline`, `compare`, `calc` y `text` (texto propio: `{"type":"text","title":{es,en},"body":{"es":["párrafo","## Subtítulo",…],"en":[…]}}`).
+Secciones admitidas: `tips`, `methods`, `stations`, `bars`, `facts`, `timeline`, `compare`, `calc`, `table` y `text` (texto propio: `{"type":"text","title":{es,en},"body":{"es":["párrafo","## Subtítulo",…],"en":[…]}}`).
 
 Son páginas que no caducan y atraen visitas de Google. Además del mantenimiento por turnos de cada mañana (ver «Calidad» en las reglas de AdSense):
 - Si en tus búsquedas del día aparece un **dato nuevo y confirmado** que afecta a una guía (por ejemplo, Rockstar confirma más emisoras, una cifra de duración oficial o un método de dinero nuevo del modo historia), actualiza esa guía en **español e inglés**, añade la fuente a su `sources` y pon `updated` con la fecha de hoy.
@@ -261,3 +261,6 @@ En `en` van **los mismos elementos en el mismo orden**, sin `sources`, `date` ni
 - **Errores** (`errores`): si las notas de un parche mencionan CE-108255-1 u otro código de la lista, corrige la respuesta rápida y la pregunta «¿Lo ha arreglado algún parche?».
 - **Si creas una guía o cambias su `h1`:** después de construir la web, ejecuta `node scripts/make-social.mjs` e incluye `assets/social/` en el commit. Si falla, sigue: la página usará la imagen general.
 - **Precios y vehículos, los lunes por la mañana:** `node scripts/update-precios.mjs` y `node scripts/update-vehiculos.mjs`. Si fallan por la red o la licencia, no toques esos archivos, sigue con lo demás y dilo en la respuesta.
+- **Descarga** (`content/descarga.json`): cuando salga un parche, añade una fila al **principio** de `patches` con su versión, fecha y tamaño en GB en PS5 y Xbox (`null` si no se sabe), y pon `updated` con la fecha de hoy.
+- **Enlaces entre guías:** en los textos de `content/guias.json` puedes enlazar con `[[texto|g:<id de guía>]]` o `[[texto|cheats]]`. Al mejorar la guía del turno, añade uno si ayuda de verdad al lector.
+- **Garajes, policía, viajes, gimnasio, talleres, caza y actividades:** cambia un precio o una cifra solo si 2 guías coinciden. Nada de nombres de misiones ni de la casa del último capítulo.

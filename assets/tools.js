@@ -387,4 +387,102 @@
     if (shared) q(".dr-card").scrollIntoView({ block: "center" });
     window.addEventListener("storage", function (e) { if (e.key === KEY) paint(); });
   })();
+
+  // ================= Calculadora de descarga =================
+  (function () {
+    var app = document.querySelector("[data-dl]");
+    if (!app) return;
+    var q = function (s) { return app.querySelector(s); };
+    var T = parse(q("[data-dl-x]").textContent, {}), U = T.units, loc = app.getAttribute("data-locale");
+    var size = q("[data-dl-g]"), speed = q("[data-dl-s]"), conn = q("[data-dl-c]"), free = q("[data-dl-f]"), fit = q("[data-dl-m]"), end = q("[data-dl-e]");
+    var chips = app.querySelectorAll("[data-dl-q]"), num = new Intl.NumberFormat(loc, { maximumFractionDigits: 1 });
+    function text(min) {
+      var m = Math.round(min);
+      if (m < 1) return U.less;
+      var d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60), r = m % 60, out = [];
+      if (d) out.push(d + " " + U.d);
+      if (h) out.push(h + " " + U.h);
+      if (!d && r) out.push(r + " " + U.m);
+      return out.join(" ");
+    }
+    function paint() {
+      var gb = +size.value, s = +speed.value, ok = s >= 1 && s <= 10000;
+      Array.prototype.forEach.call(chips, function (b) { b.setAttribute("aria-pressed", String(+b.getAttribute("data-dl-q") === s)); });
+      speed.setAttribute("aria-invalid", String(!ok));
+      q("[data-dl-k]").textContent = ok ? T.takes : T.bad;
+      var min = gb * 8000 / (s * +conn.value) / 60;
+      q("[data-dl-t]").textContent = ok ? text(min) : "–";
+      end.textContent = ok ? T.ends.replace("{d}", new Intl.DateTimeFormat(loc, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }).format(new Date(Date.now() + min * 6e4))) : "\u00a0";
+      var f = parseFloat(free.value), has = f >= 0, left = f - gb;
+      fit.hidden = !has;
+      if (has) {
+        fit.textContent = (left < 0 ? T.nofit : left < 10 ? T.tight : T.fits).replace("{n}", num.format(Math.abs(left)));
+        fit.classList.toggle("is-no", left < 0);
+      }
+    }
+    Array.prototype.forEach.call(chips, function (b) { b.addEventListener("click", function () { speed.value = b.getAttribute("data-dl-q"); paint(); }); });
+    [size, conn].forEach(function (x) { x.addEventListener("change", paint); });
+    [speed, free].forEach(function (x) { x.addEventListener("input", paint); });
+    paint();
+  })();
+
+  // ================= Bingo =================
+  (function () {
+    var app = document.querySelector("[data-bingo]");
+    if (!app) return;
+    var KEY = "lh-bingo", q = function (s) { return app.querySelector(s); };
+    var T = parse(q("[data-bg-x]").textContent, {}), grid = q("[data-bg-grid]"), cells = Array.prototype.slice.call(grid.children), share = q("[data-bg-share]");
+    var modes = app.querySelectorAll("[data-bg-m]");
+    var LINES = []; for (var i = 0; i < 4; i++) { LINES.push([0, 1, 2, 3].map(function (n) { return i * 4 + n; })); LINES.push([0, 1, 2, 3].map(function (n) { return n * 4 + i; })); }
+    LINES.push([0, 5, 10, 15], [3, 6, 9, 12]);
+    // Número de cartón: tipo (j/d), cuántas casillas había y semilla. Con el mismo número sale siempre el mismo cartón
+    var CODE = /^([jd])(\d{2})-([a-z0-9]{1,6})$/;
+    var pool = function (code) { var m = CODE.exec(code || ""); if (!m) return null; var all = T.cells[m[1] === "j" ? "play" : "watch"]; return +m[2] >= 16 && +m[2] <= all.length ? { mode: m[1] === "j" ? "play" : "watch", items: all.slice(0, +m[2]), seed: parseInt(m[3], 36) } : null; };
+    var fresh = function (mode) { return (mode === "play" ? "j" : "d") + T.cells[mode].length + "-" + (Math.floor(Math.random() * 2e9)).toString(36); };
+    function draw(p) {
+      var s = p.seed >>> 0, a = p.items.slice();
+      for (var i = a.length - 1; i > 0; i--) {
+        s = (s + 0x6d2b79f5) >>> 0;
+        var t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        var j = ((t ^ (t >>> 14)) >>> 0) % (i + 1), x = a[i]; a[i] = a[j]; a[j] = x;
+      }
+      return a.slice(0, 16);
+    }
+    var state = parse(store.get(KEY), {}), fromLink = pool(location.hash.slice(1)) && location.hash.slice(1);
+    if (fromLink && state.code !== fromLink) state = { code: fromLink, on: [] };
+    if (!pool(state.code)) state = { code: fresh("play"), on: [] };
+    if (!Array.isArray(state.on)) state.on = [];
+    var save = function () { store.set(KEY, JSON.stringify(state)); };
+    function marks(quiet) {
+      var on = state.on, win = LINES.filter(function (l) { return l.every(function (n) { return on.indexOf(n) > -1; }); }), inWin = [].concat.apply([], win);
+      cells.forEach(function (c, n) { c.setAttribute("aria-pressed", String(on.indexOf(n) > -1)); c.classList.toggle("is-line", inWin.indexOf(n) > -1); });
+      q("[data-bg-n]").textContent = T.state.replace("{n}", on.length);
+      q("[data-bg-w]").textContent = on.length === 16 ? T.full : win.length > 1 ? T.lines.replace("{n}", win.length) : win.length ? T.line : "";
+      if (!quiet) buzz();
+    }
+    function card() {
+      var p = pool(state.code), list = draw(p);
+      cells.forEach(function (c, n) { c.firstElementChild.textContent = list[n]; });
+      Array.prototype.forEach.call(modes, function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-bg-m") === p.mode)); });
+      q("[data-bg-code]").textContent = T.code + " " + state.code;
+      marks(true); save();
+    }
+    function next(mode) {
+      state = { code: fresh(mode), on: [] };
+      if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+      card();
+    }
+    cells.forEach(function (c, n) { c.addEventListener("click", function () { var at = state.on.indexOf(n); if (at > -1) state.on.splice(at, 1); else state.on.push(n); marks(); save(); }); });
+    Array.prototype.forEach.call(modes, function (b) { b.addEventListener("click", function () { if (b.getAttribute("aria-pressed") !== "true") next(b.getAttribute("data-bg-m")); }); });
+    q("[data-bg-new]").addEventListener("click", function () { next(pool(state.code).mode); });
+    q("[data-bg-clear]").addEventListener("click", function () { state.on = []; marks(); save(); });
+    share.addEventListener("click", function () {
+      var url = app.getAttribute("data-url") + "#" + state.code, span = share.querySelector("span"), old = span.getAttribute("data-t") || span.textContent;
+      span.setAttribute("data-t", old);
+      if (navigator.share) { navigator.share({ text: T.share, url: url }).catch(function () {}); return; }
+      copy(T.share + " " + url, function () { span.textContent = T.copied; setTimeout(function () { span.textContent = old; }, 1800); }, function () { window.prompt("", url); });
+    });
+    window.addEventListener("hashchange", function () { var c = location.hash.slice(1); if (pool(c) && c !== state.code) { state = { code: c, on: [] }; card(); } });
+    card();
+  })();
 })();
