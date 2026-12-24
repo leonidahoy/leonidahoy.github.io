@@ -168,6 +168,17 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - Los colores y los textos del panel están en `scripts/vista.mjs`. Para añadir un tema basta con copiar un bloque de `PALETTES` y ponerle nombre en español e inglés: el panel, la portada y el CSS salen solos.
 - Al escribir CSS nuevo, usa las variables de color (`--bg-2`, `--text`, `--pink-ink`, `rgba(var(--pink-rgb), 0.3)`…) y `rem`, para que funcione con todos los temas y tamaños de letra.
 
+## Diseño (24 de diciembre de 2026)
+- El aspecto de toda la web está en `assets/diseno.css`, que se publica dentro de `styles.css`, detrás de él. `styles.css` conserva la estructura de cada pieza. El CSS nuevo de aspecto va en `diseno.css`.
+- **Criterio:** todas las tarjetas son la misma pieza (fondo liso, un borde fino y sombra suave), el color solo donde informa y un único degradado: el botón principal. Sin bordes de colores, brillos de neón ni etiquetas en mayúsculas.
+- **Transiciones:** al cambiar de página, la cabecera, las pestañas y la nieve se quedan quietas, el contenido entra con un fundido y la marca de la sección activa viaja de una pestaña a otra (`nav-ind` y `tab-ind`). Si la red va lenta, sale una línea fina de carga.
+- **Noticias y rumores:** se abren con los 6 últimos días; «Ver días anteriores» añade 6 más y, al volver atrás, siguen abiertos. Sin JavaScript se ven todos.
+
+## Tema «Invierno»
+- Entra solo en las fechas de Navidad si el visitante no ha elegido otro color, en claro y en oscuro. Colores en `PALETTES.invierno` (`scripts/vista.mjs`); ciudad, dunas y cielo en `scripts/navidad.mjs`, dibujo propio.
+- Al quitar la nieve se vuelve a Neón. En temporada, «Invierno» también se puede elegir en el panel. Fuera de temporada no sale.
+- El gorro y el trineo solo salen hasta el 6 de enero.
+
 ## Navidad con nieve
 - Sale sola del **1 de diciembre al 14 de febrero** (ambos incluidos), según la fecha del dispositivo del visitante, todos los años. Las fechas están en `site.config.json` → `navidad` (`desde` y `hasta`, formato `MM-DD`). Para quitarla del todo, borra ese bloque.
 - **Decoración:** luces en la cabecera, gorro en el logo, trineo de flamencos y palmeras con luces en la portada, y un paisaje nevado encima del pie. El saludo «¡Felices fiestas!» solo sale hasta el 6 de enero.
@@ -175,6 +186,7 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - Al cambiar de sección, la nieve sigue donde estaba (`view-transition-name: lh-nieve`).
 - Se pone y se quita con el botón del **copo** de la cabecera o en el panel de la paleta. Se recuerda en el dispositivo.
 - **iPhone y iPad** solo dejan leer el giro con permiso: sale el aviso «Mover la nieve al girar». Si se rechaza, la nieve cae igual pero recta.
+- Por debajo de la portada (o del título de cada página) los copos casi no se ven, para que se lea bien.
 - La nieve no se pinta encima de los anuncios y no se mueve si el visitante pide menos animaciones.
 - Se pinta con WebGL; si el navegador no lo tiene, sale una versión más sencilla. Si el móvil va justo, baja sola los copos y la resolución.
 - Código: `scripts/navidad.mjs` (fechas, textos y dibujos), `assets/navidad.js` (nieve) y el final de `assets/styles.css`.
