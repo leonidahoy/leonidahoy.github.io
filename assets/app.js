@@ -1238,6 +1238,7 @@
       view.querySelectorAll("input").forEach(function (i) {
         var k = i.name.slice(2), val = k === "mode" ? root.getAttribute("data-theme") || "auto" : get(k);
         i.checked = i.value === val;
+        if (k === "x") i.checked = root.hasAttribute("data-navidad"); // lo gestiona navidad.js
         if (k === "m" && sysReduced) { i.checked = true; i.disabled = true; } // ya lo pide el sistema
       });
     }
@@ -1246,6 +1247,7 @@
       if (Object.keys(v).length) store.set(KEY, JSON.stringify(v)); else store.del(KEY);
       apply();
     }
+    function navidad(yes) { if (root.classList.contains("en-navidad")) window.dispatchEvent(new CustomEvent("lh-navidad", { detail: yes })); }
     function build() {
       view = tpl.content.firstElementChild.cloneNode(true);
       document.body.appendChild(view);
@@ -1253,11 +1255,12 @@
         var i = e.target, k = i.name.slice(2);
         buzz();
         if (k === "mode") { setMode(i.value); paint(); }
+        else if (k === "x") navidad(i.checked);
         else set(k, i.type === "checkbox" && !i.checked ? "" : i.value);
       });
       view.addEventListener("click", function (e) {
         if (e.target.closest("[data-view-close]")) close();
-        else if (e.target.closest("[data-view-reset]")) { v = {}; store.del(KEY); setMode("auto"); apply(); }
+        else if (e.target.closest("[data-view-reset]")) { v = {}; store.del(KEY); setMode("auto"); navidad(true); apply(); }
       });
       dragToClose(view.querySelector(".sheet__panel"), close);
     }

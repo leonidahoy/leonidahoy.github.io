@@ -2,6 +2,8 @@
 // Para añadir un tema: copia un bloque de PALETTES, cambia sus colores y ponle nombre en TXT.*.palettes.
 // Cada tema tiene versión oscura y clara. El tema por defecto («neon») vive en assets/styles.css.
 
+import { NAVIDAD_T } from "./navidad.mjs";
+
 const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(", ");
 const a = (hex, o) => `rgba(${rgb(hex)}, ${o})`;
 
@@ -219,8 +221,8 @@ export const viewSheet = (code) => {
   const t = TXT[code];
   const seg = (name, opts, def) =>
     `<div class="vseg">${Object.entries(opts).map(([v, label]) => `<label><input type="radio" name="v-${name}" value="${v}"${v === def ? " checked" : ""}><span>${label}</span></label>`).join("")}</div>`;
-  const sw = (name, value, label, sub) =>
-    `<label class="vsw"><span><b>${label}</b><small>${sub}</small></span><input type="checkbox" role="switch" name="v-${name}" value="${value}"><i aria-hidden="true"></i></label>`;
+  const sw = (name, value, label, sub, cls = "") =>
+    `<label class="vsw${cls}"><span><b>${label}</b><small>${sub}</small></span><input type="checkbox" role="switch" name="v-${name}" value="${value}"><i aria-hidden="true"></i></label>`;
   return `<template data-view-tpl><div class="sheet sheet--view" data-view-sheet hidden>
   <div class="sheet__backdrop" data-view-close></div>
   <div class="sheet__panel" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="view-title">
@@ -230,7 +232,7 @@ export const viewSheet = (code) => {
     <fieldset><legend>${t.mode}</legend>${seg("mode", t.modes, "auto")}</fieldset>
     <fieldset class="vsize"><legend>${t.size}</legend><div class="vseg">${Object.entries(t.sizes).map(([v, label]) => `<label><input type="radio" name="v-s" value="${v}"${v === "m" ? " checked" : ""} aria-label="${label}"><span aria-hidden="true">A</span></label>`).join("")}</div></fieldset>
     <fieldset><legend>${t.layout}</legend>${seg("l", t.layouts, "cards")}</fieldset>
-    <fieldset><legend>${t.more}</legend>${sw("r", "easy", t.read, t.readSub)}${sw("c", "high", t.contrast, t.contrastSub)}${sw("m", "off", t.motion, t.motionSub)}</fieldset>
+    <fieldset><legend>${t.more}</legend>${sw("r", "easy", t.read, t.readSub)}${sw("c", "high", t.contrast, t.contrastSub)}${sw("m", "off", t.motion, t.motionSub)}${sw("x", "on", NAVIDAD_T[code].btn, NAVIDAD_T[code].sub, " vsw--navidad")}</fieldset>
     <div class="vfoot"><button type="button" class="btn btn--ghost" data-view-reset>${t.reset}</button><button type="button" class="btn btn--primary" data-view-close>${t.done}</button></div>
   </div>
 </div></template>`;
