@@ -1911,7 +1911,7 @@
     {
       "id": "trofeos",
       "icon": "trophy",
-      "updated": "2026-12-03",
+      "updated": "2026-12-24",
       "slug": {
         "es": "trofeos-logros-gta-6",
         "en": "gta-6-trophies-achievements"
@@ -2096,6 +2096,10 @@
           [
             "¿Hay trofeos que se puedan perder?",
             "Las guías señalan uno, ligado a una meditación opcional del capítulo 1."
+          ],
+          [
+            "¿Puedo usar trucos y seguir sacando trofeos?",
+            "No mientras un truco está activo: se desactivan los trofeos y el guardado. Guarda a mano antes de usarlo y no lo actives si vas a por el platino."
           ]
         ],
         "en": [
@@ -2110,6 +2114,10 @@
           [
             "Are there missable trophies?",
             "Guides flag one, tied to an optional meditation in Chapter 1."
+          ],
+          [
+            "Can I use cheats and still earn trophies?",
+            "Not while a cheat is active: trophies and saving are disabled. Save manually before using one, and don't activate it if you're going for the Platinum."
           ]
         ]
       },

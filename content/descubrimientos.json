@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "id": "carteles-neon-consume",
+      "date": "2026-12-24",
+      "cat": "secret",
+      "title": {
+        "es": "Los 7 carteles de neón de Vice City esconden la palabra «CONSUME»",
+        "en": "Vice City's 7 neon signs hide the word \"CONSUME\""
+      },
+      "text": {
+        "es": "Según Game Rant, las letras que parpadean en cada uno de los 7 carteles de neón de Vice City, juntas, forman la palabra «CONSUME». Es un hallazgo de jugadores y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to Game Rant, the flickering letters on each of Vice City's 7 neon signs, put together, spell the word \"CONSUME\". It's a player find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-secrets-easter-eggs-consume-signs"
+        }
+      ]
+    },
     {
       "id": "tablon-conspiracion-belville",
       "date": "2026-12-23",
