@@ -15,6 +15,27 @@ export const PALETTES = {
     dark: { bg: "#0b0618", sky: "linear-gradient(180deg, #0d0626 0%, #2a0b52 38%, #6b1466 66%, #c2266f 84%, #ff7a59 100%)", sun: "linear-gradient(180deg, #ffe873, #ff5f7a 60%, #b026ff)", sea: "#2a0a4c", dots: ["#ff2fa3", "#26f0f1"] },
     light: { bg: "#fff6fb", sky: "linear-gradient(180deg, #5fd3ec 0%, #a6e9f3 32%, #ffc3dd 66%, #ffb36b 100%)", sun: "linear-gradient(180deg, #ffe873, #ff5f7a 60%, #b026ff)", sea: "#19b7c6", dots: ["#ff2fa3", "#0a7f86"] },
   },
+  // Tema de temporada: lo pone solo scripts/navidad.mjs en las fechas de Navidad si el visitante no ha elegido otro
+  invierno: {
+    dark: {
+      bg: "#070d1a", bg2: "#0e172a", s1: "#14203a", s2: "#1e2f52", text: "#f4f8ff", muted: "#a3b6d4", soft: "#d5e1f3",
+      main: "#7db8ff", main2: "#b5d7ff", second: "#8fe0f2", orange: "#ffbf75", yellow: "#ffe9b8", purple: "#9d90ff",
+      grad: "linear-gradient(100deg, #ffffff, #dcedff 45%, #abd0ff)", on: "#0a1a33",
+      link: "#93d3ff", pinkInk: "#a9d0ff", orangeInk: "#ffcb8a",
+      sky: "linear-gradient(180deg, #050a17 0%, #0b1a3a 34%, #1d3c70 62%, #55739f 82%, #c3a6ad 100%)",
+      sun: "radial-gradient(circle at 38% 34%, #ffffff, #eef4ff 45%, #c9dbf5 100%)",
+      sea: "linear-gradient(180deg, #16284a, #070d1a)", seaFlat: "#dfeaf8", seaLine: "#cfe2fb", palm: "#0a1122", head: "linear-gradient(180deg, #0a1631, #17305c)", foot: "#050a14",
+    },
+    light: {
+      bg: "#f5f9fe", bg2: "#ffffff", s1: "#e9f1fb", s2: "#d9e7f7", text: "#0d1d38", muted: "#4c6182", soft: "#263b5d",
+      main: "#2f7fe0", main2: "#6aaaf5", second: "#1a94b8", orange: "#f0a04b", yellow: "#ffe9b8", purple: "#7b6df0",
+      grad: "linear-gradient(100deg, #14386f, #1d549f 55%, #2a70cb)", on: "#ffffff",
+      link: "#0b5aa8", pinkInk: "#1c5cb4", orangeInk: "#94500f",
+      sky: "linear-gradient(180deg, #a9cdf0 0%, #cbe1f7 38%, #eef1f6 68%, #ffe3d2 100%)",
+      sun: "radial-gradient(circle at 50% 50%, #fffdf6, #fff1d8 60%, #ffe3c2 100%)",
+      sea: "linear-gradient(180deg, #dbe9f8, #f5f9fe)", seaFlat: "#ffffff", seaLine: "#ffffff", palm: "#2c4468", head: "linear-gradient(180deg, #d9e8f8, #c3daf3)", foot: "#e8f0fa",
+    },
+  },
   atardecer: {
     dark: {
       bg: "#190a10", bg2: "#25101a", s1: "#321622", s2: "#48202e", text: "#fff6ef", muted: "#dcb5ab", soft: "#f6ddd3",
@@ -177,7 +198,7 @@ export const THEME_COLORS = Object.fromEntries(Object.entries(PALETTES).map(([id
 export const TXT = {
   es: {
     open: "Temas y ajustes de vista", title: "Tu vista", sub: "Los cambios se ven al momento y se guardan en este dispositivo.", close: "Cerrar",
-    palette: "Tema de color", palettes: { neon: "Neón", atardecer: "Atardecer", oceano: "Océano", manglar: "Manglar", grafito: "Grafito", papel: "Papel" },
+    palette: "Tema de color", palettes: { neon: "Neón", invierno: "Invierno", atardecer: "Atardecer", oceano: "Océano", manglar: "Manglar", grafito: "Grafito", papel: "Papel" },
     mode: "Modo", modes: { auto: "Automático", light: "Claro", dark: "Oscuro" },
     size: "Tamaño de letra", sizes: { s: "Pequeña", m: "Normal", l: "Grande", xl: "Muy grande" },
     layout: "Noticias", layouts: { cards: "Amplias", compact: "Compactas" },
@@ -190,7 +211,7 @@ export const TXT = {
   },
   en: {
     open: "Themes and display settings", title: "Your view", sub: "Changes apply instantly and are saved on this device.", close: "Close",
-    palette: "Color theme", palettes: { neon: "Neon", atardecer: "Sunset", oceano: "Ocean", manglar: "Mangrove", grafito: "Graphite", papel: "Paper" },
+    palette: "Color theme", palettes: { neon: "Neon", invierno: "Winter", atardecer: "Sunset", oceano: "Ocean", manglar: "Mangrove", grafito: "Graphite", papel: "Paper" },
     mode: "Mode", modes: { auto: "Automatic", light: "Light", dark: "Dark" },
     size: "Text size", sizes: { s: "Small", m: "Normal", l: "Large", xl: "Extra large" },
     layout: "News cards", layouts: { cards: "Spacious", compact: "Compact" },

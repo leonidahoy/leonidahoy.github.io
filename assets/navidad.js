@@ -53,7 +53,7 @@
   // ---------- copos en el aire ----------
   function flake(f, anywhere) {
     f.d = Math.pow(rnd(), 1.7);     // 0 = lejos (puntito lento), 1 = delante de la cámara (grande y desenfocado)
-    f.r = 1.1 + f.d * 4.6 + (f.d > 0.93 ? 5 : 0);
+    f.r = 1 + f.d * 3.1 + (f.d > 0.93 ? 5 : 0);
     f.s = 26 + f.d * 74 + rnd() * 14;
     f.t = rnd() * 6.28; f.w = 0.5 + rnd() * 1.2; f.a = rnd() * 6.28; f.va = (rnd() - 0.5) * 1.6;
     f.vx = f.vy = 0; f.k = rnd();
@@ -213,7 +213,7 @@
   }
 
   // ---------- nieve posada en botones y tarjetas ----------
-  var LEDGE = ".btn--primary, .countdown:not(.countdown--sm), .hub__tile, .item, .gcard, .cheat, .card, .clip, .quiz-cta";
+  var LEDGE = ".countdown:not(.countdown--sm), .hub__tile, .item, .hguide, .card, .quick";
   var COL = 3, seen = null;
   function watch() {
     if (!("IntersectionObserver" in window)) return;
@@ -227,7 +227,11 @@
         if (!l || Math.abs(l.w - w) > 1) {
           l = { el: e.target, w: w, h: new Float32Array(Math.floor(w / COL)), x: 0, y: 0, on: false, pad: Math.min(26, parseFloat(getComputedStyle(e.target).borderTopLeftRadius) || 0) };
           known.set(e.target, l);
-          if (old) for (var i = 0; i < l.h.length; i++) l.h[i] = room(l, i) * (0.42 + 0.22 * Math.sin(i / 9 + w) + 0.14 * Math.sin(i / 3.7) + rnd() * 0.1);
+          l.arc = new Float32Array(l.h.length); // la nieve sigue la curva de las esquinas
+          for (var a = 0; a < l.h.length; a++) { var far = l.pad - (Math.min(a, l.h.length - 1 - a) + 0.5) * COL; if (far > 0) l.arc[a] = l.pad - Math.sqrt(Math.max(0, l.pad * l.pad - far * far)); }
+          l.full = new Float32Array(l.h.length);
+          for (var i = 0; i < l.h.length; i++) l.full[i] = room(l, i) * (0.66 + 0.22 * Math.sin(i / 21 + w) + 0.12 * Math.sin(i / 7.3 + w * 2));
+          if (old) l.h.set(l.full);
         }
         if (ledges.indexOf(l) < 0 && ledges.length < 14) ledges.push(l);
       });
@@ -235,8 +239,8 @@
     document.querySelectorAll(LEDGE).forEach(function (el) { seen.observe(el); });
   }
   function room(l, i) { // cuánta nieve aguanta cada columna: menos hacia las esquinas redondeadas
-    var e = Math.min(i, l.h.length - 1 - i) * COL - l.pad * 0.55;
-    return e <= 0 ? 0 : Math.min(7.5, Math.sqrt(e) * 1.7);
+    var e = Math.min(i, l.h.length - 1 - i) * COL - l.pad * 0.12;
+    return e <= 0 ? 0 : 8 * (1 - Math.exp(-e / 24)); // se afina hacia las puntas
   }
   function settle(l, x, v) {
     var c = Math.floor(x / COL);
@@ -249,13 +253,17 @@
       l.h[i] = 0;
     }
   }
+  var stage = null, readAt = 0; // por debajo de la portada (o del título de la página) se lee: ahí la nieve apenas se nota
   function perch() {
+    if (!stage || !stage.isConnected) stage = document.querySelector(".hero, .page-head");
+    readAt = stage ? stage.getBoundingClientRect().bottom : 0;
     var head = document.querySelector(".site-header"), top = 0;
     if (head && getComputedStyle(head).position === "sticky") top = head.getBoundingClientRect().bottom;
     var spill = dir.y < 0.82 || Math.hypot(push.x, push.y) > 0.6;
     for (var i = 0; i < ledges.length; i++) {
       var l = ledges[i], r = l.el.getBoundingClientRect();
       l.x = r.left; l.y = r.top; l.on = r.width > 0 && r.top > top + 4 && r.top < H - 4;
+      if (l.on && !spill) for (var j = 0; j < l.h.length; j++) if (l.h[j] < l.full[j]) l.h[j] += (l.full[j] - l.h[j]) * 0.02 + 0.006; // cuaja poco a poco, sin huecos
       if (l.on && spill) for (var k = 0; k < 5; k++) { // al inclinar, resbala a puñados
         var c = Math.floor(rnd() * l.h.length) * COL;
         drop(l, c, c + 9, dir.x * 60, 0);
@@ -291,18 +299,18 @@
       "vec3 N=normalize(vec3(-gx*2.3+b.x*.045,-gy*2.3+b.y*.045,.62));" +
       "float L=clamp(dot(N,normalize(vec3(-g.x*.8-.32,g.y*.8+.12,.62))),0.,1.);" + // la luz viene de arriba, giren como giren el móvil
       "float deep=smoothstep(.25,1.,q.g);" +
-      "vec3 col=mix(vec3(.70,.80,.94),vec3(1.),smoothstep(.22,.86,L));col=mix(col,vec3(.90,.945,1.),deep*.45);col+=(m-.5)*.022;" +
+      "vec3 col=mix(vec3(.80,.875,.97),vec3(1.),smoothstep(.16,.78,L));col=mix(col,vec3(.90,.945,1.),deep*.45);col+=(m-.5)*.022;" +
       "vec2 id=floor(px/2.2);float r=h(id+3.);if(r>.985){float tw=sin(c*2.2+r*4000.+(g.x+g.y)*14.);col+=smoothstep(.72,1.,tw)*.5*(1.-length(fract(px/2.2)-.5));if(l>.5)col-=vec3(.10,.05,0.)*smoothstep(.4,-1.,tw);}" +
       "float sh=smoothstep(.02,.34,q.g)*(l>.5?.26:.34);" +                   // sombra suave alrededor
       "vec3 sc=l>.5?vec3(.22,.38,.60):vec3(.02,.04,.12);float A=a+sh*(1.-a);gl_FragColor=vec4(min(col,1.)*a+sc*sh*(1.-a),A);}");
-    P.flake = program("attribute vec4 p;uniform vec2 s;uniform float k;varying vec2 w;void main(){gl_Position=vec4(p.x/s.x*2.-1.,1.-p.y/s.y*2.,0,1);gl_PointSize=p.z*k;w=vec2(floor(p.w)/64.,fract(p.w)*6.2832);}",
-      F + "varying vec2 w;uniform float l;void main(){vec2 c=gl_PointCoord*2.-1.;float d=length(c),D=w.x,a;if(d>1.)discard;" +
-      "if(D<.38)a=(1.-smoothstep(.25,1.,d))*(.45+D);" +                        // lejos: punto suave
-      "else if(D<.93){float t=atan(c.y,c.x)+w.y,z=1.0472;t=abs(mod(t,z)-z*.5);vec2 q=d*vec2(cos(z*.5-t),sin(z*.5-t));" + // cristal de seis brazos
+    P.flake = program("attribute vec4 p;uniform vec2 s;uniform float k,b;varying vec2 w;varying float q;void main(){q=mix(1.,.3,smoothstep(b-60.,b+60.,p.y));gl_Position=vec4(p.x/s.x*2.-1.,1.-p.y/s.y*2.,0,1);gl_PointSize=p.z*k;w=vec2(floor(p.w)/63.,fract(p.w)*6.2832);}",
+      F + "varying vec2 w;varying float q;uniform float l;void main(){vec2 c=gl_PointCoord*2.-1.;float d=length(c),D=w.x,a;if(d>1.)discard;" +
+      "if(D<.72)a=(1.-smoothstep(.1,1.,d))*(.5+D*.6);" +                        // lejos: punto suave
+      "else if(D<.915){float t=atan(c.y,c.x)+w.y,z=1.0472;t=abs(mod(t,z)-z*.5);vec2 q=d*vec2(cos(z*.5-t),sin(z*.5-t));" + // cristal de seis brazos
       "float arm=smoothstep(.13,.03,abs(q.y))*step(q.x,.96);float b1=smoothstep(.10,.02,abs(abs(q.y)-(q.x-.42)*.75))*step(.42,q.x)*step(q.x,.72);" +
       "float b2=smoothstep(.09,.02,abs(abs(q.y)-(q.x-.68)*.7))*step(.68,q.x)*step(q.x,.92);a=max(max(arm,max(b1,b2)),smoothstep(.34,.18,d))*.95;a=max(a,(1.-d)*.4);}" +
       "else a=(1.-smoothstep(.45,1.,d))*.34;" +                                // delante: desenfocado
-      "vec3 col=l>.5?mix(vec3(.36,.56,.80),vec3(.93,.97,1.),D<.38?.25:(D<.93?.12:.7)):vec3(1.);if(l>.5)a*=.85;gl_FragColor=vec4(col*a,a);}");
+      "vec3 col=l>.5?mix(vec3(.36,.56,.80),vec3(.93,.97,1.),D<.72?.3:(D<.915?.2:.7)):vec3(1.);if(l>.5)a*=.8;a*=q;gl_FragColor=vec4(col*a,a);}");
     buf = gl.createBuffer(); tex = gl.createTexture(); fbo = gl.createFramebuffer();
     gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 4, gl.FLOAT, false, 0, 0);
     gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND);
@@ -326,7 +334,7 @@
     for (i = 0; i < grains.length; i++) fn(grains[i].x, grains[i].y);
     for (k = 0; k < ledges.length; k++) {
       l = ledges[k];
-      if (l.on) for (i = 0; i < l.h.length; i++) if (l.h[i] > 0.5) for (var y = Math.min(1.5, l.h[i]); y <= l.h[i]; y += 2.2) fn(l.x + (i + 0.5) * COL, l.y - y);
+      if (l.on) for (i = 0; i < l.h.length; i++) if (l.h[i] > 0.5) for (var y = Math.min(1.5, l.h[i]); y <= l.h[i]; y += 2.2) fn(l.x + (i + 0.5) * COL, l.y + l.arc[i] - 1 - y);
     }
   }
   function draw() {
@@ -346,7 +354,7 @@
     gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, canvas.width, canvas.height);
     gl.clear(gl.COLOR_BUFFER_BIT); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
     if (!quiet()) {
-      gl.useProgram(P.flake.p); gl.uniform2f(P.flake.u("s"), W, H); gl.uniform1f(P.flake.u("k"), FX); gl.uniform1f(P.flake.u("l"), light);
+      gl.useProgram(P.flake.p); gl.uniform2f(P.flake.u("s"), W, H); gl.uniform1f(P.flake.u("k"), FX); gl.uniform1f(P.flake.u("l"), light); gl.uniform1f(P.flake.u("b"), readAt);
       count = 0;
       for (i = 0; i < flakes.length; i++) { f = flakes[i]; var turn = f.a / 6.2832; add(f.x, f.y, f.r * 2.5, Math.floor(f.d * 63) + Math.min(0.999, turn - Math.floor(turn))); }
       send(gl.POINTS);
@@ -368,7 +376,7 @@
   function draw2d(light) { // navegadores sin WebGL: más sencillo, misma nieve
     ctx.setTransform(FX, 0, 0, FX, 0, 0); ctx.clearRect(0, 0, W, H);
     if (!quiet()) flakes.forEach(function (f) {
-      ctx.globalAlpha = f.d > 0.93 ? 0.3 : 0.45 + f.d * 0.5; ctx.fillStyle = light ? "#86aed8" : "#fff";
+      ctx.globalAlpha = (f.d > 0.93 ? 0.3 : 0.45 + f.d * 0.5) * (f.y > readAt ? 0.3 : 1); ctx.fillStyle = light ? "#86aed8" : "#fff";
       ctx.beginPath(); ctx.arc(f.x, f.y, f.r * 0.8, 0, 6.29); ctx.fill();
     });
     ctx.globalAlpha = 1;
@@ -424,6 +432,16 @@
       var f = flakes[i]; ["x", "y", "d", "r", "s", "t", "w", "a", "va"].forEach(function (k, n) { f[k] = +a[n] || 0; });
     });
     grains = s.p.slice(0, MAX).map(function (a, i) { var x = +a[0] || 0, y = H - (+a[1] || 0); return { x: x, y: y, px: x, py: y, z: 25, i: i }; });
+  }
+  function drift(part) { // al llegar ya hay un manto bajo y suave; luego sigue creciendo con lo que cae
+    var top = H, dx = R * 1.96, dy = R * 1.7, base = MAX * part * dx / W;
+    for (var c = 0, x = R; x < W - R; x += dx, c++) {
+      var n = Math.round(base * (1 + 0.45 * Math.sin(x / 95 + 1) + 0.25 * Math.sin(x / 37)));
+      for (var k = 0; k < n && grains.length < MAX; k++) {
+        var gx = Math.min(W - R, x + (k % 2) * R), gy = top - R - k * dy;
+        grains.push({ x: gx, y: gy, px: gx, py: gy, z: 25, i: grains.length });
+      }
+    }
   }
   function settled() { // «Sin animaciones»: nieve ya posada y quieta
     grains = [];
@@ -489,7 +507,12 @@
   }
   function offer(byTap) { // solo en pantallas táctiles, si no ha dicho que no y tras comprobar que no llegan datos
     if (byTap || get("localStorage", ASK) === "no" || !window.matchMedia || !matchMedia("(pointer: coarse)").matches) { showChip(false); return; }
-    setTimeout(function () { if (!sensed) showChip(true); }, 900);
+    if (get("sessionStorage", ASK)) return; // una vez por visita, cuando ya se ha visto la página, y se va solo
+    setTimeout(function () {
+      if (sensed || document.hidden || root.classList.contains("sheet-lock")) return;
+      put("sessionStorage", ASK, "1"); showChip(true);
+      setTimeout(function () { showChip(false); }, 9000);
+    }, 3500);
   }
   function showChip(yes) { if (chip) chip.hidden = !(yes && on() && !quiet()); }
 
@@ -513,6 +536,7 @@
     still = quiet();
     if (still) { settled(); draw(); return; }
     load();
+    if (!grains.length) drift(0.5);
     watch();
     last = performance.now(); slow = 0.016;
     raf = requestAnimationFrame(frame);
@@ -529,6 +553,7 @@
     if (yes) root.setAttribute("data-navidad", ""); else root.removeAttribute("data-navidad");
     put("localStorage", KEY, yes ? "on" : "off");
     sync();
+    window.dispatchEvent(new CustomEvent("lh-navidad-cambio")); // app.js pone o quita el tema «Invierno»
     if (yes) start(byTap); else { stop(); try { sessionStorage.removeItem(PILE); } catch (e) {} }
   }
 

@@ -18,12 +18,12 @@
 .progress-app.hide-done .pg.is-done, .progress-app.hide-done .pg-group.is-done { display: none; }
 .pg-move { border: 1px solid var(--line-2); border-radius: 16px; background: var(--card-bg); }
 .pg-move summary { padding: 0.9rem 1rem; font-weight: 800; cursor: pointer; }
-.pg-move > div { display: grid; gap: 0.8rem; justify-items: start; padding: 0 1rem 1rem; }
+.pg-move > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.8rem; justify-items: start; padding: 0 1rem 1rem; }
 .pg-move p { margin: 0; color: var(--text-soft); }
 .pg-move form, .pg-move > div > input { width: 100%; }
-.pg-move form div { display: flex; gap: 0.5rem; margin-top: 0.4rem; }
+.pg-move form div { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.4rem; }
 .pg-move label { font-weight: 700; }
-.pg-move input { flex: 1; min-width: 0; padding: 0.7rem 0.8rem; border-radius: 12px; border: 1px solid var(--line-2); background: var(--bg-2); color: var(--text); font: 400 1rem var(--font); }
+.pg-move input { flex: 1 1 12rem; min-width: 0; padding: 0.7rem 0.8rem; border-radius: 12px; border: 1px solid var(--line-2); background: var(--bg-2); color: var(--text); font: 400 1rem var(--font); }
 .pg-import { margin-bottom: 1rem; padding: 1rem; border-radius: 16px; background: var(--bg-2); border: 1px solid var(--link); }
 .pg-import p { margin: 0 0 0.8rem; }
 .pg-import p:last-child { margin: 0; }
@@ -78,7 +78,7 @@
 .vh p.vh__s { margin-top: 0.3rem; }
 
 /* Precio por país */
-.pr-app { display: grid; gap: 1rem; min-width: 0; }
+.pr-app { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; min-width: 0; }
 .pr-app h2, .dr-app > h2 { margin: 0.8rem 0 0; font-size: 1.35rem; }
 .pr-mine { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 0.7rem; }
 .pr-box { padding: 1rem; border-radius: 16px; background: var(--card-bg); border: 1px solid var(--line-2); }
@@ -167,3 +167,4 @@
 .bg-all { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; margin: 0 0 1rem; padding: 0; }
 .bg-all li { padding: 0.35rem 0.75rem; border-radius: 999px; background: var(--card-bg); border: 1px solid var(--line); font-size: 0.9rem; }
 .steps.steps--text li { grid-template-columns: auto minmax(0, 1fr); }
+@media (max-width: 359px) { .pr-t { display: block; overflow-x: auto; } }

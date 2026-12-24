@@ -10,7 +10,7 @@ import { EXTRA_T, checkExtras, creditLine, daresApp, priceFacts, pricesApp } fro
 import { REAL_T, realApp, realBrands, realFaq } from "./reales.mjs";
 import { vehicleInsights, priceInsights } from "./analisis.mjs";
 import { TOOLS_T, checkTools, progressApp, trophiesApp, vehiclesApp } from "./tools.mjs";
-import { navidadHead, navidadHat, navidadLights, navidadButton, navidadTilt, navidadPalm, navidadSleigh, navidadHi, navidadScene } from "./navidad.mjs";
+import { navidadHead, navidadHat, navidadLights, navidadButton, navidadTilt, navidadPalm, navidadSleigh, navidadHi, navidadScene, navidadSky, navidadCity, navidadDune } from "./navidad.mjs";
 import { paletteCss, THEME_COLORS, TXT as VISTA, paletteIcon, viewButton, viewSheet, homePalettes } from "./vista.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -29,8 +29,8 @@ const BUILD_ID = crypto.createHash("sha1").update(BUILD_TIME).digest("hex").slic
 const ISSUES_URL = "https://github.com/leonidahoy/leonidahoy.github.io/issues";
 // Versión de CSS/JS según su contenido: cada cambio obliga al navegador a descargarlos de nuevo.
 const assetVer = (f) => crypto.createHash("sha1").update(fs.readFileSync(path.join(ROOT, "assets", f))).digest("hex").slice(0, 8);
-// styles.css se publica con los temas de color de vista.mjs añadidos al final
-const CSS = fs.readFileSync(path.join(ROOT, "assets/styles.css"), "utf8") + paletteCss();
+// styles.css se publica con la capa de diseño (diseno.css) y los temas de color de vista.mjs añadidos al final
+const CSS = ["styles.css", "diseno.css"].map((f) => fs.readFileSync(path.join(ROOT, "assets", f), "utf8")).join("\n") + paletteCss();
 const CSS_V = crypto.createHash("sha1").update(CSS).digest("hex").slice(0, 8);
 const JS_V = assetVer("app.js");
 const TOOLS_CSS_V = assetVer("tools.css");
@@ -438,7 +438,7 @@ const SECTION_SIG = {};
 const tabKey = (active) => (active === "rumors" ? "news" : active === "finds" || active === "clips" ? "community" : active);
 const tabbar = (L, active) => `
 <nav class="tabbar" aria-label="${esc(L.t.tabsLabel)}">
-  ${TAB_ORDER.map((k, i) => `<a href="${u(k === "guide" ? L.paths.guides : k === "community" ? L.paths.clips : L.paths[k])}" data-tab="${i}"${SECTION_SIG[L.code]?.[k] ? ` data-sig="${k}:${SECTION_SIG[L.code][k]}"` : ""}${k === tabKey(active) ? ' aria-current="page"' : ""}>${tabIcon[k]}<span>${esc(L.t.tabs[k])}</span></a>`).join("")}
+  ${TAB_ORDER.map((k, i) => `<a href="${u(k === "guide" ? L.paths.guides : k === "community" ? L.paths.clips : L.paths[k])}" data-tab="${i}"${SECTION_SIG[L.code]?.[k] ? ` data-sig="${k}:${SECTION_SIG[L.code][k]}"` : ""}${k === tabKey(active) ? ' aria-current="page"' : ""}>${tabIcon[k]}<span>${esc(L.t.tabs[k])}</span>${k === tabKey(active) ? '<i class="tab-ind" aria-hidden="true"></i>' : ""}</a>`).join("")}
 </nav>`;
 const installSheet = (L) => `
 <div class="sheet" data-install-sheet hidden>
@@ -526,7 +526,7 @@ const header = (L, active, alts) => {
         <span class="brand__text"><span class="brand__name">LEÓNIDA <em>Hoy</em></span><span class="brand__tag">${esc(L.t.tagline)}</span></span>
       </a>
       <nav class="nav" aria-label="${esc(L.t.mainNav)}">
-        ${nav.map(([href, label, key]) => `<a href="${u(href)}"${key === tabKey(active) ? ' aria-current="page"' : ""}${SECTION_SIG[L.code]?.[key] ? ` data-sig="${key}:${SECTION_SIG[L.code][key]}"` : ""}>${esc(label)}</a>`).join("")}
+        ${nav.map(([href, label, key]) => `<a href="${u(href)}"${key === tabKey(active) ? ' aria-current="page"' : ""}${SECTION_SIG[L.code]?.[key] ? ` data-sig="${key}:${SECTION_SIG[L.code][key]}"` : ""}>${esc(label)}${key === tabKey(active) ? '<i class="nav-ind" aria-hidden="true"></i>' : ""}</a>`).join("")}
       </nav>
       ${langSwitch(L, alts)}
       ${LAUNCHED ? "" : `<div class="pill-count" data-countdown-mini="${esc(cfg.launchDate)}" data-done="${esc(L.t.miniDone)}" aria-hidden="true"><span class="dot"></span><span class="pill-pre" data-mini-pre>${esc(L.t.miniPre)}</span><span data-mini>19/11</span></div>`}
@@ -706,7 +706,7 @@ ${type === "article" && modified ? `<meta property="article:modified_time" conte
 <link rel="preload" href="${u("/assets/fonts/anton-latin.woff2")}" as="font" type="font/woff2" crossorigin>
 <style>${FONTS_CSS.replace(/url\(fonts\//g, `url(${u("/assets/fonts/")}`)}</style>
 <script>(function(){var r=document.documentElement,t=null;r.className+=" js";try{var d=sessionStorage.getItem("lh-vt");if(d){r.className+=" vt-"+d;sessionStorage.removeItem("lh-vt")}}catch(e){}try{if(Date.now()>=new Date("${esc(cfg.launchDate)}").getTime())r.className+=" launched"}catch(e){}try{if(localStorage.getItem("lh-aud")==="nuevos")r.setAttribute("data-reader","nuevos");localStorage.removeItem("lh-theme");t=localStorage.getItem("lh-tema")}catch(e){}var y=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";if(t!=="light"&&t!=="dark")t=null;if(t)r.setAttribute("data-theme",t);var n=t||y,c=${JSON.stringify(THEME_COLORS)},p="neon";r.setAttribute("data-theme-now",n);try{var o=JSON.parse(localStorage.getItem("lh-vista")||"{}"),k={p:"palette",s:"size",l:"layout",r:"read",c:"contrast",m:"motion"};for(var q in k)if(/^[a-z]{1,12}$/.test(o[q]||""))r.setAttribute("data-"+k[q],o[q]);if(c[o.p])p=o.p}catch(e){}var m=document.querySelector("[data-theme-color]");if(m)m.setAttribute("content",c[p][n==="light"?0:1]);try{if(sessionStorage.getItem("lh-seen"))r.className+=" warm";sessionStorage.setItem("lh-seen","1")}catch(e){}addEventListener("pagereveal",function(e){var v=e.viewTransition;if(!v)return;try{var a=window.navigation&&navigation.activation;if(a&&a.navigationType==="traverse"&&a.from&&a.entry&&!/vt-/.test(r.className))r.classList.add(a.from.index>a.entry.index?"vt-prev":"vt-next")}catch(x){}var f=function(){r.classList.remove("vt-next","vt-prev")};v.ready.catch(f);v.finished.then(f,f)})})()</script>
-${navidadHead(cfg.navidad, `${u("/assets/navidad.js")}?v=${NAVIDAD_JS_V}`)}
+${navidadHead(cfg.navidad, `${u("/assets/navidad.js")}?v=${NAVIDAD_JS_V}`, THEME_COLORS.invierno)}
 <link rel="stylesheet" href="${u("/assets/styles.css")}?v=${CSS_V}">
 ${tools ? `<link rel="stylesheet" href="${u("/assets/tools.css")}?v=${TOOLS_CSS_V}">
 <script src="${u("/assets/tools.js")}?v=${TOOLS_JS_V}" defer></script>` : ""}
@@ -850,7 +850,7 @@ const homeBody = (L, b) => {
 
   return `
   <section class="hero">
-    <div class="hero__sky" aria-hidden="true"><div class="hero__sun"></div><div class="hero__sea"></div>${palmSvg("hero__palm--l")}${palmSvg("hero__palm--r")}<div class="hero__veil"></div>${cfg.navidad ? navidadSleigh : ""}</div>
+    <div class="hero__sky" aria-hidden="true">${cfg.navidad ? navidadSky : ""}<div class="hero__sun"></div><div class="hero__sea"></div>${cfg.navidad ? navidadCity : ""}${palmSvg("hero__palm--l")}${palmSvg("hero__palm--r")}${cfg.navidad ? navidadDune : ""}<div class="hero__veil"></div>${cfg.navidad ? navidadSleigh : ""}</div>
     <div class="wrap hero__inner">
       <div class="hero__copy">
         ${cfg.navidad ? navidadHi(L.code) : ""}
@@ -1072,7 +1072,7 @@ const listBody = (L, kind) => {
         ${readerHtml(L)}
       </div>
       ${list.length ? "" : `<p class="muted">${esc(L.t.emptyList)}</p>`}
-      ${[...days]
+      <div class="feed" data-feed>${[...days]
         .map(
           ([d, arr]) => `
       <section class="day" data-day>
@@ -1080,7 +1080,8 @@ const listBody = (L, kind) => {
         <div class="briefs-grid">${arr.map((it) => itemCard(L, it)).join("")}</div>
       </section>`
         )
-        .join("")}
+        .join("")}</div>
+      ${days.size > 6 ? `<p class="feed__more"><button class="btn btn--ghost" type="button" data-feed-more>${esc(L.t.feedMore)}</button></p>` : ""}
       ${adUnit(L, "bottom")}
     </div>
     <aside class="col-side">
@@ -1124,7 +1125,7 @@ const briefJsonLd = (L, b) => ({
 // ---------- construir ----------
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
-fs.cpSync(path.join(ROOT, "assets"), path.join(OUT, "assets"), { recursive: true });
+fs.cpSync(path.join(ROOT, "assets"), path.join(OUT, "assets"), { recursive: true, filter: (f) => !f.endsWith("diseno.css") }); // ya va dentro de styles.css
 fs.writeFileSync(path.join(OUT, "assets/styles.css"), CSS);
 
 const sitemap = []; // [clave, ruta, lastmod ("" si no hay fecha real), changefreq, priority]

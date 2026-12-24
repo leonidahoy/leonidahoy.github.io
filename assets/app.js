@@ -337,7 +337,8 @@
   var relBtns = document.querySelectorAll("[data-rel-filter]");
   relBtns.forEach(function (b) {
     b.addEventListener("click", function () {
-      var want = b.getAttribute("data-rel-filter");
+      var want = b.getAttribute("data-rel-filter"), feed = document.querySelector("[data-feed]");
+      if (feed && feed.openAll) feed.openAll(); // el filtro busca en todos los días
       swapAnim();
       relBtns.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
       document.querySelectorAll("[data-day]").forEach(function (day) {
@@ -351,25 +352,68 @@
     });
   });
 
-  // Aparición suave al hacer scroll. Solo se mueve: el contenido se lee siempre, aunque se baje muy rápido
+  // Aparición suave al hacer scroll: cada bloque entra en cuanto asoma por abajo, en cascada si llegan varios juntos
   if ("IntersectionObserver" in window && !reduced) {
-    var targets = document.querySelectorAll(".story, .mini-story, .post, .col-side .card, .block__head, .ctx, .faq details, .archive li, .fact-grid li, .legend, .plainbox, .rumor-banner, .day__title");
+    var targets = document.querySelectorAll(".story, .mini-story, .post, .col-side .card, .block__head, .ctx, .faq details, .archive li, .fact-grid li, .legend, .plainbox, .rumor-banner, .day__title, .hguide, .gcard, .find, .quiz-cta, .clip, .tip, .method, .station, .region, .cheat");
     var vh = window.innerHeight;
     var io = new IntersectionObserver(function (entries) {
       var n = 0;
       entries.forEach(function (e) {
         if (!e.isIntersecting) return;
         var el = e.target; io.unobserve(el);
-        el.style.setProperty("--d", Math.min(n++, 6) * 70 + "ms");
+        el.style.setProperty("--d", Math.min(n++, 6) * 55 + "ms");
         el.classList.add("in");
-        setTimeout(function () { el.classList.remove("rv", "in"); el.style.removeProperty("--d"); }, 1300);
+        setTimeout(function () { el.classList.remove("rv", "in"); el.style.removeProperty("--d"); }, 1100);
       });
-    }, { rootMargin: "0px 0px -8% 0px" });
-    targets.forEach(function (el) {
-      if (el.getBoundingClientRect().top < vh * 0.9) return; // lo que ya se ve no se oculta
+    }, { rootMargin: "0px 0px 2% 0px" });
+    var tops = Array.prototype.map.call(targets, function (el) { return el.getBoundingClientRect().top; }); // primero medir, luego tocar
+    targets.forEach(function (el, i) {
+      if (tops[i] < vh || el.parentNode.closest(".rv")) return; // lo que ya se ve no se oculta, y nada entra dos veces
       el.classList.add("rv"); io.observe(el);
     });
   }
+
+  // Listado de noticias: empieza con los últimos días y los anteriores entran al pedirlos
+  (function () {
+    var feed = document.querySelector("[data-feed]"), more = document.querySelector("[data-feed-more]");
+    if (!feed || !more) return;
+    var days = feed.querySelectorAll("[data-day]"), KEY = "lh-feed:" + location.pathname, FIRST = 6, shown = FIRST;
+    function show(n, animate) {
+      for (var i = shown; i < Math.min(n, days.length); i++) {
+        days[i].classList.add("on");
+        if (animate && !reduced) { days[i].style.setProperty("--d", (i - shown) * 70 + "ms"); days[i].classList.add("day--in"); }
+      }
+      shown = Math.min(n, days.length);
+      more.parentNode.hidden = shown >= days.length;
+    }
+    more.addEventListener("click", function () {
+      var first = days[shown];
+      show(shown + FIRST, true);
+      try { sessionStorage.setItem(KEY, String(shown)); } catch (e) {}
+      var a = first && first.querySelector("a"); // el teclado sigue por donde iba
+      if (a) a.focus({ preventScroll: true });
+    });
+    feed.openAll = function () { show(days.length, false); };
+    // Al volver atrás, los mismos días abiertos: así se recupera el punto exacto de lectura
+    var nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0], n = 0;
+    try { n = +sessionStorage.getItem(KEY) || 0; } catch (e) {}
+    if (nav && nav.type !== "navigate" && n > FIRST) show(n, false);
+  })();
+
+  // Si la página siguiente tarda, una línea fina avisa de que ya viene
+  (function () {
+    var line = null, t = 0;
+    function off() { clearTimeout(t); if (line) { line.remove(); line = null; } }
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a[href]");
+      if (!a || e.defaultPrevented && !a.closest(".tabbar") || e.metaKey || e.ctrlKey || e.shiftKey || a.target || a.hasAttribute("download")) return;
+      if (a.origin !== location.origin || (a.pathname === location.pathname && a.search === location.search)) return;
+      off();
+      t = setTimeout(function () { line = document.createElement("div"); line.className = "nav-load"; line.setAttribute("aria-hidden", "true"); document.body.appendChild(line); }, 220);
+    });
+    window.addEventListener("pagehide", off);
+    window.addEventListener("pageshow", off);
+  })();
 
   // Brillo que sigue al cursor en las tarjetas
   if (window.matchMedia && window.matchMedia("(hover: hover)").matches) {
@@ -1118,7 +1162,7 @@
       if (!list) return;
       var terms = norm(q).split(/\s+/).filter(Boolean);
       sel = -1;
-      if (!data) { list.innerHTML = '<p class="search__msg">' + escH(S.loading || "…") + "</p>"; return; }
+      if (!data) { list.innerHTML = '<div class="skel" role="status" aria-label="' + escH(S.loading || "…") + '">' + "<i></i><i></i><i></i><i></i><i></i>" + "</div>"; return; }
       if (!terms.length) {
         results = data.items.filter(function (it) { return it.k === "page"; }).slice(0, 7);
         var sv = getSaved().slice(0, 4);
@@ -1219,14 +1263,16 @@
   (function () {
     var KEY = "lh-vista";
     var ATTR = { p: "palette", s: "size", l: "layout", r: "read", c: "contrast", m: "motion" };
-    var DEF = { p: "neon", s: "m", l: "cards", r: "", c: "", m: "" };
+    var DEF = { get p() { return root.hasAttribute("data-navidad") ? "invierno" : "neon"; }, s: "m", l: "cards", r: "", c: "", m: "" };
     var tpl = document.querySelector("[data-view-tpl]"), openers = document.querySelectorAll("[data-view-open]"), pals = document.querySelectorAll("[data-pal]");
     var view = null, isOpen = false, last = null, hideT = 0, v = {};
-    function read() { try { v = JSON.parse(store.get(KEY) || "{}") || {}; } catch (e) { v = {}; } }
+    function read() { try { v = JSON.parse(store.get(KEY) || "{}") || {}; } catch (e) { v = {}; } if (v.p === "invierno" && !root.classList.contains("en-navidad")) delete v.p; }
     function get(k) { return v[k] || DEF[k]; }
     function apply() {
       Object.keys(ATTR).forEach(function (k) {
-        if (v[k]) root.setAttribute("data-" + ATTR[k], v[k]); else root.removeAttribute("data-" + ATTR[k]);
+        var val = v[k] || (k === "p" && DEF.p !== "neon" ? DEF.p : "");
+        if (k === "p" && val === "invierno" && !root.classList.contains("en-navidad")) val = ""; // tema de temporada
+        if (val) root.setAttribute("data-" + ATTR[k], val); else root.removeAttribute("data-" + ATTR[k]);
       });
       reduced = sysReduced || v.m === "off";
       syncTheme();
@@ -1245,7 +1291,14 @@
     function set(k, val) {
       if (!val || val === DEF[k]) delete v[k]; else v[k] = val;
       if (Object.keys(v).length) store.set(KEY, JSON.stringify(v)); else store.del(KEY);
-      apply();
+      if (k === "p") fade(apply); else apply();
+    }
+    // Cambiar de tema funde un color en otro en vez de saltar
+    function fade(fn) {
+      if (!document.startViewTransition || reduced || document.hidden) { fn(); return; }
+      root.classList.add("pal-vt");
+      var done = function () { root.classList.remove("pal-vt"); };
+      try { document.startViewTransition(fn).finished.then(done, done); } catch (e) { done(); fn(); }
     }
     function navidad(yes) { if (root.classList.contains("en-navidad")) window.dispatchEvent(new CustomEvent("lh-navidad", { detail: yes })); }
     function build() {
@@ -1288,6 +1341,7 @@
     }
     if (!tpl || !tpl.content) return;
     read(); paint();
+    window.addEventListener("lh-navidad-cambio", function () { apply(); }); // al poner o quitar la nieve cambia también el tema por defecto
     openers.forEach(function (b) {
       if (b.classList.contains("view-btn") && !store.get("lh-vista-ok")) b.classList.add("is-new");
       b.addEventListener("click", function () { buzz(); open(); });
