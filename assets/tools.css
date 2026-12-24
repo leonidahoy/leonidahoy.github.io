@@ -63,7 +63,9 @@
 .vh-sel label { display: grid; gap: 0.3rem; font-size: 0.88rem; }
 .vh-n { margin: 0; font-weight: 700; }
 .vh-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
-.vh { padding: 0.8rem 1rem; border-radius: 14px; background: var(--card-bg); border: 1px solid var(--line); scroll-margin-top: 6rem; content-visibility: auto; contain-intrinsic-size: auto 130px; }
+.vh { padding: 0.8rem 1rem; border-radius: 14px; background: var(--card-bg); border: 1px solid var(--line); scroll-margin-top: 6rem; }
+/* Solo Chromium: el motor de Safari enseña las fichas vacías al bajar deprisa */
+.cr .vh { content-visibility: auto; contain-intrinsic-size: auto 130px; }
 .vh[hidden] { display: none; }
 .vh__top { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; }
 .vh.is-target { border-color: var(--pink); }
@@ -74,7 +76,7 @@
 .vh dl { display: grid; gap: 0.2rem; margin: 0.4rem 0 0; }
 .vh dl div { display: block; }
 .vh dl :is(dt, dd) { display: inline; }
-.vh dt::after { content: ":"; }
+.vh dt::after { content: ":\00a0"; }
 .vh dt { color: var(--muted); }
 .vh dd { margin: 0; min-width: 0; }
 .vh p.vh__s { margin-top: 0.3rem; }

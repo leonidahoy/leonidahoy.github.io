@@ -16,7 +16,7 @@
   --tone: rgba(var(--pink-rgb), 0.1);
 }
 html { background: var(--bg); } /* en la raíz: al bajar deprisa, lo que aún no se ha pintado sale de este color y no en blanco */
-body { background: none; text-rendering: optimizeLegibility; }
+body { --card-bg: var(--bg-2); background: none; text-rendering: optimizeLegibility; }
 h1, h2, h3 { text-wrap: balance; }
 
 /* ---------- cabecera ---------- */
@@ -360,3 +360,77 @@ body:has(.app-toast.is-on) .to-top { opacity: 0; pointer-events: none; }
 .bajando .nav-luces { opacity: 0; }
 @media (max-width: 1599px) { [data-palette="invierno"] .hero__palm--l { display: none; } }
 @media (min-width: 960px) { [data-palette="invierno"] .hero__sun, [data-palette="invierno"][data-theme-now="light"] .hero__sun { width: 92px; left: 53%; top: 58px; } }
+
+/* ================= pulido fino ================= */
+/* Ritmo: un mismo aire entre secciones y del título a su contenido */
+.block { margin-bottom: 0; }
+.block + .block, .col-main > * + .block, .col-main > .block + * { margin-top: 52px; }
+.col-main > .block:last-child, .col-main > .sources:last-child { margin-bottom: 0; }
+.block__head { margin-bottom: 20px; }
+.block__head + .prose, .block .prose { padding-top: 0; padding-bottom: 0; }
+.block__head + .gtable { margin-top: 0; }
+.prose > :first-child { margin-top: 0; } .prose > :last-child { margin-bottom: 0; }
+.quick, .gtoc, .found-bar { margin-bottom: 0; }
+.quick + *, .gtoc + *, .found-bar + *, .col-main > .filter + * { margin-top: 20px; }
+.found-bar ~ .finds { margin-top: 20px; }
+.layout { padding-bottom: 72px; }
+/* Piezas que aún iban por libre: la misma tarjeta que el resto */
+main :is(.vh-bar, .vh, .rl-b ul, .dr-card, .dr-list > li, .found-bar, .app-guide, .pr-card, .dl-out) { background: var(--bg-2); border-color: var(--line); border-radius: var(--r); }
+main .rl-nav a { background: transparent; }
+main :is(.rl-nav a, .places a, .gchip) { border-color: var(--line-2); font-weight: 600; }
+main .dr-card { border-top-width: 1px; padding: 24px 22px; box-shadow: var(--elev); }
+.region, .fst, .tl__body, .callout--warn { border-width: 1px; border-color: var(--line); }
+.region { padding: 22px; }
+.region__icon { width: 44px; height: 44px; margin-bottom: 14px; display: grid; place-items: center; border-radius: 13px; background: color-mix(in srgb, var(--accent-ink) 13%, transparent); color: var(--accent-ink); }
+.region__icon svg { width: 24px; height: 24px; }
+main :is(.region__v, .places a, .rl-b ul a, .gtoc a) { text-decoration: none; }
+main .rl-b ul a { font-weight: 600; }
+@media (hover: hover) { main :is(.region__v, .places a, .rl-b ul a, .gtoc a):hover { text-decoration: underline; text-underline-offset: 3px; } }
+/* Cronología: el color, solo en el punto y la etiqueta */
+.tl__body { background: var(--bg-2); border-radius: var(--r); padding: 16px 18px; }
+.tl__i.is-soon .tl__body { border-style: solid; }
+.tl__tag { border: 0; padding: 3px 9px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0; text-transform: none; background: color-mix(in srgb, var(--k) 13%, transparent); }
+:root[data-theme-now="light"] .tl__tag { color: color-mix(in srgb, var(--k) 70%, var(--text)); }
+/* Avisos con su icono, no con un símbolo de texto */
+.callout--warn { background: rgba(var(--orange-rgb), 0.1); border-color: transparent; padding: 18px 20px; }
+.callout--warn > p { display: flex; gap: 12px; margin: 0; }
+.callout--warn .i { flex: none; width: 1.3em; height: 1.3em; margin-top: 0.15em; color: var(--orange-ink); }
+.callout--warn h2 { display: flex; gap: 10px; }
+.home-guides + .gchips { margin-top: 24px; }
+.gindex__info { margin-top: 44px; }
+.kicker { gap: 7px; } .kicker .i { width: 1.1em; height: 1.1em; }
+/* Datos en dos columnas: la etiqueta nunca se parte */
+.facts li span { flex: none; }
+.facts li b { text-wrap: balance; }
+/* Preguntas: el mismo margen por los cuatro lados */
+.faq__a > :last-child { margin-bottom: 0; }
+.faq summary { padding: 18px 20px; } .faq__a { padding: 0 20px 20px; }
+/* Secretos: marcar como encontrado sin línea de puntos */
+.find__found { border-style: solid; margin-top: 4px; min-height: 38px; }
+.found-bar { padding: 20px 22px; gap: 12px; }
+.found-bar__track { height: 8px; border: 0; }
+/* Test: el arranque, centrado */
+.quiz { display: grid; align-content: center; margin-bottom: 0; }
+.quiz__badge { width: 64px; height: 64px; border-radius: 20px; background: var(--tone); color: var(--pink-ink); box-shadow: none; }
+.quiz__badge svg { width: 32px; height: 32px; }
+.app-guide.is-yours { border: 1px solid var(--pink-ink); background: var(--bg-2); }
+.yours-badge { background: var(--tone); color: var(--pink-ink); letter-spacing: 0; text-transform: none; font-size: 0.75rem; }
+/* Colores de la web: filas completas */
+@media (max-width: 639px) {
+  .en-navidad .pal-home__row { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 10px; }
+  .pal-home .sw__pic { height: 48px; border-radius: 12px; }
+  .pal-home .sw__sun { width: 26px; height: 26px; margin-left: -13px; }
+  /* Las filas que se deslizan llegan al borde de la pantalla: así se ve que siguen */
+  .gchips__row { margin-inline: -16px; padding-inline: 16px; scroll-padding-inline: 16px; }
+  .pal-home .sw--invierno .sw__sun { width: 18px; height: 18px; bottom: 22px; margin-left: 6px; }
+}
+
+/* Trucos: 61 fichas con muchos iconos. Chromium solo dibuja las que están cerca de la pantalla.
+   app.js mide antes cada ficha (--alto) para que ni la barra ni los saltos a cada sección se muevan.
+   En Safari no: al bajar deprisa enseña las fichas vacías, y ahí no se usa. */
+@media screen { .cr .cheat.medida { content-visibility: auto; contain-intrinsic-height: var(--alto); } }
+/* Los títulos en mayúsculas llevan tildes y comas: con menos aire, una línea pisa a la otra. */
+.hero__title, .page-head h1 { line-height: 1.1; }
+/* Lisas: el degradado y la sombra de 61 fichas duplicaban lo que tarda Safari en pintarlas */
+.cheat { background: var(--bg-2); box-shadow: none; }
+.cheat .pad { background: var(--surface); box-shadow: none; }

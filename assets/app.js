@@ -400,6 +400,31 @@
     if (nav && nav.type !== "navigate" && n > FIRST) show(n, false);
   })();
 
+  // Trucos: con la altura real de cada ficha ya medida, el navegador puede saltarse las que no se ven
+  (function () {
+    var cards = document.querySelectorAll(".cheat"), t = 0, width = 0;
+    if (!cards.length || !document.documentElement.classList.contains("cr")) return; // solo Chromium
+    function measure() {
+      width = window.innerWidth;
+      cards.forEach(function (c) { c.classList.remove("medida"); });
+      var h = [].map.call(cards, function (c) {
+        var s = getComputedStyle(c);
+        return c.getBoundingClientRect().height - parseFloat(s.paddingTop) - parseFloat(s.paddingBottom) - parseFloat(s.borderTopWidth) - parseFloat(s.borderBottomWidth);
+      });
+      cards.forEach(function (c, i) {
+        if (h[i] <= 0) return; // ficha oculta por un filtro
+        c.style.setProperty("--alto", h[i] + "px"); c.classList.add("medida");
+      });
+    }
+    function later() { clearTimeout(t); t = setTimeout(measure, 200); }
+    function start() { (document.fonts && document.fonts.ready || Promise.resolve()).then(later); }
+    if (document.readyState === "complete") start(); else window.addEventListener("load", start);
+    window.addEventListener("resize", function () { if (window.innerWidth !== width) later(); });
+    // Cambiar de consola, el tamaño de letra o la vista cambia las alturas
+    document.addEventListener("click", function (e) { if (e.target.closest("[data-plat], .vseg, .sheet")) later(); });
+    document.addEventListener("change", later);
+  })();
+
   // Si la página siguiente tarda, una línea fina avisa de que ya viene
   (function () {
     var line = null, t = 0;

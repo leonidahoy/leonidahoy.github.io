@@ -381,6 +381,15 @@ const gIcon = {
   tips: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.9V16h5v-.2c0-.8.4-1.5 1-1.9A6 6 0 0 0 12 3z"/></g></svg>',
   book: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5c-3.5-.5-6.5 0-8.5 1.5zM12 6.5V20"/></g></svg>',
 };
+// Zonas del mapa, en el orden de content/leonida.json: ciudad, cayos, marisma, feria, fábrica y montaña
+const zoneIcon = [
+  "M3 21V10h5v11M8 21V4h7v17M15 21v-9h6v9M2 21h20M11.5 8v.01M11.5 12v.01M11.5 16v.01",
+  "M12 21c0-5 .5-8 2-11M14 10c-1-3-4-4.500-7-3 1.500 1 4 1.500 7 3ZM14 10c0-3 2-5.500 5.500-5-.5 2-2.500 4-5.500 5ZM14 10c3-1 6 .5 6 3.500-2-.5-4-1.500-6-3.500ZM4 21c2-3 14-3 16 0",
+  "M3 17c1.500-1.300 3-1.300 4.500 0s3 1.300 4.500 0 3-1.300 4.500 0 3 1.300 4.500 0M3 21c1.500-1.300 3-1.300 4.500 0s3 1.300 4.500 0 3-1.300 4.500 0 3 1.300 4.500 0M8 13V5M12 13V3M16 13V6M12 8l-2-2M12 8l2-2",
+  "M12 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM12 3v14M5 10h14M7 5l10 10M17 5 7 15M12 10l-4 11M12 10l4 11M6 21h12",
+  "M3 21V11l5 3.500V11l5 3.500V11h2l.8-7h3.400l.8 7h1v10ZM7.500 18v.01M12 18v.01M16.500 18v.01",
+  "m2 20 7-13 4 7 2.500-4L22 20ZM6.800 11.200l2.200 1.300 2-1.500",
+].map((d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="${d}"/></svg>`);
 const findIcon = {
   easter: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c3.9 0 7 6 7 11a7 7 0 0 1-14 0c0-5 3.1-11 7-11z"/><path d="m5.6 12.5 2.4-1.5 2 1.5 2-1.5 2 1.5 2-1.5 2.4 1.5"/></g></svg>',
   reference: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="12" rx="2.5"/><path d="M8 21h8M12 17.5V21M10 9.5l4 2-4 2z"/></g></svg>',
@@ -706,7 +715,7 @@ ${type === "article" && modified ? `<meta property="article:modified_time" conte
 <link rel="preload" href="${u("/assets/fonts/anton-latin.woff2")}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${u("/assets/fonts/yellowtail-latin.woff2")}" as="font" type="font/woff2" crossorigin>
 <style>${FONTS_CSS.replace(/url\(fonts\//g, `url(${u("/assets/fonts/")}`)}</style>
-<script>(function(){var r=document.documentElement,t=null;r.className+=" js";try{var d=sessionStorage.getItem("lh-vt");if(d){r.className+=" vt-"+d;sessionStorage.removeItem("lh-vt")}}catch(e){}try{if(Date.now()>=new Date("${esc(cfg.launchDate)}").getTime())r.className+=" launched"}catch(e){}try{if(localStorage.getItem("lh-aud")==="nuevos")r.setAttribute("data-reader","nuevos");localStorage.removeItem("lh-theme");t=localStorage.getItem("lh-tema")}catch(e){}var y=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";if(t!=="light"&&t!=="dark")t=null;if(t)r.setAttribute("data-theme",t);var n=t||y,c=${JSON.stringify(THEME_COLORS)},p="neon";r.setAttribute("data-theme-now",n);try{var o=JSON.parse(localStorage.getItem("lh-vista")||"{}"),k={p:"palette",s:"size",l:"layout",r:"read",c:"contrast",m:"motion"};for(var q in k)if(/^[a-z]{1,12}$/.test(o[q]||""))r.setAttribute("data-"+k[q],o[q]);if(c[o.p])p=o.p}catch(e){}var m=document.querySelector("[data-theme-color]");if(m)m.setAttribute("content",c[p][n==="light"?0:1]);try{if(sessionStorage.getItem("lh-seen"))r.className+=" warm";sessionStorage.setItem("lh-seen","1")}catch(e){}addEventListener("pagereveal",function(e){var v=e.viewTransition;if(!v){r.classList.remove("vt-next","vt-prev");return}try{var a=window.navigation&&navigation.activation;if(a&&a.navigationType==="traverse"&&a.from&&a.entry&&!/vt-/.test(r.className))r.classList.add(a.from.index>a.entry.index?"vt-prev":"vt-next")}catch(x){}if(!/vt-/.test(r.className))r.classList.add("vt-in");var f=function(){setTimeout(function(){r.classList.remove("vt-next","vt-prev","vt-in")},260)};v.ready.catch(f);v.finished.then(f,f)})})()</script>
+<script>(function(){var r=document.documentElement,t=null;r.className+=" js";if(navigator.userAgentData)r.className+=" cr";try{var d=sessionStorage.getItem("lh-vt");if(d){r.className+=" vt-"+d;sessionStorage.removeItem("lh-vt")}}catch(e){}try{if(Date.now()>=new Date("${esc(cfg.launchDate)}").getTime())r.className+=" launched"}catch(e){}try{if(localStorage.getItem("lh-aud")==="nuevos")r.setAttribute("data-reader","nuevos");localStorage.removeItem("lh-theme");t=localStorage.getItem("lh-tema")}catch(e){}var y=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";if(t!=="light"&&t!=="dark")t=null;if(t)r.setAttribute("data-theme",t);var n=t||y,c=${JSON.stringify(THEME_COLORS)},p="neon";r.setAttribute("data-theme-now",n);try{var o=JSON.parse(localStorage.getItem("lh-vista")||"{}"),k={p:"palette",s:"size",l:"layout",r:"read",c:"contrast",m:"motion"};for(var q in k)if(/^[a-z]{1,12}$/.test(o[q]||""))r.setAttribute("data-"+k[q],o[q]);if(c[o.p])p=o.p}catch(e){}var m=document.querySelector("[data-theme-color]");if(m)m.setAttribute("content",c[p][n==="light"?0:1]);try{if(sessionStorage.getItem("lh-seen"))r.className+=" warm";sessionStorage.setItem("lh-seen","1")}catch(e){}addEventListener("pagereveal",function(e){var v=e.viewTransition;if(!v){r.classList.remove("vt-next","vt-prev");return}try{var a=window.navigation&&navigation.activation;if(a&&a.navigationType==="traverse"&&a.from&&a.entry&&!/vt-/.test(r.className))r.classList.add(a.from.index>a.entry.index?"vt-prev":"vt-next")}catch(x){}if(!/vt-/.test(r.className))r.classList.add("vt-in");var f=function(){setTimeout(function(){r.classList.remove("vt-next","vt-prev","vt-in")},260)};v.ready.catch(f);v.finished.then(f,f)})})()</script>
 ${navidadHead(cfg.navidad, `${u("/assets/navidad.js")}?v=${NAVIDAD_JS_V}`, THEME_COLORS.invierno)}
 <link rel="stylesheet" href="${u("/assets/styles.css")}?v=${CSS_V}">
 ${tools ? `<link rel="stylesheet" href="${u("/assets/tools.css")}?v=${TOOLS_CSS_V}">
@@ -819,7 +828,7 @@ const sideCards = (L, { facts = true } = {}) => {
         facts
           ? `<div class="card">
         <h2 class="card__title">${esc(L.t.tenSec)}</h2>
-        <ul class="facts">${guide.facts.slice(0, 4).map((f) => `<li><span>${esc(f.label)}</span><b>${esc(f.value)}</b></li>`).join("")}</ul>
+        <ul class="facts">${guide.facts.slice(0, 4).map((f) => `<li><span>${esc(f.label)}</span><b>${esc(f.value).replace(/ · /g, "\u00a0· ")}</b></li>`).join("")}</ul>
         <a class="btn btn--primary btn--block" href="${u(P.guide)}">${esc(L.t.guideCta)}</a>
       </div>`
           : ""
@@ -913,7 +922,7 @@ const homeBody = (L, b) => {
   <div class="wrap layout">
     <div class="col-main">
       <section class="block zone zone--news" aria-labelledby="top5">
-        <span class="kicker kicker--news">✔︎ ${esc(L.t.kickerNews)}</span>
+        <span class="kicker kicker--news">${I(uiIcon.check)} ${esc(L.t.kickerNews)}</span>
         <div class="block__head">
           <h2 id="top5"><a href="${u(P.brief(b.date))}">${esc(b.title)}</a></h2>
           ${readerHtml(L)}
@@ -926,7 +935,7 @@ const homeBody = (L, b) => {
       ${
         rumors.length
           ? `<section class="block zone zone--rumor" aria-labelledby="rumors">
-        <span class="kicker kicker--rumor">⚠︎ ${esc(L.t.kickerRumor)}</span>
+        <span class="kicker kicker--rumor">${I(uiIcon.warn)} ${esc(L.t.kickerRumor)}</span>
         <div class="block__head"><h2 id="rumors">${esc(L.t.rumorsTitle)}</h2></div>
         <p class="rumor-note small">${esc(L.t.rumorsIntro)}</p>
         <div class="briefs-grid">${rumors.map((it) => itemCard(L, it)).join("")}</div>
@@ -941,7 +950,7 @@ const homeBody = (L, b) => {
     <aside class="col-side">
       <div class="card">
         <h2 class="card__title">${esc(L.t.tenSec)}</h2>
-        <ul class="facts">${guide.facts.slice(0, 4).map((f) => `<li><span>${esc(f.label)}</span><b>${esc(f.value)}</b></li>`).join("")}</ul>
+        <ul class="facts">${guide.facts.slice(0, 4).map((f) => `<li><span>${esc(f.label)}</span><b>${esc(f.value).replace(/ · /g, "\u00a0· ")}</b></li>`).join("")}</ul>
         <a class="btn btn--primary btn--block" href="${u(P.guide)}">${esc(L.t.guideCta)}</a>
       </div>
       ${adUnit(L, "sidebar", "ad--sticky")}
@@ -1052,7 +1061,7 @@ const listBody = (L, kind) => {
   return `
   <section class="page-head page-head--${kind}"><div class="wrap">
     <nav class="seg" aria-label="${esc(L.t.ux.segLabel)}"><a href="${u(P.news)}"${rumor ? "" : ' aria-current="page"'}>${I(uiIcon.check)}${esc(L.t.ux.seg.news)} <span>${items.filter((i) => i.kind === "news").length}</span></a><a href="${u(P.rumors)}"${rumor ? ' aria-current="page"' : ""}>${I(uiIcon.warn)}${esc(L.t.ux.seg.rumors)} <span>${items.filter((i) => i.kind === "rumor").length}</span></a></nav>
-    <span class="kicker kicker--${kind}">${rumor ? "⚠\uFE0E " + esc(L.t.kickerRumor) : "✔\uFE0E " + esc(L.t.kickerNews)}</span>
+    <span class="kicker kicker--${kind}">${rumor ? I(uiIcon.warn) + " " + esc(L.t.kickerRumor) : I(uiIcon.check) + " " + esc(L.t.kickerNews)}</span>
     <h1>${esc(rumor ? L.t.rumorsH1 : L.t.newsH1)}</h1><p class="muted">${esc(rumor ? L.t.rumorsIntro : L.t.newsIntro)}</p></div></section>
   <div class="wrap layout">
     <div class="col-main">
@@ -1273,7 +1282,7 @@ for (const code of ACTIVE) {
   <div class="wrap layout">
     <div class="col-main">
       <section class="block" aria-labelledby="regions"><div class="block__head"><h2 id="regions">${esc(L.t.leonidaRegions)}</h2></div>
-        <div class="region-grid">${LEONIDA.regions.map((r, i) => `<article class="region"><span class="region__n">${String(i + 1).padStart(2, "0")}</span><span class="region__icon" aria-hidden="true">${r.icon}</span><h3>${esc(r.name)}</h3><p>${esc(r[code] || r.es)}</p>${zoneExtra(r)}</article>`).join("")}</div>
+        <div class="region-grid">${LEONIDA.regions.map((r, i) => `<article class="region"><span class="region__n">${String(i + 1).padStart(2, "0")}</span><span class="region__icon" aria-hidden="true">${zoneIcon[i] || gIcon.globe}</span><h3>${esc(r.name)}</h3><p>${esc(r[code] || r.es)}</p>${zoneExtra(r)}</article>`).join("")}</div>
       </section>
       ${adUnit(L, "top")}
       <section class="block" aria-labelledby="chars"><div class="block__head"><h2 id="chars">${esc(L.t.leonidaCharacters)}</h2></div>
@@ -1380,7 +1389,7 @@ for (const code of ACTIVE) {
       </section>
       ${groups.map((x) => `<section class="block cheat-group" aria-labelledby="${x.id}"><div class="block__head"><h2 id="${x.id}">${esc(x.h)}</h2></div><div class="cheat-grid">${x.list.map(card).join("")}</div></section>`).join("")}
       ${pending.length ? `<section class="block cheat-group"><div class="cheat-grid">${pending.map(card).join("")}</div></section>` : ""}
-      <div class="callout callout--warn" role="note"><h2>⚠︎ ${esc(T.warnTitle)}</h2><ul>${T.warn.map((w) => `<li>${esc(w)}</li>`).join("")}</ul></div>
+      <div class="callout callout--warn" role="note"><h2>${I(uiIcon.warn)} ${esc(T.warnTitle)}</h2><ul>${T.warn.map((w) => `<li>${esc(w)}</li>`).join("")}</ul></div>
       ${adUnit(L, "bottom")}
       <section class="block" aria-labelledby="faq"><div class="block__head"><h2 id="faq">${esc(L.t.faq)}</h2></div>
         <div class="faq">${T.faq.map(([q, a], i) => `<details${i < 1 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div>
@@ -1531,7 +1540,7 @@ for (const code of ACTIVE) {
     const others = (id) => [
       ...(RELATED[id] ? RELATED[id].map((k) => GUIAS.find((x) => x.id === k)) : GUIAS.filter((x) => x.id !== id).slice(0, 6)).map((x) => ({ href: P.guideItem(x.slug[code]), ic: gIcon[x.icon] || gIcon.book, t: x.h1[code], d: x.short[code] })),
       { href: P.cheats, ic: gIcon.cheat, t: L.t.cheats.h1, d: L.t.cheats.tileSub(TRUCOS.cheats.filter((c) => c.seq).length) },
-      { href: P.guides, ic: gIcon.book, t: L.t.ux.allGuides, d: G.indexTitle },
+      { href: P.guides, ic: gIcon.book, t: L.t.ux.allGuides.replace(" →", ""), d: G.indexTitle },
     ];
     // Enlace al pie de un consejo: una herramienta con nombre propio u otra guía («g:<id>»)
     const more = (k) => k?.startsWith("g:") ? `<a class="tip__more" href="${u(keyHref(code, k))}">${esc(GUIAS.find((x) => x.id === k.slice(2)).h1[code])}</a>` : k === "cheats" ? `<a class="tip__more" href="${u(P.cheats)}">${esc(G.seeCheats)}</a>` : k === "progress" ? `<a class="tip__more" href="${u(P.progress)}">${esc(G.seeProgress)}</a>` : EXTRA_T[code].see[k] ? `<a class="tip__more" href="${u(P[k])}">${esc(EXTRA_T[code].see[k])}</a>` : "";
@@ -1611,7 +1620,7 @@ for (const code of ACTIVE) {
       ${toc}
       ${g.id === "trofeos" ? trophiesApp({ L, trophies: TROPHIES, esc, I, icons: { g: gIcon, ui: uiIcon, share: tabIcon.share }, url: abs(href), sources: sourcesHtml(L, TROPHIES.sources) }) : ""}
       ${g.sections.map((s) => section(s).replace('<section class="block"', `<section class="block" id="${anchor(s.title[code])}"`)).join("")}
-      ${g.note ? `<div class="callout callout--warn" role="note"><p>⚠︎ ${esc(g.note[code])}</p></div>` : ""}
+      ${g.note ? `<div class="callout callout--warn" role="note"><p>${I(uiIcon.warn)} <span>${esc(g.note[code])}</span></p></div>` : ""}
       ${adUnit(L, "bottom")}
       ${faq.length ? `<section class="block" id="faq"><div class="block__head"><h2>${esc(G.faqTitle)}</h2></div><div class="faq">${faq.map(([q, a], i) => `<details${i < 1 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div></section>` : ""}
       <p class="muted small">${esc(G.updated(fmtDate(L, g.updated, { day: "numeric", month: "long", year: "numeric" })))}</p>
@@ -2059,7 +2068,7 @@ for (const code of ACTIVE) {
   <section class="page-head"><div class="wrap"><p class="eyebrow">${esc(L.t.guideUpdated(dLong(guide.updated)))}</p><h1>${esc(guide.title)}</h1><p class="muted">${esc(guide.description)}</p></div></section>
   <div class="wrap layout">
     <div class="col-main">
-      <ul class="fact-grid">${guide.facts.map((f) => `<li><span>${esc(f.label)}</span><b>${esc(f.value)}</b></li>`).join("")}</ul>
+      <ul class="fact-grid">${guide.facts.map((f) => `<li><span>${esc(f.label)}</span><b>${esc(f.value).replace(/ · /g, "\u00a0· ")}</b></li>`).join("")}</ul>
       ${adUnit(L, "top")}
       <section class="block" aria-labelledby="faq"><div class="block__head"><h2 id="faq">${esc(L.t.faq)}</h2></div>
         <div class="faq">
