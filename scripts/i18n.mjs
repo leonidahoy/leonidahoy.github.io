@@ -91,6 +91,11 @@ export const LOCALES = {
       who: "Quién lo dice:",
       jumpTop: "Las 5 de hoy",
       jumpsLabel: "Accesos directos",
+      homeEyebrow: "Sin spoilers · con fuentes · en español",
+      homeH1: "GTA 6: guías, trucos y herramientas",
+      homeToday: "Qué ha pasado hoy ↓",
+      homeGuides: "Guías destacadas",
+      homeBrief: "Leer el resumen del día →",
       homeTitle: "GTA 6 hoy: noticias, trucos, guías y parches",
       homeDesc: "Noticias de GTA 6 (GTA VI) cada día en español, con fuentes: últimas novedades y parches, los 61 trucos, guías sin spoilers, secretos y el mapa de Leonida.",
       launchBarPre: (d) => `GTA VI sale el 19 de noviembre${d}`,
@@ -450,7 +455,7 @@ export const LOCALES = {
       newsTitle: "Noticias de GTA 6 (GTA VI) hoy",
       newsDesc: "Todas las noticias confirmadas de GTA VI, día a día, explicadas en corto y con su fuente.",
       newsH1: "Noticias",
-      newsIntro: "Lo confirmado, día a día. Cada noticia tiene su página con los detalles y las fuentes originales.",
+      newsIntro: "Lo confirmado, día a día. Cada noticia se abre en el resumen de su día, con los detalles y las fuentes originales.",
       rumorsPageTitle: "Rumores y filtraciones de GTA 6, con medidor de fiabilidad",
       rumorsDesc: "Los rumores y filtraciones más comentados de GTA VI, con quién lo dice y un medidor de fiabilidad.",
       rumorsH1: "Rumores",
@@ -572,7 +577,7 @@ export const LOCALES = {
     <h2>Datos que recogemos</h2>
     <p>No pedimos registro ni guardamos datos personales en nuestros servidores. La web es estática y está alojada en GitHub Pages, que puede registrar datos técnicos de acceso (como la dirección IP) por motivos de seguridad.</p>
     <h2>Preferencias locales</h2>
-    <p>Guardamos en tu navegador (localStorage) tu nivel de lectura, el tema de color y los ajustes de vista, y tu idioma. No sale de tu dispositivo.</p>
+    <p>Guardamos en tu navegador (localStorage) tus preferencias (nivel de lectura, tema de color, ajustes de vista, idioma y nieve), lo que guardas para leer después y lo que marcas en las herramientas, como tu progreso, los trofeos o los retos. No se envía a ningún servidor. Puedes borrarlo todo desde los ajustes de tu navegador.</p>
     <h2>Publicidad</h2>
     <p>Esta web puede mostrar anuncios de Google AdSense. Google y sus socios usan cookies para mostrar anuncios basados en tus visitas a esta y otras webs. Puedes desactivar la publicidad personalizada en <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configuración de anuncios de Google</a> y consultar <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">cómo usa Google los datos de las webs que usan sus servicios</a>.</p>
     <p>Si visitas la web desde el Espacio Económico Europeo, Reino Unido o Suiza, te pediremos tu consentimiento antes de usar cookies publicitarias, mediante una plataforma de gestión de consentimiento certificada por Google.</p>
@@ -675,6 +680,11 @@ export const LOCALES = {
       who: "Who says it:",
       jumpTop: "Today's 5",
       jumpsLabel: "Shortcuts",
+      homeEyebrow: "Spoiler-free · always sourced",
+      homeH1: "GTA 6: guides, cheats and tools",
+      homeToday: "What happened today ↓",
+      homeGuides: "Featured guides",
+      homeBrief: "Read the full daily brief →",
       homeTitle: "GTA 6 today: news, cheats, guides and patches",
       homeDesc: "GTA 6 (GTA VI) news every day, with sources: the latest updates and patches, all 61 cheats, spoiler-free guides, secrets and the Leonida map.",
       launchBarPre: (d) => `GTA VI launches November 19${d}`,
@@ -1032,7 +1042,7 @@ export const LOCALES = {
       newsTitle: "GTA 6 (GTA VI) news today",
       newsDesc: "All the confirmed GTA VI news, day by day, explained briefly and with sources.",
       newsH1: "News",
-      newsIntro: "What's confirmed, day by day. Every story has its own page with details and the original sources.",
+      newsIntro: "What's confirmed, day by day. Every story opens in its day's brief, with the details and original sources.",
       rumorsPageTitle: "GTA 6 rumors and leaks, with a reliability meter",
       rumorsDesc: "The most talked-about GTA VI rumors and leaks, with who says it and a reliability meter.",
       rumorsH1: "Rumors",
@@ -1154,7 +1164,7 @@ export const LOCALES = {
     <h2>Data we collect</h2>
     <p>We don't ask you to sign up and we don't store personal data on our servers. The site is static and hosted on GitHub Pages, which may log technical access data (such as your IP address) for security purposes.</p>
     <h2>Local preferences</h2>
-    <p>We store your reading level, color theme and display settings, and language in your browser (localStorage). It never leaves your device.</p>
+    <p>We store your preferences (reading level, color theme, display settings, language and snow), what you save to read later and what you tick in the tools, such as your progress, trophies or challenges, in your browser (localStorage). None of it is sent to a server. You can delete it all from your browser settings.</p>
     <h2>Advertising</h2>
     <p>This site may show Google AdSense ads. Google and its partners use cookies to show ads based on your visits to this and other websites. You can turn off personalized advertising in <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ad Settings</a> and read <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses data from sites that use its services</a>.</p>
     <p>If you visit from the European Economic Area, the UK or Switzerland, we will ask for your consent before using advertising cookies, through a Google-certified consent management platform.</p>
