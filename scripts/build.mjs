@@ -8,6 +8,7 @@ import { LOCALES } from "./i18n.mjs";
 import { JUGAR_T, bingoApp, checkJugar, downloadApp, downloadFaq } from "./jugar.mjs";
 import { EXTRA_T, checkExtras, creditLine, daresApp, priceFacts, pricesApp } from "./extras.mjs";
 import { REAL_T, realApp, realBrands, realFaq } from "./reales.mjs";
+import { vehicleInsights, priceInsights } from "./analisis.mjs";
 import { TOOLS_T, checkTools, progressApp, trophiesApp, vehiclesApp } from "./tools.mjs";
 import { navidadHead, navidadHat, navidadLights, navidadButton, navidadTilt, navidadPalm, navidadSleigh, navidadHi, navidadScene } from "./navidad.mjs";
 import { paletteCss, THEME_COLORS, TXT as VISTA, paletteIcon, viewButton, viewSheet, homePalettes } from "./vista.mjs";
@@ -112,14 +113,14 @@ for (const code of Object.keys(LOCALES)) {
   briefs.forEach((b) => validate(b, `content/briefs/${b.date}.json [${code}]`));
   const gfile = path.join(ROOT, code === "es" ? "content/guide.json" : `content/guide.${code}.json`);
   const guide = fs.existsSync(gfile) ? JSON.parse(fs.readFileSync(gfile, "utf8")) : null;
-  // Cada noticia y cada rumor es un elemento con página propia
+  // Cada noticia y cada rumor vive en el resumen de su día (`path`). `old` es la dirección de su antigua ficha, que ahora redirige.
   const P = LOCALES[code].paths;
   const items = [];
   for (const b of briefs) {
     [...b.stories, ...(b.more || [])].forEach((s, i) =>
-      items.push({ ...s, kind: "news", date: b.date, key: `item:news:${b.date}:${i}`, top: i < b.stories.length, big: i === (b.biggest ?? 0), path: P.newsItem(b.date, slugify(s.title)) })
+      items.push({ ...s, kind: "news", date: b.date, key: `item:news:${b.date}:${i}`, top: i < b.stories.length, big: i === (b.biggest ?? 0), path: `${P.brief(b.date)}#n-${slugify(s.title)}`, old: P.newsItem(b.date, slugify(s.title)) })
     );
-    (b.rumors || []).forEach((s, i) => items.push({ ...s, kind: "rumor", date: b.date, key: `item:rumor:${b.date}:${i}`, path: P.rumorItem(b.date, slugify(s.title)) }));
+    (b.rumors || []).forEach((s, i) => items.push({ ...s, kind: "rumor", date: b.date, key: `item:rumor:${b.date}:${i}`, path: `${P.brief(b.date)}#r-${slugify(s.title)}`, old: P.rumorItem(b.date, slugify(s.title)) }));
   }
   const paths = new Set(items.map((i) => i.path));
   if (paths.size !== items.length) fail(`[${code}] hay dos noticias o rumores con el mismo título el mismo día`);
@@ -128,8 +129,6 @@ for (const code of Object.keys(LOCALES)) {
 const ACTIVE = Object.keys(LOCALES).filter((c) => DATA[c].briefs.length && DATA[c].guide);
 const LEONIDA = JSON.parse(fs.readFileSync(path.join(ROOT, "content/leonida.json"), "utf8"));
 const REVIEWS = JSON.parse(fs.readFileSync(path.join(ROOT, "content/reviews.json"), "utf8"));
-// Los textos listos para redes («Listo para publicar») no se muestran en la web pública: son para el editor
-const SHOW_POSTS = false;
 const TRUCOS = JSON.parse(fs.readFileSync(path.join(ROOT, "content/trucos.json"), "utf8"));
 const FINDS = JSON.parse(fs.readFileSync(path.join(ROOT, "content/descubrimientos.json"), "utf8"));
 const PATCHES = JSON.parse(fs.readFileSync(path.join(ROOT, "content/parches.json"), "utf8"));
@@ -644,6 +643,9 @@ const socialImage = (L, pathName, body) => {
   return L.code === "es" ? "/assets/og.png" : `/assets/og-${L.code}.png`;
 };
 
+// Anuncios solo donde hay contenido propio: ni en resúmenes de noticias ajenas, listados o clips (todos noindex),
+// ni en páginas legales, de contacto o de navegación. Lo exige la política de Google («pantallas sin contenido del editor»).
+const NO_ADS = new Set(["about", "contact", "privacy", "legal", "app", "guides"]);
 const layout = (L, { title, description, key, body, active, type = "website", jsonLd = [], published, noindex = false, tools = false }) => {
   body = visibleCrumbs(L, jsonLd, body);
   const alts = counterparts(key);
@@ -709,7 +711,7 @@ ${navidadHead(cfg.navidad, `${u("/assets/navidad.js")}?v=${NAVIDAD_JS_V}`)}
 ${tools ? `<link rel="stylesheet" href="${u("/assets/tools.css")}?v=${TOOLS_CSS_V}">
 <script src="${u("/assets/tools.js")}?v=${TOOLS_JS_V}" defer></script>` : ""}
 ${ADS ? `<meta name="google-adsense-account" content="${esc(ADS)}">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS)}" crossorigin="anonymous"></script>` : ""}
+${noindex || NO_ADS.has(key) ? "" : `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS)}" crossorigin="anonymous"></script>`}` : ""}
 ${GA ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(GA)}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${esc(GA)}');</script>` : ""}
 ${CF ? `<script>(function(){function go(){var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token":"${esc(CF)}"}');document.head.appendChild(s)}if(document.prerendering)document.addEventListener("prerenderingchange",go,{once:true});else go()})()</script>` : ""}
@@ -823,45 +825,16 @@ const sideCards = (L, { facts = true } = {}) => {
       }`;
 };
 
-// ---------- portada / resumen de un día ----------
-const briefBody = (L, b) => {
+// ---------- portada: primero lo propio (guías y herramientas), después la actualidad ----------
+const HOME_GUIDES = ["policia", "dinero", "garajes", "coches", "misiones", "ajustes"];
+const homeBody = (L, b) => {
   const { briefs, guide, items } = DATA[L.code];
   const P = L.paths;
-  const pageUrl = abs(P.brief(b.date));
   const today = items.filter((i) => i.date === b.date);
   const top = today.filter((i) => i.kind === "news" && i.top);
   const more = today.filter((i) => i.kind === "news" && !i.top);
   const rumors = today.filter((i) => i.kind === "rumor");
-  const big = top.find((i) => i.big) || top[0];
-  const idx = briefs.indexOf(b);
-  const newer = briefs[idx - 1];
-  const older = briefs[idx + 1];
   const dShort = (d) => fmtDate(L, d, { day: "numeric", month: "short" });
-
-  const posts = (b.posts || [])
-    .map(
-      (p, i) => `
-      <figure class="post">
-        <figcaption class="post__head"><span class="post__n">Post ${i + 1}</span><span class="post__chars">${[...p].length} ${esc(L.t.chars)}</span></figcaption>
-        <blockquote class="post__text" id="post-${b.date}-${i}">${esc(p)}</blockquote>
-        <div class="post__actions">
-          <button class="btn btn--ghost" type="button" data-copy="#post-${b.date}-${i}" data-copied="${esc(L.t.copied)}">${icon.copy}<span>${esc(L.t.copy)}</span></button>
-          ${shareLinks(L, p, pageUrl)}
-        </div>
-      </figure>`
-    )
-    .join("");
-
-  const context = (b.context || [])
-    .map(
-      (c) => `
-      <li class="ctx">
-        <time datetime="${c.date}">${esc(dShort(c.date))}</time>
-        <div><h4>${esc(c.title)}</h4><p>${esc(c.text)}</p>${sourcesHtml(L, c.sources)}</div>
-      </li>`
-    )
-    .join("");
-
   const archive = briefs
     .slice(0, 6)
     .map(
@@ -873,19 +846,20 @@ const briefBody = (L, b) => {
   const tile = (cls, href, emoji, name, sub) =>
     `<a class="hub__tile hub__tile--${cls}" href="${u(href)}"><span class="hub__icon" aria-hidden="true">${emoji}</span><span class="hub__txt"><b>${esc(name)}</b><small>${esc(sub)}</small></span></a>`;
 
+  const lead = HOME_GUIDES.map((id) => GUIAS.find((x) => x.id === id)).filter(Boolean);
+
   return `
   <section class="hero">
     <div class="hero__sky" aria-hidden="true"><div class="hero__sun"></div><div class="hero__sea"></div>${palmSvg("hero__palm--l")}${palmSvg("hero__palm--r")}<div class="hero__veil"></div>${cfg.navidad ? navidadSleigh : ""}</div>
     <div class="wrap hero__inner">
       <div class="hero__copy">
         ${cfg.navidad ? navidadHi(L.code) : ""}
-        <p class="eyebrow"><time datetime="${b.date}">${esc(fmtDate(L, b.date))}</time><span class="eyebrow__extra"> · ${esc(L.t.morning)}</span></p>
-        <h1 class="hero__title">${esc(b.title)}</h1>
-        <p class="hero__lead">${esc(b.lead || b.summary)}</p>
+        <p class="eyebrow">${esc(L.t.homeEyebrow)}</p>
+        <h1 class="hero__title">${esc(L.t.homeH1)}</h1>
+        <p class="hero__lead">${L.t.homeIntro(u(P.guides), u(P.about))}</p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="#top5">${esc(L.t.seeFive)}</a>
-          ${shareLinks(L, L.t.shareText(b.title), pageUrl)}
-          <button class="btn btn--ghost" type="button" data-native-share data-title="${esc(b.title)}" data-url="${pageUrl}">${esc(L.t.share)}</button>
+          <a class="btn btn--primary" href="${u(P.guides)}">${esc(L.t.ux.allGuides)}</a>
+          <a class="btn btn--ghost" href="#top5">${esc(L.t.homeToday)}</a>
         </div>
       </div>
       ${countdown(L, "lg")}
@@ -914,12 +888,15 @@ const briefBody = (L, b) => {
     <div class="cta-row"><a class="quiz-cta" href="${u(P.progress)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${gIcon.trophy}</span><span class="quiz-cta__txt"><b>${esc(L.t.prog.h1)}</b><small>${esc(L.t.prog.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.prog.cta)} →</span></a>
     <a class="quiz-cta" href="${u(P.quiz)}"><span class="quiz-cta__ic" aria-hidden="true">${uiIcon.spark}</span><span class="quiz-cta__txt"><b>${esc(L.t.quiz.h1)}</b><small>${esc(L.t.quiz.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.quiz.cta)} →</span></a>
     ${[[P.dares, gIcon.focus, EXTRA_T[L.code].dare.h1, EXTRA_T[L.code].dare.tile, EXTRA_T[L.code].dare.cta], [P.prices, gIcon.store, EXTRA_T[L.code].price.h1, EXTRA_T[L.code].price.tile(PRICES.items.length), EXTRA_T[L.code].price.tileCta], [P.bingo, uiIcon.spark, JUGAR_T[L.code].bingo.h1, JUGAR_T[L.code].bingo.tile, JUGAR_T[L.code].bingo.cta], [P.download, gIcon.clock, JUGAR_T[L.code].dl.h1, JUGAR_T[L.code].dl.tile, JUGAR_T[L.code].dl.cta]].map(([href, ic, t, d, go]) => `<a class="quiz-cta" href="${u(href)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${ic}</span><span class="quiz-cta__txt"><b>${esc(t)}</b><small>${esc(d)}</small></span><span class="quiz-cta__go">${esc(go)} →</span></a>`).join("\n    ")}</div>
+    <section class="block home-guides" aria-labelledby="home-g">
+      <div class="block__head"><h2 id="home-g">${esc(L.t.homeGuides)}</h2><a class="more-btn" href="${u(P.guides)}">${esc(L.t.ux.allGuides)}</a></div>
+      <div class="hguides">${lead.map((g) => `<article class="hguide"><span class="gcard__ic" aria-hidden="true">${gIcon[g.icon] || gIcon.book}</span><h3><a href="${u(P.guideItem(g.slug[L.code]))}">${esc(g.h1[L.code])}</a></h3><p>${esc(g.quick[L.code])}</p><p class="muted small">${esc(L.t.gd.updated(fmtDate(L, g.updated, { day: "numeric", month: "long", year: "numeric" })))}</p></article>`).join("")}</div>
+    </section>
     ${(() => {
       const ids = ["navidad", "policia", "garajes", "coches", "misiones", "dinero", "guardar", "viajes", "gimnasio", "talleres", "actividades", "caza", "pc", "consola", "errores", "ajustes", "online", "faq", "consejos", "duracion", "trofeos", "coleccionables", "radio", "ediciones", "comparativa", "cronologia"];
       const list = ids.map((id) => GUIAS.find((x) => x.id === id)).filter(Boolean);
-      return list.length ? `<p class="home-intro">${L.t.homeIntro(u(P.guides), u(P.about))}</p><nav class="gchips" aria-label="${esc(L.t.gd.popular)}"><h2 class="gchips__h">${esc(L.t.gd.popular)}</h2><div class="gchips__row">${list.map((x) => `<a class="gchip" href="${u(P.guideItem(x.slug[L.code]))}"><span aria-hidden="true">${gIcon[x.icon] || gIcon.book}</span>${esc(x.h1[L.code])}</a>`).join("")}</div></nav>` : "";
+      return list.length ? `<nav class="gchips" aria-label="${esc(L.t.gd.popular)}"><h2 class="gchips__h">${esc(L.t.gd.popular)}</h2><div class="gchips__row">${list.map((x) => `<a class="gchip" href="${u(P.guideItem(x.slug[L.code]))}"><span aria-hidden="true">${gIcon[x.icon] || gIcon.book}</span>${esc(x.h1[L.code])}</a>`).join("")}</div></nav>` : "";
     })()}
-    ${homePalettes(L.code)}
     ${adUnit(L, "top")}
   </div>
   ${
@@ -931,28 +908,18 @@ const briefBody = (L, b) => {
     </section></div>`
       : ""
   }
-  ${
-    CLIPS.items.length
-      ? `<div class="wrap"><section class="block home-clips" aria-labelledby="clips-h">
-      <div class="block__head"><h2 id="clips-h">${esc(L.t.clips.home)}</h2><a class="more-btn" href="${u(P.clips)}">${esc(L.t.clips.seeAll)}</a></div>
-      <div class="clip-row" data-clip-row>${CLIPS.items.slice(0, 6).map((c) => clipCard(L, c, { compact: true })).join("")}</div>
-      <p class="muted small clips-privacy">${esc(L.t.clips.privacy)}</p>
-    </section></div>`
-      : ""
-  }
 
   <div class="wrap layout">
     <div class="col-main">
       <section class="block zone zone--news" aria-labelledby="top5">
         <span class="kicker kicker--news">✔︎ ${esc(L.t.kickerNews)}</span>
         <div class="block__head">
-          <h2 id="top5">${esc(L.t.top5)}</h2>
+          <h2 id="top5"><a href="${u(P.brief(b.date))}">${esc(b.title)}</a></h2>
           ${readerHtml(L)}
         </div>
-        <p class="rules muted small"><span class="aud" data-aud="fans">${esc(L.t.showingFans)}</span><span class="aud" data-aud="nuevos">${esc(L.t.showingNew)}</span> ${esc(L.t.rules)}</p>
-        <div class="stories">${top.map((it, i) => itemCard(L, it, { num: String(i + 1).padStart(2, "0"), variant: "story" }) + (i === 1 ? adUnit(L, "inFeed") : "")).join("")}</div>
-        ${more.length ? `<h3 class="sub" id="more">${esc(L.t.moreTitle)}</h3><div class="briefs-grid">${more.map((it) => itemCard(L, it)).join("")}</div>` : ""}
-        <p class="zone__more"><a class="btn btn--ghost" href="${u(P.news)}">${esc(L.t.allNews)}</a></p>
+        <p class="muted"><time datetime="${b.date}">${esc(fmtDate(L, b.date))}</time> · ${esc(b.lead || b.summary)}</p>
+        <div class="briefs-grid">${[...top, ...more].map((it) => itemCard(L, it)).join("")}</div>
+        <p class="zone__more"><a class="btn btn--primary" href="${u(P.brief(b.date))}">${esc(L.t.homeBrief)}</a> <a class="btn btn--ghost" href="${u(P.news)}">${esc(L.t.allNews)}</a></p>
       </section>
 
       ${
@@ -966,31 +933,8 @@ const briefBody = (L, b) => {
       </section>`
           : ""
       }
-
-      ${
-        posts && SHOW_POSTS
-          ? `<section class="block" aria-labelledby="posts">
-        <div class="block__head"><h2 id="posts">${esc(L.t.postsTitle)}</h2></div>
-        <p class="muted">${L.t.postsIntro(esc(big.title))}</p>
-        <div class="posts">${posts}</div>
-      </section>`
-          : ""
-      }
       ${adUnit(L, "bottom")}
-      ${
-        context
-          ? `<section class="block" aria-labelledby="ctx">
-        <div class="block__head"><h2 id="ctx">${esc(L.t.ctxTitle)}</h2></div>
-        <p class="muted small">${esc(L.t.ctxIntro)}</p>
-        <ul class="ctx-list">${context}</ul>
-      </section>`
-          : ""
-      }
-
-      <nav class="pager" aria-label="${esc(L.t.otherDays)}">
-        ${older ? `<a href="${u(P.brief(older.date))}">← ${esc(fmtDate(L, older.date, { day: "numeric", month: "long" }))}</a>` : "<span></span>"}
-        ${newer ? `<a href="${u(P.brief(newer.date))}">${esc(fmtDate(L, newer.date, { day: "numeric", month: "long" }))} →</a>` : ""}
-      </nav>
+      ${homePalettes(L.code)}
     </div>
 
     <aside class="col-side">
@@ -1013,6 +957,86 @@ const briefBody = (L, b) => {
         <p class="ios-tip small" data-ios-tip hidden><b>${esc(L.t.app.iosTitle)}</b><br>${esc(L.t.app.iosSteps)}</p>
       </div>
     </aside>
+  </div>`;
+};
+
+// ---------- resumen de un día: cada historia completa, en una sola página ----------
+const storyFull = (L, it) => {
+  const rumor = it.kind === "rumor";
+  const paras = (x) => (Array.isArray(x) ? x : String(x).split(/\n\s*\n/)).map((p) => `<p>${esc(p)}</p>`).join("");
+  const id = it.path.split("#")[1];
+  return `
+      <article class="article article--day" id="${id}">
+        <div class="story__meta">${metaTags(L, it)}</div>
+        <h3 class="article__h">${esc(it.title)}</h3>
+        ${rumor && it.who ? `<p class="rumor__who small"><strong>${esc(L.t.who)}</strong> ${esc(it.who)}</p>` : ""}
+        <p class="article__lead">${esc(it.change)}</p>
+        ${it.detail ? paras(it.detail) : ""}
+        <div class="plainbox"><b>${esc(L.t.plainTitle)}</b><p>${esc(it.plain || it.change)}</p></div>
+        ${it.why ? `<h4>${esc(L.t.why)}</h4>${paras(it.why)}` : ""}
+        ${sourcesHtml(L, it.sources)}
+        <div class="article__share">${saveBtn(L, { u: u(it.path), t: it.title, k: rumor ? "rumor" : "news" }, { label: true })}${shareLinks(L, it.title, abs(it.path))}
+          <button class="btn btn--ghost" type="button" data-native-share data-title="${esc(it.title)}" data-url="${abs(it.path)}">${esc(L.t.share)}</button></div>
+      </article>`;
+};
+const briefBody = (L, b) => {
+  const { briefs, items } = DATA[L.code];
+  const P = L.paths;
+  const today = items.filter((i) => i.date === b.date);
+  const news = today.filter((i) => i.kind === "news");
+  const rumors = today.filter((i) => i.kind === "rumor");
+  const idx = briefs.indexOf(b);
+  const newer = briefs[idx - 1];
+  const older = briefs[idx + 1];
+  const dShort = (d) => fmtDate(L, d, { day: "numeric", month: "short" });
+  const context = (b.context || [])
+    .map(
+      (c) => `
+      <li class="ctx">
+        <time datetime="${c.date}">${esc(dShort(c.date))}</time>
+        <div><h4>${esc(c.title)}</h4><p>${esc(c.text)}</p>${sourcesHtml(L, c.sources)}</div>
+      </li>`
+    )
+    .join("");
+
+  return `
+  <section class="page-head page-head--news"><div class="wrap">
+    <nav class="crumbs" aria-label="${esc(L.t.crumbs)}"><a href="${u(P.home)}">${esc(L.t.nav.home)}</a><span aria-hidden="true">›</span><a href="${u(P.archive)}">${esc(L.t.nav.archive)}</a></nav>
+    <p class="eyebrow"><time datetime="${b.date}">${esc(fmtDate(L, b.date))}</time></p>
+    <h1 class="article__title">${esc(b.title)}</h1>
+    <p class="lead-text">${esc(b.lead || b.summary)}</p>
+  </div></section>
+  <div class="wrap layout">
+    <div class="col-main">
+      <section class="block" aria-labelledby="top5">
+        <div class="block__head"><h2 id="top5">${esc(L.t.kickerNews)}</h2></div>
+        ${news.map((it) => storyFull(L, it)).join("")}
+      </section>
+      ${
+        rumors.length
+          ? `<section class="block" aria-labelledby="rumors">
+        <div class="block__head"><h2 id="rumors">${esc(L.t.rumorsTitle)}</h2></div>
+        <p class="rumor-note small">${esc(L.t.rumorBanner)}</p>
+        ${rumors.map((it) => storyFull(L, it)).join("")}
+      </section>`
+          : ""
+      }
+      ${
+        context
+          ? `<section class="block" aria-labelledby="ctx">
+        <div class="block__head"><h2 id="ctx">${esc(L.t.ctxTitle)}</h2></div>
+        <p class="muted small">${esc(L.t.ctxIntro)}</p>
+        <ul class="ctx-list">${context}</ul>
+      </section>`
+          : ""
+      }
+
+      <nav class="pager" aria-label="${esc(L.t.otherDays)}">
+        ${older ? `<a href="${u(P.brief(older.date))}">← ${esc(fmtDate(L, older.date, { day: "numeric", month: "long" }))}</a>` : "<span></span>"}
+        ${newer ? `<a href="${u(P.brief(newer.date))}">${esc(fmtDate(L, newer.date, { day: "numeric", month: "long" }))} →</a>` : ""}
+      </nav>
+    </div>
+    <aside class="col-side">${sideCards(L)}</aside>
   </div>`;
 };
 
@@ -1066,65 +1090,20 @@ const listBody = (L, kind) => {
   </div>`;
 };
 
-// ---------- página de detalle de una noticia o un rumor ----------
-const itemBody = (L, it) => {
-  const { items } = DATA[L.code];
-  const P = L.paths;
-  const rumor = it.kind === "rumor";
-  const pageUrl = abs(it.path);
-  const listPath = rumor ? P.rumors : P.news;
-  const same = items.filter((i) => i.kind === it.kind);
-  const idx = same.indexOf(it);
-  const newer = same[idx - 1];
-  const older = same[idx + 1];
-  const related = items
-    .filter((i) => i.date === it.date && i !== it)
-    .sort((a, b) => (a.kind === it.kind ? 0 : 1) - (b.kind === it.kind ? 0 : 1))
-    .slice(0, 4);
-  const paras = (x) => (Array.isArray(x) ? x : String(x).split(/\n\s*\n/)).map((p) => `<p>${esc(p)}</p>`).join("");
-  return `
-  <section class="page-head page-head--${it.kind}"><div class="wrap">
-    <nav class="crumbs" aria-label="${esc(L.t.crumbs)}"><a href="${u(P.home)}">${esc(L.t.nav.home)}</a><span aria-hidden="true">›</span><a href="${u(listPath)}">${esc(rumor ? L.t.nav.rumors : L.t.nav.news)}</a></nav>
-    <div class="story__meta">${metaTags(L, it)}</div>
-    <h1 class="article__title">${esc(it.title)}</h1>
-    <div class="article__tools"><p class="muted small"><time datetime="${it.date}">${esc(fmtDate(L, it.date))}</time></p>${saveBtn(L, { u: u(it.path), t: it.title, k: rumor ? "rumor" : "news" }, { label: true })}</div>
-  </div></section>
-  <div class="wrap layout">
-    <div class="col-main">
-      <article class="article">
-        ${
-          rumor
-            ? `<div class="rumor-banner"><b>⚠︎ ${esc(L.t.rumorBannerTitle)}</b><p>${esc(L.t.rumorBanner)}</p>
-          ${it.who ? `<p><strong>${esc(L.t.who)}</strong> ${esc(it.who)}</p>` : ""}
-          <p class="rumor-banner__rel">${relMeter(L, it.reliability)}<span>${esc(L.t.legend[it.reliability])}</span></p></div>`
-            : ""
-        }
-        <p class="article__lead">${esc(it.change)}</p>
-        <div class="plainbox"><b>${esc(L.t.plainTitle)}</b><p>${esc(it.plain || it.change)}</p></div>
-        ${it.detail ? `<h2>${esc(L.t.details)}</h2>${paras(it.detail)}` : ""}
-        ${it.why ? `<h2>${esc(L.t.why)}</h2>${paras(it.why)}` : ""}
-        <h2>${esc(L.t.originals)}</h2>
-        <p class="muted small">${esc(L.t.originalsNote)}</p>
-        ${sourcesHtml(L, it.sources)}
-        <div class="article__share">${shareLinks(L, it.title, pageUrl)}
-          <button class="btn btn--ghost" type="button" data-native-share data-title="${esc(it.title)}" data-url="${pageUrl}">${esc(L.t.share)}</button></div>
-      </article>
-      ${adUnit(L, "bottom")}
-      ${
-        related.length
-          ? `<section class="block block--related" aria-labelledby="rel"><div class="block__head"><h2 id="rel">${esc(L.t.moreToday)}</h2></div>
-        <div class="briefs-grid">${related.map((r) => itemCard(L, r)).join("")}</div></section>`
-          : ""
-      }
-      <nav class="pager pager--items" aria-label="${esc(rumor ? L.t.nav.rumors : L.t.nav.news)}">
-        ${older ? `<a href="${u(older.path)}">← ${esc(older.title)}</a>` : "<span></span>"}
-        ${newer ? `<a href="${u(newer.path)}">${esc(newer.title)} →</a>` : ""}
-      </nav>
-      <p><a class="btn btn--ghost" href="${u(listPath)}">${esc(rumor ? L.t.allRumors : L.t.allNews)}</a></p>
-    </div>
-    <aside class="col-side">${sideCards(L)}</aside>
-  </div>`;
-};
+// Las antiguas fichas de cada historia llevan al resumen de su día (GitHub Pages no permite redirecciones 301).
+// Conservan título e imagen para que los enlaces ya compartidos se sigan viendo bien.
+const movedPage = (L, it) => `<!doctype html>
+<html lang="${L.code}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(it.title)}</title>
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url=${esc(u(it.path))}">
+<link rel="canonical" href="${abs(L.paths.brief(it.date))}">
+<meta property="og:title" content="${esc(it.title)}">
+<meta property="og:description" content="${esc(it.plain || it.change)}">
+<meta property="og:image" content="${abs(L.code === "es" ? "/assets/og.png" : `/assets/og-${L.code}.png`)}">
+<meta name="twitter:card" content="summary_large_image">
+</head><body><p><a href="${esc(u(it.path))}">${esc(it.title)}</a></p></body></html>
+`;
 
 const briefJsonLd = (L, b) => ({
   "@context": "https://schema.org",
@@ -1175,10 +1154,9 @@ for (const code of ACTIVE) {
       description: L.t.homeDesc,
       key: "home",
       active: "home",
-      body: briefBody(L, latest),
+      body: homeBody(L, latest),
       jsonLd: [
         { "@context": "https://schema.org", "@type": "WebSite", name: cfg.name, alternateName: ["Leonida Hoy", "leonidahoy.github.io"], url: abs(P.home), inLanguage: code, description: L.t.description, publisher },
-        briefJsonLd(L, latest),
       ],
     })
   );
@@ -1204,46 +1182,11 @@ for (const code of ACTIVE) {
     );
   }
 
-  // Noticias y rumores: listados y una página de detalle por elemento
+  // Noticias y rumores: listados y la redirección de cada ficha antigua
   for (const [kind, key] of [["news", "news"], ["rumor", "rumors"]]) {
     write(P[key], layout(L, { title: kind === "rumor" ? L.t.rumorsPageTitle : L.t.newsTitle, description: kind === "rumor" ? L.t.rumorsDesc : L.t.newsDesc, key, active: key, noindex: true, body: listBody(L, kind) }));
   }
-  for (const it of DATA[code].items) {
-    const rumor = it.kind === "rumor";
-    const title = rumor ? `${L.t.rumor}: ${it.title}` : it.title;
-    write(
-      it.path,
-      layout(L, {
-        title,
-        description: it.plain || it.change,
-        key: it.key,
-        active: rumor ? "rumors" : "news",
-        type: "article",
-        published: `${it.date}T07:00:00+01:00`,
-        // Cada historia ya está completa en su resumen diario: la ficha suelta es solo para compartir.
-        // Fuera del índice para no publicar páginas cortas y repetidas (calidad para AdSense).
-        noindex: true,
-        body: itemBody(L, it),
-        jsonLd: [
-          {
-            "@context": "https://schema.org",
-            "@type": "NewsArticle",
-            headline: title.slice(0, 110),
-            description: it.change,
-            inLanguage: code,
-            datePublished: `${it.date}T07:00:00+01:00`,
-            dateModified: BUILD_TIME,
-            mainEntityOfPage: abs(it.path),
-            image: [abs(code === "es" ? "/assets/og.png" : `/assets/og-${code}.png`)],
-            author: { "@type": "Organization", name: cfg.name, url: abs(P.about) },
-            publisher,
-            citation: it.sources.map((x) => x.url),
-          },
-          crumbsLd([[L.t.crumbHome, P.home], [rumor ? L.t.nav.rumors : L.t.nav.news, rumor ? P.rumors : P.news], [it.title, it.path]]),
-        ],
-      })
-    );
-  }
+  for (const it of DATA[code].items) write(it.old, movedPage(L, it));
 
   // ¿A qué hora sale? (búsqueda clave de la semana de lanzamiento)
   {
@@ -1845,6 +1788,7 @@ for (const code of ACTIVE) {
   <div class="wrap layout">
     <div class="col-main">
       ${vehiclesApp({ L, vehicles: VEHICLES, esc })}
+      ${vehicleInsights({ L, vehicles: VEHICLES, esc })}
       <section class="block"><div class="block__head"><h2>${esc(T.faqT)}</h2></div><div class="faq">${faq.map(([q, a], i) => `<details${i < 1 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div></section>
       <p class="muted small">${esc(L.t.gd.updated(fmtDate(L, VEHICLES.updated, { day: "numeric", month: "long", year: "numeric" })))}</p>
       ${adUnit(L, "bottom")}
@@ -1912,6 +1856,7 @@ for (const code of ACTIVE) {
   <div class="wrap layout">
     <div class="col-main">
       ${pricesApp({ L, prices: PRICES, esc, date: day })}
+      ${priceInsights({ L, prices: PRICES, esc })}
       <section class="block"><div class="block__head"><h2>${esc(T.faqT)}</h2></div><div class="faq">${faq.map(([q, a], i) => `<details${i < 1 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div></section>
       <p class="muted small">${esc(L.t.gd.updated(day(PRICES.updated)))}</p>
       ${adUnit(L, "bottom")}

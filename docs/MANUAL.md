@@ -23,7 +23,15 @@
 2. Solicita AdSense con ese dominio. Cuando te den tu ID (`ca-pub-XXXXXXXXXXXXXXXX`), ponlo en `site.config.json → adsense.client` (o como variable del repo `ADSENSE_CLIENT`). Eso añade el script, la meta de verificación y genera `ads.txt`.
 3. Activa **Auto ads** en el panel de AdSense. Si además creas bloques manuales, pega sus IDs en `adsense.slots` (`top`, `inFeed`, `sidebar`, `bottom`); los huecos ya están colocados y reservan espacio para no mover el diseño.
 4. Para visitantes de la UE/Reino Unido, activa el mensaje de consentimiento en **AdSense → Privacidad y mensajes → RGPD** (es obligatorio un CMP certificado; el de Google es gratis).
-5. Requisitos que AdSense revisa y que ya están cubiertos: contenido original, página «Acerca», política de privacidad, navegación clara. Publica a diario unas 2–3 semanas antes de solicitarlo para tener contenido suficiente.
+5. Qué mira AdSense: contenido original y útil, que no se repita entre páginas, política de privacidad y navegación clara. Ver «Rechazo por contenido de poco valor».
+
+## Rechazo por «contenido de poco valor» (24 de diciembre de 2026)
+Google no dice qué páginas fallan. Al revisar la web, 420 de las 512 páginas eran resúmenes de noticias ajenas, listados o clips, y 419 cargaban anuncios. `noindex` las saca del buscador, pero no consta que las saque de la revisión de AdSense. Cambios:
+- **Una página por día, no por noticia.** Las 324 fichas se han unido a su resumen (`storyFull` en `scripts/build.mjs`) y sus direcciones redirigen (`movedPage`).
+- **Anuncios solo en contenido propio.** No se cargan en páginas `noindex` ni en las de `NO_ADS`. `check-site.mjs` impide publicar si una página `noindex` lleva anuncios.
+- **La portada empieza por las guías y herramientas**; las noticias van después. Las guías destacadas se eligen en `HOME_GUIDES`.
+- **Análisis con datos propios** en Vehículos y Precios (`scripts/analisis.mjs`): se recalculan solos al actualizar los datos.
+- **Antes de pedir otra revisión:** publicar estos cambios, enviar `sitemap.xml` en Search Console y dejar unas 2 semanas para que Google vuelva a leer la web. Pedirla varias veces seguidas sin cambios no ayuda.
 
 ## Buscadores
 
@@ -64,8 +72,8 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 ## Secciones y páginas de detalle
 
 - Menú: Hoy (`/`), Noticias (`/noticias/`), Rumores (`/rumores/`), Guía y Archivo; en inglés bajo `/en/`.
-- Cada noticia (`stories` + `more`) y cada rumor tiene página propia, generada sola a partir del título. No cambies un título ya publicado: cambiaría su dirección.
-- Campos opcionales por noticia o rumor para esa página: `detail` (2–3 frases con los detalles, redacción propia, nunca texto copiado del medio) y `why` (una frase: por qué importa). También en el bloque `en`.
+- Cada noticia (`stories` + `more`) y cada rumor se lee completo en el resumen de su día, con un enlace directo (`/resumen/<fecha>/#n-…`, `#r-…` para rumores) que sale del título. No cambies un título ya publicado: cambiaría su dirección.
+- Campos opcionales por noticia o rumor: `detail` (2–3 frases con los detalles, redacción propia, nunca texto copiado del medio) y `why` (una frase: por qué importa). También en el bloque `en`.
 
 ## App en el móvil (iPhone y Android)
 - La web se instala como app desde el navegador (no hace falta App Store ni Google Play). Guía para la gente: `/app/` y `/en/app/`.
@@ -111,7 +119,7 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - **Datos:** en `content/clips.json` hay solo enlace, idioma, categoría y una frase propia. Al publicar en GitHub, la web pregunta a cada plataforma (oEmbed) el **título y el autor reales**, y **descarta** los vídeos borrados, privados, que no permiten insertarse o que son oficiales de Rockstar.
 - `node scripts/check-clips.mjs` valida el formato, los enlaces admitidos, los duplicados y el contenido (sin spoilers, filtraciones, trampas online ni contenido +18).
 - La tarea diaria añade **2–4 clips nuevos cada mañana** (instrucciones en `docs/TAREA-DIARIA.md`).
-- En la portada hay una fila deslizable con los 6 últimos clips.
+- En la portada se llega a los clips desde su acceso directo.
 
 ## Funciones para que la gente vuelva y comparta
 - **Novedades en las pestañas.** Si una sección cambió desde la última visita (Noticias, Trucos, Comunidad o Guías), su pestaña muestra un punto rosa, que desaparece al entrar. Se calcula con una «firma» del contenido que genera la web al publicar y se guarda en el propio dispositivo.

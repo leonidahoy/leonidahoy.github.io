@@ -43,6 +43,9 @@ for (const [f, h] of html) {
   }
   if (/>\s*(undefined|NaN|\[object Object\])\s*</.test(h) || /="[^"]*(?:undefined|\[object Object\])[^"]*"/.test(h)) E(`${here}: se ha colado un «undefined» en la página`);
   if (f === "404.html" || f === "offline.html") continue;
+  const ads = h.includes("pagead/js/adsbygoogle.js");
+  if (ads && /name="robots" content="noindex/.test(h)) E(`${here}: lleva anuncios, pero no es una página con contenido propio (noindex)`);
+  if (h.includes('http-equiv="refresh"')) continue; // ficha antigua que redirige al resumen de su día
   const h1 = (h.match(/<h1[\s>]/g) || []).length;
   if (h1 !== 1) E(`${here}: tiene ${h1} títulos principales (debe haber 1)`);
   const indexed = !/name="robots" content="noindex/.test(h);
