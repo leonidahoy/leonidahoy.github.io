@@ -59,7 +59,7 @@ for (const s of sitemap) if (!fs.existsSync(path.join(OUT, decodeURIComponent(s.
 for (const f of files.filter((x) => /\.(json|webmanifest)$/.test(x))) {
   try { JSON.parse(read(f)); } catch { E(`${f}: JSON mal formado`); }
 }
-for (const f of ["sw.js", "assets/app.js", "assets/tools.js"]) {
+for (const f of ["sw.js", "assets/app.js", "assets/tools.js", "assets/navidad.js"]) {
   try { execFileSync(process.execPath, ["--check", path.join(OUT, f)], { stdio: "pipe" }); } catch (e) { E(`${f}: error de código\n${String(e.stderr || e.message).slice(0, 400)}`); }
 }
 for (const [f, min] of [["assets/styles.css", 50000], ["feed.xml", 1000], ["en/feed.xml", 1000], ["robots.txt", 20]]) {

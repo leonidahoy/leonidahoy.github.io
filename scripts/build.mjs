@@ -8,6 +8,7 @@ import { LOCALES } from "./i18n.mjs";
 import { EXTRA_T, checkExtras, creditLine, daresApp, priceFacts, pricesApp } from "./extras.mjs";
 import { REAL_T, realApp, realBrands, realFaq } from "./reales.mjs";
 import { TOOLS_T, checkTools, progressApp, trophiesApp, vehiclesApp } from "./tools.mjs";
+import { navidadHead, navidadHat, navidadLights, navidadButton } from "./navidad.mjs";
 import { paletteCss, THEME_COLORS, TXT as VISTA, paletteIcon, viewButton, viewSheet, homePalettes } from "./vista.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -32,6 +33,7 @@ const CSS_V = crypto.createHash("sha1").update(CSS).digest("hex").slice(0, 8);
 const JS_V = assetVer("app.js");
 const TOOLS_CSS_V = assetVer("tools.css");
 const TOOLS_JS_V = assetVer("tools.js");
+const NAVIDAD_JS_V = assetVer("navidad.js");
 // Las fuentes van en el propio HTML: una petición menos antes de pintar la página
 const FONTS_CSS = fs.readFileSync(path.join(ROOT, "assets/fonts.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s+/g, " ").replace(/ ?([{}:;,]) ?/g, "$1").trim();
 
@@ -475,7 +477,7 @@ const header = (L, active, alts) => {
   <header class="site-header">
     <div class="wrap site-header__inner">
       <a class="brand" href="${u(P.home)}" aria-label="LEÓNIDA Hoy, ${esc(L.t.home)}">
-        ${markSvg}
+        ${markSvg}${cfg.navidad ? navidadHat : ""}
         <span class="brand__text"><span class="brand__name">LEÓNIDA <em>Hoy</em></span><span class="brand__tag">${esc(L.t.tagline)}</span></span>
       </a>
       <nav class="nav" aria-label="${esc(L.t.mainNav)}">
@@ -491,6 +493,7 @@ const header = (L, active, alts) => {
       ${viewButton(L.code)}
     </div>
     <div class="progress" aria-hidden="true"><span data-progress></span></div>
+    ${cfg.navidad ? navidadLights : ""}
   </header>`;
 };
 
@@ -651,6 +654,7 @@ ${type === "article" && modified ? `<meta property="article:modified_time" conte
 <link rel="preload" href="${u("/assets/fonts/anton-latin.woff2")}" as="font" type="font/woff2" crossorigin>
 <style>${FONTS_CSS.replace(/url\(fonts\//g, `url(${u("/assets/fonts/")}`)}</style>
 <script>(function(){var r=document.documentElement,t=null;r.className+=" js";try{var d=sessionStorage.getItem("lh-vt");if(d){r.className+=" vt-"+d;sessionStorage.removeItem("lh-vt")}}catch(e){}try{if(Date.now()>=new Date("${esc(cfg.launchDate)}").getTime())r.className+=" launched"}catch(e){}try{if(localStorage.getItem("lh-aud")==="nuevos")r.setAttribute("data-reader","nuevos");localStorage.removeItem("lh-theme");t=localStorage.getItem("lh-tema")}catch(e){}var y=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";if(t!=="light"&&t!=="dark")t=null;if(t)r.setAttribute("data-theme",t);var n=t||y,c=${JSON.stringify(THEME_COLORS)},p="neon";r.setAttribute("data-theme-now",n);try{var o=JSON.parse(localStorage.getItem("lh-vista")||"{}"),k={p:"palette",s:"size",l:"layout",r:"read",c:"contrast",m:"motion"};for(var q in k)if(/^[a-z]{1,12}$/.test(o[q]||""))r.setAttribute("data-"+k[q],o[q]);if(c[o.p])p=o.p}catch(e){}var m=document.querySelector("[data-theme-color]");if(m)m.setAttribute("content",c[p][n==="light"?0:1]);try{if(sessionStorage.getItem("lh-seen"))r.className+=" warm";sessionStorage.setItem("lh-seen","1")}catch(e){}addEventListener("pagereveal",function(e){var v=e.viewTransition;if(!v)return;try{var a=window.navigation&&navigation.activation;if(a&&a.navigationType==="traverse"&&a.from&&a.entry&&!/vt-/.test(r.className))r.classList.add(a.from.index>a.entry.index?"vt-prev":"vt-next")}catch(x){}var f=function(){r.classList.remove("vt-next","vt-prev")};v.ready.catch(f);v.finished.then(f,f)})})()</script>
+${navidadHead(cfg.navidad, `${u("/assets/navidad.js")}?v=${NAVIDAD_JS_V}`)}
 <link rel="stylesheet" href="${u("/assets/styles.css")}?v=${CSS_V}">
 ${tools ? `<link rel="stylesheet" href="${u("/assets/tools.css")}?v=${TOOLS_CSS_V}">
 <script src="${u("/assets/tools.js")}?v=${TOOLS_JS_V}" defer></script>` : ""}
@@ -677,6 +681,7 @@ ${body}
 ${tabbar(L, active)}
 ${installSheet(L)}
 ${viewSheet(L.code)}
+${cfg.navidad ? navidadButton(L.code) : ""}
 <button class="to-top" type="button" aria-label="${esc(L.t.toTop)}" data-to-top><svg class="to-top__ring" viewBox="0 0 48 48" aria-hidden="true"><circle class="track" cx="24" cy="24" r="22.5" pathLength="100"/><circle class="bar" cx="24" cy="24" r="22.5" pathLength="100" data-progress-ring/></svg><svg class="to-top__arrow" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 15l6-6 6 6"/></svg></button>
 ${footer(L)}
 <script src="${u("/assets/app.js")}?v=${JS_V}" defer></script>

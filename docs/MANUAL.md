@@ -148,3 +148,11 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - **6 temas**, cada uno en claro y oscuro: Neón (el de siempre), Atardecer, Océano, Manglar, Grafito (negro puro en oscuro) y Papel.
 - Los colores y los textos del panel están en `scripts/vista.mjs`. Para añadir un tema basta con copiar un bloque de `PALETTES` y ponerle nombre en español e inglés: el panel, la portada y el CSS salen solos.
 - Al escribir CSS nuevo, usa las variables de color (`--bg-2`, `--text`, `--pink-ink`, `rgba(var(--pink-rgb), 0.3)`…) y `rem`, para que funcione con todos los temas y tamaños de letra.
+
+## Navidad con nieve
+- Sale sola del **1 de diciembre al 14 de febrero** (ambos incluidos), según la fecha del dispositivo del visitante, todos los años. Las fechas están en `site.config.json` → `navidad` (`desde` y `hasta`, formato `MM-DD`). Para quitarla del todo, borra ese bloque.
+- Lleva luces en la cabecera, gorro en el logo y nieve que cae y se amontona abajo. El montón se desliza al girar el móvil, salta al agitarlo y se conserva al pasar de página.
+- Se pone y se quita con el botón del **copo** (abajo a la izquierda) o en el panel de la paleta. Se recuerda en el dispositivo.
+- **iPhone y iPad** solo dejan leer el giro con permiso: sale el aviso «Mover la nieve al girar». Si se rechaza, la nieve cae igual pero recta.
+- La nieve no se pinta encima de los anuncios y no se mueve si el visitante pide menos animaciones.
+- Código: `scripts/navidad.mjs` (fechas, textos y dibujos), `assets/navidad.js` (nieve) y el final de `assets/styles.css`.
