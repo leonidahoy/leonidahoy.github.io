@@ -8,7 +8,7 @@ import { LOCALES } from "./i18n.mjs";
 import { JUGAR_T, bingoApp, checkJugar, downloadApp, downloadFaq } from "./jugar.mjs";
 import { EXTRA_T, checkExtras, creditLine, daresApp, priceFacts, pricesApp } from "./extras.mjs";
 import { REAL_T, realApp, realBrands, realFaq } from "./reales.mjs";
-import { vehicleInsights, priceInsights } from "./analisis.mjs";
+import { vehicleInsights, priceInsights, slackTable } from "./analisis.mjs";
 import { TOOLS_T, checkTools, progressApp, trophiesApp, vehiclesApp } from "./tools.mjs";
 import { navidadHead, navidadHat, navidadLights, navidadButton, navidadTilt, navidadPalm, navidadSleigh, navidadHi, navidadScene, navidadSky, navidadCity, navidadDune } from "./navidad.mjs";
 import { paletteCss, THEME_COLORS, TXT as VISTA, paletteIcon, viewButton, viewSheet, homePalettes } from "./vista.mjs";
@@ -1576,6 +1576,7 @@ for (const code of ACTIVE) {
         const cell = (c) => esc(typeof c === "string" ? c : c[code]);
         return `<section class="block">${title}<div class="gtable" tabindex="0" role="region" aria-label="${esc(sec.title[code])}"><table><thead><tr>${sec.head[code].map((h, i) => (h ? `<th scope="col"${n(i)}>${esc(h)}</th>` : "<td></td>")).join("")}</tr></thead><tbody>${sec.rows.map((row) => `<tr><th scope="row">${cell(row[0])}</th>${row.slice(1).map((c, i) => `<td${n(i + 1)}>${cell(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${sec.note ? `<p class="muted small">${esc(sec.note[code])}</p>` : ""}</section>`;
       }
+      if (sec.type === "slack") return slackTable({ L, title: sec.title[code], prog: PROG, esc });
       if (sec.type === "bars")
         return `<section class="block">${title}<ul class="hbars">${sec.items.map((it) => `<li class="${it.hl ? "is-hl" : ""}"><span class="hbars__t">${esc(it.t[code])}</span><span class="hbars__track"><span class="hbars__fill" style="--w:${Math.min(100, Math.round((it.v / (sec.max || 100)) * 100))}%"></span></span><b class="hbars__v">${esc(it.label[code])}</b></li>`).join("")}</ul></section>`;
       return "";

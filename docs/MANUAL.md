@@ -31,6 +31,7 @@ Google no dice qué páginas fallan. Al revisar la web, 420 de las 512 páginas 
 - **Anuncios solo en contenido propio.** No se cargan en páginas `noindex` ni en las de `NO_ADS`. `check-site.mjs` impide publicar si una página `noindex` lleva anuncios.
 - **La portada empieza por las guías y herramientas**; las noticias van después. Las guías destacadas se eligen en `HOME_GUIDES`.
 - **Análisis con datos propios** en Vehículos y Precios (`scripts/analisis.mjs`): se recalculan solos al actualizar los datos.
+- **Guías cortas ampliadas** (radio, coleccionables, Online, ediciones y consola) con tablas y cálculos propios. La sección `"type": "slack"` de una guía saca de `content/progreso.json` cuánto margen deja cada apartado del 100 %. En la guía de Online, actualiza a mano los días de espera de GTA VI y la fecha de la nota.
 - **Antes de pedir otra revisión:** publicar estos cambios, enviar `sitemap.xml` en Search Console y dejar unas 2 semanas para que Google vuelva a leer la web. Pedirla varias veces seguidas sin cambios no ayuda.
 
 ## Buscadores
