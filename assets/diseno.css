@@ -15,7 +15,8 @@
   --elev-2: 0 2px 4px rgba(16, 24, 48, 0.05), 0 26px 46px -24px rgba(16, 24, 48, 0.4);
   --tone: rgba(var(--pink-rgb), 0.1);
 }
-body { background: var(--bg); text-rendering: optimizeLegibility; }
+html { background: var(--bg); } /* en la raíz: al bajar deprisa, lo que aún no se ha pintado sale de este color y no en blanco */
+body { background: none; text-rendering: optimizeLegibility; }
 h1, h2, h3 { text-wrap: balance; }
 
 /* ---------- cabecera ---------- */
@@ -165,7 +166,7 @@ h1, h2, h3 { text-wrap: balance; }
 .to-top { background: var(--bg-2); border-color: var(--line-2); box-shadow: var(--elev-2); }
 .to-top__ring .bar { filter: none; }
 .progress span { box-shadow: none; background: var(--pink); }
-.app-toast { background: var(--bg-2); border: 1px solid var(--line-2); box-shadow: var(--elev-2); border-radius: 999px; padding-left: 20px; }
+.app-toast { background: var(--bg-2); border: 1px solid var(--line-2); box-shadow: var(--elev-2); }
 .app-toast button { border-radius: 999px; }
 .nav-giro { box-shadow: var(--elev-2); transition: opacity 0.4s, translate 0.5s var(--out); }
 @starting-style { .nav-giro:not([hidden]) { opacity: 0; translate: 0 12px; } }
@@ -186,19 +187,24 @@ h1, h2, h3 { text-wrap: balance; }
 }
 
 /* ================= movimiento ================= */
-/* Entre páginas: lo viejo se desvanece, lo nuevo sube unos píxeles; cabecera, pestañas y nieve no se mueven */
-@keyframes lh-in { from { opacity: 0; transform: translateY(18px); } }
-::view-transition-old(root) { animation: lh-out 0.16s ease-out both; }
-::view-transition-new(root) { animation: lh-in 0.46s var(--out) 0.05s both; }
-/* Entre pestañas: se desplaza hacia el lado al que vas */
-@keyframes lh-in-right { from { opacity: 0; transform: translateX(56px); } }
-@keyframes lh-out-left { to { opacity: 0; transform: translateX(-40px); } }
-@keyframes lh-in-left { from { opacity: 0; transform: translateX(-56px); } }
-@keyframes lh-out-right { to { opacity: 0; transform: translateX(40px); } }
-html:is(.vt-next, .vt-prev)::view-transition-old(root) { opacity: 1; animation-duration: 0.18s; animation-timing-function: ease-out; box-shadow: none; z-index: 1; }
-html:is(.vt-next, .vt-prev)::view-transition-new(root) { animation-duration: 0.46s; animation-delay: 0.05s; animation-timing-function: var(--out); box-shadow: none; z-index: 2; }
+/* Entre páginas: lo viejo se va del todo antes de que se lea lo nuevo (dos textos nunca se cruzan). Los fondos no se mueven:
+   solo se desliza el contenido, hacia el lado de la pestaña a la que vas. Cabecera, pestañas y nieve se quedan quietas */
+@keyframes lh-out { to { opacity: 0; } }
+@keyframes lh-glide { from { transform: translate(var(--gx, 0), var(--gy, 0)); } }
+::view-transition { background: var(--bg); }
+::view-transition-group(root), ::view-transition-group(lh-header), ::view-transition-group(lh-tabbar), ::view-transition-group(lh-nieve) { animation: none; }
+::view-transition-image-pair(root) { isolation: auto; }
+::view-transition-old(*), ::view-transition-new(*) { animation: none; mix-blend-mode: normal; }
+::view-transition-old(root) { animation: lh-out 0.12s linear both; }
+::view-transition-new(root) { animation: lh-fade 0.26s ease-out 0.08s both; }
+::view-transition-old(lh-header), ::view-transition-old(lh-tabbar) { display: none; }
+::view-transition-new(lh-header):only-child { animation: lh-fade 0.26s ease-out 0.08s both; }
+::view-transition-group(lh-header), ::view-transition-group(lh-tabbar) { z-index: 4; }
+::view-transition-group(lh-nieve) { z-index: 5; }
+html:is(.vt-next, .vt-prev, .vt-in) :is(.hero__inner, .page-head > .wrap, main > .wrap) { animation: lh-glide 0.55s var(--out) both; }
+.vt-in { --gy: 14px; } .vt-next { --gx: 26px; } .vt-prev { --gx: -26px; }
 /* La marca de la sección activa viaja de una pestaña a otra */
-::view-transition-group(lh-ind), ::view-transition-group(lh-tind) { animation-duration: 0.5s; animation-timing-function: var(--out); z-index: 6; }
+::view-transition-group(lh-ind), ::view-transition-group(lh-tind) { animation-duration: 0.45s; animation-timing-function: var(--out); z-index: 6; }
 ::view-transition-old(lh-ind), ::view-transition-old(lh-tind) { display: none; }
 ::view-transition-new(lh-ind), ::view-transition-new(lh-tind) { animation: none; height: 100%; width: 100%; }
 .theme-vt :is(.nav-ind, .tab-ind), .pal-vt :is(.nav-ind, .tab-ind, .site-header, .tabbar) { view-transition-name: none; }
@@ -208,11 +214,12 @@ html:is(.vt-next, .vt-prev)::view-transition-new(root) { animation-duration: 0.4
 @keyframes lh-fade { from { opacity: 0; } }
 
 /* Los bloques entran al asomar por abajo */
-.js .rv { opacity: 0; transform: translateY(26px); }
-.js .rv.in, .warm.js .rv.in { opacity: 1; transform: none; transition: opacity 0.5s ease-out var(--d, 0ms), transform 0.75s var(--out) var(--d, 0ms); }
-@media print { .js .rv { opacity: 1; transform: none; } }
-.js .hero__copy > *, .js .page-head .wrap > * { animation-duration: 0.9s; animation-timing-function: var(--out); }
-.warm .hero__copy > *, .warm .page-head .wrap > * { animation: none; }
+/* Solo se desplazan, nunca se ocultan: al bajar deprisa en el móvil no puede haber huecos en blanco */
+.js .rv, .warm.js .rv { opacity: 1; transform: translateY(22px); }
+.js .rv.in, .warm.js .rv.in { transform: none; transition: transform 0.7s var(--out) var(--d, 0ms); }
+@media print { .js .rv { transform: none; } }
+/* El texto principal está desde el primer instante */
+.hero__copy > *, .page-head .wrap > *, .hero .countdown { animation: none; }
 
 /* Noticias: los días anteriores entran al pedirlos */
 .js .feed:has(+ .feed__more) .day:nth-of-type(n + 7):not(.on) { display: none; }
@@ -267,7 +274,7 @@ html:is(.vt-next, .vt-prev)::view-transition-new(root) { animation-duration: 0.4
 [data-palette="invierno"] .page-head + .layout { padding-top: 16px; }
 @media (max-width: 959px) {
   .inv__city { height: 190px; bottom: 44px; }
-  [data-palette="invierno"] .hero__sun, [data-palette="invierno"][data-theme-now="light"] .hero__sun { width: 74px; left: 84%; top: 34px; }
+  [data-palette="invierno"] .hero__sun, [data-palette="invierno"][data-theme-now="light"] .hero__sun { width: 58px; left: calc(100% - 45px); top: 38px; }
   [data-palette="invierno"] .hero__inner { padding-bottom: 210px; }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -275,11 +282,10 @@ html:is(.vt-next, .vt-prev)::view-transition-new(root) { animation-duration: 0.4
   html:not([data-motion="off"]) .inv__aurora--b { animation-duration: 21s; animation-delay: -8s; }
 }
 @keyframes inv-aurora { from { transform: rotate(-12deg) translate3d(-4%, 0, 0) scaleY(0.9); } to { transform: rotate(-7deg) translate3d(6%, 5%, 0) scaleY(1.12); } }
-@keyframes lh-moon { from { opacity: 0; transform: translateX(-50%) translateY(40px); } }
-[data-palette="invierno"] .hero__sun { animation-name: lh-moon; }
+[data-palette="invierno"] .hero__sun { animation: none; }
 
-/* Luces y gorro: finos y cálidos. El gorro y el trineo, solo hasta Reyes */
-[data-navidad]:not(.fiestas) :is(.site-header .nav-gorro, .nav-trineo) { display: none; }
+/* Luces y gorro: finos y cálidos. El gorro, solo hasta Reyes */
+[data-navidad]:not(.fiestas) .site-header .nav-gorro { display: none; }
 [data-navidad] .nav-luces { height: 26px; }
 .nav-luces i { background-size: 120px 26px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 26'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop stop-color='%23ffc862' stop-opacity='.7'/%3E%3Cstop offset='1' stop-color='%23ffc862' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath d='M0 0Q60 18 120 0' fill='none' stroke='%237b8aa6' stroke-opacity='.6'/%3E%3Ccircle cx='30' cy='12' r='9' fill='url(%23g)'/%3E%3Cellipse cx='30' cy='11.6' rx='2.3' ry='3.2' fill='%23ffd98f'/%3E%3C/svg%3E"); }
 .nav-luces i + i { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 26'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop stop-color='%23ffc862' stop-opacity='.7'/%3E%3Cstop offset='1' stop-color='%23ffc862' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='90' cy='12' r='9' fill='url(%23g)'/%3E%3Cellipse cx='90' cy='11.6' rx='2.3' ry='3.2' fill='%23ffd98f'/%3E%3C/svg%3E"); }
@@ -327,3 +333,30 @@ html:is(.vt-next, .vt-prev)::view-transition-new(root) { animation-duration: 0.4
 :root[data-theme-now="light"] .fst__chip { color: color-mix(in srgb, var(--st) 75%, var(--text)); }
 .quick b, .plainbox b { color: var(--text-soft); }
 .brand__name em { color: var(--pink-ink); }
+
+/* ================= nieve (assets/navidad.js) ================= */
+/* Los copos caen en la portada, detrás del texto, y en los márgenes de las pantallas anchas; el manto, sobre la barra de abajo. Todo anclado con CSS: no depende de la barra del navegador del iPhone */
+.nieve { top: auto; bottom: calc(var(--tabbar-h, 0px) + var(--anchor-h, 0px)); width: 100%; height: 110px; transition: opacity 0.35s; }
+.nieve.is-off { opacity: 0; transition: none; }
+.nieve-cielo { position: fixed; left: 0; top: 0; width: 100%; height: 100vh; height: 100lvh; z-index: -1; pointer-events: none;
+  -webkit-mask: linear-gradient(90deg, #000 calc(50% - 640px), transparent calc(50% - 570px) calc(50% + 570px), #000 calc(50% + 640px));
+          mask: linear-gradient(90deg, #000 calc(50% - 640px), transparent calc(50% - 570px) calc(50% + 570px), #000 calc(50% + 640px)); }
+@media (max-width: 1099px) { .nieve-cielo { display: block; visibility: hidden; } }
+.nieve-portada { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.page-head { isolation: isolate; }
+.page-head > .nieve-portada { z-index: -1; }
+@media (max-width: 959px) { [data-palette="invierno"] .hero__palm { display: none; } }
+/* Desplegables iguales en todos los sistemas */
+select:is(.vh-bar select, .pr-ctl select, .dl-app select) { -webkit-appearance: none; appearance: none; padding-right: 2.4rem; background: var(--bg-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237b8aa6' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 0.75rem center / 1.1rem; }
+.pg-finds, .cheat--pending, .callout, .rumor-banner, .sheet__inapp { border-style: solid; }
+/* Avisos: una tarjeta tranquila, por encima del manto; mientras se lee, el botón de subir se aparta */
+.app-toast { border-radius: 20px; padding: 12px 12px 12px 20px; line-height: 1.4; transform: translate(-50%, 14px); transition: opacity 0.28s ease, transform 0.45s var(--out); }
+.app-toast.is-on { transform: translate(-50%, 0); }
+body:has(.app-toast.is-on) .to-top { opacity: 0; pointer-events: none; }
+[data-navidad] .app-toast { margin-bottom: 20px; }
+[data-navidad] .to-top { margin-bottom: 16px; }
+/* Las luces cuelgan de la cabecera solo arriba del todo: al bajar no pasan por encima del texto */
+.nav-luces { transition: opacity 0.3s; }
+.bajando .nav-luces { opacity: 0; }
+@media (max-width: 1599px) { [data-palette="invierno"] .hero__palm--l { display: none; } }
+@media (min-width: 960px) { [data-palette="invierno"] .hero__sun, [data-palette="invierno"][data-theme-now="light"] .hero__sun { width: 92px; left: 53%; top: 58px; } }

@@ -746,6 +746,17 @@
     if (device === "inapp" && sheet) { var note = sheet.querySelector('[data-variant="inapp"]'); if (note) { var c = note.cloneNode(true); c.hidden = false; c.removeAttribute("data-variant"); document.querySelector("[data-app-guides]").before(c); } }
   }
 
+  // Desplazamiento suave solo para los enlaces que se pulsan dentro de la página
+  window.addEventListener("load", function () { setTimeout(function () { root.classList.add("listo"); }, 300); });
+  // Las luces de la cabecera se apagan en cuanto se empieza a bajar
+  var down = false, lights = function () { var d = window.pageYOffset > 24; if (d !== down) { down = d; root.classList.toggle("bajando", d); } };
+  window.addEventListener("scroll", lights, { passive: true }); lights();
+  // En el móvil la cabecera se va al bajar: si no se ve, no participa en la transición (si no, aparecería de golpe)
+  window.addEventListener("pageswap", function (e) {
+    var h = e.viewTransition && document.querySelector(".site-header");
+    if (h && h.getBoundingClientRect().bottom <= 0) { h.style.viewTransitionName = "none"; var back = function () { h.style.viewTransitionName = ""; }; e.viewTransition.finished.then(back, back); }
+  });
+
   // --- Barra de pestañas y deslizar entre secciones ---
   var tabs = Array.prototype.slice.call(document.querySelectorAll(".tabbar a[data-tab]"));
   var cur = -1;
@@ -757,9 +768,7 @@
     var a = tabs[i];
     if (!a) return;
     try { sessionStorage.setItem("lh-vt", dir); } catch (e) {}
-    root.classList.remove("vt-next", "vt-prev");
-    root.classList.add("vt-" + dir);
-    location.href = a.href;
+    location.href = a.href; // la página de llegada lee «lh-vt» en su <head> y desliza el contenido hacia ese lado
   }
   tabs.forEach(function (a, i) {
     a.addEventListener("click", function (e) {
@@ -775,7 +784,7 @@
   });
   // La clase de dirección solo sirve para la transición de entrada; luego se quita
   // (la quita el evento «pagereveal» al acabar; esto es la red de seguridad)
-  if (!("onpagereveal" in window)) setTimeout(function () { root.classList.remove("vt-next", "vt-prev"); }, 1500);
+  if (!("onpagereveal" in window)) setTimeout(function () { root.classList.remove("vt-next", "vt-prev"); }, 900);
 
   // --- Navegación instantánea: precargar la página antes de que el dedo se levante ---
   // Chrome/Edge/Android lo hacen con «speculationrules»; esto cubre Safari (iPhone), Firefox y el modo app.
