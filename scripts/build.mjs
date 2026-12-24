@@ -9,7 +9,7 @@ import { JUGAR_T, bingoApp, checkJugar, downloadApp, downloadFaq } from "./jugar
 import { EXTRA_T, checkExtras, creditLine, daresApp, priceFacts, pricesApp } from "./extras.mjs";
 import { REAL_T, realApp, realBrands, realFaq } from "./reales.mjs";
 import { TOOLS_T, checkTools, progressApp, trophiesApp, vehiclesApp } from "./tools.mjs";
-import { navidadHead, navidadHat, navidadLights, navidadButton } from "./navidad.mjs";
+import { navidadHead, navidadHat, navidadLights, navidadButton, navidadTilt, navidadPalm, navidadSleigh, navidadHi, navidadScene } from "./navidad.mjs";
 import { paletteCss, THEME_COLORS, TXT as VISTA, paletteIcon, viewButton, viewSheet, homePalettes } from "./vista.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -467,8 +467,9 @@ const markSvg = fs
   .replace("<svg ", '<svg class="mark" aria-hidden="true" ')
   .replace(/ role="img" aria-label="[^"]*"/, "");
 
+const PALM_PATHS = `<path d="M-1.6 0 C1 14 3.4 28 4 94 L8.2 94 C7.6 28 4.6 13 1.9 -.6 Z"/><path d="M0 0 C-8 -6 -18 -4 -25 4.5 C-17 -1 -9 -1 0 2.2 Z"/><path d="M0 0 C-6 -10 -15.5 -13.5 -23 -10.5 C-13.5 -9 -7 -5 0 1.2 Z"/><path d="M0 0 C-3 -9 -2 -16.5 2.4 -21.5 C0 -14 .6 -7 1.2 1 Z"/><path d="M0 0 C8 -9.5 18.5 -9.5 25 -3 C16.5 -5.2 9 -3 1 2 Z"/><path d="M0 0 C9.5 -3 18 2 22 10.5 C14.5 4.2 8 2 0 2.6 Z"/><circle cx=".6" cy="2.4" r="1.7"/><circle cx="-1.6" cy="1.6" r="1.4"/>`;
 const palmSvg = (cls) =>
-  `<svg class="hero__palm ${cls}" viewBox="-30 -26 60 120" aria-hidden="true"><path d="M-1.6 0 C1 14 3.4 28 4 94 L8.2 94 C7.6 28 4.6 13 1.9 -.6 Z"/><path d="M0 0 C-8 -6 -18 -4 -25 4.5 C-17 -1 -9 -1 0 2.2 Z"/><path d="M0 0 C-6 -10 -15.5 -13.5 -23 -10.5 C-13.5 -9 -7 -5 0 1.2 Z"/><path d="M0 0 C-3 -9 -2 -16.5 2.4 -21.5 C0 -14 .6 -7 1.2 1 Z"/><path d="M0 0 C8 -9.5 18.5 -9.5 25 -3 C16.5 -5.2 9 -3 1 2 Z"/><path d="M0 0 C9.5 -3 18 2 22 10.5 C14.5 4.2 8 2 0 2.6 Z"/><circle cx=".6" cy="2.4" r="1.7"/><circle cx="-1.6" cy="1.6" r="1.4"/></svg>`;
+  `<svg class="hero__palm ${cls}" viewBox="-30 -26 60 120" aria-hidden="true">${PALM_PATHS}${cfg.navidad ? navidadPalm : ""}</svg>`;
 
 const shareLinks = (L, text, url) => {
   const t = encodeURIComponent(text);
@@ -530,7 +531,8 @@ const header = (L, active, alts) => {
       </nav>
       ${langSwitch(L, alts)}
       ${LAUNCHED ? "" : `<div class="pill-count" data-countdown-mini="${esc(cfg.launchDate)}" data-done="${esc(L.t.miniDone)}" aria-hidden="true"><span class="dot"></span><span class="pill-pre" data-mini-pre>${esc(L.t.miniPre)}</span><span data-mini>19/11</span></div>`}
-      <button class="search-btn" type="button" data-search-open aria-label="${esc(L.t.ux.search.label)}" title="${esc(L.t.ux.search.open)} (/)">${tabIcon.search}</button>
+      <div class="hdr-duo">${cfg.navidad ? navidadButton(L.code) : ""}
+      <button class="search-btn" type="button" data-search-open aria-label="${esc(L.t.ux.search.label)}" title="${esc(L.t.ux.search.open)} (/)">${tabIcon.search}</button></div>
       <button class="theme-toggle" type="button" data-theme-toggle data-to-light="${esc(L.t.themeToLight)}" data-to-dark="${esc(L.t.themeToDark)}" aria-label="${esc(L.t.themeTitle)}" title="${esc(L.t.themeTitle)}">
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg>
         <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.4 14.6A8.5 8.5 0 0 1 9.4 3.6a.6.6 0 0 0-.8-.7 9.6 9.6 0 1 0 12.5 12.5.6.6 0 0 0-.7-.8Z"/></svg>
@@ -729,8 +731,9 @@ ${body}
 ${tabbar(L, active)}
 ${installSheet(L)}
 ${viewSheet(L.code)}
-${cfg.navidad ? navidadButton(L.code) : ""}
+${cfg.navidad ? navidadTilt(L.code) : ""}
 <button class="to-top" type="button" aria-label="${esc(L.t.toTop)}" data-to-top><svg class="to-top__ring" viewBox="0 0 48 48" aria-hidden="true"><circle class="track" cx="24" cy="24" r="22.5" pathLength="100"/><circle class="bar" cx="24" cy="24" r="22.5" pathLength="100" data-progress-ring/></svg><svg class="to-top__arrow" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 15l6-6 6 6"/></svg></button>
+${cfg.navidad ? navidadScene(PALM_PATHS + navidadPalm) : ""}
 ${footer(L)}
 <script src="${u("/assets/app.js")}?v=${JS_V}" defer></script>
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.(xml|json|txt|png|svg|webmanifest)"}},{"not":{"selector_matches":"[target],[download],[rel~=nofollow]"}}]},"eagerness":"moderate"}],"prefetch":[{"where":{"selector_matches":".tabbar a:not([aria-current]),.nav a:not([aria-current])"},"eagerness":"eager"}]}</script>
@@ -872,9 +875,10 @@ const briefBody = (L, b) => {
 
   return `
   <section class="hero">
-    <div class="hero__sky" aria-hidden="true"><div class="hero__sun"></div><div class="hero__sea"></div>${palmSvg("hero__palm--l")}${palmSvg("hero__palm--r")}<div class="hero__veil"></div></div>
+    <div class="hero__sky" aria-hidden="true"><div class="hero__sun"></div><div class="hero__sea"></div>${palmSvg("hero__palm--l")}${palmSvg("hero__palm--r")}<div class="hero__veil"></div>${cfg.navidad ? navidadSleigh : ""}</div>
     <div class="wrap hero__inner">
       <div class="hero__copy">
+        ${cfg.navidad ? navidadHi(L.code) : ""}
         <p class="eyebrow"><time datetime="${b.date}">${esc(fmtDate(L, b.date))}</time><span class="eyebrow__extra"> · ${esc(L.t.morning)}</span></p>
         <h1 class="hero__title">${esc(b.title)}</h1>
         <p class="hero__lead">${esc(b.lead || b.summary)}</p>
