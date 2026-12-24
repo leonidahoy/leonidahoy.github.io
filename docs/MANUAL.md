@@ -151,8 +151,11 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 
 ## Navidad con nieve
 - Sale sola del **1 de diciembre al 14 de febrero** (ambos incluidos), según la fecha del dispositivo del visitante, todos los años. Las fechas están en `site.config.json` → `navidad` (`desde` y `hasta`, formato `MM-DD`). Para quitarla del todo, borra ese bloque.
-- Lleva luces en la cabecera, gorro en el logo y nieve que cae y se amontona abajo. El montón se desliza al girar el móvil, salta al agitarlo y se conserva al pasar de página.
-- Se pone y se quita con el botón del **copo** (abajo a la izquierda) o en el panel de la paleta. Se recuerda en el dispositivo.
+- **Decoración:** luces en la cabecera, gorro en el logo, trineo de flamencos y palmeras con luces en la portada, y un paisaje nevado encima del pie. El saludo «¡Felices fiestas!» solo sale hasta el 6 de enero.
+- **Nieve:** se amontona abajo y sobre botones y tarjetas. Se aparta con el dedo o el ratón, salta al tocarla o al agitar el móvil y, al inclinarlo unos 12° o más, se cae por el lado. Después vuelve a acumularse.
+- Al cambiar de sección, la nieve sigue donde estaba (`view-transition-name: lh-nieve`).
+- Se pone y se quita con el botón del **copo** de la cabecera o en el panel de la paleta. Se recuerda en el dispositivo.
 - **iPhone y iPad** solo dejan leer el giro con permiso: sale el aviso «Mover la nieve al girar». Si se rechaza, la nieve cae igual pero recta.
 - La nieve no se pinta encima de los anuncios y no se mueve si el visitante pide menos animaciones.
+- Se pinta con WebGL; si el navegador no lo tiene, sale una versión más sencilla. Si el móvil va justo, baja sola los copos y la resolución.
 - Código: `scripts/navidad.mjs` (fechas, textos y dibujos), `assets/navidad.js` (nieve) y el final de `assets/styles.css`.
