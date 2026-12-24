@@ -22,6 +22,11 @@ const T = {
       head: ["Tipo", "Modelos con precio", "Más barato", "Precio central", "Más caro"],
       note: (a, b) => `Calculado con los ${a} vehículos de la lista que tienen precio, de ${b}. Solo salen los tipos con al menos 10.`,
     },
+    slack: {
+      intro: (free, all) => `El 100 % no pide encontrarlo todo. De estos ${all} apartados, ${free} dejan margen. Ordenados de menos a más margen:`,
+      head: ["Qué", "Hay", "Pide el 100 %", "Puedes saltarte"], none: "Ninguno",
+      note: "Son las mismas cifras de «Mi 100 %», según las guías. El menú del juego es el que manda.",
+    },
     price: {
       h: "Qué dicen los precios",
       groups: (n, eur, usd) => `De los ${n} países con precio en PlayStation Store, ${eur} pagan en euros y ${usd} en dólares. En los de dólares, lo que te cobren al final depende del cambio de tu banco ese día.`,
@@ -50,6 +55,11 @@ const T = {
       intro: (cheap, cm, dear, dm) => `Half the models cost less than the middle price in their row and half cost more. The cheapest type to register is ${cheap} (middle price: ${cm}) and the most expensive is ${dear} (${dm}).`,
       head: ["Type", "Models with a price", "Cheapest", "Middle price", "Most expensive"],
       note: (a, b) => `Worked out from the ${a} vehicles on the list that have a price, out of ${b}. Only types with at least 10 are shown.`,
+    },
+    slack: {
+      intro: (free, all) => `100% doesn't ask you to find everything. Of these ${all} categories, ${free} leave some slack. From least to most:`,
+      head: ["What", "Total", "Needed for 100%", "You can skip"], none: "None",
+      note: "These are the same figures as in \"My 100%\", according to guides. The in-game menu has the final say.",
     },
     price: {
       h: "What the prices tell us",
@@ -131,4 +141,15 @@ export const priceInsights = ({ L, prices, esc }) => {
     p(esc, X.groups(ps.length, cur("EUR"), cur("USD")))
     + (gaps.length ? `<h3>${esc(X.gapH)}</h3>` + p(esc, X.gap(both.length, both.length - gaps.length)) + table(esc, X.gapH, X.head, gaps.slice(0, 6).map(({ c, d }) => [c[L.code], show(c.ps5), show(c.xbox), X.by(d > 0 ? "Xbox" : "PS5", ref(Math.abs(d)))])) : "")
     + `<h3>${esc(X.ultH)}</h3>` + p(esc, X.ult(Math.min(...extra), Math.max(...extra))) + p(esc, X.note, "muted small"));
+};
+
+// Margen de cada apartado del 100 %: cuántos hay, cuántos hacen falta y cuántos se pueden dejar
+export const slackTable = ({ L, title, prog, esc }) => {
+  const X = T[L.code].slack;
+  const nf = (n) => new Intl.NumberFormat(L.intl, { useGrouping: "always" }).format(n);
+  const groups = prog.groups.filter((g) => !g.extra && g.items.some((it) => ["escaneos", "saltos", "animales"].includes(it.id)));
+  const rows = groups.flatMap((g) => g.items).filter((it) => it.max >= 5).map((it) => ({ t: it.t[L.code], max: it.max, goal: it.goal || it.max }))
+    .sort((a, b) => (a.max - a.goal) / a.max - (b.max - b.goal) / b.max);
+  return block(esc, title, p(esc, X.intro(rows.filter((r) => r.goal < r.max).length, rows.length))
+    + table(esc, title, X.head, rows.map((r) => [r.t, nf(r.max), nf(r.goal), r.goal < r.max ? `${nf(r.max - r.goal)} (${Math.round((1 - r.goal / r.max) * 100)}${L.code === "es" ? " " : ""}%)` : X.none]), [1, 2, 3]) + p(esc, X.note, "muted small"));
 };
