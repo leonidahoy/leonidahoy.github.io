@@ -1993,3 +1993,18 @@ html[data-motion="off"]::view-transition-group(*), html[data-motion="off"]::view
 ::view-transition-old(lh-nieve), ::view-transition-new(lh-nieve) { animation: none; mix-blend-mode: normal; }
 ::view-transition-old(lh-nieve):not(:only-child) { display: none; }
 @media print { .nieve, [data-navidad] .nav-luces { display: none; } }
+
+/* Tablas de datos en guías y herramientas: en el móvil se deslizan dentro de su caja */
+.gtable { overflow-x: auto; border-radius: 16px; background: var(--card-bg); border: 1px solid var(--line-2); }
+.gtable table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.gtable th, .gtable td { padding: 0.7rem 0.8rem; text-align: left; vertical-align: top; }
+.gtable thead th { color: var(--muted); font-size: 0.85rem; }
+.gtable tbody tr { border-top: 1px solid var(--line); }
+.gtable tbody th { font-weight: 800; }
+.gtable td { color: var(--text-soft); }
+.gtable .n { text-align: right; white-space: nowrap; }
+.gtable thead .n { white-space: normal; }
+@media (max-width: 480px) { .gtable th, .gtable td { padding: 0.55rem 0.35rem; font-size: 0.86rem; } .gtable thead th { font-size: 0.78rem; } .gtable :is(th, td):first-child { padding-left: 0.7rem; } .gtable :is(th, td):last-child { padding-right: 0.7rem; } .gtable :is(th, td) { overflow-wrap: break-word; hyphens: auto; } }
+.gtext a:not([class]), .tip p a, .method p a, .fst p a { color: var(--link); font-weight: 700; text-decoration: underline; text-underline-offset: 0.18em; }
+.block__head + .gtable { margin-top: 0.9rem; }
+.gtable + .muted, .dl-app + .muted { margin-top: 0.7rem; }
