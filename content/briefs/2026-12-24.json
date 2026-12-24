@@ -48,6 +48,20 @@
       ],
       "detail": "Es un vídeo musical independiente del juego. No contamos nada de la historia ni de su personaje.",
       "why": "Una curiosidad de reparto para quien sigue a los actores."
+    },
+    {
+      "tag": "Estudio",
+      "title": "Rockstar dona el archivo de desarrollo de GTA VI a la Biblioteca Nacional de Francia",
+      "change": "Según GamesRadar, Rockstar ha entregado a la Biblioteca Nacional de Francia (BnF) un archivo digital con materiales del desarrollo de GTA VI. Los investigadores podrán consultarlo, con autorización, a partir de principios de 2027, cuando termine su catalogación.",
+      "plain": "Es una donación para conservar la historia del juego; no se publica nada para el público ahora ni cambia el juego.",
+      "sources": [
+        {
+          "name": "GamesRadar",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/"
+        }
+      ],
+      "detail": "Circula que incluye versiones jugables tempranas, pero ni la BnF ni Rockstar lo han dicho y no han publicado un inventario. El acceso será solo para investigadores autorizados. Sin spoilers.",
+      "why": "Aclara qué es y qué no es esta donación, y frena rumores sobre su contenido."
     }
   ],
   "rumors": [],
@@ -87,6 +101,14 @@
         "plain": "If you like the cast, there's a new video with Lucia's actor. It's not part of GTA VI and changes nothing in the game.",
         "detail": "It's a standalone music video. We say nothing about the story or her character.",
         "why": "A cast curiosity for anyone who follows the actors."
+      },
+      {
+        "tag": "Studio",
+        "title": "Rockstar donates GTA VI's development archive to France's National Library",
+        "change": "According to GamesRadar, Rockstar has given the National Library of France (BnF) a digital archive of GTA VI development materials. Researchers will be able to consult it, with authorization, from early 2027, once cataloguing is done.",
+        "plain": "It's a donation to preserve the game's history; nothing is released to the public now and the game doesn't change.",
+        "detail": "Claims say it includes early playable builds, but neither the BnF nor Rockstar has said so and no inventory has been published. Access will be for authorized researchers only. No spoilers.",
+        "why": "It clarifies what this donation is and isn't, and curbs rumors about its contents."
       }
     ],
     "rumors": [],
