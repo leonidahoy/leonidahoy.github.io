@@ -1058,18 +1058,43 @@
     var df = null; try { df = new Intl.DateTimeFormat(box.getAttribute("data-locale") || "es-ES", { day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
     var saved = +(store.get("lh-calc") || 0);
     if (saved >= +inp.min && saved <= +inp.max) inp.value = saved;
+    var sel = box.querySelector("[data-calc-c]"), by = box.querySelector("[data-calc-by]"), DAY = 864e5;
+    var ch = +(store.get("lh-calc-c") || 0);
+    if (sel.options[ch]) sel.value = String(ch);
+    function iso(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+    function hm(h) { var m = Math.max(1, Math.ceil(h * 60)), H = Math.floor(m / 60); return (H ? H + " h" : "") + (H && m % 60 ? " " : "") + (m % 60 ? (m % 60) + " min" : ""); }
+    var now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    by.min = iso(new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1));
+    var savedBy = store.get("lh-calc-by") || "";
+    if (savedBy >= by.min) by.value = savedBy;
     function paint() {
       var h = +inp.value || 10, min = +inp.min, max = +inp.max;
       out.textContent = t.perWeek.replace("{n}", h);
       inp.style.setProperty("--v", ((h - min) / (max - min)) * 100 + "%");
+      // Historia ya hecha: lo que ocupan los capítulos anteriores al elegido
+      var c = +sel.value, part = 0;
+      for (var i = 0; i < c; i++) part += t.chapters[i];
+      var done = +rows[0].getAttribute("data-h") * part / 100;
+      var p = /^\d{4}-\d\d-\d\d$/.test(by.value) && by.value >= by.min ? by.value.split("-") : null;
+      var goal = p ? new Date(+p[0], p[1] - 1, +p[2]) : null;
       rows.forEach(function (r) {
-        var w = Math.max(1, Math.ceil(+r.getAttribute("data-h") / h));
+        var left = Math.max(0, Math.round(+r.getAttribute("data-h") - done)), w = Math.max(1, Math.ceil(left / h));
+        var d = r.querySelector("[data-calc-d]");
+        r.classList.toggle("is-done", !left);
+        r.querySelector("[data-calc-left]").textContent = t.left.replace("{h}", left);
+        if (!left) { r.querySelector("[data-calc-w]").textContent = t.ready; d.textContent = ""; return; }
         r.querySelector("[data-calc-w]").textContent = w === 1 ? t.weeks1 : t.weeks.replace("{n}", w);
-        r.querySelector("[data-calc-d]").textContent = df ? t.finish.replace("{d}", df.format(new Date(Date.now() + w * 7 * 864e5))) : "";
+        if (!df) return;
+        if (goal) {
+          var perDay = left / Math.round((goal - today) / DAY);
+          d.textContent = perDay > 24 ? t.late : t.need.replace("{t}", hm(perDay)).replace("{d}", df.format(goal));
+        } else d.textContent = t.finish.replace("{d}", df.format(new Date(Date.now() + w * 7 * DAY)));
       });
     }
     inp.addEventListener("input", paint);
     inp.addEventListener("change", function () { store.set("lh-calc", String(inp.value)); });
+    sel.addEventListener("change", function () { store.set("lh-calc-c", sel.value); paint(); });
+    by.addEventListener("change", function () { store.set("lh-calc-by", by.value); paint(); });
     paint();
   })();
 

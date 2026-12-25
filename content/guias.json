@@ -3,7 +3,7 @@
     {
       "id": "faq",
       "icon": "book",
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "slug": {
         "es": "preguntas-frecuentes-gta-6",
         "en": "gta-6-faq"
@@ -190,7 +190,7 @@
           ],
           [
             "¿Cuánto dura GTA 6?",
-            "Unas 50 horas solo la historia y cerca de 200 para el 100 %, según las estimaciones publicadas. Rockstar no ha dado una cifra oficial."
+            "Unas 60 horas solo la historia y cerca de 200 para el 100 %, según las estimaciones publicadas. Rockstar no ha dado una cifra oficial."
           ],
           [
             "¿Cuántos trofeos y logros tiene?",
@@ -248,7 +248,7 @@
           ],
           [
             "How long is GTA 6?",
-            "About 50 hours for the story alone and close to 200 for 100%, according to published estimates. Rockstar hasn't given an official figure."
+            "About 60 hours for the story alone and close to 200 for 100%, according to published estimates. Rockstar hasn't given an official figure."
           ],
           [
             "How many trophies and achievements does it have?",
@@ -1395,18 +1395,18 @@
     {
       "id": "duracion",
       "icon": "clock",
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "slug": {
         "es": "cuanto-dura-gta-6",
         "en": "how-long-is-gta-6"
       },
       "title": {
-        "es": "¿Cuánto dura GTA 6? Horas de la historia y para el 100 %",
-        "en": "How long is GTA 6? Story length and time to 100%"
+        "es": "¿Cuánto dura GTA 6? Horas por capítulo y cuánto te queda",
+        "en": "How long is GTA 6? Hours per chapter and time left"
       },
       "desc": {
-        "es": "Cuánto dura GTA 6: unas 50 horas la historia, unas 80 con secundarias y cerca de 200 para el 100 %. Comparado con GTA V y Red Dead Redemption 2.",
-        "en": "How long GTA 6 takes: about 50 hours for the story, around 80 with side content and close to 200 for 100%. Compared with GTA V and Red Dead 2."
+        "es": "Cuánto dura GTA 6: unas 60 horas la historia, unas 90 con secundarias y cerca de 200 el 100 %. Horas por capítulo y calculadora de lo que te queda.",
+        "en": "How long GTA 6 takes: about 60 hours for the story, 90 with side content and close to 200 for 100%. Hours per chapter and a time-left calculator."
       },
       "h1": {
         "es": "¿Cuánto dura GTA 6?",
@@ -1414,14 +1414,51 @@
       },
       "published": "2026-11-19",
       "lead": {
-        "es": "Rockstar no ha dado una cifra oficial. Estas son las estimaciones que publica la prensa, comparadas con los juegos anteriores.",
-        "en": "Rockstar hasn't given an official figure. These are the estimates the press reports, compared with previous games."
+        "es": "Rockstar no ha dado una cifra oficial. Comparamos lo que tardan los jugadores y la prensa, lo repartimos por capítulos y calculamos cuánto te queda a ti. Sin spoilers.",
+        "en": "Rockstar hasn't given an official figure. We compare how long players and the press take, split it by chapter and work out how much you have left. No spoilers."
       },
       "quick": {
-        "es": "Unas 50 horas solo la historia principal (91 misiones), alrededor de 80 horas si haces también misiones secundarias y cerca de 200 horas para completarlo al 100 %.",
-        "en": "About 50 hours for the main story alone (91 missions), roughly 80 hours with side content and close to 200 hours for 100% completion."
+        "es": "Unas 60 horas la historia principal (91 misiones), alrededor de 90 si haces también secundarias y cerca de 200 para completarlo al 100 %. Son medias: hay quien ha acabado la historia en poco más de 40 horas y quien ha pasado de 100.",
+        "en": "About 60 hours for the main story (91 missions), around 90 if you also do side content and close to 200 for 100% completion. These are averages: some have finished the story in just over 40 hours and others have gone past 100."
       },
       "sections": [
+        {
+          "type": "calc",
+          "title": {
+            "es": "Calculadora: ¿cuánto te queda?",
+            "en": "Calculator: how much do you have left?"
+          },
+          "items": [
+            {
+              "t": {
+                "es": "Solo historia",
+                "en": "Story only"
+              },
+              "h": 60
+            },
+            {
+              "t": {
+                "es": "Historia + secundarias",
+                "en": "Story + side content"
+              },
+              "h": 90
+            },
+            {
+              "t": {
+                "es": "100 %",
+                "en": "100%"
+              },
+              "h": 200
+            }
+          ],
+          "chapters": [
+            19,
+            11,
+            27,
+            33,
+            10
+          ]
+        },
         {
           "type": "bars",
           "title": {
@@ -1435,10 +1472,10 @@
                 "es": "Solo historia",
                 "en": "Story only"
               },
-              "v": 50,
+              "v": 60,
               "label": {
-                "es": "~50 h",
-                "en": "~50 h"
+                "es": "~60 h",
+                "en": "~60 h"
               }
             },
             {
@@ -1446,10 +1483,10 @@
                 "es": "Historia + secundarias",
                 "en": "Story + side content"
               },
-              "v": 80,
+              "v": 90,
               "label": {
-                "es": "~80 h",
-                "en": "~80 h"
+                "es": "~90 h",
+                "en": "~90 h"
               }
             },
             {
@@ -1466,34 +1503,286 @@
           ]
         },
         {
-          "type": "calc",
+          "type": "table",
           "title": {
-            "es": "¿Cuánto vas a tardar tú?",
-            "en": "How long will it take you?"
+            "es": "Horas por capítulo",
+            "en": "Hours per chapter"
           },
-          "items": [
-            {
-              "t": {
-                "es": "Solo historia",
-                "en": "Story only"
-              },
-              "h": 50
-            },
-            {
-              "t": {
-                "es": "Historia + secundarias",
-                "en": "Story + side content"
-              },
-              "h": 80
-            },
-            {
-              "t": {
+          "head": {
+            "es": [
+              "Capítulo",
+              "Misiones",
+              "Horas",
+              "Historia hecha al acabarlo"
+            ],
+            "en": [
+              "Chapter",
+              "Missions",
+              "Hours",
+              "Story done when you finish it"
+            ]
+          },
+          "num": [
+            1,
+            2,
+            3
+          ],
+          "rows": [
+            [
+              "1",
+              "22",
+              "~11 h",
+              {
+                "es": "19 %",
+                "en": "19%"
+              }
+            ],
+            [
+              "2",
+              "11",
+              "~7 h",
+              {
+                "es": "30 %",
+                "en": "30%"
+              }
+            ],
+            [
+              "3",
+              "26",
+              "~16 h",
+              {
+                "es": "57 %",
+                "en": "57%"
+              }
+            ],
+            [
+              "4",
+              "25",
+              "~20 h",
+              {
+                "es": "90 %",
+                "en": "90%"
+              }
+            ],
+            [
+              "5",
+              "7",
+              "~6 h",
+              {
                 "es": "100 %",
                 "en": "100%"
+              }
+            ]
+          ],
+          "note": {
+            "es": "Reparto propio y aproximado para una historia de 60 horas. Sale de cruzar las horas por capítulo que publica Rock Paper Shotgun (recogidas por SixShore) con lo que ocupa cada capítulo en tres partidas grabadas enteras (medidas por GameBrief).",
+            "en": "Our own approximate split for a 60-hour story. It comes from cross-checking the hours per chapter published by Rock Paper Shotgun (as collected by SixShore) with the share each chapter takes up in three full recorded playthroughs (measured by GameBrief)."
+          }
+        },
+        {
+          "type": "table",
+          "title": {
+            "es": "De dónde salen estas horas",
+            "en": "Where these hours come from"
+          },
+          "head": {
+            "es": [
+              "Fuente",
+              "Historia",
+              "Con secundarias",
+              "100 %"
+            ],
+            "en": [
+              "Source",
+              "Story",
+              "With side content",
+              "100%"
+            ]
+          },
+          "num": [
+            1,
+            2,
+            3
+          ],
+          "rows": [
+            [
+              {
+                "es": "Media de jugadores (HowLongToBeat, 23 dic.)",
+                "en": "Player average (HowLongToBeat, Dec 23)"
               },
-              "h": 200
-            }
-          ]
+              "~59 h",
+              "~91 h",
+              "~165 h"
+            ],
+            [
+              "Push Square",
+              "~60 h",
+              "~80 h",
+              {
+                "es": "Hasta 300 h o más",
+                "en": "Up to 300 h or more"
+              }
+            ],
+            [
+              "VGC",
+              "~60 h",
+              "–",
+              "–"
+            ],
+            [
+              "PowerPyx",
+              "–",
+              "–",
+              {
+                "es": "~200 h (platino)",
+                "en": "~200 h (Platinum)"
+              }
+            ]
+          ],
+          "note": {
+            "es": "Los datos de HowLongToBeat son los que recogió Vice Atlas. Su media del 100 % sale de solo 25 personas, y las primeras en acabar suelen ser las más rápidas: por eso mantenemos unas 200 horas.",
+            "en": "The HowLongToBeat figures are as collected by Vice Atlas. Its 100% average comes from just 25 people, and the first to finish tend to be the fastest, which is why we stick with about 200 hours."
+          }
+        },
+        {
+          "type": "table",
+          "title": {
+            "es": "Semanas que necesitas según tu ritmo",
+            "en": "Weeks you need at your pace"
+          },
+          "head": {
+            "es": [
+              "Juegas a la semana",
+              "Historia",
+              "Con secundarias",
+              "100 %"
+            ],
+            "en": [
+              "You play per week",
+              "Story",
+              "With side content",
+              "100%"
+            ]
+          },
+          "num": [
+            1,
+            2,
+            3
+          ],
+          "rows": [
+            [
+              {
+                "es": "3 h (una tarde)",
+                "en": "3 h (one evening)"
+              },
+              {
+                "es": "20 semanas",
+                "en": "20 weeks"
+              },
+              {
+                "es": "30 semanas",
+                "en": "30 weeks"
+              },
+              {
+                "es": "67 semanas",
+                "en": "67 weeks"
+              }
+            ],
+            [
+              {
+                "es": "5 h",
+                "en": "5 h"
+              },
+              {
+                "es": "12 semanas",
+                "en": "12 weeks"
+              },
+              {
+                "es": "18 semanas",
+                "en": "18 weeks"
+              },
+              {
+                "es": "40 semanas",
+                "en": "40 weeks"
+              }
+            ],
+            [
+              {
+                "es": "7 h (una hora al día)",
+                "en": "7 h (an hour a day)"
+              },
+              {
+                "es": "9 semanas",
+                "en": "9 weeks"
+              },
+              {
+                "es": "13 semanas",
+                "en": "13 weeks"
+              },
+              {
+                "es": "29 semanas",
+                "en": "29 weeks"
+              }
+            ],
+            [
+              {
+                "es": "10 h (casi todo en fin de semana)",
+                "en": "10 h (mostly weekends)"
+              },
+              {
+                "es": "6 semanas",
+                "en": "6 weeks"
+              },
+              {
+                "es": "9 semanas",
+                "en": "9 weeks"
+              },
+              {
+                "es": "20 semanas",
+                "en": "20 weeks"
+              }
+            ],
+            [
+              {
+                "es": "14 h (dos horas al día)",
+                "en": "14 h (two hours a day)"
+              },
+              {
+                "es": "5 semanas",
+                "en": "5 weeks"
+              },
+              {
+                "es": "7 semanas",
+                "en": "7 weeks"
+              },
+              {
+                "es": "15 semanas",
+                "en": "15 weeks"
+              }
+            ],
+            [
+              {
+                "es": "20 h (vacaciones)",
+                "en": "20 h (on holiday)"
+              },
+              {
+                "es": "3 semanas",
+                "en": "3 weeks"
+              },
+              {
+                "es": "5 semanas",
+                "en": "5 weeks"
+              },
+              {
+                "es": "10 semanas",
+                "en": "10 weeks"
+              }
+            ]
+          ],
+          "note": {
+            "es": "Desde cero, con 60, 90 y 200 horas, redondeando hacia arriba.",
+            "en": "From scratch, using 60, 90 and 200 hours, rounded up."
+          }
         },
         {
           "type": "bars",
@@ -1501,17 +1790,17 @@
             "es": "Comparado con otros juegos de Rockstar (solo historia)",
             "en": "Compared with other Rockstar games (story only)"
           },
-          "max": 60,
+          "max": 70,
           "items": [
             {
               "t": {
                 "es": "GTA V",
                 "en": "GTA V"
               },
-              "v": 31,
+              "v": 32,
               "label": {
-                "es": "~31 h",
-                "en": "~31 h"
+                "es": "~32 h",
+                "en": "~32 h"
               }
             },
             {
@@ -1519,10 +1808,10 @@
                 "es": "Red Dead Redemption 2",
                 "en": "Red Dead Redemption 2"
               },
-              "v": 50,
+              "v": 51,
               "label": {
-                "es": "~50 h",
-                "en": "~50 h"
+                "es": "~51 h",
+                "en": "~51 h"
               }
             },
             {
@@ -1530,10 +1819,10 @@
                 "es": "GTA VI",
                 "en": "GTA VI"
               },
-              "v": 50,
+              "v": 60,
               "label": {
-                "es": "~50 h",
-                "en": "~50 h"
+                "es": "~60 h",
+                "en": "~60 h"
               },
               "hl": true
             }
@@ -1542,29 +1831,33 @@
         {
           "type": "text",
           "title": {
-            "es": "Cómo encaja en tu semana",
-            "en": "How it fits into your week"
+            "es": "Cómo organizarte según lo que buscas",
+            "en": "How to plan it depending on what you want"
           },
           "body": {
             "es": [
-              "Las horas de arriba son medias de jugadores a ritmo normal. Si te paras a explorar, a hacer fotos o a escuchar la radio dando vueltas, súmale bastante; si vas directo de misión en misión, réstale.",
-              "## Calcula tu ritmo",
-              "Con una hora al día, la historia (unas 50 horas) te llevaría algo más de siete semanas. Con dos horas al día, unas tres semanas y media. Si juegas unas diez horas cada semana, sobre todo el fin de semana, cuenta con unas cinco semanas.",
-              "Para el 100 % (cerca de 200 horas) piensa en meses: a diez horas por semana son unas veinte semanas. Por eso conviene ir apuntando lo que llevas, y para eso hemos hecho «Mi 100 %».",
-              "## Por qué las cifras pueden cambiar",
-              "Las primeras estimaciones salen de la prensa, que juega con prisa para publicar su análisis, y de los primeros jugadores en terminarlo. Con el tiempo, cuando lo acaba mucha más gente, las medias se asientan. Si cambian de forma clara, actualizaremos esta guía y lo indicaremos en la fecha de abajo.",
+              "## Si solo quieres la historia",
+              "Los capítulos 3 y 4 suman cerca del 60 % de la historia. Si vas justo de tiempo, no los empieces la víspera de una semana complicada. El 2 y el 5 son los más cortos y caben en un par de fines de semana.",
+              "## Si te gustan las secundarias",
+              "Hazlas mientras avanzas, no al final: algunos encargos [[desaparecen al cerrar un capítulo|g:misiones]]. Esas 30 horas de más se notan poco si las repartes entre los capítulos.",
+              "## Si vas a por el 100 %",
+              "No es la historia lo que más tiempo se lleva: quedan unas 140 horas después. No hace falta encontrarlo todo, porque muchos apartados [[dejan margen|g:coleccionables]]. Apunta lo que llevas en [[«Mi 100 %»|progress]].",
+              "## Por qué tu cifra puede ser muy distinta",
+              "Conducir a todas partes, escuchar la radio o pararte a mirar suma horas; usar taxis y [[viaje rápido|g:viajes]] las resta. Según las medias que recoge Vice Atlas, quienes van con prisa acaban la historia en unas 42 horas y quienes se lo toman con calma, en unas 78. Las medias siguen subiendo a medida que terminan jugadores más tranquilos, así que las revisaremos.",
               "## Un consejo para no perder horas",
-              "Tras el lanzamiento hubo casos de cierres del juego que hicieron perder horas de progreso, incluso con el autoguardado. Guarda a mano antes de apagar y después de cada misión larga."
+              "Tras el lanzamiento hubo casos de cierres del juego que hicieron perder horas de progreso, incluso con el autoguardado. [[Guarda a mano|g:guardar]] antes de apagar y después de cada misión larga."
             ],
             "en": [
-              "The hours above are averages for players going at a normal pace. If you stop to explore, take photos or cruise around listening to the radio, add quite a bit; if you go straight from mission to mission, take some off.",
-              "## Work out your pace",
-              "At one hour a day, the story (about 50 hours) would take you just over seven weeks. At two hours a day, around three and a half weeks. If you play about ten hours a week, mostly at weekends, plan on roughly five weeks.",
-              "For 100% (close to 200 hours), think in months: at ten hours a week it's about twenty weeks. That's why it helps to keep track of what you've done, which is what we built \"My 100%\" for.",
-              "## Why the numbers may change",
-              "Early estimates come from the press, who play against the clock to publish their reviews, and from the first players to finish. Over time, as many more people complete it, the averages settle. If they change clearly, we'll update this guide and say so in the date below.",
+              "## If you only want the story",
+              "Chapters 3 and 4 add up to about 60% of the story. If you're short on time, don't start them right before a busy week. Chapters 2 and 5 are the shortest and fit into a couple of weekends.",
+              "## If you like side content",
+              "Do it as you go, not at the end: some jobs [[disappear when a chapter closes|g:misiones]]. Those extra 30 hours barely show if you spread them across the chapters.",
+              "## If you're going for 100%",
+              "The story isn't what takes the longest: about 140 hours remain after it. You don't need to find everything, because many categories [[leave some slack|g:coleccionables]]. Track what you've done in [[\"My 100%\"|progress]].",
+              "## Why your number may be very different",
+              "Driving everywhere, listening to the radio or stopping to look around adds hours; taxis and [[fast travel|g:viajes]] take them away. According to the averages collected by Vice Atlas, players in a hurry finish the story in about 42 hours and those taking it easy in about 78. The averages keep rising as more relaxed players finish, so we'll keep checking them.",
               "## A tip so you don't lose hours",
-              "After launch there were cases of the game crashing and losing hours of progress, even with autosave. Save manually before switching off and after every long mission."
+              "After launch there were cases of the game crashing and losing hours of progress, even with autosave. [[Save manually|g:guardar]] before switching off and after every long mission."
             ]
           }
         }
@@ -1573,48 +1866,64 @@
         "es": [
           [
             "¿Cuántas horas dura la historia de GTA 6?",
-            "Según las estimaciones publicadas, unas 50 horas y 91 misiones. Rockstar no ha dado una cifra oficial."
+            "Unas 60 horas y 91 misiones, según las medias de jugadores y varios análisis de la prensa. Rockstar no ha dado una cifra oficial."
+          ],
+          [
+            "¿Cuál es el capítulo más largo de GTA 6?",
+            "El 4, con unas 20 horas, aunque el 3 tiene una misión más. El más corto es el 5, con unas 6 horas."
           ],
           [
             "¿Cuánto se tarda en completar GTA 6 al 100 %?",
-            "Cerca de 200 horas, según las estimaciones de la prensa."
+            "Cerca de 200 horas. La guía de PowerPyx calcula eso para el platino; Push Square cree que puede pasar de 300 si no usas guías."
           ],
           [
             "¿GTA 6 dura más que GTA V?",
-            "Sí: la historia de GTA V se suele terminar en unas 31 horas y la de GTA 6 ronda las 50."
+            "Sí, casi el doble: la historia de GTA V se suele terminar en unas 32 horas y la de GTA 6 ronda las 60."
           ]
         ],
         "en": [
           [
             "How many hours is the GTA 6 story?",
-            "According to published estimates, about 50 hours and 91 missions. Rockstar hasn't given an official figure."
+            "About 60 hours and 91 missions, according to player averages and several press reviews. Rockstar hasn't given an official figure."
+          ],
+          [
+            "What is the longest chapter in GTA 6?",
+            "Chapter 4, at about 20 hours, even though Chapter 3 has one more mission. The shortest is Chapter 5, at about 6 hours."
           ],
           [
             "How long does it take to 100% GTA 6?",
-            "Close to 200 hours, according to press estimates."
+            "Close to 200 hours. PowerPyx's guide estimates that for the Platinum; Push Square thinks it can go past 300 if you don't use guides."
           ],
           [
             "Is GTA 6 longer than GTA V?",
-            "Yes: GTA V's story usually takes about 31 hours and GTA 6's is around 50."
+            "Yes, nearly twice as long: GTA V's story usually takes about 32 hours and GTA 6's is around 60."
           ]
         ]
       },
       "sources": [
         {
-          "name": "TweakTown",
-          "url": "https://www.tweaktown.com/news/114690/gta-6-reportedly-has-a-50-hour-story-matching-red-dead-redemption-2-despite-its-much-larger-map/index.html"
+          "name": "Vice Atlas",
+          "url": "https://www.vice-atlas.com/briefings/gta6-how-long/"
         },
         {
-          "name": "Dexerto",
-          "url": "https://www.dexerto.com/wikis/gta-6/time-to-beat/"
+          "name": "SixShore",
+          "url": "https://sixshore.com/gta-6/how-long-is-gta-6/"
         },
         {
-          "name": "esports.gg",
-          "url": "https://esports.gg/guides/grand-theft-auto-6/how-long-does-it-take-to-beat-gta-6-story-length-explained/"
+          "name": "GameBrief",
+          "url": "https://www.gamebrief.net/gta-6/gta-6-chapters-how-long-to-beat"
         },
         {
-          "name": "Sportskeeda",
-          "url": "https://www.sportskeeda.com/gta/gta-6-completionist-runtime-revealed"
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/reviews/ps5/grand-theft-auto-6"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/review/grand-theft-auto-6/"
+        },
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
         },
         {
           "name": "Red Bull",
@@ -1622,8 +1931,8 @@
         }
       ],
       "short": {
-        "es": "Historia, secundarias y 100 %",
-        "en": "Story, side content and 100%"
+        "es": "Horas por capítulo y cuánto te queda",
+        "en": "Hours per chapter and time left"
       }
     },
     {
@@ -1789,14 +2098,14 @@
                 "en": "No date"
               },
               {
-                "es": "35 días y sumando",
-                "en": "35 days and counting"
+                "es": "{dias} días y sumando",
+                "en": "{dias} days and counting"
               }
             ]
           ],
           "note": {
-            "es": "Días contados a 24 de diciembre de 2026. La beta de Red Dead Online se abrió primero a parte de los jugadores y a todos el 30 de noviembre.",
-            "en": "Days counted as of December 24, 2026. The Red Dead Online beta opened to some players first and to everyone on November 30."
+            "es": "Días contados a {hoy}. La beta de Red Dead Online se abrió primero a parte de los jugadores y a todos el 30 de noviembre.",
+            "en": "Days counted as of {hoy}. The Red Dead Online beta opened to some players first and to everyone on November 30."
           }
         },
         {
@@ -2799,8 +3108,8 @@
         "en": "Thirteen years separate the two games. Here's what changes, with data and no spoilers."
       },
       "quick": {
-        "es": "GTA VI cambia Los Santos por Vice City y el estado de Leónida, pasa de tres protagonistas a dos (Lucia y Jason), solo está en PS5 y Xbox Series, cuesta más (79,99 $ frente a 59,99 $ en EE. UU.), su historia dura más (unas 50 horas frente a unas 31) y, a diferencia de GTA V, salió sin modo online.",
-        "en": "GTA VI swaps Los Santos for Vice City and the state of Leonida, goes from three protagonists to two (Lucia and Jason), is only on PS5 and Xbox Series, costs more ($79.99 vs $59.99 in the US), has a longer story (about 50 hours vs about 31) and, unlike GTA V, launched without an online mode."
+        "es": "GTA VI cambia Los Santos por Vice City y el estado de Leónida, pasa de tres protagonistas a dos (Lucia y Jason), solo está en PS5 y Xbox Series, cuesta más (79,99 $ frente a 59,99 $ en EE. UU.), su historia dura más (unas 60 horas frente a unas 32) y, a diferencia de GTA V, salió sin modo online.",
+        "en": "GTA VI swaps Los Santos for Vice City and the state of Leonida, goes from three protagonists to two (Lucia and Jason), is only on PS5 and Xbox Series, costs more ($79.99 vs $59.99 in the US), has a longer story (about 60 hours vs about 32) and, unlike GTA V, launched without an online mode."
       },
       "sections": [
         {
@@ -2890,12 +3199,12 @@
                 "en": "Main story"
               },
               "a": {
-                "es": "Unas 31 horas",
-                "en": "About 31 hours"
+                "es": "Unas 32 horas",
+                "en": "About 32 hours"
               },
               "b": {
-                "es": "Unas 50 horas (estimación)",
-                "en": "About 50 hours (estimate)"
+                "es": "Unas 60 horas (estimación)",
+                "en": "About 60 hours (estimate)"
               }
             },
             {
@@ -3696,7 +4005,7 @@
     {
       "id": "misiones",
       "icon": "map",
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "slug": {
         "es": "misiones-gta-6-contenido-perdible",
         "en": "gta-6-missions-missables"
@@ -3792,6 +4101,85 @@
               }
             }
           ]
+        },
+        {
+          "type": "table",
+          "title": {
+            "es": "Cuánto dura cada misión, de media",
+            "en": "How long each mission takes, on average"
+          },
+          "head": {
+            "es": [
+              "Capítulo",
+              "Misiones",
+              "Por misión",
+              "Ratos de 2 horas"
+            ],
+            "en": [
+              "Chapter",
+              "Missions",
+              "Per mission",
+              "2-hour sessions"
+            ]
+          },
+          "num": [
+            1,
+            2,
+            3
+          ],
+          "rows": [
+            [
+              "1",
+              "22",
+              "~30 min",
+              "6"
+            ],
+            [
+              "2",
+              "11",
+              "~35 min",
+              "4"
+            ],
+            [
+              "3",
+              "26",
+              "~35 min",
+              "9"
+            ],
+            [
+              "4",
+              "25",
+              "~50 min",
+              "10"
+            ],
+            [
+              "5",
+              "7",
+              "~50 min",
+              "3"
+            ]
+          ],
+          "note": {
+            "es": "Cálculo propio con el reparto de horas de nuestra guía de duración. Incluye los viajes y lo que haces entre misión y misión, así que algunas serán bastante más cortas.",
+            "en": "Our own calculation using the hour split in our game length guide. It includes driving and whatever you do between missions, so some will be quite a bit shorter."
+          }
+        },
+        {
+          "type": "text",
+          "title": {
+            "es": "Las misiones se alargan según avanzas",
+            "en": "Missions get longer as you go"
+          },
+          "body": {
+            "es": [
+              "Contar misiones engaña: el capítulo 1 tiene 22 y el 4 tiene 25, pero el 4 dura cerca de un 70 % más. Al principio hay muchas misiones cortas que enseñan a jugar; después cada una pide más tiempo.",
+              "Sirve para decidir si empiezas otra: en el primer capítulo basta con media hora libre, y a partir del cuarto conviene tener una hora. Si quieres saber cuándo acabarás, [[calcula cuánto te queda|g:duracion]] según el capítulo por el que vas."
+            ],
+            "en": [
+              "Counting missions is misleading: Chapter 1 has 22 and Chapter 4 has 25, but Chapter 4 takes about 70% longer. Early on there are many short missions that teach you the game; later each one asks for more time.",
+              "That helps you decide whether to start another: in the first chapter half an hour is enough, and from the fourth on it's best to have an hour. To know when you'll finish, [[work out how much you have left|g:duracion]] from the chapter you're on."
+            ]
+          }
         },
         {
           "type": "tips",
@@ -3902,6 +4290,10 @@
           [
             "¿Puedo quedarme sin el 100 % por perderme algo?",
             "Según Game Rant, no: nada de lo que se pierde es obligatorio para el 100 % ni para los trofeos."
+          ],
+          [
+            "¿Cuánto dura una misión de GTA 6?",
+            "De media, entre 30 minutos en el primer capítulo y unos 50 en los dos últimos, contando los viajes. Es un cálculo aproximado."
           ]
         ],
         "en": [
@@ -3920,6 +4312,10 @@
           [
             "Can I lose 100% by missing something?",
             "According to Game Rant, no: nothing missable is required for 100% or for the trophies."
+          ],
+          [
+            "How long is a GTA 6 mission?",
+            "On average, from 30 minutes in the first chapter to about 50 in the last two, driving included. It's an approximate calculation."
           ]
         ]
       },
@@ -3939,6 +4335,10 @@
         {
           "name": "GTA Scoop",
           "url": "https://gtascoop.com/guides/gta-6-missables/"
+        },
+        {
+          "name": "GameBrief",
+          "url": "https://www.gamebrief.net/gta-6/gta-6-chapters-how-long-to-beat"
         }
       ]
     },
@@ -4882,7 +5282,7 @@
     {
       "id": "ediciones",
       "icon": "store",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "slug": {
         "es": "gta-6-edicion-estandar-o-ultimate",
         "en": "gta-6-standard-vs-ultimate-edition"
@@ -5041,30 +5441,30 @@
           "rows": [
             [
               {
-                "es": "Solo la historia (unas 50 h)",
-                "en": "Just the story (about 50 h)"
+                "es": "Solo la historia (unas 60 h)",
+                "en": "Just the story (about 60 h)"
               },
               {
-                "es": "1,60 € por hora",
-                "en": "$1.60 an hour"
+                "es": "1,33 € por hora",
+                "en": "$1.33 an hour"
               },
               {
-                "es": "2,00 € por hora",
-                "en": "$2.00 an hour"
+                "es": "1,67 € por hora",
+                "en": "$1.67 an hour"
               }
             ],
             [
               {
-                "es": "Historia y secundarias (unas 80 h)",
-                "en": "Story and side missions (about 80 h)"
+                "es": "Historia y secundarias (unas 90 h)",
+                "en": "Story and side missions (about 90 h)"
               },
               {
-                "es": "1,00 € por hora",
-                "en": "$1.00 an hour"
+                "es": "0,89 € por hora",
+                "en": "$0.89 an hour"
               },
               {
-                "es": "1,25 € por hora",
-                "en": "$1.25 an hour"
+                "es": "1,11 € por hora",
+                "en": "$1.11 an hour"
               }
             ],
             [

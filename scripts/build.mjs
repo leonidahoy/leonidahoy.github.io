@@ -219,6 +219,9 @@ const PLACES = new Map();
 for (const v of VEHICLES.items) for (const w of new Set((v.where || "").split(",").map((x) => x.trim()).filter(Boolean))) PLACES.set(w, (PLACES.get(w) || 0) + 1);
 const QUIZ = JSON.parse(fs.readFileSync(path.join(ROOT, "content/quiz.json"), "utf8"));
 const GUIAS = JSON.parse(fs.readFileSync(path.join(ROOT, "content/guias.json"), "utf8")).guides;
+// {dias} (días desde el lanzamiento) y {hoy} (fecha de hoy) en las tablas de una guía: se calculan al publicar
+const HOY_MADRID = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Madrid" }).format(new Date());
+const withToday = (L, t) => t.replace("{dias}", Math.round((Date.parse(HOY_MADRID) - Date.parse("2026-11-19")) / 864e5)).replace("{hoy}", fmtDate(L, HOY_MADRID, { day: "numeric", month: "long", year: "numeric" }));
 for (const g of GUIAS) for (const k of ["slug", "title", "desc", "h1", "lead", "quick"]) for (const c of ["es", "en"]) if (!g[k]?.[c]) throw new Error(`content/guias.json: a la guía «${g.id}» le falta ${k}.${c}`);
 // Guías relacionadas: las que de verdad siguen el hilo de cada una (las demás están en el índice)
 const RELATED = {
@@ -1571,11 +1574,12 @@ for (const code of ACTIVE) {
         const cols = sec.cols[code] || sec.cols;
         return `<section class="block">${title}<div class="cmp" role="table" aria-label="${esc(sec.title[code])}"><div class="cmp__row cmp__head" role="row"><span role="columnheader"><span class="sr-only">${esc(G.cmpWhat)}</span></span><b role="columnheader">${esc(cols[0])}</b><b role="columnheader" class="cmp__hl">${esc(cols[1])}</b></div>${sec.items.map((it) => `<div class="cmp__row" role="row"><span class="cmp__t" role="rowheader">${esc(it.t[code])}</span><span class="cmp__a" role="cell" data-col="${esc(cols[0])}">${esc(it.a[code])}</span><span class="cmp__b" role="cell" data-col="${esc(cols[1])}">${esc(it.b[code])}</span></div>`).join("")}</div></section>`;
       }
-      // Calculadora: semanas para terminar según las horas que juegas
+      // Calculadora: cuánto queda según el capítulo, las horas que juegas y, si se quiere, una fecha límite.
+      // `chapters` es el % de la historia que ocupa cada capítulo; el primer elemento de `items` es la historia.
       if (sec.type === "calc") {
         const C = G.calc, def = 10;
         const weeks = (h) => Math.max(1, Math.ceil(h / def));
-        return `<section class="block">${title}<div class="calc" data-calc data-locale="${esc(L.intl)}"><label class="calc__lab" for="calc-h">${esc(C.label)}</label><div class="calc__ctl"><input id="calc-h" type="range" min="2" max="40" step="1" value="${def}" data-calc-h><output for="calc-h" class="calc__out" data-calc-out>${esc(C.perWeek(def))}</output></div><ul class="calc__res">${sec.items.map((it) => `<li data-calc-row data-h="${it.h}"><span class="calc__t">${esc(it.t[code])} <small>· ${it.h} h</small></span><b data-calc-w>${esc(C.weeks(weeks(it.h)))}</b><small class="calc__d" data-calc-d>&nbsp;</small></li>`).join("")}</ul><p class="muted small">${esc(C.note)}</p><script type="application/json" data-calc-t>${JSON.stringify({ perWeek: C.perWeek("{n}"), weeks1: C.weeks(1), weeks: C.weeks(99).replace("99", "{n}"), finish: C.finish("{d}") }).replace(/</g, "\\u003c")}</script></div></section>`;
+        return `<section class="block">${title}<div class="calc" data-calc data-locale="${esc(L.intl)}"><label class="calc__lab" for="calc-h">${esc(C.label)}</label><div class="calc__ctl"><input id="calc-h" type="range" min="2" max="40" step="1" value="${def}" data-calc-h><output for="calc-h" class="calc__out" data-calc-out>${esc(C.perWeek(def))}</output></div><div class="calc__row"><label>${esc(C.where)}<select data-calc-c autocomplete="off">${[C.start, ...sec.chapters.slice(1).map((_, i) => C.chapter(i + 2)), C.done].map((t, i) => `<option value="${i}">${esc(t)}</option>`).join("")}</select></label><label>${esc(C.by)}<input type="date" data-calc-by autocomplete="off"></label></div><ul class="calc__res" aria-live="polite">${sec.items.map((it) => `<li data-calc-row data-h="${it.h}"><span class="calc__t">${esc(it.t[code])} <small>· <span data-calc-left>${it.h} h</span></small></span><b data-calc-w>${esc(C.weeks(weeks(it.h)))}</b><small class="calc__d" data-calc-d>&nbsp;</small></li>`).join("")}</ul><p class="muted small">${esc(C.note)}</p><script type="application/json" data-calc-t>${JSON.stringify({ perWeek: C.perWeek("{n}"), weeks1: C.weeks(1), weeks: C.weeks(99).replace("99", "{n}"), finish: C.finish("{d}"), left: C.left("{h}"), ready: C.ready, need: C.need("{t}", "{d}"), late: C.late, chapters: sec.chapters }).replace(/</g, "\\u003c")}</script></div></section>`;
       }
       // Texto propio de análisis: párrafos (y subtítulos opcionales) escritos por la redacción
       if (sec.type === "text")
@@ -1583,8 +1587,8 @@ for (const code of ACTIVE) {
       // Tabla de datos: `num` son las columnas de cifras (se alinean a la derecha)
       if (sec.type === "table") {
         const n = (i) => ((sec.num || []).includes(i) ? ' class="n"' : "");
-        const cell = (c) => esc(typeof c === "string" ? c : c[code]);
-        return `<section class="block">${title}<div class="gtable" tabindex="0" role="region" aria-label="${esc(sec.title[code])}"><table><thead><tr>${sec.head[code].map((h, i) => (h ? `<th scope="col"${n(i)}>${esc(h)}</th>` : "<td></td>")).join("")}</tr></thead><tbody>${sec.rows.map((row) => `<tr><th scope="row">${cell(row[0])}</th>${row.slice(1).map((c, i) => `<td${n(i + 1)}>${cell(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${sec.note ? `<p class="muted small">${esc(sec.note[code])}</p>` : ""}</section>`;
+        const cell = (c) => esc(withToday(L, typeof c === "string" ? c : c[code]));
+        return `<section class="block">${title}<div class="gtable" tabindex="0" role="region" aria-label="${esc(sec.title[code])}"><table><thead><tr>${sec.head[code].map((h, i) => (h ? `<th scope="col"${n(i)}>${esc(h)}</th>` : "<td></td>")).join("")}</tr></thead><tbody>${sec.rows.map((row) => `<tr><th scope="row">${cell(row[0])}</th>${row.slice(1).map((c, i) => `<td${n(i + 1)}>${cell(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${sec.note ? `<p class="muted small">${esc(withToday(L, sec.note[code]))}</p>` : ""}</section>`;
       }
       if (sec.type === "slack") return slackTable({ L, title: sec.title[code], prog: PROG, esc });
       if (sec.type === "bars")
