@@ -2772,7 +2772,7 @@
     {
       "id": "comparativa",
       "icon": "versus",
-      "updated": "2026-12-07",
+      "updated": "2026-12-25",
       "slug": {
         "es": "gta-6-vs-gta-5-diferencias",
         "en": "gta-6-vs-gta-5-differences"
@@ -3085,6 +3085,10 @@
           [
             "¿Qué juego vendió más al salir?",
             "Son cifras distintas: GTA V superó los 1.000 millones de dólares en tres días, y de GTA VI Rockstar habló de 32,5 millones de copias antes del lanzamiento y Take-Two de unos 3.790 millones de dólares entre reservas y primer día."
+          ],
+          [
+            "¿Ha tenido GTA 6 más reconocimiento que GTA 5 al salir?",
+            "No hay una comparación oficial, pero GTA VI ganó el Juego del Año en The Game Awards 2026 y TIME lo eligió el mejor videojuego de 2026. Son premios y listas distintos, así que no equivalen a una cifra de ventas."
           ]
         ],
         "en": [
@@ -3103,6 +3107,10 @@
           [
             "Which game sold more at launch?",
             "The figures aren't directly comparable: GTA V passed $1 billion in three days, while for GTA VI Rockstar spoke of 32.5 million copies before launch and Take-Two of about $3.79 billion between pre-orders and day one."
+          ],
+          [
+            "Has GTA 6 had more recognition than GTA 5 at launch?",
+            "There's no official comparison, but GTA VI won Game of the Year at The Game Awards 2026 and TIME named it the best video game of 2026. They're different awards and lists, so they don't equal a sales figure."
           ]
         ]
       },
@@ -3138,6 +3146,14 @@
         {
           "name": "Rockstar Games",
           "url": "https://www.rockstargames.com/VI"
+        },
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+        },
+        {
+          "name": "Vice (TIME)",
+          "url": "https://www.vice.com/en/article/time-just-named-the-10-best-video-games-of-2026-heres-where-your-favorite-games-landed/"
         }
       ]
     },
