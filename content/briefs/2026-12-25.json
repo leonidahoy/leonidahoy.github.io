@@ -36,6 +36,21 @@
       ],
       "detail": "Encaja con lo que ya cuenta la prensa sobre un Online hacia el verano de 2027, que tampoco está confirmado. Ni Rockstar ni Take-Two han dado fechas de PC ni Online.",
       "why": "Evita dar por buena una fecha de segunda mano."
+    },
+    {
+      "title": "Fans creen ver pistas de más canciones de nu-metal en GTA VI; Rockstar no ha dicho nada",
+      "change": "Según Vice, algunos fans creen haber encontrado pistas de más canciones de nu-metal que podrían llegar al juego: temas de Linkin Park y Korn suenan en circuitos de motos de tierra y los fans se preguntan si ciertos grupos se quedaron fuera de la radio. Rockstar no ha confirmado nada.",
+      "plain": "Es una teoría de fans sobre música, sin anuncio de canciones nuevas.",
+      "reliability": "baja",
+      "who": "Fans, según Vice",
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-fans-may-have-uncovered-evidence-of-more-nu-metal-songs-coming-to-the-game/"
+        }
+      ],
+      "detail": "Rockstar no ha anunciado actualizaciones de la banda sonora ni canciones nuevas. La idea de que un artista concreto vetó a otros grupos es otra suposición de fans, sin respaldo. Sin spoilers.",
+      "why": "Separa la especulación sobre la música de lo que Rockstar ha anunciado."
     }
   ],
   "posts": [
@@ -67,6 +82,14 @@
         "detail": "It fits what the press already says about Online around summer 2027, which is also unconfirmed. Neither Rockstar nor Take-Two has given PC or Online dates.",
         "why": "It keeps you from accepting a secondhand date.",
         "who": "Insider DarthKhaedron, per GameGPU"
+      },
+      {
+        "title": "Fans think they see clues of more nu-metal songs in GTA VI; Rockstar has said nothing",
+        "change": "According to Vice, some fans think they've found clues of more nu-metal songs that could come to the game: Linkin Park and Korn tracks play at dirt-bike tracks and fans wonder whether certain bands were left off the radio. Rockstar hasn't confirmed anything.",
+        "plain": "It's a fan theory about music, with no announcement of new songs.",
+        "detail": "Rockstar hasn't announced soundtrack updates or new songs. The idea that one artist vetoed other bands is another fan guess, without backing. No spoilers.",
+        "why": "It separates music speculation from what Rockstar has announced.",
+        "who": "Fans, per Vice"
       }
     ],
     "posts": [
