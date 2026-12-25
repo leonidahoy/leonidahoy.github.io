@@ -31,7 +31,7 @@ Google no dice qué páginas fallan. Al revisar la web, 420 de las 512 páginas 
 - **Anuncios solo en contenido propio.** No se cargan en páginas `noindex` ni en las de `NO_ADS`. `check-site.mjs` impide publicar si una página `noindex` lleva anuncios.
 - **La portada empieza por las guías y herramientas**; las noticias van después. Las guías destacadas se eligen en `HOME_GUIDES`.
 - **Análisis con datos propios** en Vehículos y Precios (`scripts/analisis.mjs`): se recalculan solos al actualizar los datos.
-- **Guías cortas ampliadas** (radio, coleccionables, Online, ediciones y consola) con tablas y cálculos propios. La sección `"type": "slack"` de una guía saca de `content/progreso.json` cuánto margen deja cada apartado del 100 %. En la guía de Online, actualiza a mano los días de espera de GTA VI y la fecha de la nota.
+- **Guías cortas ampliadas** (radio, coleccionables, Online, ediciones y consola) con tablas y cálculos propios. La sección `"type": "slack"` de una guía saca de `content/progreso.json` cuánto margen deja cada apartado del 100 %. En las tablas, `{dias}` y `{hoy}` se cambian al publicar por los días desde el lanzamiento y la fecha del día.
 - **Antes de pedir otra revisión:** publicar estos cambios, enviar `sitemap.xml` en Search Console y dejar unas 2 semanas para que Google vuelva a leer la web. Pedirla varias veces seguidas sin cambios no ayuda.
 
 ## Buscadores
@@ -148,7 +148,7 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 
 - **Cronología de GTA 6** (`/guias/cronologia-gta-6/`): todas las fechas clave, del anuncio de 2022 al último parche. Lo próximo sale marcado como «Próximamente». La tarea diaria añade los hitos importantes.
 - **GTA 6 vs GTA 5** (`/guias/gta-6-vs-gta-5-diferencias/`): comparativa punto por punto y qué cambia al jugar si vienes de GTA V.
-- **Calculadora** en «¿Cuánto dura GTA 6?»: mueves las horas que juegas a la semana y te dice en cuántas semanas acabarías y en qué fecha.
+- **Calculadora** en «¿Cuánto dura GTA 6?»: eliges por qué capítulo vas y las horas que juegas a la semana, y te dice cuánto te queda y en qué fecha acabarías. Si pones una fecha límite, cuánto hay que jugar al día. Las horas (`h`) y lo que ocupa cada capítulo (`chapters`, en %) están en la guía `duracion`; si cambian, cambia también las tablas de `duracion` y `misiones`, la de coste por hora de `ediciones`, `comparativa`, `faq`, el test y la guía rápida.
 - **«Lo he encontrado»** en Secretos: cada jugador marca los secretos que ya ha visto (se guarda en su dispositivo), puede ocultarlos y el total aparece también en «Mi 100 %».
 - **Guías más útiles** en la portada: una fila de accesos directos a las guías con más búsquedas.
 
