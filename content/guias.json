@@ -2647,7 +2647,7 @@
     {
       "id": "cronologia",
       "icon": "calendar",
-      "updated": "2026-12-11",
+      "updated": "2026-12-26",
       "slug": {
         "es": "cronologia-gta-6",
         "en": "gta-6-timeline"
@@ -2839,6 +2839,18 @@
               "d": {
                 "es": "Corrige bloqueos de progreso, pantallas negras, cierres y problemas del clima. En PS5 se desplegó por tandas.",
                 "en": "It fixes progress blockers, black screens, crashes and weather problems. On PS5 it rolled out in stages."
+              }
+            },
+            {
+              "date": "2026-12-01",
+              "kind": "news",
+              "t": {
+                "es": "TIME elige GTA VI como el mejor videojuego de 2026",
+                "en": "TIME names GTA VI the best video game of 2026"
+              },
+              "d": {
+                "es": "La lista de los 10 mejores videojuegos del año de TIME pone a GTA VI en primer lugar, por delante de 007 First Light y Cairn. Es una selección editorial.",
+                "en": "TIME's list of the year's 10 best video games puts GTA VI first, ahead of 007 First Light and Cairn. It's an editorial pick."
               }
             },
             {
@@ -3075,6 +3087,10 @@
         {
           "name": "Deadline",
           "url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/"
+        },
+        {
+          "name": "Vice (TIME)",
+          "url": "https://www.vice.com/en/article/time-just-named-the-10-best-video-games-of-2026-heres-where-your-favorite-games-landed/"
         }
       ]
     },
