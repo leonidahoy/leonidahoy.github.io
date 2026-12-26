@@ -20,7 +20,22 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Estudio",
+      "title": "Take-Two registra la marca «SixM»; los fans lo ligan a servidores de rol, sin confirmar",
+      "change": "Según Game Rant, Take-Two registró el 23 de diciembre la marca «SixM», que cubriría contenido creado por usuarios. Los fans lo relacionan con servidores de rol en GTA VI, pero ni Rockstar ni Take-Two han dicho para qué es ni han anunciado nada.",
+      "plain": "Un registro de marca no es un anuncio. Por ahora es una pista que los fans interpretan, sin confirmación de Rockstar ni de Take-Two.",
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-online-rp-trademark/"
+        }
+      ],
+      "detail": "Las marcas se registran por muchos motivos y no siempre acaban en un producto. Rockstar no ha anunciado GTA VI Online ni contenido de usuarios. Cuando haya un anuncio oficial, lo contaremos aquí.",
+      "why": "Distingue una pista de un registro legal de un anuncio real."
+    }
+  ],
   "rumors": [],
   "posts": [
     "La «casa de Navidad» de Key Lento: casa decorada y una lancha con nariz de reno, según KeenGamer. Es un hallazgo de jugadores, no un evento oficial. 🎄",
@@ -42,7 +57,16 @@
         "why": "It clarifies what it is (a secret) and what it isn't (an official Christmas event)."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Studio",
+        "title": "Take-Two files the \"SixM\" trademark; fans link it to roleplay servers, unconfirmed",
+        "change": "According to Game Rant, Take-Two filed the \"SixM\" trademark on December 23, reportedly covering user-generated content. Fans link it to roleplay servers in GTA VI, but neither Rockstar nor Take-Two has said what it's for or announced anything.",
+        "plain": "A trademark filing isn't an announcement. For now it's a clue fans are interpreting, with no confirmation from Rockstar or Take-Two.",
+        "detail": "Trademarks are filed for many reasons and don't always become a product. Rockstar hasn't announced GTA VI Online or user content. When there's an official announcement, we'll cover it here.",
+        "why": "It distinguishes a legal filing clue from a real announcement."
+      }
+    ],
     "rumors": [],
     "posts": [
       "Key Lento's \"Christmas house\": a decorated house and a boat with a reindeer nose, per KeenGamer. A player find, not an official event. 🎄",
