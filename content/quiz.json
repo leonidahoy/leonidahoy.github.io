@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-26",
   "count": 10,
   "items": [
     {
@@ -276,8 +276,8 @@
       "id": "metacritic",
       "link": "reviews",
       "q": {
-        "es": "¿Qué nota sacó GTA VI en Metacritic según Bloomberg?",
-        "en": "What Metacritic score did GTA VI get, according to Bloomberg?"
+        "es": "¿Con qué nota apareció GTA VI en Metacritic al salir?",
+        "en": "What score did GTA VI debut with on Metacritic?"
       },
       "o": {
         "es": [
@@ -295,8 +295,8 @@
       },
       "a": 3,
       "x": {
-        "es": "Bloomberg informó de un 99 en Metacritic, la nota más alta de la historia para un videojuego.",
-        "en": "Bloomberg reported a 99 on Metacritic, the highest score ever for a video game."
+        "es": "Según Bloomberg, empezó con un 99. Después bajó a 98 tras una reseña de 7 sobre 10.",
+        "en": "According to Bloomberg, it started at 99. It later dropped to 98 after a 7 out of 10 review."
       }
     },
     {
@@ -675,6 +675,546 @@
       "x": {
         "es": "Rockstar no ha anunciado PC ni fecha. Las fechas que circulan son rumores, y los ports no oficiales no son seguros.",
         "en": "Rockstar hasn't announced PC or a date. Dates going around are rumors, and unofficial ports aren't safe."
+      }
+    },
+    {
+      "id": "ranuras",
+      "link": "g:guardar",
+      "q": {
+        "es": "¿Cuántas ranuras hay para guardar la partida a mano?",
+        "en": "How many manual save slots are there?"
+      },
+      "o": {
+        "es": [
+          "3",
+          "8",
+          "15",
+          "50"
+        ],
+        "en": [
+          "3",
+          "8",
+          "15",
+          "50"
+        ]
+      },
+      "a": 2,
+      "x": {
+        "es": "Son 15, además del autoguardado, que solo tiene una y se sobrescribe.",
+        "en": "There are 15, plus the autosave, which has just one and gets overwritten."
+      }
+    },
+    {
+      "id": "estrellas",
+      "link": "g:policia",
+      "q": {
+        "es": "¿Cuál es el nivel de búsqueda máximo en GTA VI?",
+        "en": "What is the highest wanted level in GTA VI?"
+      },
+      "o": {
+        "es": [
+          "5 estrellas",
+          "6 estrellas",
+          "7 estrellas",
+          "10 estrellas"
+        ],
+        "en": [
+          "5 stars",
+          "6 stars",
+          "7 stars",
+          "10 stars"
+        ]
+      },
+      "a": 1,
+      "x": {
+        "es": "Son seis, una más que en GTA V. Según las guías, hasta cinco se puede escapar.",
+        "en": "It goes up to six, one more than in GTA V. According to guides, you can escape from up to five."
+      }
+    },
+    {
+      "id": "trofeos-total",
+      "link": "g:trofeos",
+      "q": {
+        "es": "¿Cuántos trofeos tiene GTA VI, contando el platino?",
+        "en": "How many trophies does GTA VI have, counting the Platinum?"
+      },
+      "o": {
+        "es": [
+          "39",
+          "55",
+          "72",
+          "100"
+        ],
+        "en": [
+          "39",
+          "55",
+          "72",
+          "100"
+        ]
+      },
+      "a": 1,
+      "x": {
+        "es": "55: 1 platino, 2 de oro, 6 de plata y 46 de bronce.",
+        "en": "55: 1 Platinum, 2 Gold, 6 Silver and 46 Bronze."
+      }
+    },
+    {
+      "id": "emisoras",
+      "link": "g:radio",
+      "q": {
+        "es": "¿Cuántas emisoras de radio tiene GTA VI, según las guías?",
+        "en": "How many radio stations does GTA VI have, according to guides?"
+      },
+      "o": {
+        "es": [
+          "12",
+          "18",
+          "24",
+          "40"
+        ],
+        "en": [
+          "12",
+          "18",
+          "24",
+          "40"
+        ]
+      },
+      "a": 2,
+      "x": {
+        "es": "24: 22 de música y 2 de tertulia. Dos de las musicales están ocultas al principio.",
+        "en": "24: 22 music stations and 2 talk ones. Two of the music stations are hidden at first."
+      }
+    },
+    {
+      "id": "cartas",
+      "link": "g:coleccionables",
+      "q": {
+        "es": "¿Cuántas cartas coleccionables hay en total?",
+        "en": "How many collectible cards are there in total?"
+      },
+      "o": {
+        "es": [
+          "60",
+          "150",
+          "240",
+          "480"
+        ],
+        "en": [
+          "60",
+          "150",
+          "240",
+          "480"
+        ]
+      },
+      "a": 3,
+      "x": {
+        "es": "480, repartidas en 18 colecciones. Para el 100 % bastan 15 colecciones completas.",
+        "en": "480, spread across 18 sets. For 100% you only need 15 complete sets."
+      }
+    },
+    {
+      "id": "misiones-total",
+      "link": "g:misiones",
+      "q": {
+        "es": "¿Cuántas misiones principales tiene la historia, según las guías?",
+        "en": "How many main missions does the story have, according to guides?"
+      },
+      "o": {
+        "es": [
+          "45",
+          "69",
+          "91",
+          "150"
+        ],
+        "en": [
+          "45",
+          "69",
+          "91",
+          "150"
+        ]
+      },
+      "a": 2,
+      "x": {
+        "es": "91, repartidas en cinco capítulos. No incluye los encargos secundarios.",
+        "en": "91, spread across five chapters. Side jobs aren't included."
+      }
+    },
+    {
+      "id": "capitulo-largo",
+      "link": "g:duracion",
+      "q": {
+        "es": "¿Qué capítulo de la historia lleva más horas?",
+        "en": "Which story chapter takes the most hours?"
+      },
+      "o": {
+        "es": [
+          "El 1",
+          "El 2",
+          "El 3",
+          "El 4"
+        ],
+        "en": [
+          "Chapter 1",
+          "Chapter 2",
+          "Chapter 3",
+          "Chapter 4"
+        ]
+      },
+      "a": 3,
+      "x": {
+        "es": "El 4, con unas 20 horas según nuestro reparto. El 3 tiene una misión más, pero son más cortas.",
+        "en": "Chapter 4, at about 20 hours by our split. Chapter 3 has one more mission, but they're shorter."
+      }
+    },
+    {
+      "id": "coche-rapido",
+      "link": "g:coches",
+      "q": {
+        "es": "¿Cuál es el coche con más velocidad en la ficha del juego?",
+        "en": "Which car has the highest speed rating in the game?"
+      },
+      "o": {
+        "es": [
+          "Andrew Node's Thrax",
+          "Honeycomb Emerus",
+          "Karin Sultan",
+          "Albany Emperor"
+        ],
+        "en": [
+          "Andrew Node's Thrax",
+          "Honeycomb Emerus",
+          "Karin Sultan",
+          "Albany Emperor"
+        ]
+      },
+      "a": 0,
+      "x": {
+        "es": "El Andrew Node's Thrax, con 9,2. El Honeycomb Emerus se queda en 8,9.",
+        "en": "The Andrew Node's Thrax, at 9.2. The Honeycomb Emerus reaches 8.9."
+      }
+    },
+    {
+      "id": "casas",
+      "link": "g:garajes",
+      "q": {
+        "es": "¿Qué se puede comprar en GTA VI para guardar coches?",
+        "en": "What can you buy in GTA VI to store cars?"
+      },
+      "o": {
+        "es": [
+          "Mansiones",
+          "Solo garajes",
+          "Pisos con garaje",
+          "Nada"
+        ],
+        "en": [
+          "Mansions",
+          "Only garages",
+          "Apartments with a garage",
+          "Nothing"
+        ]
+      },
+      "a": 1,
+      "x": {
+        "es": "Solo garajes: hay 8 a la venta, de 5.000 a 50.000 $. Las casas se desbloquean con la historia.",
+        "en": "Only garages: 8 are for sale, from $5,000 to $50,000. Homes unlock through the story."
+      }
+    },
+    {
+      "id": "salto-taxi",
+      "link": "g:viajes",
+      "q": {
+        "es": "¿Cuánto cuesta saltarse el trayecto en un taxi, además de la carrera?",
+        "en": "How much does skipping a taxi ride cost, on top of the fare?"
+      },
+      "o": {
+        "es": [
+          "10 $",
+          "50 $",
+          "100 $",
+          "1.000 $"
+        ],
+        "en": [
+          "$10",
+          "$50",
+          "$100",
+          "$1,000"
+        ]
+      },
+      "a": 2,
+      "x": {
+        "es": "100 $, sea cual sea la distancia. En bus y tren sale más barato.",
+        "en": "$100, whatever the distance. Buses and trains are cheaper."
+      }
+    },
+    {
+      "id": "peces",
+      "link": "g:caza",
+      "q": {
+        "es": "¿Para qué sirve pescar en GTA VI?",
+        "en": "What is fishing good for in GTA VI?"
+      },
+      "o": {
+        "es": [
+          "Para vender los peces",
+          "Para cocinar",
+          "Para recuperar salud",
+          "Para subir la concentración"
+        ],
+        "en": [
+          "Selling the fish",
+          "Cooking",
+          "Restoring health",
+          "Raising focus"
+        ]
+      },
+      "a": 3,
+      "x": {
+        "es": "Los peces no se venden: se devuelven al agua. Pescar sube la concentración y cuenta para algunos retos.",
+        "en": "Fish can't be sold: they go back in the water. Fishing raises focus and counts towards some challenges."
+      }
+    },
+    {
+      "id": "gimnasio-gratis",
+      "link": "g:gimnasio",
+      "q": {
+        "es": "¿Dónde está Muscle Sands, el gimnasio gratis?",
+        "en": "Where is Muscle Sands, the free gym?"
+      },
+      "o": {
+        "es": [
+          "Ocean Beach",
+          "Key Lento",
+          "Starfish Island",
+          "Condado de Kelly"
+        ],
+        "en": [
+          "Ocean Beach",
+          "Key Lento",
+          "Starfish Island",
+          "Kelly County"
+        ]
+      },
+      "a": 0,
+      "x": {
+        "es": "Está al aire libre, en Ocean Beach. Entrena los mismos atributos que los de pago.",
+        "en": "It's an outdoor gym in Ocean Beach. It trains the same attributes as the paid ones."
+      }
+    },
+    {
+      "id": "gasolina",
+      "link": "g:talleres",
+      "q": {
+        "es": "¿Qué pasa si un coche se queda sin gasolina?",
+        "en": "What happens if a car runs out of fuel?"
+      },
+      "o": {
+        "es": [
+          "Nada, es infinita",
+          "Se para",
+          "Explota",
+          "Va más lento, pero sigue"
+        ],
+        "en": [
+          "Nothing, it's infinite",
+          "It stops",
+          "It blows up",
+          "It goes slower but keeps moving"
+        ]
+      },
+      "a": 1,
+      "x": {
+        "es": "Se para. Un depósito lleno dura entre 18 y 30 minutos conduciendo sin parar.",
+        "en": "It stops. A full tank lasts between 18 and 30 minutes of non-stop driving."
+      }
+    },
+    {
+      "id": "fps",
+      "link": "g:consola",
+      "q": {
+        "es": "¿A cuántos fotogramas por segundo apunta GTA VI en consola?",
+        "en": "What frame rate does GTA VI target on consoles?"
+      },
+      "o": {
+        "es": [
+          "30",
+          "60",
+          "90",
+          "120"
+        ],
+        "en": [
+          "30",
+          "60",
+          "90",
+          "120"
+        ]
+      },
+      "a": 0,
+      "x": {
+        "es": "A 30 en todas, también en PS5 Pro. Activar los 120 Hz de la tele no añade fotogramas.",
+        "en": "30 on all of them, PS5 Pro included. Turning on your TV's 120 Hz mode doesn't add frames."
+      }
+    },
+    {
+      "id": "anuncio",
+      "link": "g:cronologia",
+      "q": {
+        "es": "¿Cuándo confirmó Rockstar que preparaba el siguiente GTA?",
+        "en": "When did Rockstar confirm it was working on the next GTA?"
+      },
+      "o": {
+        "es": [
+          "En febrero de 2020",
+          "En febrero de 2022",
+          "En diciembre de 2023",
+          "En mayo de 2025"
+        ],
+        "en": [
+          "February 2020",
+          "February 2022",
+          "December 2023",
+          "May 2025"
+        ]
+      },
+      "a": 1,
+      "x": {
+        "es": "El 4 de febrero de 2022. El primer tráiler llegó en diciembre de 2023.",
+        "en": "On February 4, 2022. The first trailer came in December 2023."
+      }
+    },
+    {
+      "id": "carreras-100",
+      "link": "g:actividades",
+      "q": {
+        "es": "¿Cuántas de las 40 carreras callejeras hay que ganar para el 100 %?",
+        "en": "How many of the 40 street races must you win for 100%?"
+      },
+      "o": {
+        "es": [
+          "10",
+          "20",
+          "30",
+          "Las 40"
+        ],
+        "en": [
+          "10",
+          "20",
+          "30",
+          "All 40"
+        ]
+      },
+      "a": 2,
+      "x": {
+        "es": "Bastan 30. Con 20 ya consigues el trofeo.",
+        "en": "30 is enough. 20 already earns the trophy."
+      }
+    },
+    {
+      "id": "flamencos",
+      "link": "g:coleccionables",
+      "q": {
+        "es": "¿Cuántos flamencos de plástico hay repartidos por el mapa?",
+        "en": "How many plastic flamingos are scattered around the map?"
+      },
+      "o": {
+        "es": [
+          "50",
+          "125",
+          "300",
+          "500"
+        ],
+        "en": [
+          "50",
+          "125",
+          "300",
+          "500"
+        ]
+      },
+      "a": 1,
+      "x": {
+        "es": "Hay 125 y el 100 % pide destruir 100.",
+        "en": "There are 125, and 100% asks you to destroy 100."
+      }
+    },
+    {
+      "id": "disco",
+      "link": "g:ediciones",
+      "q": {
+        "es": "¿Qué trae la caja física de GTA VI?",
+        "en": "What's inside the physical box of GTA VI?"
+      },
+      "o": {
+        "es": [
+          "Dos discos",
+          "Un disco",
+          "Un cartucho",
+          "Un código de descarga"
+        ],
+        "en": [
+          "Two discs",
+          "One disc",
+          "A cartridge",
+          "A download code"
+        ]
+      },
+      "a": 3,
+      "x": {
+        "es": "Un código para descargarlo. No lleva disco.",
+        "en": "A code to download it. There's no disc."
+      }
+    },
+    {
+      "id": "mejora-ultimate",
+      "link": "g:ediciones",
+      "q": {
+        "es": "¿Cuánto más cuesta la edición Ultimate que la Estándar en España?",
+        "en": "How much more does the Ultimate cost than the Standard in the US?"
+      },
+      "o": {
+        "es": [
+          "10 €",
+          "20 €",
+          "40 €",
+          "60 €"
+        ],
+        "en": [
+          "$10",
+          "$20",
+          "$40",
+          "$60"
+        ]
+      },
+      "a": 1,
+      "x": {
+        "es": "20 €: 99,99 € frente a 79,99 €. La historia y el mapa son iguales en las dos.",
+        "en": "$20: $99.99 versus $79.99. The story and the map are the same in both."
+      }
+    },
+    {
+      "id": "carteles-consume",
+      "link": "finds",
+      "q": {
+        "es": "¿Qué palabra forman las letras que parpadean en los 7 carteles de neón de Vice City?",
+        "en": "What word do the flickering letters on Vice City's 7 neon signs spell?"
+      },
+      "o": {
+        "es": [
+          "LEONIDA",
+          "WELCOME",
+          "CONSUME",
+          "FOREVER"
+        ],
+        "en": [
+          "LEONIDA",
+          "WELCOME",
+          "CONSUME",
+          "FOREVER"
+        ]
+      },
+      "a": 2,
+      "x": {
+        "es": "«CONSUME», según Game Rant. Es un hallazgo de jugadores que Rockstar no ha comentado.",
+        "en": "\"CONSUME\", according to Game Rant. It's a player find Rockstar hasn't commented on."
       }
     }
   ]

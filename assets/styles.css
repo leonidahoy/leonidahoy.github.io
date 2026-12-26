@@ -1569,6 +1569,12 @@ button, input[type="button"], input[type="submit"] { -webkit-appearance: none; a
 .quiz__intro { display: grid; justify-items: center; text-align: center; gap: 14px; padding: 20px 0; }
 .quiz__badge { width: 72px; height: 72px; border-radius: 22px; display: grid; place-items: center; background: var(--sunset); color: var(--on-accent); box-shadow: 0 14px 34px -12px rgba(var(--pink-rgb), 0.8); }
 .quiz__badge svg { width: 38px; height: 38px; }
+.quiz__day { margin: 0; }
+.quiz__sq { display: flex; gap: 8px; list-style: none; margin: 4px 0; padding: 0; }
+.quiz__sq li { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; font-weight: 900; color: #06210f; background: #2bd47d; }
+.quiz__sq li.is-no { color: #2a0505; background: #ff5a5a; }
+.tips--route { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.tips--route .tip::before { display: none; }
 .quiz__best { margin: 0; color: var(--muted); font-weight: 700; }
 .quiz__head { display: grid; gap: 8px; margin-bottom: 16px; }
 .quiz__count { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-ink, var(--cyan)); }

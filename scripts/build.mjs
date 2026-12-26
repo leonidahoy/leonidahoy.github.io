@@ -1686,7 +1686,7 @@ for (const code of ACTIVE) {
         ],
         body: `
   <section class="page-head page-head--guide"><div class="wrap"><p class="eyebrow">${esc(G.indexEyebrow)}</p><h1>${esc(G.indexH1)}</h1><p class="lead-text">${esc(G.indexLead)}</p></div></section>
-  <div class="wrap gindex">${groups.map(([h, list]) => `<section class="block"><div class="block__head"><h2>${esc(h)}</h2></div><div class="gcards gcards--index">${list.map(gcard).join("")}</div></section>`).join("")}
+  <div class="wrap gindex"><section class="block"><div class="block__head"><h2>${esc(PAGINAS.guides.route.title[code])}</h2></div><ul class="tips tips--route">${PAGINAS.guides.route.items.map((it) => `<li class="tip"><span class="tip__ic" aria-hidden="true">${gIcon[it.ic] || gIcon.tips}</span><div><h3>${esc(it.t[code])}</h3><p>${rich(code, it.d[code])}</p></div></li>`).join("")}</ul></section>${groups.map(([h, list]) => `<section class="block"><div class="block__head"><h2>${esc(h)}</h2></div><div class="gcards gcards--index">${list.map(gcard).join("")}</div></section>`).join("")}
   <div class="narrow gindex__info">${pageInfo(L, "guides")}</div></div>`,
       })
     );
@@ -1954,7 +1954,7 @@ for (const code of ACTIVE) {
     const T = L.t.quiz;
     const linkOf = (k) => (k.startsWith("g:") ? (GUIAS.find((g) => g.id === k.slice(2)) ? P.guideItem(GUIAS.find((g) => g.id === k.slice(2)).slug[code]) : P.guides) : P[k] || P.guides);
     const bank = QUIZ.items.map((q) => ({ id: q.id, q: q.q[code], o: q.o[code], a: q.a, x: q.x[code], l: u(linkOf(q.link)) }));
-    const data = { n: Math.min(QUIZ.count || 10, bank.length), bank, t: { q: T.q(1, 9).replace("1", "{i}").replace("9", "{n}"), right: T.right, wrong: T.wrong, more: T.more, next: T.next, finish: T.finish, score: T.score(1, 9).replace("1", "{n}").replace("9", "{t}"), best: T.best(1, 9).replace("1", "{n}").replace("9", "{t}"), tiers: T.tiers, again: T.again, share: T.share(1, 9).replace("1", "{n}").replace("9", "{t}"), shareBtn: T.shareBtn } };
+    const data = { n: Math.min(QUIZ.count || 10, bank.length), bank, t: { q: T.q(1, 9).replace("1", "{i}").replace("9", "{n}"), right: T.right, wrong: T.wrong, more: T.more, next: T.next, finish: T.finish, score: T.score(1, 9).replace("1", "{n}").replace("9", "{t}"), best: T.best(1, 9).replace("1", "{n}").replace("9", "{t}"), tiers: T.tiers, again: T.again, share: T.share(1, 9).replace("1", "{n}").replace("9", "{t}"), shareBtn: T.shareBtn, day: { start: T.day.start, title: T.day.title("{n}"), done: T.day.done("{n}", "{t}"), streak1: T.day.streak1, streak: T.day.streak("{n}"), max: T.day.max("{n}"), tomorrow: T.day.tomorrow, share: T.day.share("{d}", "{n}", "{t}"), copy: T.day.copy, copied: T.day.copied, right: T.day.right("{n}"), wrong: T.day.wrong("{n}"), free: T.start } } };
     write(
       P.quiz,
       layout(L, {
@@ -1972,7 +1972,7 @@ for (const code of ACTIVE) {
   <div class="wrap layout">
     <div class="col-main">
       <div class="quiz" data-quiz data-url="${abs(P.quiz)}">
-        <div class="quiz__intro"><span class="quiz__badge" aria-hidden="true">${uiIcon.spark}</span><p class="quiz__best" data-quiz-best hidden></p><button type="button" class="btn btn--primary btn--big" data-quiz-start>${esc(T.start)}</button></div>
+        <div class="quiz__intro"><span class="quiz__badge" aria-hidden="true">${uiIcon.spark}</span><h2 class="quiz__day" data-quiz-day-title>${esc(T.day.title("").replace(/\s*(n\.º|#)\s*$/, ""))}</h2><p class="quiz__tier">${esc(T.day.intro)}</p><p class="quiz__best" data-quiz-streak hidden></p><button type="button" class="btn btn--primary btn--big" data-quiz-day>${esc(T.day.start)}</button><button type="button" class="btn btn--ghost" data-quiz-start>${esc(T.start)}</button><p class="quiz__best" data-quiz-best hidden></p></div>
       </div>
       <script type="application/json" id="quiz-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>
       <noscript><p>${esc(T.noscript)}</p><ol>${bank.map((b) => `<li>${esc(b.q)} <b>${esc(b.o[b.a])}</b></li>`).join("")}</ol></noscript>
