@@ -1,7 +1,10 @@
 {
   "_info": "Texto propio que acompaña a las herramientas y al índice de guías. Párrafos en «body» (empieza por «## » para un subtítulo) y preguntas en «faq». Siempre en es y en.",
   "progress": {
-    "title": { "es": "Cómo funciona «Mi 100 %»", "en": "How \"My 100%\" works" },
+    "title": {
+      "es": "Cómo funciona «Mi 100 %»",
+      "en": "How \"My 100%\" works"
+    },
     "body": {
       "es": [
         "«Mi 100 %» es una libreta para tu partida, con los 35 requisitos que pide el juego para el 100 %. Apuntas lo que vas consiguiendo y te dice cuánto te falta de cada cosa y en total. Está pensada para tenerla abierta en el móvil mientras juegas en la consola.",
@@ -28,50 +31,108 @@
     },
     "faq": {
       "es": [
-        ["¿Necesito registrarme para usar «Mi 100 %»?", "No. Funciona sin cuenta y el progreso se guarda solo en tu dispositivo."],
-        ["¿Puedo usarlo sin conexión?", "Normalmente sí: si ya la has abierto antes con conexión, la página queda guardada en el dispositivo y se puede abrir sin internet."],
-        ["¿Por qué las colecciones de cartas piden 15 y no 18?", "Según las guías, el 100 % del juego pide 15 colecciones completas de las 18 que hay. Completar las 18 es opcional."],
-        ["¿Qué pasa si me equivoco al apuntar?", "Usa el botón − o escribe el número directamente. Para empezar de cero, pulsa «Empezar de cero» al final de la lista."]
+        [
+          "¿Necesito registrarme para usar «Mi 100 %»?",
+          "No. Funciona sin cuenta y el progreso se guarda solo en tu dispositivo."
+        ],
+        [
+          "¿Puedo usarlo sin conexión?",
+          "Normalmente sí: si ya la has abierto antes con conexión, la página queda guardada en el dispositivo y se puede abrir sin internet."
+        ],
+        [
+          "¿Por qué las colecciones de cartas piden 15 y no 18?",
+          "Según las guías, el 100 % del juego pide 15 colecciones completas de las 18 que hay. Completar las 18 es opcional."
+        ],
+        [
+          "¿Qué pasa si me equivoco al apuntar?",
+          "Usa el botón − o escribe el número directamente. Para empezar de cero, pulsa «Empezar de cero» al final de la lista."
+        ]
       ],
       "en": [
-        ["Do I need to sign up to use \"My 100%\"?", "No. It works without an account and your progress is saved only on your device."],
-        ["Can I use it offline?", "Usually, yes: if you've opened it before while online, the page is stored on your device and opens without internet."],
-        ["Why do card sets need 15 and not 18?", "According to the guides, the game's 100% requires 15 complete sets out of the 18 available. Completing all 18 is optional."],
-        ["What if I log something by mistake?", "Use the − button or type the number directly. To start over, tap \"Start over\" at the end of the list."]
+        [
+          "Do I need to sign up to use \"My 100%\"?",
+          "No. It works without an account and your progress is saved only on your device."
+        ],
+        [
+          "Can I use it offline?",
+          "Usually, yes: if you've opened it before while online, the page is stored on your device and opens without internet."
+        ],
+        [
+          "Why do card sets need 15 and not 18?",
+          "According to the guides, the game's 100% requires 15 complete sets out of the 18 available. Completing all 18 is optional."
+        ],
+        [
+          "What if I log something by mistake?",
+          "Use the − button or type the number directly. To start over, tap \"Start over\" at the end of the list."
+        ]
       ]
     }
   },
   "quiz": {
-    "title": { "es": "Sobre este test", "en": "About this quiz" },
+    "title": {
+      "es": "Sobre este test",
+      "en": "About this quiz"
+    },
     "body": {
       "es": [
-        "Cada partida te hace 10 preguntas al azar sobre datos confirmados de GTA 6: lanzamiento, plataformas, trucos, secretos, radio, parches y más. No hay preguntas sobre la historia, así que puedes jugar aunque no lo hayas terminado.",
+        "El reto diario son 5 preguntas que cambian a medianoche y son las mismas para todo el mundo, así que puedes comparar tu resultado con el de tus amigos. Al terminar sale una fila de cuadrados verdes y rojos para compartir: enseña cuántas has acertado sin desvelar las respuestas.",
+        "## Cómo funciona la racha",
+        "Suma un día cada vez que completas el reto, aciertes lo que aciertes. Si te saltas un día, vuelve a empezar. Solo cuenta el primer intento.",
+        "## Partida libre",
+        "Si te quedas con ganas, cada partida libre te hace 10 preguntas al azar sobre datos confirmados: lanzamiento, trucos, secretos, radio, coches, parches y más. No hay preguntas sobre la historia, así que puedes jugar aunque no la hayas terminado.",
         "## Cómo se elaboran las preguntas",
         "Todas salen de información que ya hemos publicado en la web con su fuente. Después de cada respuesta te explicamos el dato y te enlazamos a la página donde lo contamos, por si quieres saber más. Añadimos preguntas nuevas cuando se confirma algo interesante.",
         "## Tu mejor marca",
-        "Guardamos tu mejor resultado en este dispositivo para que puedas intentar superarlo. No hay ranking ni cuentas: es solo para ti y para compartirlo con quien quieras."
+        "Guardamos tu racha y tu mejor resultado en este dispositivo. No hay ranking ni cuentas: es solo para ti y para compartirlo con quien quieras."
       ],
       "en": [
-        "Each round asks you 10 random questions about confirmed GTA 6 facts: launch, platforms, cheats, secrets, radio, patches and more. There are no story questions, so you can play even if you haven't finished it.",
+        "The daily challenge is 5 questions that change at midnight and are the same for everyone, so you can compare your result with your friends'. When you finish you get a row of green and red squares to share: it shows how many you got right without giving away the answers.",
+        "## How the streak works",
+        "It goes up by one each day you complete the challenge, however many you get right. Miss a day and it starts over. Only your first try counts.",
+        "## Free play",
+        "If you want more, each free round asks 10 random questions about confirmed facts: launch, cheats, secrets, radio, cars, patches and more. There are no story questions, so you can play even if you haven't finished it.",
         "## How the questions are made",
         "Every one comes from information we've already published on the site with its source. After each answer we explain the fact and link to the page where we cover it, in case you want to learn more. We add new questions when something interesting is confirmed.",
         "## Your best score",
-        "We keep your best result on this device so you can try to beat it. There's no leaderboard and no accounts: it's just for you and for sharing with whoever you like."
+        "We keep your streak and best result on this device. There's no leaderboard and no accounts: it's just for you and for sharing with whoever you like."
       ]
     },
     "faq": {
       "es": [
-        ["¿El test tiene spoilers?", "No. Solo pregunta por datos públicos del juego y de su lanzamiento, nunca por la historia."],
-        ["¿Las preguntas son siempre las mismas?", "No. Cada partida elige 10 al azar de un banco que vamos ampliando."]
+        [
+          "¿El test tiene spoilers?",
+          "No. Solo pregunta por datos públicos del juego y de su lanzamiento, nunca por la historia."
+        ],
+        [
+          "¿Las preguntas son siempre las mismas?",
+          "No. El reto diario cambia cada día y la partida libre elige 10 al azar. Hay más de 40 preguntas y vamos añadiendo más."
+        ],
+        [
+          "¿A qué hora cambia el reto diario?",
+          "A medianoche, según la hora de tu dispositivo."
+        ]
       ],
       "en": [
-        ["Does the quiz have spoilers?", "No. It only asks about public facts about the game and its launch, never about the story."],
-        ["Are the questions always the same?", "No. Each round picks 10 at random from a bank we keep expanding."]
+        [
+          "Does the quiz have spoilers?",
+          "No. It only asks about public facts about the game and its launch, never about the story."
+        ],
+        [
+          "Are the questions always the same?",
+          "No. The daily challenge changes every day and free play picks 10 at random. There are more than 40 questions and we keep adding more."
+        ],
+        [
+          "What time does the daily challenge change?",
+          "At midnight, according to your device's clock."
+        ]
       ]
     }
   },
   "guides": {
-    "title": { "es": "Cómo hacemos las guías", "en": "How we make our guides" },
+    "title": {
+      "es": "Cómo hacemos las guías",
+      "en": "How we make our guides"
+    },
     "body": {
       "es": [
         "Las guías de Leónida Hoy responden a lo que más se busca de GTA 6 con lo que se sabe a día de hoy, sin spoilers de la historia. Cada una indica abajo la fecha de su última revisión y enlaza a las fuentes de donde salen sus datos.",
@@ -90,6 +151,80 @@
         "Beyond the data, each guide includes our recommendations to help you get organized: where to start, how not to lose progress, how to plan for 100%. We review them often and expand them when we learn something useful.",
         "## Story mode only, no cheating",
         "We don't publish glitches, money exploits, mods or anything for online play that breaks Rockstar's rules. Besides spoiling the game, they can get your account suspended."
+      ]
+    },
+    "route": {
+      "title": {
+        "es": "¿Por dónde empiezo?",
+        "en": "Where do I start?"
+      },
+      "items": [
+        {
+          "ic": "tips",
+          "t": {
+            "es": "Acabo de empezar",
+            "en": "I've just started"
+          },
+          "d": {
+            "es": "Antes de nada, aprende a [[guardar a mano|g:guardar]]: es lo que más disgustos evita. Dedica diez minutos a [[los ajustes|g:ajustes]] y luego lee [[los consejos|g:consejos]]. El resto puede esperar al segundo capítulo.",
+            "en": "First of all, learn to [[save manually|g:guardar]]: nothing prevents more grief. Spend ten minutes on [[the settings|g:ajustes]], then read [[the tips|g:consejos]]. The rest can wait until the second chapter."
+          }
+        },
+        {
+          "ic": "money",
+          "t": {
+            "es": "Me falta dinero",
+            "en": "I'm short on cash"
+          },
+          "d": {
+            "es": "Mira [[qué método encaja con tu momento de la historia|g:dinero]], porque el mejor pagado no está disponible al principio. Si lo quieres para coches, compara antes [[lo que cuestan los garajes|g:garajes]].",
+            "en": "Check [[which method fits your point in the story|g:dinero]], because the best paid one isn't available early on. If you want it for cars, compare [[what garages cost|g:garajes]] first."
+          }
+        },
+        {
+          "ic": "police",
+          "t": {
+            "es": "La policía siempre me coge",
+            "en": "The police always catch me"
+          },
+          "d": {
+            "es": "Correr más no suele bastar. En [[cómo perder a la policía|g:policia]] explicamos qué recuerdan de ti y qué cambiar. Subir la resistencia en [[el gimnasio|g:gimnasio]] ayuda si huyes a pie.",
+            "en": "Driving faster usually isn't enough. [[How to lose the police|g:policia]] explains what they remember about you and what to change. Building stamina at [[the gym|g:gimnasio]] helps when you flee on foot."
+          }
+        },
+        {
+          "ic": "clock",
+          "t": {
+            "es": "Tengo poco tiempo para jugar",
+            "en": "I don't have much time to play"
+          },
+          "d": {
+            "es": "[[Calcula cuánto te queda|g:duracion]] según tu capítulo y tus horas a la semana. Para no perder ratos en la carretera, usa [[los taxis con salto de viaje|g:viajes]].",
+            "en": "[[Work out how much you have left|g:duracion]] from your chapter and weekly hours. To avoid spending your sessions on the road, use [[taxis to skip the drive|g:viajes]]."
+          }
+        },
+        {
+          "ic": "trophy",
+          "t": {
+            "es": "Voy a por el platino",
+            "en": "I'm going for the Platinum"
+          },
+          "d": {
+            "es": "Empieza por [[qué te puedes perder|g:misiones]], que es lo único que corre prisa. Después sigue [[el plan de trofeos|g:trofeos]] y apunta lo que llevas en [[«Mi 100 %»|progress]].",
+            "en": "Start with [[what you can miss|g:misiones]], the only part that's urgent. Then follow [[the trophy plan|g:trofeos]] and log what you've done in [[\"My 100%\"|progress]]."
+          }
+        },
+        {
+          "ic": "store",
+          "t": {
+            "es": "Todavía no lo tengo",
+            "en": "I don't have it yet"
+          },
+          "d": {
+            "es": "Decide primero [[en qué consola|g:consola]] y después [[qué edición|g:ediciones]]: para la mayoría basta con la Estándar. Si esperas la versión de PC, lee [[qué hay de verdad|g:pc]].",
+            "en": "Decide [[which console|g:consola]] first and [[which edition|g:ediciones]] second: the Standard is enough for most people. If you're waiting for a PC version, read [[what's actually known|g:pc]]."
+          }
+        }
       ]
     }
   }

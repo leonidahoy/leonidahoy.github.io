@@ -1109,9 +1109,33 @@
     var best = +(store.get("lh-quiz-best") || 0);
     var bestEl = box.querySelector("[data-quiz-best]");
     if (best && bestEl) { bestEl.textContent = fmt(Q.best, { n: best, t: N }); bestEl.hidden = false; }
-    var qs = [], i = 0, ok = 0;
+    var qs = [], i = 0, ok = 0, daily = false, marks = "";
+    // Reto diario: 5 preguntas elegidas por la fecha del dispositivo, iguales para todos y sin repetir las de ayer
+    var DQ = Q.day, DN = 5, DAY0 = Date.UTC(2026, 11, 26);
+    function dayNo() { var d = new Date(); return Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - DAY0) / 864e5) + 1; }
+    function hash(s) { var h = 2166136261; for (var j = 0; j < s.length; j++) { h ^= s.charCodeAt(j); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 2246822507); h ^= h >>> 13; return h >>> 0; }
+    function byHash(a, seed, key) { return a.map(function (x) { return [hash(seed + key(x)), x]; }).sort(function (m, n) { return m[0] - n[0]; }).map(function (x) { return x[1]; }); }
+    function dayPick(n) {
+      var raw = function (k) { return byHash(D.bank, "lh" + k + "-", function (x) { return x.id; }); };
+      var old = raw(n - 1).slice(0, DN * 2);
+      return raw(n).filter(function (x) { return old.indexOf(x) < 0; }).slice(0, DN);
+    }
+    function dayState() { try { return JSON.parse(store.get("lh-quiz-day") || "null") || {}; } catch (e) { return {}; } }
+    function streakNow(s) { return s.d === dayNo() || s.d === dayNo() - 1 ? s.s || 0 : 0; }
+    function streakText(n, max) { return (n === 1 ? DQ.streak1 : fmt(DQ.streak, { n: n })) + (max > n ? " · " + fmt(DQ.max, { n: max }) : ""); }
     function shuffle(a) { for (var j = a.length - 1; j > 0; j--) { var k = Math.floor(Math.random() * (j + 1)); var t = a[j]; a[j] = a[k]; a[k] = t; } return a; }
+    function startDay() {
+      if (dayState().d === dayNo()) { dayEnd(); return; }
+      var n = dayNo();
+      daily = n; marks = "";
+      qs = dayPick(n).map(function (q) {
+        var order = byHash(q.o.map(function (_, j) { return j; }), "lh" + n + q.id, String);
+        return { q: q.q, o: order.map(function (j) { return q.o[j]; }), a: order.indexOf(q.a), x: q.x, l: q.l };
+      });
+      i = 0; ok = 0; show();
+    }
     function start() {
+      daily = false;
       qs = shuffle(D.bank.slice()).slice(0, N).map(function (q) {
         var order = shuffle(q.o.map(function (_, j) { return j; }));
         return { q: q.q, o: order.map(function (j) { return q.o[j]; }), a: order.indexOf(q.a), x: q.x, l: q.l };
@@ -1140,6 +1164,7 @@
     function answer(j) {
       var q = qs[i], right = j === q.a;
       if (right) ok++;
+      marks += right ? "1" : "0";
       buzz();
       var btns = box.querySelectorAll(".quiz__opt");
       btns.forEach(function (b, k) { b.disabled = true; if (k === q.a) b.classList.add("is-right"); else if (k === j) b.classList.add("is-wrong"); });
@@ -1148,11 +1173,53 @@
       fb.appendChild(el("p", "", q.x));
       var more = el("a", "quiz__more", Q.more); more.href = q.l; fb.appendChild(more);
       var nx = el("button", "btn btn--primary quiz__next", i + 1 < qs.length ? Q.next : Q.finish); nx.type = "button";
-      nx.addEventListener("click", function () { i++; if (i < qs.length) show(); else end(); });
+      nx.addEventListener("click", function () { i++; if (i < qs.length) show(); else if (daily) dayEnd(true); else end(); });
       fb.appendChild(nx);
       box.appendChild(fb);
       try { nx.focus({ preventScroll: true }); } catch (e) {}
       fb.scrollIntoView({ block: "nearest", behavior: reduced ? "auto" : "smooth" });
+    }
+    function shareRow(text) {
+      var row = el("div", "quiz__share");
+      var sh = el("button", "btn btn--primary", Q.shareBtn); sh.type = "button";
+      sh.addEventListener("click", function () {
+        if (navigator.share) navigator.share({ title: document.title, text: text, url: url }).catch(function () {});
+        else window.open("https://x.com/intent/post?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(url), "_blank", "noopener");
+      });
+      row.appendChild(sh);
+      [["X", "https://x.com/intent/post?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(url)], ["WhatsApp", "https://wa.me/?text=" + encodeURIComponent(text + " " + url)], ["Telegram", "https://t.me/share/url?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent(text)]].forEach(function (x) {
+        var a = el("a", "btn btn--ghost", x[0]); a.href = x[1]; a.target = "_blank"; a.rel = "noopener"; row.appendChild(a);
+      });
+      return row;
+    }
+    function dayEnd(fresh) {
+      var s = dayState();
+      if (fresh && s.d !== daily) {
+        var run = s.d === daily - 1 ? (s.s || 0) + 1 : 1;
+        s = { d: daily, r: marks, s: run, m: Math.max(run, s.m || 0) };
+        store.set("lh-quiz-day", JSON.stringify(s));
+      }
+      var r = String(s.r || ""), n = r.split("1").length - 1;
+      box.innerHTML = "";
+      var res = el("div", "quiz__end");
+      var h = el("h2", "", fmt(DQ.title, { n: s.d })); h.tabIndex = -1; res.appendChild(h);
+      var sq = el("ul", "quiz__sq");
+      r.split("").forEach(function (c, j) { var li = el("li", c === "1" ? "" : "is-no", c === "1" ? "✓" : "✕"); li.setAttribute("aria-label", fmt(c === "1" ? DQ.right : DQ.wrong, { n: j + 1 })); sq.appendChild(li); });
+      res.appendChild(sq);
+      res.appendChild(el("p", "quiz__tier", fmt(DQ.done, { n: n, t: r.length })));
+      res.appendChild(el("p", "quiz__best", streakText(s.s || 1, s.m || 1)));
+      var text = fmt(DQ.share, { d: s.d, n: n, t: r.length }) + "\n" + r.replace(/1/g, "🟩").replace(/0/g, "🟥");
+      var row = shareRow(text);
+      if (navigator.clipboard) {
+        var cp = el("button", "btn btn--ghost", DQ.copy); cp.type = "button";
+        cp.addEventListener("click", function () { navigator.clipboard.writeText(text + "\n" + url).then(function () { cp.textContent = DQ.copied; }).catch(function () {}); });
+        row.appendChild(cp);
+      }
+      res.appendChild(row);
+      res.appendChild(el("p", "muted small", DQ.tomorrow));
+      var free = el("button", "btn btn--ghost quiz__again", DQ.free); free.type = "button"; free.addEventListener("click", start); res.appendChild(free);
+      box.appendChild(res);
+      if (fresh) { try { h.focus({ preventScroll: true }); } catch (e) {} box.scrollIntoView({ block: "start", behavior: reduced ? "auto" : "smooth" }); }
     }
     function end() {
       if (ok > best) { best = ok; store.set("lh-quiz-best", String(best)); }
@@ -1166,17 +1233,7 @@
       res.appendChild(el("p", "quiz__tier", tier[1]));
       if (best) res.appendChild(el("p", "muted small", fmt(Q.best, { n: best, t: qs.length })));
       var text = fmt(Q.share, { n: ok, t: qs.length });
-      var row = el("div", "quiz__share");
-      var sh = el("button", "btn btn--primary", Q.shareBtn); sh.type = "button";
-      sh.addEventListener("click", function () {
-        if (navigator.share) navigator.share({ title: document.title, text: text, url: url }).catch(function () {});
-        else window.open("https://x.com/intent/post?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(url), "_blank", "noopener");
-      });
-      row.appendChild(sh);
-      [["X", "https://x.com/intent/post?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(url)], ["WhatsApp", "https://wa.me/?text=" + encodeURIComponent(text + " " + url)], ["Telegram", "https://t.me/share/url?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent(text)]].forEach(function (x) {
-        var a = el("a", "btn btn--ghost", x[0]); a.href = x[1]; a.target = "_blank"; a.rel = "noopener"; row.appendChild(a);
-      });
-      res.appendChild(row);
+      res.appendChild(shareRow(text));
       var again = el("button", "btn btn--ghost quiz__again", Q.again); again.type = "button"; again.addEventListener("click", start);
       res.appendChild(again);
       box.appendChild(res);
@@ -1184,6 +1241,13 @@
     }
     var st = box.querySelector("[data-quiz-start]");
     if (st) st.addEventListener("click", start);
+    var sd = box.querySelector("[data-quiz-day]"), s0 = dayState(), run0 = streakNow(s0);
+    if (s0.d === dayNo()) dayEnd();
+    else if (sd) {
+      sd.addEventListener("click", startDay);
+      box.querySelector("[data-quiz-day-title]").textContent = fmt(DQ.title, { n: dayNo() });
+      if (run0) { var se = box.querySelector("[data-quiz-streak]"); se.textContent = streakText(run0, s0.m || 0); se.hidden = false; }
+    }
   })();
 
   // ================= Buscador =================
