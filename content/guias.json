@@ -350,7 +350,7 @@
     {
       "id": "consejos",
       "icon": "tips",
-      "updated": "2026-12-16",
+      "updated": "2026-12-27",
       "slug": {
         "es": "consejos-gta-6",
         "en": "gta-6-beginner-tips"
@@ -554,6 +554,14 @@
           [
             "¿GTA 6 guarda la partida automáticamente?",
             "Sí, pero solo en ciertos momentos, y tras el lanzamiento hubo quien perdió horas de progreso. La actualización 01.003.001 (8 de diciembre) arregló fallos del autoguardado; aun así, guarda a mano antes de cerrar el juego."
+          ],
+          [
+            "¿Qué hago si no puedo abrir GTA 6 en Xbox por un fallo de inicio de sesión?",
+            "Mira primero el estado de Xbox: el 22 de diciembre una caída de la red de Xbox impidió abrir el juego a algunos jugadores y no era un fallo de GTA 6. A algunos les sirvió poner la consola sin conexión, sobre todo si estaba marcada como tu Xbox principal."
+          ],
+          [
+            "¿Y si desaparecen objetos de la edición Ultimate en Xbox?",
+            "Hay informes de jugadores de ropa, armas y vehículos que desaparecen al reabrir una sesión suspendida, sin arreglo oficial. Como precaución, guarda a mano antes de salir en lugar de dejar la partida suspendida."
           ]
         ],
         "en": [
@@ -572,6 +580,14 @@
           [
             "Does GTA 6 autosave?",
             "Yes, but only at certain points, and after launch some players lost hours of progress. Update 01.003.001 (December 8) fixed autosave bugs; even so, save manually before quitting the game."
+          ],
+          [
+            "What do I do if I can't open GTA 6 on Xbox because of a sign-in failure?",
+            "Check Xbox's status first: on December 22 an Xbox network outage kept some players from opening the game, and it wasn't a GTA 6 bug. Putting the console offline helped some, especially if it was set as your home Xbox."
+          ],
+          [
+            "What if Ultimate Edition items vanish on Xbox?",
+            "Players report clothing, weapons and vehicles disappearing when reopening a suspended session, with no official fix. As a precaution, save manually before quitting instead of leaving the game suspended."
           ]
         ]
       },
@@ -607,6 +623,14 @@
         {
           "name": "PlayStation LifeStyle",
           "url": "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
+        },
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/is-gta-6-down-right-now-xbox-outage/"
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/This-GTA-6-bug-on-Xbox-removes-Ultimate-Edition-items-players-report.1480472.0.html"
         }
       ],
       "short": {

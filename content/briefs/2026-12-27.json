@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-27",
+  "title": "Una actualización añadió una opción oculta «Reducir viñeteado» que aún no sale en el menú",
+  "summary": "Según Game Rant, una actualización reciente añadió una opción de «Reducir viñeteado» que no aparece en el menú ni en las notas del parche. Rockstar no la ha anunciado.",
+  "lead": "Una opción gráfica oculta, a la espera de que Rockstar la active o la anuncie.",
+  "stories": [
+    {
+      "tag": "Actualización",
+      "title": "Una actualización añadió una opción oculta «Reducir viñeteado» que aún no sale en el menú",
+      "change": "Según Game Rant, una actualización reciente de GTA VI añadió en silencio una opción llamada «Reducir viñeteado» (Reduce Vignetting) que no aparece en las notas del parche ni todavía en el menú de ajustes, por lo que nadie puede usarla aún. Rockstar no la ha anunciado ni ha dicho cuándo estará disponible.",
+      "plain": "Si el oscurecimiento en los bordes de la pantalla te molesta, no hay nada que hacer por ahora: no se puede activar. Habrá que esperar a que Rockstar la muestre.",
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-updates-reduce-vignette-settings-option"
+        }
+      ],
+      "detail": "Game Rant atribuye el hallazgo al dataminer Tex2 y apunta que Rockstar podría activarla desde sus servidores sin un parche grande, algo que es una suposición del medio. Que exista en los archivos no garantiza que llegue. Cuando Rockstar la anuncie o la active, lo contaremos aquí.",
+      "why": "Aclara que la opción existe pero no se puede usar todavía, y evita buscar un ajuste que no está."
+    }
+  ],
+  "biggest": 0,
+  "more": [],
+  "rumors": [],
+  "posts": [
+    "Una actualización de GTA VI añadió una opción oculta «Reducir viñeteado» que aún no sale en el menú, según Game Rant. Rockstar no la ha anunciado. 🎮",
+    "Rockstar no ha anunciado versión de PC ni fecha para GTA VI Online ni evento navideño en GTA VI. Cuando haya anuncio oficial, lo contaremos aquí. ✅",
+    "Si tienes la edición Ultimate en Xbox y pierdes objetos al reabrir una partida suspendida, guarda a mano antes de salir. Son informes de jugadores. 🛠️"
+  ],
+  "context": [],
+  "en": {
+    "title": "An update added a hidden \"Reduce Vignetting\" option that isn't in the menu yet",
+    "summary": "According to Game Rant, a recent update added a \"Reduce Vignetting\" option that isn't in the menu or the patch notes. Rockstar hasn't announced it.",
+    "lead": "A hidden graphics option, waiting for Rockstar to enable or announce it.",
+    "stories": [
+      {
+        "tag": "Update",
+        "title": "An update added a hidden \"Reduce Vignetting\" option that isn't in the menu yet",
+        "change": "According to Game Rant, a recent GTA VI update quietly added an option called \"Reduce Vignetting\" that isn't in the patch notes or yet in the settings menu, so nobody can use it yet. Rockstar hasn't announced it or said when it will be available.",
+        "plain": "If the darkening at the screen edges bothers you, there's nothing to do for now: it can't be turned on. You'll have to wait for Rockstar to show it.",
+        "detail": "Game Rant credits the find to dataminer Tex2 and notes Rockstar could enable it server-side without a big patch, which is the outlet's guess. Existing in the files doesn't guarantee it will arrive. When Rockstar announces or enables it, we'll cover it here.",
+        "why": "It clarifies the option exists but can't be used yet, and saves you hunting for a setting that isn't there."
+      }
+    ],
+    "more": [],
+    "rumors": [],
+    "posts": [
+      "A GTA VI update added a hidden \"Reduce Vignetting\" option that isn't in the menu yet, per Game Rant. Rockstar hasn't announced it. 🎮",
+      "Rockstar hasn't announced a PC version, a date for GTA VI Online or a Christmas event in GTA VI. When there's an official announcement, we'll cover it here. ✅",
+      "If you have the Ultimate Edition on Xbox and lose items when reopening a suspended session, save manually before quitting. These are player reports. 🛠️"
+    ],
+    "context": []
+  }
+}
