@@ -124,8 +124,8 @@ export const LOCALES = {
         ["¿Se puede jugar GTA 6 en la nube?", "Sí, en Xbox Cloud Gaming. Según Microsoft, desde la 1:00 hora del Este de EE. UU. del día 19 (las 07:00 en España peninsular)."],
         ["¿Sale GTA 6 en PC el 19 de noviembre?", "No. Solo sale en PS5 y Xbox Series X|S. La versión de PC no está confirmada."]
       ],
-      leonidaTitle: "Leonida (Leónida), el mapa de GTA 6: zonas y personajes",
-      leonidaDesc: "Las seis zonas de Leonida, el estado de GTA 6 inspirado en Florida: qué hay en cada una, qué vehículos y secretos se han visto y quién es quién, sin spoilers.",
+      leonidaTitle: "Mapa de GTA 6: zonas, condados y qué hay en cada lugar",
+      leonidaDesc: "El mapa de GTA 6 por zonas y condados: qué vehículos, talleres, gimnasios, garajes y secretos hay en cada barrio y pueblo de Leónida. Sin spoilers.",
       leonidaEyebrow: "Guía · Mapa y personajes",
       leonidaH1: "Leónida: el mapa y los personajes de GTA 6",
       leonidaLead: "GTA VI transcurre en Leonida (Leónida), un estado ficticio inspirado en Florida. Tiene seis grandes zonas. Aquí ves qué hay en cada una, qué vehículos y secretos se han encontrado allí y quiénes son los personajes, sin spoilers.",
@@ -723,8 +723,8 @@ export const LOCALES = {
         ["Can I play GTA 6 in the cloud?", "Yes, on Xbox Cloud Gaming. According to Microsoft, from 1:00 a.m. ET on the 19th."],
         ["Is GTA 6 out on PC on November 19?", "No. It launches only on PS5 and Xbox Series X|S. A PC version hasn't been confirmed."]
       ],
-      leonidaTitle: "Leonida, the GTA 6 map: regions and characters",
-      leonidaDesc: "The six regions of Leonida, GTA 6's Florida-inspired state: what each one is like, the vehicles and secrets found there and who's who, with no spoilers.",
+      leonidaTitle: "GTA 6 map: regions, counties and what's in each place",
+      leonidaDesc: "The GTA 6 map by region and county: the vehicles, mod shops, gyms, garages and secrets in each Leonida neighborhood and town. No spoilers.",
       leonidaEyebrow: "Guide · Map and characters",
       leonidaH1: "Leonida: the GTA 6 map and characters",
       leonidaLead: "GTA VI is set in Leonida, a fictional state inspired by Florida. It has six big regions. Here's what each one is like, which vehicles and secrets have been found there and who the characters are, with no spoilers.",

@@ -479,8 +479,8 @@
                 "en": "Explore Leonida region by region"
               },
               "d": {
-                "es": "El mapa es enorme. Aprenderlo zona a zona hace que te orientes antes y no te pierdas actividades.",
-                "en": "The map is huge. Learning it one region at a time helps you get your bearings and not miss activities."
+                "es": "El mapa es enorme. Aprenderlo [[zona a zona|leonida]] hace que te orientes antes y no te pierdas actividades.",
+                "en": "The map is huge. Learning it [[one region at a time|leonida]] helps you get your bearings and not miss activities."
               }
             },
             {
@@ -2587,7 +2587,7 @@
               "## Por zonas, no por tipos",
               "## Empieza por lo que no perdona",
               "En la tabla se ve dónde no hay margen: los hallazgos bajo el agua hay que encontrarlos todos. Hazlos con una lista al lado y márcalos uno a uno. En cambio, en acrobacias o flamencos sobran muchos, así que ve a por los fáciles y no pierdas la tarde con uno que se resiste.",
-              "Elige una zona del mapa y recoge todo lo que haya en ella antes de pasar a la siguiente: cartas, escaneos y lo demás. Cruzar el mapa entero para cada tipo de objeto es lo que más tiempo hace perder.",
+              "Elige [[una zona del mapa|leonida]] y recoge todo lo que haya en ella antes de pasar a la siguiente: cartas, escaneos y lo demás. Cruzar el mapa entero para cada tipo de objeto es lo que más tiempo hace perder.",
               "## No hace falta todo",
               "Para el 100 % cuentan 15 de las 18 colecciones de cartas, según las guías. Si te atascas con las últimas, no te obsesiones: puedes dejar tres sin completar.",
               "## Apunta lo que llevas",
@@ -2600,7 +2600,7 @@
               "## By area, not by type",
               "## Start with what allows no mistakes",
               "The table shows where there's no slack: you need every underwater find. Do those with a list next to you and tick them off one by one. Stunts and flamingos have plenty to spare, so go for the easy ones and don't lose an evening to a stubborn one.",
-              "Pick an area of the map and collect everything in it before moving on: cards, scans and the rest. Crossing the whole map for each type of item is what wastes the most time.",
+              "Pick [[an area of the map|leonida]] and collect everything in it before moving on: cards, scans and the rest. Crossing the whole map for each type of item is what wastes the most time.",
               "## You don't need everything",
               "Only 15 of the 18 card sets count for 100%, according to the guides. If you're stuck on the last ones, don't obsess: you can leave three incomplete.",
               "## Keep track",

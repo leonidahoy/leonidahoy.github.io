@@ -141,6 +141,7 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - **Precio por país** (`/precio-gta-6/`, `/en/gta-6-price/`): 63 países, PS5 y Xbox, edición estándar y Ultimate. Los datos son de Leonida Bay (CC BY 4.0) y la licencia obliga a mantener el crédito. Para actualizarlos: `node scripts/update-precios.mjs`, que se detiene si cambia la licencia o el archivo llega incompleto.
 - **Retos** (`/retos-gta-6/`, `/en/gta-6-challenges/`): uno al día, igual para todos, y otros al azar. Son textos propios, en `content/retos.json`: no cambies los `id` y añade los nuevos al final.
 - **Zonas del mapa** (`/leonida-mapa-personajes/`): cada zona enlaza sola a los vehículos y secretos que se han visto allí.
+- **Qué hay en cada lugar** (en la misma página): explorador de barrios, pueblos e islas por condado, con vehículos, talleres, gimnasios, garajes y secretos, y «Ya he estado». Se construye solo al cruzar los datos de vehículos, secretos y las tablas de esas tres guías (`scripts/lugares.mjs`); si cambias el título de una de esas tablas, cámbialo también allí.
 - El código de precios y retos está en `scripts/extras.mjs`.
 - El código de las demás herramientas está en `scripts/tools.mjs`, `assets/tools.js` y `assets/tools.css`, que solo se cargan en sus páginas.
 - **Guías nuevas:** «GTA 6 Online: cuándo sale» (con etiquetas Confirmado / Sin anunciar / Rumor), «Trofeos y logros» y «Coleccionables y 100 %».

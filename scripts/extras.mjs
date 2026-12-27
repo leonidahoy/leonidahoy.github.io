@@ -45,7 +45,7 @@ export const EXTRA_T = {
     see: { prices: "Ver el precio en tu país", patches: "Ver los fallos abiertos", vehicles: "Buscar un vehículo", reals: "Ver coches reales" },
     toc: "En esta guía",
     mine: { h: "Tu partida", prog: "completado", tr: "trofeos", finds: "secretos", dares: "retos", today: "Reto de hoy:" },
-    zone: { seen: (n) => `${n} vehículos vistos aquí`, finds: "Secretos de la zona", more: "Otros lugares del mapa", moreLead: "Barrios, pueblos e islas donde los jugadores han visto vehículos. Toca uno para saber cuáles.", credit: "Lugares y vehículos: datos de {a}, con licencia {b}." },
+    zone: { seen: (n) => `${n} vehículos vistos aquí`, finds: "Secretos de la zona" },
   },
   en: {
     price: {
@@ -90,7 +90,7 @@ export const EXTRA_T = {
     see: { prices: "See the price in your country", patches: "See the open bugs", vehicles: "Find a vehicle", reals: "See real cars" },
     toc: "In this guide",
     mine: { h: "Your game", prog: "complete", tr: "trophies", finds: "secrets", dares: "challenges", today: "Today's challenge:" },
-    zone: { seen: (n) => `${n} vehicles seen here`, finds: "Secrets in this area", more: "Other places on the map", moreLead: "Neighborhoods, towns and islands where players have seen vehicles. Tap one to see which.", credit: "Places and vehicles: data from {a}, licensed under {b}." },
+    zone: { seen: (n) => `${n} vehicles seen here`, finds: "Secrets in this area" },
   },
 };
 

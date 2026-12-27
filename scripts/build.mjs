@@ -5,6 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import crypto from "node:crypto";
 import { LOCALES } from "./i18n.mjs";
+import { placesApp } from "./lugares.mjs";
 import { JUGAR_T, bingoApp, checkJugar, downloadApp, downloadFaq } from "./jugar.mjs";
 import { EXTRA_T, checkExtras, creditLine, daresApp, priceFacts, pricesApp } from "./extras.mjs";
 import { REAL_T, realApp, realBrands, realFaq } from "./reales.mjs";
@@ -1274,6 +1275,7 @@ for (const code of ACTIVE) {
       title: L.t.leonidaTitle,
       description: L.t.leonidaDesc,
       key: "leonida",
+      tools: true,
       active: "guide",
       type: "article",
       jsonLd: [
@@ -1291,9 +1293,7 @@ for (const code of ACTIVE) {
       <section class="block" aria-labelledby="chars"><div class="block__head"><h2 id="chars">${esc(L.t.leonidaCharacters)}</h2></div>
         <div class="char-grid">${LEONIDA.characters.map((c) => `<article class="char"><span class="char__av" aria-hidden="true">${esc(c.name.split(/\s+/).map((w) => w[0]).join("").slice(0, 2))}</span><div><h3>${esc(c.name)}</h3><span class="tag">${esc(c["role_" + code] || c.role_es)}</span><p>${esc(c[code] || c.es)}</p></div></article>`).join("")}</div>
       </section>
-      <section class="block" aria-labelledby="places"><div class="block__head"><h2 id="places">${esc(EXTRA_T[code].zone.more)}</h2></div><p>${esc(EXTRA_T[code].zone.moreLead)}</p>
-        <ul class="places">${[...PLACES].filter(([w, n]) => n > 2 && !LEONIDA.regions.some((r) => r.name === w) && !/^Mt\. |^Mount Kalaga$/.test(w)).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([w, n]) => `<li><a href="${u(P.vehicles)}?q=${encodeURIComponent(`"${w}"`)}" rel="nofollow">${esc(w)} <small>${n}</small></a></li>`).join("")}</ul>
-        <p class="muted small">${creditLine(esc, EXTRA_T[code].zone.credit, VEHICLES.source)}</p></section>
+      ${placesApp({ L, vehicles: VEHICLES, finds: FINDS, guides: GUIAS, esc, u, map: LEONIDA.sources.find((s) => s.name === "PowerPyx"), hrefs: { finds: P.finds, vehicles: P.vehicles, ...Object.fromEntries([["shop", "talleres"], ["gym", "gimnasio"], ["garage", "garajes"]].map(([k, id]) => [k, P.guideItem(GUIAS.find((g) => g.id === id).slug[code])])) } })}
       ${sourcesHtml(L, LEONIDA.sources)}
       ${adUnit(L, "bottom")}
     </div>
