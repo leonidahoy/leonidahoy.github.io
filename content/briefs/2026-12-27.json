@@ -20,7 +20,22 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Polémica",
+      "title": "Médicos de urgencias piden a Rockstar cambiar contenido de hospitales del capítulo 1",
+      "change": "Según games.gg, el Colegio Americano de Médicos de Urgencias (ACEP) ha pedido a Rockstar que cambie contenido relacionado con hospitales del primer capítulo. A 23 de diciembre, Rockstar no había respondido.",
+      "plain": "Es una petición de una asociación médica, no una decisión de Rockstar. Por ahora el juego no cambia.",
+      "sources": [
+        {
+          "name": "games.gg",
+          "url": "https://games.gg/news/rockstar-asked-to-change-gta-6-content-over-hospital-violence/"
+        }
+      ],
+      "detail": "No describimos las escenas. No hay constancia de que Rockstar vaya a cambiar nada y cualquier cambio tendría que llegar en una actualización. Cuando haya respuesta de Rockstar, lo contaremos aquí.",
+      "why": "Aclara que es una petición externa sin respuesta, no un cambio anunciado."
+    }
+  ],
   "rumors": [],
   "posts": [
     "Una actualización de GTA VI añadió una opción oculta «Reducir viñeteado» que aún no sale en el menú, según Game Rant. Rockstar no la ha anunciado. 🎮",
@@ -42,7 +57,16 @@
         "why": "It clarifies the option exists but can't be used yet, and saves you hunting for a setting that isn't there."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Controversy",
+        "title": "Emergency physicians ask Rockstar to change hospital content in Chapter 1",
+        "change": "According to games.gg, the American College of Emergency Physicians (ACEP) has asked Rockstar to change hospital-related content in the first chapter. As of December 23, Rockstar hadn't replied.",
+        "plain": "It's a request from a medical association, not a Rockstar decision. For now the game doesn't change.",
+        "detail": "We don't describe the scenes. There's no sign Rockstar will change anything, and any change would have to arrive in an update. When Rockstar responds, we'll cover it here.",
+        "why": "It clarifies this is an outside request with no reply, not an announced change."
+      }
+    ],
     "rumors": [],
     "posts": [
       "A GTA VI update added a hidden \"Reduce Vignetting\" option that isn't in the menu yet, per Game Rant. Rockstar hasn't announced it. 🎮",
