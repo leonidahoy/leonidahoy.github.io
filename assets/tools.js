@@ -321,6 +321,47 @@
     });
   })();
 
+  // ================= Qué hay en cada lugar =================
+  (function () {
+    var app = document.querySelector("[data-places]");
+    if (!app) return;
+    var KEY = "lh-places", q = function (s) { return app.querySelector(s); };
+    var norm = function (s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+    var items = Array.prototype.map.call(app.querySelectorAll("[data-lg]"), function (li) {
+      return { id: li.getAttribute("data-lg"), li: li, k: li.getAttribute("data-k").split(" "), s: norm(li.textContent + " " + li.getAttribute("data-s")), ck: li.querySelector("[data-lg-ck]") };
+    });
+    var inp = q("[data-lg-q]"), sel = q("[data-lg-k]"), hide = q("[data-lg-hide]"), off = false;
+    function paint() {
+      var got = list(KEY), words = norm(inp.value).split(/\s+/).filter(Boolean), n = 0, shown = 0;
+      items.forEach(function (i) {
+        var on = got.indexOf(i.id) > -1; if (on) n++;
+        i.li.classList.toggle("is-got", on);
+        i.ck.setAttribute("aria-pressed", String(on));
+        var y = (!sel.value || i.k.indexOf(sel.value) > -1) && !(off && on) && words.every(function (w) { return i.s.indexOf(w) > -1; });
+        i.li.hidden = !y; if (y) shown++;
+      });
+      app.querySelectorAll("[data-lg-g]").forEach(function (g) { g.hidden = !g.querySelector("[data-lg]:not([hidden])"); });
+      q("[data-lg-none]").hidden = shown > 0;
+      q("[data-lg-n]").textContent = app.getAttribute("data-count").replace("{n}", n).replace("{t}", items.length);
+    }
+    items.forEach(function (i) {
+      i.ck.hidden = false;
+      i.ck.addEventListener("click", function () {
+        var d = list(KEY), at = d.indexOf(i.id);
+        if (at > -1) d.splice(at, 1); else d.push(i.id);
+        store.set(KEY, JSON.stringify(d)); buzz(); paint();
+      });
+    });
+    inp.addEventListener("input", paint);
+    sel.addEventListener("change", paint);
+    hide.addEventListener("click", function () { off = !off; hide.setAttribute("aria-pressed", String(off)); paint(); });
+    window.addEventListener("storage", function (e) { if (e.key === KEY) paint(); });
+    function open() { var d = /^#lugar-[a-z0-9-]+$/.test(location.hash) && document.getElementById(location.hash.slice(1)); if (d) { d.open = true; d.scrollIntoView({ block: "center" }); } }
+    window.addEventListener("hashchange", open);
+    q("[data-lg-bar]").hidden = false;
+    paint(); open();
+  })();
+
   // ================= Retos =================
   (function () {
     var app = document.querySelector("[data-dares]");

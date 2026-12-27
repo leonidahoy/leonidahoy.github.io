@@ -172,3 +172,32 @@
 .bg-all li { padding: 0.35rem 0.75rem; border-radius: 999px; background: var(--card-bg); border: 1px solid var(--line); font-size: 0.9rem; }
 .steps.steps--text li { grid-template-columns: auto minmax(0, 1fr); }
 @media (max-width: 359px) { .pr-t { display: block; overflow-x: auto; } }
+
+/* Qué hay en cada lugar (página del mapa) */
+.lg-app { display: grid; gap: 1.2rem; min-width: 0; margin-top: 1rem; }
+.lg-app [hidden] { display: none; }
+@media (max-width: 479px) { .lg-app .vh-sel { grid-template-columns: minmax(0, 1fr); } }
+.lg-st { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem; }
+.lg-st p { margin: 0; font-weight: 700; }
+.lg-st button { min-height: 40px; }
+.lg-g h3 { margin: 0 0 0.2rem; font-size: 1.2rem; }
+.lg-g > p { margin: 0 0 0.7rem; }
+.lg-l { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.lg { position: relative; border-radius: 14px; background: var(--card-bg); border: 1px solid var(--line-2); min-width: 0; }
+.lg summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.3rem 0.8rem; min-height: 56px; padding: 0.6rem 3.6rem 0.6rem 1rem; cursor: pointer; list-style: none; }
+.lg summary::-webkit-details-marker { display: none; }
+.lg__t { display: grid; }
+.lg__t small { color: var(--muted); }
+.lg__c { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.lg__c i { font-style: normal; font-size: 0.78rem; font-weight: 700; padding: 0.15rem 0.55rem; border-radius: 999px; background: var(--surface); color: var(--text-soft); }
+.lg__b { padding: 0.2rem 1rem 1rem; display: grid; gap: 0.5rem; overflow-wrap: anywhere; }
+.lg__b p, .lg-w p { margin: 0; color: var(--text-soft); }
+.lg__v { font-weight: 700; padding: 0.4rem 0; }
+.lg__ck { position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border-radius: 12px; border: 1px solid var(--line-2); background: var(--bg-2); color: transparent; font: 900 1.1rem var(--font); cursor: pointer; }
+.lg__ck[aria-pressed="true"] { background: #2bd47d; border-color: transparent; color: #06210f; }
+.lg.is-got { border-color: color-mix(in srgb, #2bd47d 55%, transparent); }
+.lg-w { display: grid; gap: 0.3rem; margin-top: 0.7rem; padding: 0 1rem; }
+.lg-tb th { hyphens: none; }
+.lg-tb tbody th { white-space: nowrap; }
+.lg-note { margin-top: 1rem; }
+@media (max-width: 479px) { .lg-tb :is(th, td) { padding-inline: 0.5rem; } .lg-tb thead th { font-size: 0.76rem; } }

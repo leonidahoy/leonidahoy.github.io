@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-17",
+  "updated": "2026-12-27",
   "sources": [
     {
       "name": "Rockstar Games (web oficial)",
@@ -16,6 +16,14 @@
     {
       "name": "VGC",
       "url": "https://www.videogameschronicle.com/news/gta-6s-cast-of-characters-revealed-including-a-conspiracy-theorist-and-strip-club-gangster"
+    },
+    {
+      "name": "PowerPyx",
+      "url": "https://www.powerpyx.com/gta-6-full-world-map-revealed/"
+    },
+    {
+      "name": "GAMEX",
+      "url": "https://gamex.jp/en/gta6/map"
     }
   ],
   "regions": [
