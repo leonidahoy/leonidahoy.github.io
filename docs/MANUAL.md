@@ -166,6 +166,15 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - El código de las dos está en `scripts/jugar.mjs` y al final de `assets/tools.js`.
 - **Armas:** no hay guía de armas a propósito, por las normas de AdSense que seguimos.
 
+## Minijuegos (29 de diciembre de 2026)
+- **`/minijuegos-gta-6/`** (`/en/gta-6-mini-games/`): siete juegos en una sola página, a pantalla completa en el móvil. La fuga, Caja fuerte, Palabra del día, ¿Qué coche es?, ¿Más o menos?, Parejas y Teclea el truco. Cada uno tiene su enlace (`#fuga`, `#caja`, `#palabra`…).
+- **Una sola página a propósito**, por la revisión de AdSense: no crees una página por juego. No lleva anuncios (`NO_ADS`), porque Google no los quiere pegados a los mandos de un juego.
+- **Para que la gente vuelva:** misión del día (rota entre los siete juegos, según la fecha), rango por puntos, récords y racha. Todo en el dispositivo, en `lh-juegos`.
+- **Dónde salen:** menú de ordenador, portada («Juega un rato»), pie, buscador, índice de guías, y la tira con la misión de hoy al final de cada guía y de cada resumen (`playStrip`).
+- **Datos:** las palabras están en `content/juegos.json`; los coches y precios de matrícula salen de `content/vehiculos.json` (crédito obligatorio) y los códigos de `content/trucos.json`, sin los de armas ni combate.
+- **Código:** textos y dibujos en `scripts/juegos.mjs`; juegos en `assets/games.js` y `assets/games.css`, que solo se cargan ahí. Los objetivos de las misiones están en dos sitios que deben coincidir: `mission` (texto) y `GOAL` (cifra). La cuenta de días está en `games.js` y en `app.js`: si cambias una, cambia la otra.
+- Todo es dibujo propio: nada de imágenes, música ni sonidos del juego.
+
 ## Temas de color y ajustes de vista
 - Botón de la **paleta** en la cabecera (también en la portada, «Elige el color de la web», y en el pie). Abre un panel con: tema de color, modo (automático, claro u oscuro), tamaño de letra, noticias amplias o compactas, lectura fácil, más contraste y sin animaciones. Se guarda solo en el dispositivo.
 - **6 temas**, cada uno en claro y oscuro: Neón (el de siempre), Atardecer, Océano, Manglar, Grafito (negro puro en oscuro) y Papel.
