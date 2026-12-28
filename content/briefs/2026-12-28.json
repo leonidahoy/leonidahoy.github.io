@@ -21,7 +21,23 @@
   ],
   "biggest": 0,
   "more": [],
-  "rumors": [],
+  "rumors": [
+    {
+      "title": "Fans creen que Rockstar descartó un sistema de alquileres tipo Airbnb; sin confirmar",
+      "change": "Según Dexerto, jugadores han encontrado propiedades amuebladas de CribCrash por Leónida y creen que Rockstar planeó un sistema de alquiler tipo Airbnb que descartó. Rockstar no ha confirmado si CribCrash iba a ofrecer propiedades alquilables.",
+      "plain": "Es una teoría de fans basada en lugares del mapa, sin confirmación de Rockstar. No hay función de alquiler anunciada.",
+      "reliability": "baja",
+      "who": "Fans, según Dexerto",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/"
+        }
+      ],
+      "detail": "Que un contenido exista en el mapa no prueba que se cancelara una función ni que vaya a llegar. Rockstar no ha anunciado GTA Online ni sistemas de propiedades. Sin spoilers.",
+      "why": "Separa la especulación sobre contenido recortado de lo que Rockstar ha anunciado."
+    }
+  ],
   "posts": [
     "Take-Two cotiza por debajo del día previo al lanzamiento de GTA VI, pese a los 3.790 millones de dólares del primer día, según 24/7 Wall St. No es un consejo de inversión. 📉",
     "Rockstar no ha anunciado versión de PC ni fecha para GTA VI Online ni evento navideño en GTA VI. Cuando haya anuncio oficial, lo contaremos aquí. ✅",
@@ -43,7 +59,16 @@
       }
     ],
     "more": [],
-    "rumors": [],
+    "rumors": [
+      {
+        "title": "Fans think Rockstar scrapped an Airbnb-style rental system; unconfirmed",
+        "change": "According to Dexerto, players found furnished CribCrash properties across Leonida and think Rockstar planned an Airbnb-style rental system it scrapped. Rockstar hasn't confirmed whether CribCrash was meant to offer rentable properties.",
+        "plain": "It's a fan theory based on map locations, unconfirmed by Rockstar. No rental feature has been announced.",
+        "detail": "Content existing on the map doesn't prove a feature was cancelled or will arrive. Rockstar hasn't announced GTA Online or property systems. No spoilers.",
+        "why": "It separates speculation about cut content from what Rockstar has announced.",
+        "who": "Fans, per Dexerto"
+      }
+    ],
     "posts": [
       "Take-Two trades below the pre-launch close for GTA VI despite $3.79 billion on day one, per 24/7 Wall St. Not investment advice. 📉",
       "Rockstar hasn't announced a PC version, a date for GTA VI Online or a Christmas event in GTA VI. When there's an official announcement, we'll cover it here. ✅",
