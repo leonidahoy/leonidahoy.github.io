@@ -1513,6 +1513,25 @@
   })();
 
   // Portada: resumen de tu partida (solo si ya has marcado algo en este dispositivo)
+  // --- Misión del día de los minijuegos (portada, resúmenes y guías). Misma cuenta de días que assets/games.js ---
+  (function () {
+    var strips = document.querySelectorAll("[data-mission]");
+    if (!strips.length) return;
+    var paint = function () {
+      var d = new Date(), day = Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(2026, 11, 28)) / 864e5), mine = {};
+      try { mine = JSON.parse(localStorage.getItem("lh-juegos")) || {}; } catch (e) {}
+      Array.prototype.forEach.call(strips, function (a) {
+        try {
+          var x = JSON.parse(a.getAttribute("data-mission")), n = x.m.length, m = x.m[(((day - 1) % n) + n) % n], done = mine.mis === day;
+          a.querySelector("[data-mission-t]").textContent = done ? x.done : m[1];
+          a.href = a.href.split("#")[0] + (done ? "" : "#" + m[0]);
+        } catch (e) {}
+      });
+    };
+    paint();
+    window.addEventListener("pageshow", function (e) { if (e.persisted) paint(); });
+  })();
+
   (function () {
     var box = document.querySelector("[data-mine]");
     if (!box) return;

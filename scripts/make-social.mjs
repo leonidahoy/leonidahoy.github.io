@@ -48,7 +48,7 @@ for (const url of urls) {
   if (before[name] === h1 && fs.existsSync(file) && !process.argv.includes("--todas")) continue;
   const size = h1.length < 24 ? 104 : h1.length < 40 ? 86 : h1.length < 60 ? 72 : 60;
   await page.setContent(`<style>${css}h1{font-size:${size}px}</style><div class="sky"></div><div class="sun"></div><div class="sea"></div><div class="veil"></div>${icon ? `<div class="ic">${icon}</div>` : ""}
-    <div class="copy"><div class="k">${url.startsWith("/en/") ? "GTA 6 guide" : "Guía de GTA 6"}</div><h1>${h1.replace(/GTA 6/g, "GTA&nbsp;6")}</h1></div><div class="brand">${mark}<span>LEÓNIDA <em>Hoy</em></span></div>`);
+    <div class="copy"><div class="k">${/mini-?(juegos|games)/.test(name) ? (url.startsWith("/en/") ? "Free in your browser" : "Gratis en el navegador") : url.startsWith("/en/") ? "GTA 6 guide" : "Guía de GTA 6"}</div><h1>${h1.replace(/GTA 6/g, "GTA&nbsp;6")}</h1></div><div class="brand">${mark}<span>LEÓNIDA <em>Hoy</em></span></div>`);
   await page.evaluate(() => document.fonts.ready);
   if (await page.evaluate(() => document.querySelector("h1").scrollWidth > 760 || document.querySelector("h1").offsetHeight > 430)) console.warn(`! ${name}: el título no cabe bien`);
   await page.screenshot({ path: file, type: "jpeg", quality: 80 });

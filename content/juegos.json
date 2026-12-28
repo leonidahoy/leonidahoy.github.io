@@ -1,0 +1,20 @@
+{
+ "_info": "Palabras de 5 letras, sin tildes, del juego «Palabra del día» (/minijuegos-gta-6/). Grupos: v vehículos, l lugares, g golpes, p partida, s estilo de vida. Añadir o quitar palabras cambia la de los próximos días.",
+ "updated": "2026-12-29",
+ "words": {
+  "es": {
+   "v": [ "COCHE", "MOTOR", "RUEDA", "FRENO", "BARCO", "TAXIS", "MOTOS", "TURBO", "NITRO", "AVION", "AUTOS", "FAROS", "RAMPA", "CURVA", "PLACA", "CHAPA", "VELAS", "GRUAS" ],
+   "l": [ "PLAYA", "COSTA", "CAYOS", "ISLAS", "LAGOS", "BAHIA", "ARENA", "CALLE", "HOTEL", "MOTEL", "CANAL", "PASEO", "TORRE", "FERIA", "ACERA", "PISTA", "RUTAS", "ATAJO" ],
+   "g": [ "GOLPE", "BANCO", "BOTIN", "ROBAR", "HUIDA", "JOYAS", "CAJAS", "LLAVE", "SOCIO", "TRATO", "JEFES", "PLANO", "RELOJ", "BANDA" ],
+   "p": [ "MAPAS", "RADIO", "TRUCO", "LOGRO", "RETOS", "NIVEL", "PUNTO", "MANDO", "JUEGO", "VIAJE", "DISCO", "SALTO", "METAS" ],
+   "s": [ "JASON", "LUCIA", "PALMA", "NOCHE", "CALOR", "RITMO", "BAILE", "GORRA", "GAFAS", "TRAJE", "BOTAS", "MOVIL", "FOTOS", "VIDEO", "REDES", "PESCA", "BUCEO", "TENIS", "BOLOS", "DARDO" ]
+  },
+  "en": {
+   "v": [ "TRUCK", "SEDAN", "COUPE", "MOTOR", "BRAKE", "WHEEL", "TURBO", "NITRO", "PLATE", "BIKES", "BOATS", "PLANE", "WAGON", "GEARS", "DRIFT", "CRASH", "SPEED", "RACER" ],
+   "l": [ "BEACH", "MOTEL", "HOTEL", "SWAMP", "COAST", "TOWNS", "ROADS", "CANAL", "RIVER", "PIERS", "DOCKS", "TOWER", "PLAZA", "STRIP", "MARSH", "ISLES", "OCEAN", "STORE", "DINER" ],
+   "g": [ "HEIST", "VAULT", "MONEY", "CHASE", "SIREN", "STASH", "DEALS", "CROOK", "ALARM", "BADGE", "BANKS", "JEWEL", "STEAL", "STARS", "THIEF", "SQUAD" ],
+   "p": [ "CHEAT", "LEVEL", "RADIO", "TRAIL", "PATCH", "SCORE", "BONUS", "PAUSE", "STORY", "GAMER", "MEDAL", "TRICK", "COMBO" ],
+   "s": [ "JASON", "LUCIA", "SUNNY", "PALMS", "GATOR", "SHARK", "DANCE", "MUSIC", "PARTY", "NIGHT", "WATCH", "JEANS", "PHOTO", "VIDEO", "PHONE", "STORM" ]
+  }
+ }
+}

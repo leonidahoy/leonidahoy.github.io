@@ -6,6 +6,7 @@ import { fileURLToPath } from "node:url";
 import crypto from "node:crypto";
 import { LOCALES } from "./i18n.mjs";
 import { placesApp } from "./lugares.mjs";
+import { COVERS, GAMES, JUEGOS_T, checkJuegos, gameCard, gamesApp, gamesData, missionData } from "./juegos.mjs";
 import { JUGAR_T, bingoApp, checkJugar, downloadApp, downloadFaq } from "./jugar.mjs";
 import { EXTRA_T, checkExtras, creditLine, daresApp, priceFacts, pricesApp } from "./extras.mjs";
 import { REAL_T, realApp, realBrands, realFaq } from "./reales.mjs";
@@ -36,6 +37,8 @@ const CSS_V = crypto.createHash("sha1").update(CSS).digest("hex").slice(0, 8);
 const JS_V = assetVer("app.js");
 const TOOLS_CSS_V = assetVer("tools.css");
 const TOOLS_JS_V = assetVer("tools.js");
+const GAMES_CSS_V = assetVer("games.css");
+const GAMES_JS_V = assetVer("games.js");
 const NAVIDAD_JS_V = assetVer("navidad.js");
 // Las fuentes van en el propio HTML: una petición menos antes de pintar la página
 const FONTS_CSS = fs.readFileSync(path.join(ROOT, "assets/fonts.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s+/g, " ").replace(/ ?([{}:;,]) ?/g, "$1").trim();
@@ -212,6 +215,8 @@ checkTools(PROG, TROPHIES, VEHICLES);
 const PRICES = JSON.parse(fs.readFileSync(path.join(ROOT, "content/precios.json"), "utf8"));
 const DARES = JSON.parse(fs.readFileSync(path.join(ROOT, "content/retos.json"), "utf8"));
 const DOWNLOAD = JSON.parse(fs.readFileSync(path.join(ROOT, "content/descarga.json"), "utf8"));
+const JUEGOS = JSON.parse(fs.readFileSync(path.join(ROOT, "content/juegos.json"), "utf8"));
+checkJuegos(JUEGOS);
 const BINGO = JSON.parse(fs.readFileSync(path.join(ROOT, "content/bingo.json"), "utf8"));
 checkJugar(DOWNLOAD, BINGO);
 checkExtras(PRICES, DARES);
@@ -448,7 +453,7 @@ const stepsHtml = (L, variant) =>
 const TAB_ORDER = ["home", "news", "cheats", "community", "guide"];
 // Las páginas de rumores cuentan como «Noticias» (es la misma pestaña, con un selector Confirmadas | Rumores)
 const SECTION_SIG = {};
-const tabKey = (active) => (active === "rumors" ? "news" : active === "finds" || active === "clips" ? "community" : active);
+const tabKey = (active) => (active === "rumors" ? "news" : active === "finds" || active === "clips" ? "community" : active === "games" ? "guide" : active); // en el móvil, Juegos va dentro de Guías
 const tabbar = (L, active) => `
 <nav class="tabbar" aria-label="${esc(L.t.tabsLabel)}">
   ${TAB_ORDER.map((k, i) => `<a href="${u(k === "guide" ? L.paths.guides : k === "community" ? L.paths.clips : L.paths[k])}" data-tab="${i}"${SECTION_SIG[L.code]?.[k] ? ` data-sig="${k}:${SECTION_SIG[L.code][k]}"` : ""}${k === tabKey(active) ? ' aria-current="page"' : ""}>${tabIcon[k]}<span>${esc(L.t.tabs[k])}</span>${k === tabKey(active) ? '<i class="tab-ind" aria-hidden="true"></i>' : ""}</a>`).join("")}
@@ -529,8 +534,10 @@ const header = (L, active, alts) => {
     [P.news, L.t.nav.news, "news"],
     [P.cheats, L.t.tabs.cheats, "cheats"],
     [P.clips, L.t.tabs.community, "community"],
+    [P.games, JUEGOS_T[L.code].nav, "games"],
     [P.guides, L.t.nav.guide, "guide"],
   ];
+  const onNav = active === "games" ? "games" : tabKey(active);
   return `
   <header class="site-header">
     <div class="wrap site-header__inner">
@@ -539,7 +546,7 @@ const header = (L, active, alts) => {
         <span class="brand__text"><span class="brand__name">LEÓNIDA <em>Hoy</em></span><span class="brand__tag">${esc(L.t.tagline)}</span></span>
       </a>
       <nav class="nav" aria-label="${esc(L.t.mainNav)}">
-        ${nav.map(([href, label, key]) => `<a href="${u(href)}"${key === tabKey(active) ? ' aria-current="page"' : ""}${SECTION_SIG[L.code]?.[key] ? ` data-sig="${key}:${SECTION_SIG[L.code][key]}"` : ""}>${esc(label)}${key === tabKey(active) ? '<i class="nav-ind" aria-hidden="true"></i>' : ""}</a>`).join("")}
+        ${nav.map(([href, label, key]) => `<a href="${u(href)}"${key === onNav ? ' aria-current="page"' : ""}${SECTION_SIG[L.code]?.[key] ? ` data-sig="${key}:${SECTION_SIG[L.code][key]}"` : ""}>${esc(label)}${key === onNav ? '<i class="nav-ind" aria-hidden="true"></i>' : ""}</a>`).join("")}
       </nav>
       ${langSwitch(L, alts)}
       ${LAUNCHED ? "" : `<div class="pill-count" data-countdown-mini="${esc(cfg.launchDate)}" data-done="${esc(L.t.miniDone)}" aria-hidden="true"><span class="dot"></span><span class="pill-pre" data-mini-pre>${esc(L.t.miniPre)}</span><span data-mini>19/11</span></div>`}
@@ -588,6 +595,7 @@ const footer = (L) => {
         </div>
         <div><h2>${esc(L.t.ux.foot.community)}</h2>
           <a href="${u(P.clips)}">${esc(L.t.clips.tile)}</a>
+          <a href="${u(P.games)}">${esc(JUEGOS_T[L.code].h1)}</a>
           <a href="${u(P.quiz)}">${esc(L.t.quiz.tile)}</a>
           <a href="${u(P.dares)}">${esc(EXTRA_T[L.code].dare.h1)}</a>
           <a href="${u(P.bingo)}">${esc(JUGAR_T[L.code].bingo.h1)}</a>
@@ -658,8 +666,8 @@ const socialImage = (L, pathName, body) => {
 
 // Anuncios solo donde hay contenido propio: ni en resúmenes de noticias ajenas, listados o clips (todos noindex),
 // ni en páginas legales, de contacto o de navegación. Lo exige la política de Google («pantallas sin contenido del editor»).
-const NO_ADS = new Set(["about", "contact", "privacy", "legal", "app", "guides"]);
-const layout = (L, { title, description, key, body, active, type = "website", jsonLd = [], published, noindex = false, tools = false }) => {
+const NO_ADS = new Set(["about", "contact", "privacy", "legal", "app", "guides", "games"]); // «games»: Google no quiere anuncios pegados a los mandos de un juego
+const layout = (L, { title, description, key, body, active, type = "website", jsonLd = [], published, noindex = false, tools = false, games = false }) => {
   body = visibleCrumbs(L, jsonLd, body);
   const alts = counterparts(key);
   const pathName = alts[L.code];
@@ -724,6 +732,8 @@ ${navidadHead(cfg.navidad, `${u("/assets/navidad.js")}?v=${NAVIDAD_JS_V}`, THEME
 <link rel="stylesheet" href="${u("/assets/styles.css")}?v=${CSS_V}">
 ${tools ? `<link rel="stylesheet" href="${u("/assets/tools.css")}?v=${TOOLS_CSS_V}">
 <script src="${u("/assets/tools.js")}?v=${TOOLS_JS_V}" defer></script>` : ""}
+${games ? `<link rel="stylesheet" href="${u("/assets/games.css")}?v=${GAMES_CSS_V}">
+<script src="${u("/assets/games.js")}?v=${GAMES_JS_V}" defer></script>` : ""}
 ${ADS ? `<meta name="google-adsense-account" content="${esc(ADS)}">
 ${noindex || NO_ADS.has(key) ? "" : `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS)}" crossorigin="anonymous"></script>`}` : ""}
 ${GA ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(GA)}"></script>
@@ -808,6 +818,11 @@ const itemCard = (L, it, { num, variant = "mini" } = {}) => {
       </article>`;
 };
 
+// Tira «misión de hoy»: invita a jugar al acabar de leer (la misión la pone app.js según el día)
+const playStrip = (L) => {
+  const J = JUEGOS_T[L.code];
+  return `<a class="playstrip" href="${u(L.paths.games)}" data-mission='${esc(missionData(L.code))}'><span class="playstrip__pic" aria-hidden="true">${COVERS.fuga}</span><span class="playstrip__txt"><small>${esc(J.strip[0])}</small><b data-mission-t>${esc(J.strip[1])}</b></span><span class="gcard__go" aria-hidden="true">→</span></a>`;
+};
 const guidesCard = (L) => {
   const P = L.paths;
   const link = (href, ic, name, sub) => `<li><a href="${u(href)}"><span class="gl__ic" aria-hidden="true">${ic}</span><span><b>${esc(name)}</b><small>${esc(sub)}</small></span></a></li>`;
@@ -899,9 +914,14 @@ const homeBody = (L, b) => {
       };
       return `<section class="mine" data-mine aria-labelledby="mine-h" hidden><h2 id="mine-h">${esc(M.h)}</h2><div class="mine__row">${cell("p", P.progress, M.prog)}${cell("t", P.guideItem(GUIAS.find((g) => g.id === "trofeos").slug[L.code]), M.tr)}${cell("f", P.finds, M.finds)}${cell("d", P.dares, M.dares)}</div><a class="mine__today" href="${u(P.dares)}">${esc(M.today)} <b data-mine-today></b></a><script type="application/json" data-mine-x>${JSON.stringify(data).replace(/</g, "\\u003c")}</script></section>`;
     })()}
+    <section class="block home-play" aria-labelledby="home-p">
+      <div class="block__head"><h2 id="home-p">${esc(JUEGOS_T[L.code].homeH)}</h2><a class="more-btn" href="${u(P.games)}">${esc(JUEGOS_T[L.code].all)}</a></div>
+      ${playStrip(L)}
+      <div class="gm-row-home" data-no-swipe>${GAMES.map((id) => gameCard({ L, esc, id, href: u(P.games) })).join("")}</div>
+      <nav class="play-more" aria-label="${esc(JUEGOS_T[L.code].more)}">${[[P.quiz, L.t.quiz.tile], [P.dares, EXTRA_T[L.code].dare.h1], [P.bingo, JUGAR_T[L.code].bingo.h1]].map(([href, t]) => `<a class="gchip" href="${u(href)}">${esc(t)}</a>`).join("")}</nav>
+    </section>
     <div class="cta-row"><a class="quiz-cta" href="${u(P.progress)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${gIcon.trophy}</span><span class="quiz-cta__txt"><b>${esc(L.t.prog.h1)}</b><small>${esc(L.t.prog.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.prog.cta)} →</span></a>
-    <a class="quiz-cta" href="${u(P.quiz)}"><span class="quiz-cta__ic" aria-hidden="true">${uiIcon.spark}</span><span class="quiz-cta__txt"><b>${esc(L.t.quiz.h1)}</b><small>${esc(L.t.quiz.tileSub)}</small></span><span class="quiz-cta__go">${esc(L.t.quiz.cta)} →</span></a>
-    ${[[P.dares, gIcon.focus, EXTRA_T[L.code].dare.h1, EXTRA_T[L.code].dare.tile, EXTRA_T[L.code].dare.cta], [P.prices, gIcon.store, EXTRA_T[L.code].price.h1, EXTRA_T[L.code].price.tile(PRICES.items.length), EXTRA_T[L.code].price.tileCta], [P.bingo, uiIcon.spark, JUGAR_T[L.code].bingo.h1, JUGAR_T[L.code].bingo.tile, JUGAR_T[L.code].bingo.cta], [P.download, gIcon.clock, JUGAR_T[L.code].dl.h1, JUGAR_T[L.code].dl.tile, JUGAR_T[L.code].dl.cta]].map(([href, ic, t, d, go]) => `<a class="quiz-cta" href="${u(href)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${ic}</span><span class="quiz-cta__txt"><b>${esc(t)}</b><small>${esc(d)}</small></span><span class="quiz-cta__go">${esc(go)} →</span></a>`).join("\n    ")}</div>
+    ${[[P.prices, gIcon.store, EXTRA_T[L.code].price.h1, EXTRA_T[L.code].price.tile(PRICES.items.length), EXTRA_T[L.code].price.tileCta], [P.download, gIcon.clock, JUGAR_T[L.code].dl.h1, JUGAR_T[L.code].dl.tile, JUGAR_T[L.code].dl.cta]].map(([href, ic, t, d, go]) => `<a class="quiz-cta" href="${u(href)}"><span class="quiz-cta__ic quiz-cta__ic--prog" aria-hidden="true">${ic}</span><span class="quiz-cta__txt"><b>${esc(t)}</b><small>${esc(d)}</small></span><span class="quiz-cta__go">${esc(go)} →</span></a>`).join("\n    ")}</div>
     <section class="block home-guides" aria-labelledby="home-g">
       <div class="block__head"><h2 id="home-g">${esc(L.t.homeGuides)}</h2><a class="more-btn" href="${u(P.guides)}">${esc(L.t.ux.allGuides)}</a></div>
       <div class="hguides">${lead.map((g) => `<article class="hguide"><span class="gcard__ic" aria-hidden="true">${gIcon[g.icon] || gIcon.book}</span><h3><a href="${u(P.guideItem(g.slug[L.code]))}">${esc(g.h1[L.code])}</a></h3><p>${esc(g.quick[L.code])}</p><p class="muted small">${esc(L.t.gd.updated(fmtDate(L, g.updated, { day: "numeric", month: "long", year: "numeric" })))}</p></article>`).join("")}</div>
@@ -1045,6 +1065,7 @@ const briefBody = (L, b) => {
           : ""
       }
 
+      ${playStrip(L)}
       <nav class="pager" aria-label="${esc(L.t.otherDays)}">
         ${older ? `<a href="${u(P.brief(older.date))}">← ${esc(fmtDate(L, older.date, { day: "numeric", month: "long" }))}</a>` : "<span></span>"}
         ${newer ? `<a href="${u(P.brief(newer.date))}">${esc(fmtDate(L, newer.date, { day: "numeric", month: "long" }))} →</a>` : ""}
@@ -1638,6 +1659,7 @@ for (const code of ACTIVE) {
       ${faq.length ? `<section class="block" id="faq"><div class="block__head"><h2>${esc(G.faqTitle)}</h2></div><div class="faq">${faq.map(([q, a], i) => `<details${i < 1 ? " open" : ""}><summary>${esc(q)}</summary><div class="faq__a"><p>${esc(a)}</p></div></details>`).join("")}</div></section>` : ""}
       <p class="muted small">${esc(G.updated(fmtDate(L, g.updated, { day: "numeric", month: "long", year: "numeric" })))}</p>
       ${sourcesHtml(L, g.sources)}
+      ${playStrip(L)}
       <section class="block"><div class="block__head"><h2>${esc(G.related)}</h2></div><div class="gcards">${others(g.id).map(gcard).join("")}</div></section>
     </div>
     <aside class="col-side">${sideCards(L)}</aside>
@@ -1660,6 +1682,7 @@ for (const code of ACTIVE) {
         { href: P.progress, ic: gIcon.trophy, t: L.t.prog.h1, d: L.t.prog.tileSub },
         { href: P.vehicles, ic: gIcon.car, t: TOOLS_T[code].veh.h1, d: TOOLS_T[code].veh.tile(VEHICLES.items.length) },
         { href: P.reals, ic: gIcon.versus, t: REAL_T[code].h1, d: REAL_T[code].tile },
+        { href: P.games, ic: gIcon.cheat, t: JUEGOS_T[code].h1, d: JUEGOS_T[code].tile },
         { href: P.dares, ic: gIcon.focus, t: EXTRA_T[code].dare.h1, d: EXTRA_T[code].dare.tile },
         { href: P.bingo, ic: uiIcon.spark, t: JUGAR_T[code].bingo.h1, d: JUGAR_T[code].bingo.tile },
         { href: P.quiz, ic: uiIcon.spark, t: L.t.quiz.tile, d: L.t.quiz.tileSub },
@@ -1732,6 +1755,7 @@ for (const code of ACTIVE) {
     add("page", REAL_T[code].h1, REAL_T[code].lead, P.reals, VEHICLES.updated, `equivalente equivalencia real car lookalike marca brand ${realBrands(code, VEHICLES).brands.map((b) => b.name).join(" ")}`);
     add("page", EXTRA_T[code].price.h1, EXTRA_T[code].price.desc(PRICES.items.length), P.prices, PRICES.updated, `precio price cuánto cuesta how much euros dólares pesos ${PRICES.items.map((c) => c[code]).join(" ")}`);
     add("page", EXTRA_T[code].dare.h1, EXTRA_T[code].dare.desc(DARES.items.length), P.dares, DARES.updated, "retos challenges desafíos aburrido bored qué hacer ideas reto del día daily");
+    add("page", JUEGOS_T[code].h1, JUEGOS_T[code].desc, P.games, null, `minijuegos juegos gratis online games jugar aburrido wordle memoria ${GAMES.map((g) => JUEGOS_T[code].games[g][0]).join(" ")}`);
     add("page", JUGAR_T[code].bingo.h1, JUGAR_T[code].bingo.desc, P.bingo, BINGO.updated, "bingo cartón card directo stream twitch amigos friends");
     add("page", JUGAR_T[code].dl.h1, JUGAR_T[code].dl.desc(DOWNLOAD.gb), P.download, DOWNLOAD.updated, "descarga download tamaño size gb gigas espacio storage instalar install peso cuánto ocupa mbps");
     for (const t of TROPHIES.items) if (!t.hidden) add("guide", t.name, `${TOOLS_T[code].tiers[t.tier]} · ${t.t[code]}`, `${P.guideItem(GUIAS.find((g) => g.id === "trofeos").slug[code])}#t-${t.id}`, null, `${TOOLS_T[code].trophies}`);
@@ -1905,7 +1929,7 @@ for (const code of ACTIVE) {
         tools: true,
         active: "guide",
         jsonLd: [
-          crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.dares]]),
+          crumbsLd([[L.t.crumbHome, P.home], [JUEGOS_T[code].h1, P.games], [T.h1, P.dares]]),
           { "@context": "https://schema.org", "@type": "ItemList", name: T.h1, itemListElement: DARES.items.map((r, i) => ({ "@type": "ListItem", position: i + 1, name: r.t[code], url: `${abs(P.dares)}#${r.id}` })) },
         ],
         body: `
@@ -1937,7 +1961,7 @@ for (const code of ACTIVE) {
           key,
           tools: true,
           active: "guide",
-          jsonLd: [crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, href]]), appLd(T, href, desc), faqLd(faq)],
+          jsonLd: [crumbsLd([[L.t.crumbHome, P.home], key === "bingo" ? [JUEGOS_T[code].h1, P.games] : [L.t.gd.indexH1, P.guides], [T.h1, href]]), appLd(T, href, desc), faqLd(faq)],
           body: `
   <section class="page-head page-head--guide"><div class="wrap"><p class="eyebrow">${esc(T.eyebrow)}</p><h1>${esc(T.h1)}</h1><p class="lead-text">${esc(lead)}</p></div></section>
   <div class="wrap layout">
@@ -1958,6 +1982,38 @@ for (const code of ACTIVE) {
     page("bingo", bingo, bingo.desc, bingo.lead, bingo.faq, bingoApp({ L, bingo: BINGO, esc, I, icons: { spark: uiIcon.spark, share: tabIcon.share }, url: abs(P.bingo) }), BINGO.updated, ["actividades", "policia", "caza", "viajes", "radio", "coleccionables"]);
   }
 
+  // Minijuegos
+  {
+    const J = JUEGOS_T[code];
+    const gcard = (href, ic, t, d) => `<a class="gcard" href="${u(href)}"><span class="gcard__ic" aria-hidden="true">${ic}</span><span class="gcard__txt"><b>${esc(t)}</b><small>${esc(d)}</small></span><span class="gcard__go" aria-hidden="true">→</span></a>`;
+    write(
+      P.games,
+      layout(L, {
+        title: J.title,
+        description: J.desc,
+        key: "games",
+        games: true,
+        active: "games",
+        jsonLd: [
+          crumbsLd([[L.t.crumbHome, P.home], [J.h1, P.games]]),
+          { "@context": "https://schema.org", "@type": "ItemList", name: J.h1, itemListElement: GAMES.map((g, i) => ({ "@type": "ListItem", position: i + 1, name: J.games[g][0], url: `${abs(P.games)}#${g}` })) },
+          { "@context": "https://schema.org", "@type": "WebApplication", name: J.h1, url: abs(P.games), description: J.desc, inLanguage: code, applicationCategory: "GameApplication", operatingSystem: "Any", isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" }, publisher },
+          { "@context": "https://schema.org", "@type": "FAQPage", inLanguage: code, mainEntity: J.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+        ],
+        body: `
+  <section class="page-head page-head--guide"><div class="wrap"><p class="eyebrow">${esc(J.eyebrow)}</p><h1>${esc(J.h1)}</h1><p class="lead-text">${esc(J.lead)}</p></div></section>
+  <div class="wrap gm-page">
+      ${gamesApp({
+        L, esc, I, icons: uiIcon, rich: (s) => rich(code, s), credit: VEHICLES.source,
+        data: gamesData({ L, juegos: JUEGOS, vehicles: VEHICLES, cheats: TRUCOS.cheats, urls: { cheats: u(P.cheats), self: abs(P.games) } }),
+        more: gcard(P.quiz, uiIcon.spark, L.t.quiz.tile, L.t.quiz.tileSub) + gcard(P.dares, gIcon.focus, EXTRA_T[code].dare.h1, EXTRA_T[code].dare.tile) + gcard(P.bingo, gIcon.versus, JUGAR_T[code].bingo.h1, JUGAR_T[code].bingo.tile),
+      })}
+  </div>`,
+      })
+    );
+    sitemap.push(["games", P.games, JUEGOS.updated, "weekly", "0.9"]);
+  }
+
   // Test: ¿cuánto sabes de GTA 6?
   {
     const T = L.t.quiz;
@@ -1973,7 +2029,7 @@ for (const code of ACTIVE) {
         active: "guide",
         jsonLd: [
           { "@context": "https://schema.org", "@type": "Quiz", inLanguage: code, name: T.h1, about: "Grand Theft Auto VI", educationalLevel: "beginner", hasPart: bank.slice(0, 10).map((b) => ({ "@type": "Question", name: b.q, acceptedAnswer: { "@type": "Answer", text: b.o[b.a] } })) },
-          crumbsLd([[L.t.crumbHome, P.home], [L.t.gd.indexH1, P.guides], [T.h1, P.quiz]]),
+          crumbsLd([[L.t.crumbHome, P.home], [JUEGOS_T[code].h1, P.games], [T.h1, P.quiz]]),
           ...pageInfoLd(L, "quiz"),
         ],
         body: `
