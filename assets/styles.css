@@ -1737,6 +1737,24 @@ button, input[type="button"], input[type="submit"] { -webkit-appearance: none; a
 .calc__d { grid-area: d; color: var(--muted); }
 .calc .muted { margin: 0; }
 
+/* ================= Asistentes de las guías ================= */
+.decide { display: grid; gap: 16px; padding: 16px; border-radius: 18px; background: var(--card-bg); border: 1px solid var(--line-2); }
+.decide [hidden] { display: none; }
+.decide fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.decide legend { padding: 0; margin-bottom: 8px; font-weight: 800; }
+.decide__o { display: flex; flex-wrap: wrap; gap: 8px; }
+.decide__o label { position: relative; cursor: pointer; }
+.decide__o input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.decide__o span { display: flex; align-items: center; min-height: 44px; padding: 0.4rem 1rem; border-radius: 999px; border: 1px solid var(--line-2); background: var(--bg-2); font-weight: 600; }
+.decide__o input:checked + span { background: var(--sunset); border-color: transparent; color: var(--on-accent); }
+.decide__o input:focus-visible + span { outline: 2px solid var(--cyan); outline-offset: 2px; }
+.decide__r { display: grid; gap: 10px; }
+.decide__r > p { margin: 0; }
+.decide__i { padding: 14px 16px; border-radius: 14px; background: var(--bg-2); border-left: 4px solid var(--pink); }
+.decide__i small { color: var(--muted); }
+.decide__i b { display: block; margin: 2px 0 4px; font-size: 1.15rem; }
+.decide__i p { margin: 0; color: var(--text-soft); }
+
 /* ================= Secretos: «Lo he encontrado» ================= */
 .found-bar { display: grid; gap: 8px; margin: 12px 0 16px; padding: 14px 16px; border-radius: 16px; background: var(--card-bg); border: 1px solid var(--line-2); }
 .found-bar__top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
