@@ -1098,6 +1098,25 @@
     paint();
   })();
 
+  // ================= Asistentes de las guías: preguntas y recomendación =================
+  document.querySelectorAll("[data-decide]").forEach(function (box) {
+    var wait = box.querySelector("[data-decide-wait]"), res = box.querySelectorAll("[data-if]"), sets = box.querySelectorAll("fieldset").length;
+    function paint() {
+      var got = {}, hit = null;
+      box.querySelectorAll("input:checked").forEach(function (i) { got[i.getAttribute("data-q")] = +i.value; });
+      var all = Object.keys(got).length === sets;
+      res.forEach(function (r) {
+        var c = JSON.parse(r.getAttribute("data-if"));
+        var ok = all && !hit && Object.keys(c).every(function (k) { return c[k].indexOf(got[k]) > -1; });
+        if (ok) hit = r;
+        r.hidden = !ok;
+      });
+      wait.hidden = all;
+    }
+    box.addEventListener("change", paint);
+    paint();
+  });
+
   // ================= Test: ¿cuánto sabes de GTA 6? =================
   (function () {
     var box = document.querySelector("[data-quiz]"), dataEl = document.getElementById("quiz-data");

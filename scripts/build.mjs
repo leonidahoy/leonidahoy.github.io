@@ -1590,6 +1590,15 @@ for (const code of ACTIVE) {
         const cell = (c) => esc(withToday(L, typeof c === "string" ? c : c[code]));
         return `<section class="block">${title}<div class="gtable" tabindex="0" role="region" aria-label="${esc(sec.title[code])}"><table><thead><tr>${sec.head[code].map((h, i) => (h ? `<th scope="col"${n(i)}>${esc(h)}</th>` : "<td></td>")).join("")}</tr></thead><tbody>${sec.rows.map((row) => `<tr><th scope="row">${cell(row[0])}</th>${row.slice(1).map((c, i) => `<td${n(i + 1)}>${cell(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${sec.note ? `<p class="muted small">${esc(withToday(L, sec.note[code]))}</p>` : ""}</section>`;
       }
+      // Asistente: preguntas con botones y una recomendación. Gana el primer resultado cuyo `if` se cumple
+      // ({"0": [1, 2]} = en la pregunta 0 se eligió la opción 1 o la 2). Sin JavaScript se ven todas.
+      if (sec.type === "decide") {
+        const id = `dc-${sec.title.en.toLowerCase().replace(/[^a-z]+/g, "-").slice(0, 24)}`;
+        const combos = sec.questions.reduce((acc, q) => acc.flatMap((c) => q.o.map((_, i) => [...c, i])), [[]]);
+        const lost = combos.find((c) => !sec.results.some((r) => Object.entries(r.if).every(([k, v]) => v.includes(c[k]))));
+        if (lost) throw new Error(`content/guias.json: el asistente «${sec.title.es}» no tiene respuesta para ${lost.join(", ")}`);
+        return `<section class="block">${title}<div class="decide" data-decide>${sec.questions.map((q, i) => `<fieldset><legend>${esc(q.q[code])}</legend><div class="decide__o">${q.o.map((o, j) => `<label><input type="radio" name="${id}-${i}" value="${j}" data-q="${i}" autocomplete="off"><span>${esc(o[code])}</span></label>`).join("")}</div></fieldset>`).join("")}<div class="decide__r" role="status"><p class="muted" data-decide-wait hidden>${esc(G.decideWait)}</p>${sec.results.map((r) => `<div class="decide__i" data-if="${esc(JSON.stringify(r.if))}"><small>${esc(r.for[code])}</small><b>${esc(r.t[code])}</b><p>${esc(r.d[code])}</p></div>`).join("")}</div></div></section>`;
+      }
       if (sec.type === "slack") return slackTable({ L, title: sec.title[code], prog: PROG, esc });
       if (sec.type === "bars")
         return `<section class="block">${title}<ul class="hbars">${sec.items.map((it) => `<li class="${it.hl ? "is-hl" : ""}"><span class="hbars__t">${esc(it.t[code])}</span><span class="hbars__track"><span class="hbars__fill" style="--w:${Math.min(100, Math.round((it.v / (sec.max || 100)) * 100))}%"></span></span><b class="hbars__v">${esc(it.label[code])}</b></li>`).join("")}</ul></section>`;

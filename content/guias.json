@@ -123,7 +123,7 @@
               "## Xbox Series S",
               "Es la versión más modesta de la generación actual, pero el juego está pensado para ella. Microsoft usa precisamente los ajustes de Series S para la versión en la nube.",
               "## Xbox One y la nube",
-              "Según Microsoft, GTA 6 también se puede jugar en streaming a través de la nube de Xbox en Xbox One y Xbox Series, con la calidad de una Series S. Hace falta una buena conexión y los requisitos de suscripción que marque la tienda de Xbox. En el lanzamiento no estaba previsto en PC, móviles ni televisores. En PS4 no está disponible."
+              "Según Microsoft, GTA 6 también se puede jugar en streaming a través de la nube de Xbox en Xbox One y Xbox Series, con la calidad de una Series S. Hace falta una buena conexión y los requisitos de suscripción que marque la tienda de Xbox. Desde diciembre funciona también en algunos televisores Samsung, pero no en PC ni en móviles. En PS4 no está disponible."
             ],
             "en": [
               "If you already own a PS5 or an Xbox Series X|S, there's no need to change anything: according to published information, the game targets a stable 30 fps on every console, PS5 Pro included. The difference between models is mostly visual, not smoothness.",
@@ -132,7 +132,7 @@
               "## Xbox Series S",
               "It's the most modest console of the current generation, but the game is built for it. Microsoft uses the Series S settings for the cloud version.",
               "## Xbox One and the cloud",
-              "According to Microsoft, GTA 6 can also be streamed through Xbox Cloud Gaming on Xbox One and Xbox Series, at Series S quality. You need a good connection and whatever subscription the Xbox store requires. At launch it wasn't planned for PC, phones or TVs. It isn't available on PS4."
+              "According to Microsoft, GTA 6 can also be streamed through Xbox Cloud Gaming on Xbox One and Xbox Series, at Series S quality. You need a good connection and whatever subscription the Xbox store requires. Since December it also works on some Samsung TVs, but not on PC or phones. It isn't available on PS4."
             ]
           }
         },
@@ -4405,22 +4405,22 @@
     {
       "id": "pc",
       "icon": "focus",
-      "updated": "2026-12-23",
+      "updated": "2026-12-28",
       "slug": {
         "es": "gta-6-pc-cuando-sale",
         "en": "gta-6-pc-release-date"
       },
       "short": {
-        "es": "Lo confirmado, los rumores y los plazos",
-        "en": "What's confirmed, the rumors and the timing"
+        "es": "Qué se sabe, si esperar y cómo jugar ya",
+        "en": "What's known, whether to wait and how to play now"
       },
       "title": {
-        "es": "GTA 6 para PC: cuándo sale y qué se sabe de verdad",
-        "en": "GTA 6 on PC: release date and what we really know"
+        "es": "GTA 6 para PC: cuándo sale y cómo jugarlo mientras tanto",
+        "en": "GTA 6 on PC: release date and how to play it meanwhile"
       },
       "desc": {
-        "es": "¿Cuándo sale GTA 6 en PC? Lo que han dicho Take-Two y Rockstar, el rumor de principios de 2027 y cuánto tardaron en llegar los juegos anteriores.",
-        "en": "When is GTA 6 coming to PC? What Take-Two and Rockstar have said, the early 2027 rumor, how long earlier games took and what about system requirements."
+        "es": "GTA 6 no tiene fecha para PC. Qué está confirmado, cuánto tardaron los anteriores, cómo jugarlo desde tu ordenador con Remote Play y si te conviene esperar.",
+        "en": "GTA 6 has no PC date. What's confirmed, how long earlier games took, how to play it from your computer with Remote Play and whether you should wait."
       },
       "h1": {
         "es": "GTA 6 para PC: cuándo sale",
@@ -4432,8 +4432,8 @@
         "en": "GTA VI has been out on PS5 and Xbox Series X|S since November 19, 2026. Here we separate what's known about the PC version from what's only being talked about."
       },
       "quick": {
-        "es": "GTA 6 no tiene fecha para PC y Rockstar ni siquiera ha anunciado esa versión. El rumor con más peso, de GamesBeat, apunta al primer trimestre de 2027, pero cita fuentes anónimas. Tampoco hay requisitos oficiales: las tablas que circulan son estimaciones.",
-        "en": "GTA 6 has no PC date, and Rockstar hasn't even announced that version. The strongest rumor, from GamesBeat, points to the first quarter of 2027, but it cites anonymous sources. There are no official system requirements either: the tables going around are estimates."
+        "es": "GTA 6 no tiene fecha para PC y Rockstar ni siquiera ha anunciado esa versión. El rumor con más peso, de GamesBeat, apunta al primer trimestre de 2027, pero cita fuentes anónimas. Tampoco hay requisitos oficiales: las tablas que circulan son estimaciones. Si tienes una PS5 o una Xbox Series, ya puedes jugar desde el ordenador con el juego a distancia de tu consola.",
+        "en": "GTA 6 has no PC date, and Rockstar hasn't even announced that version. The strongest rumor, from GamesBeat, points to the first quarter of 2027, but it cites anonymous sources. There are no official system requirements either: the tables going around are estimates. If you own a PS5 or an Xbox Series, you can already play from your computer using your console's remote play."
       },
       "sections": [
         {
@@ -4488,6 +4488,17 @@
               }
             },
             {
+              "s": "rumor",
+              "t": {
+                "es": "Una pista en los avisos legales",
+                "en": "A hint in the legal notices"
+              },
+              "d": {
+                "es": "Al pedir en diciembre la retirada de versiones pirata, Take-Two dijo que eran anteriores a cualquier estreno oficial en PC. Hay quien lo lee como una pista, pero es lenguaje legal y no da ninguna fecha.",
+                "en": "When it asked for pirated versions to be taken down in December, Take-Two said they came before any official PC release. Some read that as a hint, but it's legal wording and gives no date."
+              }
+            },
+            {
               "s": "no",
               "t": {
                 "es": "Sin requisitos oficiales",
@@ -4499,6 +4510,362 @@
               }
             }
           ]
+        },
+        {
+          "type": "decide",
+          "title": {
+            "es": "¿Espero al PC o juego ya?",
+            "en": "Wait for PC or play now?"
+          },
+          "questions": [
+            {
+              "q": {
+                "es": "¿Tienes una PS5 o una Xbox Series?",
+                "en": "Do you own a PS5 or an Xbox Series?"
+              },
+              "o": [
+                {
+                  "es": "Sí",
+                  "en": "Yes"
+                },
+                {
+                  "es": "No, pero podría comprarla",
+                  "en": "No, but I could buy one"
+                },
+                {
+                  "es": "No, y no quiero comprarla",
+                  "en": "No, and I don't want to"
+                }
+              ]
+            },
+            {
+              "q": {
+                "es": "¿Cuánto puedes esperar?",
+                "en": "How long can you wait?"
+              },
+              "o": [
+                {
+                  "es": "Quiero jugar ya",
+                  "en": "I want to play now"
+                },
+                {
+                  "es": "Unos meses",
+                  "en": "A few months"
+                },
+                {
+                  "es": "Lo que haga falta",
+                  "en": "As long as it takes"
+                }
+              ]
+            },
+            {
+              "q": {
+                "es": "¿Qué te importa más?",
+                "en": "What matters most to you?"
+              },
+              "o": [
+                {
+                  "es": "Vivir la historia",
+                  "en": "The story"
+                },
+                {
+                  "es": "Más fps, ratón y teclado",
+                  "en": "More fps, mouse and keyboard"
+                },
+                {
+                  "es": "Gastar lo menos posible",
+                  "en": "Spending as little as possible"
+                }
+              ]
+            }
+          ],
+          "results": [
+            {
+              "if": {
+                "0": [
+                  0
+                ],
+                "2": [
+                  1
+                ],
+                "1": [
+                  1,
+                  2
+                ]
+              },
+              "for": {
+                "es": "Tienes consola, pero prefieres jugar en PC",
+                "en": "You own a console but prefer playing on PC"
+              },
+              "t": {
+                "es": "Puedes esperar, pero ponte un límite",
+                "en": "You can wait, but set a limit"
+              },
+              "d": {
+                "es": "Ninguna consola pasa de 30 fps, así que tu motivo es bueno. El problema es que no hay fecha. Decide hasta cuándo esperas (por ejemplo, el verano de 2027) y, si llega sin anuncio, juega en la consola que ya tienes.",
+                "en": "No console goes above 30 fps, so your reason is a good one. The problem is there's no date. Decide how long you'll wait (say, summer 2027) and, if there's still no announcement, play on the console you already own."
+              }
+            },
+            {
+              "if": {
+                "0": [
+                  0
+                ]
+              },
+              "for": {
+                "es": "Ya tienes consola",
+                "en": "You already own a console"
+              },
+              "t": {
+                "es": "Juega ya en tu consola",
+                "en": "Play now on your console"
+              },
+              "d": {
+                "es": "No ganas nada esperando una versión que nadie ha anunciado. Con la edición Estándar tienes toda la historia, y si prefieres sentarte delante del ordenador, usa el juego a distancia.",
+                "en": "You gain nothing by waiting for a version nobody has announced. The Standard edition has the whole story and, if you'd rather sit at your computer, use remote play."
+              }
+            },
+            {
+              "if": {
+                "0": [
+                  1
+                ],
+                "1": [
+                  0
+                ]
+              },
+              "for": {
+                "es": "Comprarías una consola y quieres jugar ya",
+                "en": "You'd buy a console and want to play now"
+              },
+              "t": {
+                "es": "Compra la consola y olvídate del PC",
+                "en": "Buy the console and forget about PC"
+              },
+              "d": {
+                "es": "Es la única forma de jugar hoy con garantías. Antes de elegir, mira cómo va el juego en cada una: la diferencia de nitidez entre Series S y el resto es grande.",
+                "en": "It's the only reliable way to play today. Before choosing, check how the game runs on each: the gap in sharpness between Series S and the rest is big."
+              }
+            },
+            {
+              "if": {
+                "0": [
+                  1
+                ]
+              },
+              "for": {
+                "es": "Podrías comprar una consola, pero no tienes prisa",
+                "en": "You could buy a console but aren't in a hurry"
+              },
+              "t": {
+                "es": "No gastes todavía",
+                "en": "Don't spend yet"
+              },
+              "d": {
+                "es": "Take-Two suele presentar resultados a principios de febrero, y es cuando suelen preguntarle por el PC. Si para entonces sigue sin haber noticias, decide con lo que cueste la consola en ese momento.",
+                "en": "Take-Two usually reports results in early February, which is when it tends to get asked about PC. If there's still no news by then, decide based on what the console costs at that point."
+              }
+            },
+            {
+              "if": {
+                "0": [
+                  2
+                ],
+                "1": [
+                  0
+                ]
+              },
+              "for": {
+                "es": "No quieres consola, pero quieres jugar ya",
+                "en": "You don't want a console but want to play now"
+              },
+              "t": {
+                "es": "Solo te queda la nube, y no en el PC",
+                "en": "Only the cloud is left, and not on PC"
+              },
+              "d": {
+                "es": "Xbox lo ofrece en la nube en Xbox One y en algunos televisores Samsung, con el juego comprado aparte. Si no tienes ninguno de los dos, hoy no hay una forma legal de jugar.",
+                "en": "Xbox offers it through the cloud on Xbox One and some Samsung TVs, with the game bought separately. If you have neither, there's no legal way to play today."
+              }
+            },
+            {
+              "if": {
+                "0": [
+                  2
+                ]
+              },
+              "for": {
+                "es": "Solo jugarás en PC",
+                "en": "You'll only play on PC"
+              },
+              "t": {
+                "es": "Espera, y sin comprar nada",
+                "en": "Wait, and don't buy anything"
+              },
+              "d": {
+                "es": "Ni claves, ni reservas, ni piezas nuevas para el ordenador: todavía no hay requisitos. Evita los vídeos y las portadas con spoilers, porque la espera puede ser de más de un año.",
+                "en": "No keys, no preorders, no new computer parts: there are no requirements yet. Steer clear of videos and thumbnails with spoilers, because the wait could be over a year."
+              }
+            }
+          ]
+        },
+        {
+          "type": "tips",
+          "title": {
+            "es": "Cómo jugar desde el ordenador si tienes consola",
+            "en": "How to play from your computer if you own a console"
+          },
+          "items": [
+            {
+              "ic": "focus",
+              "t": {
+                "es": "Con una PS5: PS Remote Play",
+                "en": "With a PS5: PS Remote Play"
+              },
+              "d": {
+                "es": "Es la aplicación gratuita de Sony para Windows y Mac. El juego corre en tu consola y tú lo ves en el ordenador. Necesitas un mando de PlayStation y al menos 5 Mbps de subida y bajada; se recomiendan 15.",
+                "en": "It's Sony's free app for Windows and Mac. The game runs on your console and you see it on your computer. You need a PlayStation controller and at least 5 Mbps up and down; 15 is recommended."
+              }
+            },
+            {
+              "ic": "globe",
+              "t": {
+                "es": "Con una Xbox Series: juego a distancia",
+                "en": "With an Xbox Series: remote play"
+              },
+              "d": {
+                "es": "Funciona en la aplicación de Xbox para Windows o en el navegador, en xbox.com/remoteplay, que también sirve en Mac. Necesitas un mando y unos 10 Mbps.",
+                "en": "It works in the Xbox app for Windows or in the browser, at xbox.com/remoteplay, which also works on a Mac. You need a controller and about 10 Mbps."
+              }
+            },
+            {
+              "ic": "radio",
+              "t": {
+                "es": "Conecta la consola por cable",
+                "en": "Wire up the console"
+              },
+              "d": {
+                "es": "Es lo que más se nota. Si no puedes, usa la red wifi de 5 GHz y no descargues nada a la vez. Se verá igual o peor que en la tele, nunca mejor: sigue siendo la versión de consola a 30 fps.",
+                "en": "It makes the biggest difference. If you can't, use 5 GHz Wi-Fi and don't download anything at the same time. It'll look the same as on your TV or worse, never better: it's still the 30 fps console version."
+              }
+            },
+            {
+              "ic": "stealth",
+              "t": {
+                "es": "La nube de Xbox no vale para el PC",
+                "en": "Xbox's cloud doesn't cover PC"
+              },
+              "d": {
+                "es": "A diferencia de otros juegos, GTA VI no se puede jugar desde la nube en un ordenador. Tampoco está en GeForce Now, que necesita una versión de PC.",
+                "en": "Unlike other games, GTA VI can't be played from the cloud on a computer. It isn't on GeForce Now either, which needs a PC version."
+              }
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": {
+            "es": "Qué fecha saldría con cada precedente",
+            "en": "What date each precedent would give"
+          },
+          "head": {
+            "es": [
+              "Juego",
+              "En consola",
+              "En PC",
+              "Espera",
+              "Igual para GTA VI"
+            ],
+            "en": [
+              "Game",
+              "On console",
+              "On PC",
+              "Wait",
+              "Same for GTA VI"
+            ]
+          },
+          "num": [
+            3
+          ],
+          "rows": [
+            [
+              "GTA IV",
+              {
+                "es": "29 abr. 2008",
+                "en": "Apr 29, 2008"
+              },
+              {
+                "es": "2 dic. 2008",
+                "en": "Dec 2, 2008"
+              },
+              {
+                "es": "217 días",
+                "en": "217 days"
+              },
+              {
+                "es": "24 jun. 2027",
+                "en": "Jun 24, 2027"
+              }
+            ],
+            [
+              "Red Dead Redemption 2",
+              {
+                "es": "26 oct. 2018",
+                "en": "Oct 26, 2018"
+              },
+              {
+                "es": "5 nov. 2019",
+                "en": "Nov 5, 2019"
+              },
+              {
+                "es": "375 días",
+                "en": "375 days"
+              },
+              {
+                "es": "29 nov. 2027",
+                "en": "Nov 29, 2027"
+              }
+            ],
+            [
+              "GTA V",
+              {
+                "es": "17 sep. 2013",
+                "en": "Sep 17, 2013"
+              },
+              {
+                "es": "14 abr. 2015",
+                "en": "Apr 14, 2015"
+              },
+              {
+                "es": "574 días",
+                "en": "574 days"
+              },
+              {
+                "es": "15 jun. 2028",
+                "en": "Jun 15, 2028"
+              }
+            ],
+            [
+              "GTA VI",
+              {
+                "es": "19 nov. 2026",
+                "en": "Nov 19, 2026"
+              },
+              {
+                "es": "Sin anunciar",
+                "en": "Not announced"
+              },
+              {
+                "es": "{dias} días y sumando",
+                "en": "{dias} days and counting"
+              },
+              "–"
+            ]
+          ],
+          "note": {
+            "es": "Es una cuenta nuestra, no una previsión de Rockstar. Días contados a {hoy}.",
+            "en": "It's our own arithmetic, not a Rockstar forecast. Days counted as of {hoy}."
+          }
         },
         {
           "type": "bars",
@@ -4547,29 +4914,23 @@
         {
           "type": "text",
           "title": {
-            "es": "Qué fechas tendrían sentido",
-            "en": "Which dates would make sense"
+            "es": "Qué se puede sacar de esas fechas",
+            "en": "What those dates tell us"
           },
           "body": {
             "es": [
-              "Con esos plazos se puede hacer una cuenta sencilla desde el 19 de noviembre de 2026. Es una cuenta nuestra, no una previsión de Rockstar.",
-              "## Si repite lo de GTA IV",
-              "Siete meses llevan a junio de 2027.",
-              "## Si repite lo de Red Dead Redemption 2",
-              "Doce meses llevan a noviembre de 2027.",
-              "## Si repite lo de GTA V",
-              "Diecinueve meses llevan a junio de 2028.",
-              "El primer trimestre de 2027 del que habla GamesBeat sería, por tanto, el salto a PC más rápido de los tres. No es imposible, pero conviene esperar al anuncio."
+              "El primer trimestre de 2027 del que habla GamesBeat sería el salto a PC más rápido de los cuatro juegos. No es imposible, pero ningún precedente lo apoya.",
+              "## Cuánto suele avisar Rockstar",
+              "La versión de PC de Red Dead Redemption 2 se anunció el 4 de octubre de 2019 y salió el 5 de noviembre: un mes de margen. Que hoy no haya noticias no descarta nada, pero tampoco lo confirma.",
+              "## Por qué puede compensar esperar",
+              "En consola el juego va a 30 fps, y en PC lo normal es poder elegir más fotogramas, ratón y teclado y ajustes propios. A cambio, no se sabe cuándo ni qué ordenador hará falta."
             ],
             "en": [
-              "Those gaps allow a simple calculation from November 19, 2026. It's our own arithmetic, not a Rockstar forecast.",
-              "## If it follows GTA IV",
-              "Seven months lead to June 2027.",
-              "## If it follows Red Dead Redemption 2",
-              "Twelve months lead to November 2027.",
-              "## If it follows GTA V",
-              "Nineteen months lead to June 2028.",
-              "GamesBeat's first quarter of 2027 would therefore be a faster jump to PC than any of the three. It isn't impossible, but it's worth waiting for the announcement."
+              "GamesBeat's first quarter of 2027 would be the fastest jump to PC of the four games. It isn't impossible, but no precedent backs it up.",
+              "## How much notice Rockstar gives",
+              "The PC version of Red Dead Redemption 2 was announced on October 4, 2019 and released on November 5: one month's notice. No news today doesn't rule anything out, but it doesn't confirm anything either.",
+              "## Why waiting can pay off",
+              "On console the game runs at 30 fps, and PC versions usually let you choose more frames, mouse and keyboard and your own settings. The catch is that nobody knows when, or what computer you'll need."
             ]
           }
         },
@@ -4623,6 +4984,10 @@
             "No hay fecha. Rockstar no ha anunciado la versión de PC. GamesBeat habla del primer trimestre de 2027 con fuentes anónimas."
           ],
           [
+            "¿Se puede jugar a GTA 6 en el ordenador ahora?",
+            "Solo con tu propia consola: el juego a distancia de PS5 o de Xbox Series te deja verlo y controlarlo desde el ordenador. No hay versión de PC ni se puede usar la nube de Xbox en un ordenador."
+          ],
+          [
             "¿Qué requisitos tendrá GTA 6 en PC?",
             "No se conocen. Las tablas que circulan son estimaciones, no datos de Rockstar."
           ],
@@ -4639,6 +5004,10 @@
           [
             "When is GTA 6 coming to PC?",
             "There's no date. Rockstar hasn't announced a PC version. GamesBeat mentions the first quarter of 2027, citing anonymous sources."
+          ],
+          [
+            "Can you play GTA 6 on a computer now?",
+            "Only with your own console: PS5 or Xbox Series remote play lets you see and control it from your computer. There's no PC version, and Xbox's cloud doesn't work for it on a computer."
           ],
           [
             "What will the GTA 6 PC requirements be?",
@@ -4670,6 +5039,18 @@
         {
           "name": "Red Bull",
           "url": "https://www.redbull.com/int-en/gta-6-release-guide"
+        },
+        {
+          "name": "Heist Atlas",
+          "url": "https://heistatlas.com/en/pc/cloud-and-remote-play/"
+        },
+        {
+          "name": "Endgame Tools",
+          "url": "https://endgametools.com/en/gta-6/news/gta-6-pc"
+        },
+        {
+          "name": "GTA 6 in the Browser",
+          "url": "https://gta6inthebrowser.com/cloud-gaming"
         }
       ]
     },
@@ -5342,7 +5723,7 @@
     {
       "id": "ediciones",
       "icon": "store",
-      "updated": "2026-12-25",
+      "updated": "2026-12-28",
       "slug": {
         "es": "gta-6-edicion-estandar-o-ultimate",
         "en": "gta-6-standard-vs-ultimate-edition"
@@ -5477,6 +5858,185 @@
           ]
         },
         {
+          "type": "decide",
+          "title": {
+            "es": "¿Qué edición te conviene?",
+            "en": "Which edition suits you?"
+          },
+          "questions": [
+            {
+              "q": {
+                "es": "¿Ya tienes el juego?",
+                "en": "Do you already own the game?"
+              },
+              "o": [
+                {
+                  "es": "No",
+                  "en": "No"
+                },
+                {
+                  "es": "Sí, la Estándar",
+                  "en": "Yes, the Standard"
+                }
+              ]
+            },
+            {
+              "q": {
+                "es": "¿Hasta dónde piensas jugar?",
+                "en": "How far do you plan to play?"
+              },
+              "o": [
+                {
+                  "es": "Solo la historia",
+                  "en": "Just the story"
+                },
+                {
+                  "es": "Historia y secundarias",
+                  "en": "Story and side content"
+                },
+                {
+                  "es": "Todo, el 100 %",
+                  "en": "Everything, 100%"
+                }
+              ]
+            },
+            {
+              "q": {
+                "es": "¿Te gusta personalizar coches y ropa?",
+                "en": "Do you like customizing cars and clothes?"
+              },
+              "o": [
+                {
+                  "es": "Mucho",
+                  "en": "A lot"
+                },
+                {
+                  "es": "Un poco",
+                  "en": "A little"
+                },
+                {
+                  "es": "Nada",
+                  "en": "Not at all"
+                }
+              ]
+            }
+          ],
+          "results": [
+            {
+              "if": {
+                "0": [
+                  1
+                ],
+                "2": [
+                  0
+                ]
+              },
+              "for": {
+                "es": "Tienes la Estándar y te encanta personalizar",
+                "en": "You own the Standard and love customizing"
+              },
+              "t": {
+                "es": "Mejora a la Ultimate",
+                "en": "Upgrade to the Ultimate"
+              },
+              "d": {
+                "es": "Pagas unos 20 €, lo mismo que si la hubieras comprado de primeras. Mira antes los fallos abiertos: hay jugadores que cuentan que les desaparecen objetos de esa edición.",
+                "en": "You pay about $20, the same as if you'd bought it from the start. Check the open issues first: some players report items from that edition disappearing."
+              }
+            },
+            {
+              "if": {
+                "0": [
+                  1
+                ]
+              },
+              "for": {
+                "es": "Tienes la Estándar y personalizar no es lo tuyo",
+                "en": "You own the Standard and customizing isn't your thing"
+              },
+              "t": {
+                "es": "Quédate como estás",
+                "en": "Stay as you are"
+              },
+              "d": {
+                "es": "No te falta nada de la historia ni del mapa. La mejora seguirá a la venta si cambias de idea.",
+                "en": "You're not missing any story or map. The upgrade will still be on sale if you change your mind."
+              }
+            },
+            {
+              "if": {
+                "0": [
+                  0
+                ],
+                "1": [
+                  1,
+                  2
+                ],
+                "2": [
+                  0
+                ]
+              },
+              "for": {
+                "es": "Vas a jugar mucho y te encanta personalizar",
+                "en": "You'll play a lot and love customizing"
+              },
+              "t": {
+                "es": "Ultimate",
+                "en": "Ultimate"
+              },
+              "d": {
+                "es": "Es el único caso en el que la recomendamos de entrada. Repartidos entre 90 horas o más, los 20 € de diferencia son unos 20 céntimos por hora o menos.",
+                "en": "It's the only case where we recommend it from the start. Spread over 90 hours or more, the $20 difference comes to about 20 cents an hour or less."
+              }
+            },
+            {
+              "if": {
+                "0": [
+                  0
+                ],
+                "1": [
+                  1,
+                  2
+                ],
+                "2": [
+                  1
+                ]
+              },
+              "for": {
+                "es": "Vas a jugar mucho y dudas con los extras",
+                "en": "You'll play a lot and aren't sure about the extras"
+              },
+              "t": {
+                "es": "Estándar ahora, y ya verás",
+                "en": "Standard now, then see"
+              },
+              "d": {
+                "es": "Empieza con la Estándar. Si a mitad de la historia te descubres pasando ratos en el taller, compra la mejora: cuesta lo mismo que ahora.",
+                "en": "Start with the Standard. If halfway through the story you catch yourself spending time at the mod shop, buy the upgrade: it costs the same as now."
+              }
+            },
+            {
+              "if": {
+                "0": [
+                  0
+                ]
+              },
+              "for": {
+                "es": "Vas a por la historia o no te interesan los extras",
+                "en": "You're here for the story or don't care about extras"
+              },
+              "t": {
+                "es": "Estándar",
+                "en": "Standard"
+              },
+              "d": {
+                "es": "Trae la historia y el mapa completos. Lo que añade la Ultimate son coches, ropa, armas y negocios que apenas usarías.",
+                "en": "It has the full story and map. What the Ultimate adds is cars, clothes, weapons and businesses you'd barely use."
+              }
+            }
+          ]
+        },
+        {
           "type": "table",
           "title": {
             "es": "Cuánto te sale cada hora de juego",
@@ -5550,8 +6110,8 @@
         {
           "type": "tips",
           "title": {
-            "es": "Cuál te conviene",
-            "en": "Which one suits you"
+            "es": "Antes de decidirte",
+            "en": "Before you decide"
           },
           "items": [
             {
@@ -6757,7 +7317,7 @@
     {
       "id": "guardar",
       "icon": "save",
-      "updated": "2026-12-24",
+      "updated": "2026-12-28",
       "slug": {
         "es": "como-guardar-partida-gta-6",
         "en": "how-to-save-gta-6"
@@ -6917,6 +7477,75 @@
           ]
         },
         {
+          "type": "table",
+          "title": {
+            "es": "Qué hacer en cada situación",
+            "en": "What to do in each situation"
+          },
+          "head": {
+            "es": [
+              "Te pasa esto",
+              "Haz esto"
+            ],
+            "en": [
+              "If this happens",
+              "Do this"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "es": "«Guardar partida» sale en gris",
+                "en": "Save Game is grayed out"
+              },
+              {
+                "es": "Acaba la misión, pierde a la policía o espera a que termine la pelea. Si has usado un truco, hay que cargar una partida anterior",
+                "en": "Finish the mission, lose the police or wait for the fight to end. If you've used a cheat, you have to load an earlier save"
+              }
+            ],
+            [
+              {
+                "es": "Tienes que apagar en mitad de una misión",
+                "en": "You must switch off mid-mission"
+              },
+              {
+                "es": "Si puedes, termínala: lo que lleves de ella no se guarda a mano",
+                "en": "Finish it if you can: you can't manually save progress inside it"
+              }
+            ],
+            [
+              {
+                "es": "El juego se ha cerrado solo",
+                "en": "The game crashed"
+              },
+              {
+                "es": "Al volver, compara la hora del autoguardado con la de tu última ranura y carga la más reciente",
+                "en": "When you're back, compare the autosave's time with your latest slot and load the newer one"
+              }
+            ],
+            [
+              {
+                "es": "Vas a cargar una partida vieja",
+                "en": "You're about to load an old save"
+              },
+              {
+                "es": "Guarda antes la actual en una ranura libre",
+                "en": "Save the current one to a free slot first"
+              }
+            ],
+            [
+              {
+                "es": "Vas a cambiar de consola o a reinstalar",
+                "en": "You're switching consoles or reinstalling"
+              },
+              {
+                "es": "Sube antes las partidas a la nube y comprueba allí la fecha",
+                "en": "Upload your saves to the cloud first and check the date there"
+              }
+            ]
+          ]
+        },
+        {
           "type": "text",
           "title": {
             "es": "Una rutina que evita disgustos",
@@ -6945,6 +7574,108 @@
               "## Careful when loading an old save",
               "According to one of the guides we checked, loading one also overwrites the autosave. Save your current progress to another slot first."
             ]
+          }
+        },
+        {
+          "type": "table",
+          "title": {
+            "es": "Un plan para las 15 ranuras",
+            "en": "A plan for the 15 slots"
+          },
+          "head": {
+            "es": [
+              "N.º",
+              "Para qué",
+              "Cuándo guardas ahí"
+            ],
+            "en": [
+              "Slot",
+              "What for",
+              "When to save there"
+            ]
+          },
+          "rows": [
+            [
+              "1–2",
+              {
+                "es": "Partida del día",
+                "en": "Everyday save"
+              },
+              {
+                "es": "Al acabar cada sesión, una vez en cada una",
+                "en": "At the end of each session, alternating between them"
+              }
+            ],
+            [
+              "3",
+              {
+                "es": "Antes de una misión larga",
+                "en": "Before a long mission"
+              },
+              {
+                "es": "Cuando te avise de que empieza algo grande",
+                "en": "When the game hints something big is coming"
+              }
+            ],
+            [
+              "4",
+              {
+                "es": "Antes de usar trucos",
+                "en": "Before using cheats"
+              },
+              {
+                "es": "Siempre: con un truco activo ya no se puede",
+                "en": "Every time: you can't once a cheat is on"
+              }
+            ],
+            [
+              "5–9",
+              {
+                "es": "Principio de cada capítulo",
+                "en": "Start of each chapter"
+              },
+              {
+                "es": "Una por capítulo, y no se vuelve a tocar",
+                "en": "One per chapter, then leave it alone"
+              }
+            ],
+            [
+              "10",
+              {
+                "es": "Antes del tramo final",
+                "en": "Before the final stretch"
+              },
+              {
+                "es": "Cuando el juego te pregunte si quieres seguir o esperar",
+                "en": "When the game asks whether to proceed or wait"
+              }
+            ],
+            [
+              "11",
+              {
+                "es": "Historia terminada",
+                "en": "Story finished"
+              },
+              {
+                "es": "Nada más volver al mundo abierto",
+                "en": "As soon as you're back in the open world"
+              }
+            ],
+            [
+              "12–15",
+              {
+                "es": "Libres",
+                "en": "Free"
+              },
+              {
+                "es": "Otra persona en casa, una segunda partida o un experimento",
+                "en": "Someone else at home, a second playthrough or an experiment"
+              }
+            ]
+          ],
+          "note": {
+            "es": "Es una propuesta nuestra. Lo importante es no usar siempre la misma: con dos ya evitas la mayoría de los disgustos.",
+            "en": "This is our suggestion. What matters is not always using the same slot: two are enough to avoid most of the grief."
           }
         },
         {
@@ -6984,6 +7715,10 @@
           [
             "¿Se pueden repetir las misiones?",
             "Las de la historia, no. Por eso conviene conservar varias partidas guardadas."
+          ],
+          [
+            "¿Cuántas ranuras conviene usar?",
+            "Al menos dos que se turnen y una al empezar cada capítulo. Con eso quedan ocho libres de las 15."
           ]
         ],
         "en": [
@@ -7002,6 +7737,10 @@
           [
             "Can you replay missions?",
             "Not story missions. That's why it's worth keeping several saves."
+          ],
+          [
+            "How many slots should I use?",
+            "At least two that take turns and one at the start of each chapter. That leaves eight of the 15 free."
           ]
         ]
       },

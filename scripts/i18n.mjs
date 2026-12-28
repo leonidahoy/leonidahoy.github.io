@@ -369,6 +369,7 @@ export const LOCALES = {
         facts: { ok: "Confirmado", no: "Sin anunciar", rumor: "Rumor" },
         tl: { soon: "Próximamente", kinds: { context: "Contexto", news: "Anuncio", trailer: "Tráiler", delay: "Retraso", launch: "Lanzamiento", patch: "Parche" } },
         cmpWhat: "Qué comparamos",
+        decideWait: "Responde a todas las preguntas y te decimos qué haríamos.",
         popular: "Guías más útiles",
         calc: {
           label: "¿Cuántas horas juegas a la semana?",
@@ -968,6 +969,7 @@ export const LOCALES = {
         facts: { ok: "Confirmed", no: "Not announced", rumor: "Rumor" },
         tl: { soon: "Coming up", kinds: { context: "Context", news: "Announcement", trailer: "Trailer", delay: "Delay", launch: "Launch", patch: "Patch" } },
         cmpWhat: "What we compare",
+        decideWait: "Answer every question and we'll tell you what we'd do.",
         popular: "Most useful guides",
         calc: {
           label: "How many hours a week do you play?",
