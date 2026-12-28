@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "count": 10,
   "items": [
     {
@@ -1215,6 +1215,60 @@
       "x": {
         "es": "«CONSUME», según Game Rant. Es un hallazgo de jugadores que Rockstar no ha comentado.",
         "en": "\"CONSUME\", according to Game Rant. It's a player find Rockstar hasn't commented on."
+      }
+    },
+    {
+      "id": "time-mejor-juego",
+      "link": "news",
+      "q": {
+        "es": "¿Qué revista puso a GTA VI como mejor videojuego de 2026?",
+        "en": "Which magazine named GTA VI the best video game of 2026?"
+      },
+      "o": {
+        "es": [
+          "TIME",
+          "National Geographic",
+          "Forbes",
+          "Vogue"
+        ],
+        "en": [
+          "TIME",
+          "National Geographic",
+          "Forbes",
+          "Vogue"
+        ]
+      },
+      "a": 0,
+      "x": {
+        "es": "TIME puso a GTA VI en el primer puesto de su lista de los 10 mejores videojuegos de 2026, según Vice.",
+        "en": "TIME put GTA VI first on its list of the 10 best video games of 2026, per Vice."
+      }
+    },
+    {
+      "id": "evento-navidad-gta6",
+      "link": "g:navidad",
+      "q": {
+        "es": "¿Ha anunciado Rockstar un evento de Navidad en GTA VI?",
+        "en": "Has Rockstar announced a Christmas event in GTA VI?"
+      },
+      "o": {
+        "es": [
+          "No, el festivo oficial es de GTA Online",
+          "Sí, con nieve en Leónida",
+          "Sí, desde el 22 de diciembre",
+          "Sí, solo en PS5"
+        ],
+        "en": [
+          "No, the official festive event is GTA Online's",
+          "Yes, with snow in Leonida",
+          "Yes, from December 22",
+          "Yes, PS5 only"
+        ]
+      },
+      "a": 0,
+      "x": {
+        "es": "No: la nieve y los regalos oficiales son de GTA Online. En Leónida solo hay una casa decorada que es un secreto de jugadores.",
+        "en": "No: the official snow and gifts are in GTA Online. In Leonida there's just a decorated house, a player-found secret."
       }
     }
   ]

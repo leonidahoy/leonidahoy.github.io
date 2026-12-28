@@ -3509,7 +3509,7 @@
     {
       "id": "navidad",
       "icon": "calendar",
-      "updated": "2026-12-22",
+      "updated": "2026-12-28",
       "slug": {
         "es": "navidad-nieve-gta-6",
         "en": "gta-6-christmas-snow"
@@ -3698,6 +3698,14 @@
           [
             "¿Dónde está la casa de Navidad en GTA 6?",
             "En Sunset Drive, en Key Lento, al suroeste de la primera casa de Jason. Se ve mejor de noche y no se puede entrar."
+          ],
+          [
+            "¿Puedo entrar en la casa de Navidad de Key Lento?",
+            "No: según las guías, puedes subir al tejado pero no entrar. Lo mejor es verla de noche, cuando se encienden las luces."
+          ],
+          [
+            "¿La casa de Navidad desaparecerá después de las fiestas?",
+            "Rockstar no ha dicho nada. Algunos jugadores la vieron a los pocos días del lanzamiento, lo que apunta a una decoración permanente y no a un evento, aunque no está confirmado."
           ]
         ],
         "en": [
@@ -3716,6 +3724,14 @@
           [
             "Where is the Christmas house in GTA 6?",
             "On Sunset Drive in Key Lento, southwest of Jason's first house. It looks best at night and you can't go inside."
+          ],
+          [
+            "Can I go inside Key Lento's Christmas house?",
+            "No: according to guides you can climb onto the roof but not enter. It's best seen at night, when the lights come on."
+          ],
+          [
+            "Will the Christmas house disappear after the holidays?",
+            "Rockstar hasn't said anything. Some players saw it within days of launch, which points to permanent decoration rather than an event, though it isn't confirmed."
           ]
         ]
       },
@@ -3735,6 +3751,10 @@
         {
           "name": "Gamertag Mythras",
           "url": "https://gamertagmythras.com/blog/gta-6/gta-6-christmas-house"
+        },
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-christmas-house-easter-egg/"
         }
       ]
     },
