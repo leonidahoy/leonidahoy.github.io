@@ -1098,6 +1098,40 @@
     paint();
   })();
 
+  // ================= Calculadora de dinero: ¿cuánto te falta? =================
+  (function () {
+    var box = document.querySelector("[data-goal]");
+    if (!box) return;
+    var t; try { t = JSON.parse(box.querySelector("[data-goal-t]").textContent); } catch (e) { return; }
+    var $ = function (k) { return box.querySelector("[data-goal-" + k + "]"); };
+    var sel = $("g"), own = $("own"), val = $("v"), have = $("h"), chap = $("c"), rows = box.querySelectorAll("[data-goal-m]");
+    var nf; try { nf = new Intl.NumberFormat(box.getAttribute("data-locale"), { useGrouping: "always" }); } catch (e) { nf = new Intl.NumberFormat("es-ES"); }
+    function money(n) { return t.money.replace("{n}", function () { return nf.format(n); }); }
+    function put(s, k, v) { return s.replace(k, function () { return v; }); }
+    function num(i) { return Math.min(99999999, Math.max(0, Math.floor(+i.value || 0))); }
+    var saved = (store.get("lh-goal") || "").split("|");
+    if (+saved[0] > 0) have.value = saved[0];
+    if (chap.querySelector('option[value="' + (+saved[1] || 0) + '"]')) chap.value = saved[1];
+    function paint() {
+      own.hidden = sel.value !== "";
+      var price = own.hidden ? +sel.value : num(val), need = Math.max(0, price - num(have)), c = +chap.value, best = null;
+      $("need").textContent = !price ? t.ask : need ? put(t.need, "{m}", money(need)) : t.ready;
+      rows.forEach(function (r) {
+        var lo = +r.getAttribute("data-lo"), hi = +r.getAttribute("data-hi"), from = +r.getAttribute("data-from"), on = c >= from;
+        var a = Math.ceil(need / hi), b = Math.ceil(need / lo);
+        r.classList.remove("is-best");
+        r.classList.toggle("is-done", !on || !need);
+        r.querySelector("[data-goal-n]").textContent = !on ? t.locked : !need ? "–" : b === 1 ? t.once : a === b ? put(t.times, "{n}", nf.format(b)) : put(put(t.range, "{a}", nf.format(a)), "{b}", nf.format(b));
+        r.querySelector("[data-goal-w]").textContent = from === 5 ? t.late : put(t.from, "{n}", from);
+        if (on && need && (!best || b < best.b)) best = { b: b, r: r };
+      });
+      if (best) { best.r.classList.add("is-best"); best.r.querySelector("[data-goal-w]").textContent = t.best; }
+    }
+    box.addEventListener("input", paint);
+    box.addEventListener("change", function () { store.set("lh-goal", num(have) + "|" + chap.value); paint(); });
+    paint();
+  })();
+
   // ================= Asistentes de las guías: preguntas y recomendación =================
   document.querySelectorAll("[data-decide]").forEach(function (box) {
     var wait = box.querySelector("[data-decide-wait]"), res = box.querySelectorAll("[data-if]"), sets = box.querySelectorAll("fieldset").length;

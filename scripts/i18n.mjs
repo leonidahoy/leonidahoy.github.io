@@ -372,6 +372,15 @@ export const LOCALES = {
         cmpWhat: "Qué comparamos",
         decideWait: "Responde a todas las preguntas y te decimos qué haríamos.",
         popular: "Guías más útiles",
+        goal: {
+          money: (n) => `${n} $`,
+          what: "¿Qué quieres comprar?", other: "Otra cantidad", own: "¿Cuánto cuesta?", have: "¿Cuánto tienes ya?", where: "¿Por dónde vas?",
+          chapter: (n) => `Capítulo ${n}`, done: "He terminado la historia",
+          need: (m) => `Te faltan ${m}`, ready: "¡Ya te llega!", ask: "Escribe cuánto cuesta",
+          times: (n) => (n === 1 ? "1 vez" : `${n} veces`), range: (a, b) => `${a}–${b} veces`,
+          each: (a, b) => `${a} a ${b} cada vez`, best: "Lo que menos tienes que repetir ahora", late: "Desde el final del capítulo 4", from: (n) => `Desde el capítulo ${n}`, locked: "Aún no",
+          note: "El primer número es con el mejor pago y el segundo con el peor. Son estimaciones: lo que cobras depende del coche, de la tienda y de lo que te lleves.",
+        },
         calc: {
           label: "¿Cuántas horas juegas a la semana?",
           perWeek: (n) => `${n} h por semana`,
@@ -973,6 +982,15 @@ export const LOCALES = {
         cmpWhat: "What we compare",
         decideWait: "Answer every question and we'll tell you what we'd do.",
         popular: "Most useful guides",
+        goal: {
+          money: (n) => `$${n}`,
+          what: "What do you want to buy?", other: "Another amount", own: "How much does it cost?", have: "How much do you have?", where: "Where are you up to?",
+          chapter: (n) => `Chapter ${n}`, done: "I've finished the story",
+          need: (m) => `You still need ${m}`, ready: "You can already afford it!", ask: "Type how much it costs",
+          times: (n) => (n === 1 ? "once" : `${n} times`), range: (a, b) => `${a}–${b} times`,
+          each: (a, b) => `${a} to ${b} each time`, best: "The least repeating right now", late: "From the end of Chapter 4", from: (n) => `From Chapter ${n}`, locked: "Not yet",
+          note: "The first number assumes the best payout and the second the worst. These are estimates: what you get depends on the car, the store and what you take.",
+        },
         calc: {
           label: "How many hours a week do you play?",
           perWeek: (n) => `${n} h per week`,

@@ -1729,6 +1729,9 @@ button, input[type="button"], input[type="submit"] { -webkit-appearance: none; a
 .calc__row input { -webkit-appearance: none; appearance: none; text-align: left; }
 .calc__res li.is-done { opacity: 0.75; }
 .calc__d:empty { display: none; }
+.calc [hidden] { display: none; }
+.calc__res li.is-best { border-color: var(--pink); }
+.calc p.calc__lab { margin: 0; font-size: 1.1rem; }
 .calc__out { flex: none; min-width: 9ch; font-weight: 900; font-size: 1.05rem; text-align: right; font-variant-numeric: tabular-nums; }
 .calc__res { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .calc__res li { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "t w" "d d"; gap: 2px 12px; padding: 10px 12px; border-radius: 14px; background: var(--bg-2); border: 1px solid var(--line); }

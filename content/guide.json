@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "title": "Guía rápida de GTA 6: precio, plataformas, tamaño y PC",
   "description": "Lo esencial de GTA 6 en una página: cuánto cuesta, en qué consolas está, cuánto ocupa, a cuántos FPS va, qué nota tiene y si saldrá en PC.",
   "facts": [
@@ -130,6 +130,30 @@
         {
           "name": "Game Rant",
           "url": "https://gamerant.com/new-gta-6-updates-slowing-down/"
+        }
+      ]
+    },
+    {
+      "q": "¿Cómo se gana dinero en GTA 6?",
+      "a": "En el capítulo 2, vendiendo coches robados sin localizador. En el 3, atracando joyerías, a unos 10.000–25.000 $ cada una. Desde el final del 4, con las cámaras acorazadas de los bancos, hasta unos 205.000 $. Al acabar el capítulo 1 se pierde el dinero, salvo el del ahorro familiar.",
+      "sources": [
+        {
+          "name": "PowerPyx",
+          "url": "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/"
+        },
+        {
+          "name": "AllThings.How",
+          "url": "https://allthings.how/gta-6-lose-money-after-chapter-1/"
+        }
+      ]
+    },
+    {
+      "q": "¿Se puede jugar a GTA 6 en el ordenador?",
+      "a": "Solo a través de tu consola: el juego a distancia de PS5 o de Xbox Series te deja jugar desde el PC. La nube de Xbox no lo ofrece en ordenadores.",
+      "sources": [
+        {
+          "name": "Heist Atlas",
+          "url": "https://heistatlas.com/en/pc/cloud-and-remote-play/"
         }
       ]
     }
