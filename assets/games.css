@@ -68,6 +68,19 @@
 .fg-msg.is-on { opacity: 1; transform: none; }
 .fg-pause { position: relative; }
 
+/* Acción: reparto, pantano, galería y saltos */
+.gm-body:is(.gm-body--reparto, .gm-body--pantano, .gm-body--galeria, .gm-body--saltos) { padding: 6px 12px 12px; gap: 6px; overflow: hidden; }
+.ac-wrap { cursor: crosshair; }
+.gm-body--reparto .ac-wrap, .gm-body--saltos .ac-wrap, .gm-body--pantano .ac-wrap { cursor: default; }
+.fg-hud .is-low { color: var(--orange-ink); }
+.ac-xp { width: 110px; height: 8px; border-radius: 8px; background: var(--surface-2); overflow: hidden; }
+.ac-xp i { display: block; width: 0; height: 100%; background: #31b8d0; transition: width 0.2s; }
+.ac-up { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; justify-content: center; gap: 10px; padding: 18px; border-radius: 16px; background: rgba(6, 10, 26, 0.84); color: #fff; text-align: center; animation: gm-in 0.2s; }
+.ac-up > b { font-size: 1.25rem; margin-bottom: 6px; } .ac-up .gm-k { color: #8fdcec; }
+.ac-up button { display: grid; gap: 3px; width: 100%; max-width: 320px; margin: 0 auto; padding: 14px 18px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, 0.22); background: #1b2750; color: #fff; font: inherit; cursor: pointer; }
+.ac-up button:hover, .ac-up button:focus-visible { background: #2a3a74; border-color: #8fdcec; }
+.ac-up small { color: #c5d0ee; }
+
 /* Caja fuerte */
 .cj { position: relative; width: min(100%, 380px, 56vh); aspect-ratio: 1; margin: auto; padding: 0; border: 0; border-radius: 50%; background: var(--bg-2); color: var(--text); cursor: pointer; touch-action: none; -webkit-tap-highlight-color: transparent; }
 .cj svg { display: block; width: 100%; height: 100%; }
@@ -146,3 +159,10 @@
 @media (prefers-reduced-motion: reduce) { .gm-stage, .cj, .pl-r { animation: none !important; } }
 button.gm-card { width: 100%; padding: 0; text-align: left; font: inherit; cursor: pointer; }
 .gm-card__txt b { font: 700 1.04rem/1.3 var(--font); }
+/* Presentación y final de cada juego: siempre se puede bajar, también con el móvil tumbado */
+.gm-stage .gm-body:has(> .gm-intro, > .gm-end) { overflow-y: auto; }
+.ac-wrap .fg-msg { max-width: calc(100% - 28px); border-radius: 18px; text-align: center; text-wrap: balance; }
+@media (max-height: 500px) and (orientation: landscape) { .gm-intro__pic { max-width: 200px; } .gm-intro, .gm-end { gap: 10px; } .gm-intro p { max-width: 60ch; } }
+@media (max-height: 500px) and (orientation: landscape) { .ac-up { flex-flow: row wrap; align-content: center; gap: 8px; padding: 10px; } .ac-up > b, .ac-up > .gm-k { flex-basis: 100%; margin: 0; } .ac-up button { flex: 1 1 0; padding: 10px; } }
+/* Móvil tumbado: el campo de juego se estrecha para que quepa entero */
+@media (max-height: 500px) and (orientation: landscape) { .gm-top { padding-block: 4px; min-height: 0; } .ac-wrap { width: 100%; max-width: calc(100dvh - 100px); margin-inline: auto; } .gm-body--pantano .ac-wrap, .gm-body--saltos .ac-wrap { max-width: calc((100dvh - 100px) * 1.5); } }

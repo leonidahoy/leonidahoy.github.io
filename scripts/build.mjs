@@ -39,6 +39,7 @@ const TOOLS_CSS_V = assetVer("tools.css");
 const TOOLS_JS_V = assetVer("tools.js");
 const GAMES_CSS_V = assetVer("games.css");
 const GAMES_JS_V = assetVer("games.js");
+const GAMES_ACCION_V = assetVer("games-accion.js");
 const NAVIDAD_JS_V = assetVer("navidad.js");
 // Las fuentes van en el propio HTML: una petición menos antes de pintar la página
 const FONTS_CSS = fs.readFileSync(path.join(ROOT, "assets/fonts.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s+/g, " ").replace(/ ?([{}:;,]) ?/g, "$1").trim();
@@ -733,6 +734,7 @@ ${navidadHead(cfg.navidad, `${u("/assets/navidad.js")}?v=${NAVIDAD_JS_V}`, THEME
 ${tools ? `<link rel="stylesheet" href="${u("/assets/tools.css")}?v=${TOOLS_CSS_V}">
 <script src="${u("/assets/tools.js")}?v=${TOOLS_JS_V}" defer></script>` : ""}
 ${games ? `<link rel="stylesheet" href="${u("/assets/games.css")}?v=${GAMES_CSS_V}">
+<script src="${u("/assets/games-accion.js")}?v=${GAMES_ACCION_V}" defer></script>
 <script src="${u("/assets/games.js")}?v=${GAMES_JS_V}" defer></script>` : ""}
 ${ADS ? `<meta name="google-adsense-account" content="${esc(ADS)}">
 ${noindex || NO_ADS.has(key) ? "" : `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS)}" crossorigin="anonymous"></script>`}` : ""}
