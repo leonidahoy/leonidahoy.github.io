@@ -20,7 +20,7 @@
   const today = () => { const d = new Date(); return Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(2026, 11, 28)) / 864e5); };
   const mod = (a, n) => ((a % n) + n) % n;
   const missionId = () => X.ids[mod(today() - 1, X.ids.length)];
-  const GOAL = { fuga: 1000, caja: 2, palabra: 1, doble: 8, precio: 6, parejas: 16, truco: 5 };
+  const GOAL = { fuga: 1000, reparto: 5, pantano: 90, galeria: 1500, saltos: 1000, caja: 2, palabra: 1, doble: 8, precio: 6, parejas: 16, truco: 5 };
   const LESS = { parejas: true }; // aquí gana la marca más baja
   const RANKS = [0, 100, 300, 700, 1500, 3000, 6000];
   const rankOf = (xp) => { let r = 0; RANKS.forEach((n, i) => { if (xp >= n) r = i; }); return r; };
@@ -535,6 +535,9 @@
       return { key: (k, e) => { const d = { ArrowUp: "U", ArrowDown: "D", ArrowLeft: "L", ArrowRight: "R" }[k]; if (d && !e.repeat) press(d); return !!d; }, stop: () => { if (cd) cd.stop(); tm.clear(); } };
     },
   };
+
+  // Juegos de acción (assets/games-accion.js)
+  if (window.LHAccion) Object.assign(GAMES, window.LHAccion({ X, U, el, btn, num, clamp, rnd, shuffle, fill, esc, tone, good, bad, buzz, finish, unit }));
 
   window.addEventListener("storage", (e) => { if (e.key === KEY && !cur) { S = read(); paint(); } });
   window.addEventListener("pageshow", (e) => { if (e.persisted) { S = read(); paint(); } });

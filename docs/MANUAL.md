@@ -167,12 +167,13 @@ Una tarea programada de Claude se ejecuta cada mañana: busca las noticias de GT
 - **Armas:** no hay guía de armas a propósito, por las normas de AdSense que seguimos.
 
 ## Minijuegos (29 de diciembre de 2026)
-- **`/minijuegos-gta-6/`** (`/en/gta-6-mini-games/`): siete juegos en una sola página, a pantalla completa en el móvil. La fuga, Caja fuerte, Palabra del día, ¿Qué coche es?, ¿Más o menos?, Parejas y Teclea el truco. Cada uno tiene su enlace (`#fuga`, `#caja`, `#palabra`…).
+- **`/minijuegos-gta-6/`** (`/en/gta-6-mini-games/`): once juegos en una sola página, a pantalla completa en el móvil. La fuga, Reparto exprés, Noche en el pantano, Galería de tiro, Salto mortal, Caja fuerte, Palabra del día, ¿Qué coche es?, ¿Más o menos?, Parejas y Teclea el truco. Cada uno tiene su enlace (`#fuga`, `#caja`, `#palabra`…).
 - **Una sola página a propósito**, por la revisión de AdSense: no crees una página por juego. No lleva anuncios (`NO_ADS`), porque Google no los quiere pegados a los mandos de un juego.
-- **Para que la gente vuelva:** misión del día (rota entre los siete juegos, según la fecha), rango por puntos, récords y racha. Todo en el dispositivo, en `lh-juegos`.
+- **Para que la gente vuelva:** misión del día (rota entre los once juegos, según la fecha), rango por puntos, récords y racha. Todo en el dispositivo, en `lh-juegos`.
 - **Dónde salen:** menú de ordenador, portada («Juega un rato»), pie, buscador, índice de guías, y la tira con la misión de hoy al final de cada guía y de cada resumen (`playStrip`).
 - **Datos:** las palabras están en `content/juegos.json`; los coches y precios de matrícula salen de `content/vehiculos.json` (crédito obligatorio) y los códigos de `content/trucos.json`, sin los de armas ni combate.
 - **Código:** textos y dibujos en `scripts/juegos.mjs`; juegos en `assets/games.js` y `assets/games.css`, que solo se cargan ahí. Los objetivos de las misiones están en dos sitios que deben coincidir: `mission` (texto) y `GOAL` (cifra). La cuenta de días está en `games.js` y en `app.js`: si cambias una, cambia la otra.
+- **Juegos de acción** (reparto, pantano, galería y saltos): en `assets/games-accion.js`, sobre un motor común (`arena`) con pausa, mando táctil y teclado. Se dispara a animales de dibujo, latas y dianas, sin personas ni sangre: mantenlo así por las normas de AdSense.
 - Todo es dibujo propio: nada de imágenes, música ni sonidos del juego.
 
 ## Temas de color y ajustes de vista
