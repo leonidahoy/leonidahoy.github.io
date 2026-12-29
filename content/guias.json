@@ -3761,7 +3761,7 @@
     {
       "id": "coches",
       "icon": "car",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "slug": {
         "es": "coches-mas-rapidos-gta-6",
         "en": "gta-6-fastest-cars"
@@ -4026,6 +4026,14 @@
           [
             "¿Se pueden mejorar los coches rápidos?",
             "Sí, en los talleres. Las cifras de esta lista son de los coches sin mejoras."
+          ],
+          [
+            "¿Cuánto cuesta registrar un coche robado en GTA 6?",
+            "Depende del coche. Según Red Bull, el Andrew Node's Thrax cuesta 70.000 $ y el Vitello, 43.750 $. Llega con el dinero preparado antes de ir a por él."
+          ],
+          [
+            "¿La cifra de velocidad de la lista son km/h?",
+            "No. Es la ficha del coche en el juego, sin mejoras, y el juego no muestra la velocidad punta en km/h. Entre coches con la misma nota, fíjate en aceleración y manejo."
           ]
         ],
         "en": [
@@ -4044,6 +4052,14 @@
           [
             "Can you upgrade the fast cars?",
             "Yes, at mod shops. The figures in this list are for cars without upgrades."
+          ],
+          [
+            "How much does it cost to register a stolen car in GTA 6?",
+            "It depends on the car. According to Red Bull, the Andrew Node's Thrax costs $70,000 and the Vitello $43,750. Have the money ready before going after one."
+          ],
+          [
+            "Is the list's speed figure in mph or km/h?",
+            "No. It's the car's in-game rating, without upgrades, and the game doesn't show top speed in mph or km/h. Between cars with the same rating, look at acceleration and handling."
           ]
         ]
       },

@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "id": "guino-arthur-morgan-port-gellhorn",
+      "date": "2026-12-29",
+      "cat": "reference",
+      "title": {
+        "es": "Un guiño a Arthur Morgan, de Red Dead Redemption 2, cerca de Port Gellhorn",
+        "en": "A nod to Red Dead Redemption 2's Arthur Morgan near Port Gellhorn"
+      },
+      "text": {
+        "es": "Según EGW, cerca de Port Gellhorn, la reacción de Jason ante un cañón recuerda a una escena de Arthur Morgan en Red Dead Redemption 2. Es un hallazgo de jugadores y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to EGW, near Port Gellhorn, Jason's reaction to a cannon recalls a scene of Arthur Morgan in Red Dead Redemption 2. It's a player find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "EGW",
+          "url": "https://egw.news/gaming/news/players-found-emotional-reference-to-arthur-morgan-vOv0zkAq2"
+        }
+      ]
+    },
     {
       "id": "carteles-neon-consume",
       "date": "2026-12-24",
