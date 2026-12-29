@@ -20,7 +20,22 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Actualización",
+      "title": "Además del viñeteado, otra opción oculta permitiría desactivar el filtro amarillo del clima",
+      "change": "Según Vice, además de la opción de reducir el viñeteado, una filtración apunta a una segunda opción gráfica para desactivar el filtro amarillo del clima. Aún no está en el menú y Rockstar no ha dicho si la activará ni cuándo.",
+      "plain": "Si te molesta el tono amarillo, de momento no hay forma de quitarlo. Habrá que esperar a que Rockstar lo muestre.",
+      "sources": [
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-update-leak-new-graphics-settings/"
+        }
+      ],
+      "detail": "Es información de un dataminer y puede cambiar. Que exista en los archivos no garantiza que llegue. Cuando Rockstar la anuncie o la active, lo contaremos aquí.",
+      "why": "Completa lo que contamos ayer del viñeteado con la segunda opción que se menciona."
+    }
+  ],
   "rumors": [],
   "posts": [
     "Un posible guiño a Arthur Morgan, de Red Dead Redemption 2, cerca de Port Gellhorn: la reacción de Jason ante un cañón recuerda a una escena, según EGW. Hallazgo de jugadores. 🐴",
@@ -42,7 +57,16 @@
         "why": "It adds a new detail for anyone playing both games, without spoiling anything."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Update",
+        "title": "Besides vignetting, another hidden option would let you turn off the yellow weather filter",
+        "change": "According to Vice, besides the reduce-vignetting option, a leak points to a second graphics option to disable the yellow weather filter. It isn't in the menu yet and Rockstar hasn't said whether or when it will enable it.",
+        "plain": "If the yellow tint bothers you, there's no way to remove it for now. You'll have to wait for Rockstar to show it.",
+        "detail": "It's dataminer information and may change. Existing in the files doesn't guarantee it will arrive. When Rockstar announces or enables it, we'll cover it here.",
+        "why": "It completes what we told you about vignetting with the second option mentioned."
+      }
+    ],
     "rumors": [],
     "posts": [
       "A possible nod to Red Dead Redemption 2's Arthur Morgan near Port Gellhorn: Jason's reaction to a cannon recalls a scene, per EGW. Player find. 🐴",
