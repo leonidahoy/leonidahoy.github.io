@@ -641,18 +641,18 @@
     {
       "id": "dinero",
       "icon": "money",
-      "updated": "2026-12-23",
+      "updated": "2026-12-29",
       "slug": {
         "es": "como-ganar-dinero-gta-6",
         "en": "gta-6-money-guide"
       },
       "title": {
-        "es": "Cómo ganar dinero en GTA 6 (modo historia): los mejores métodos",
-        "en": "How to make money in GTA 6 (story mode): the best methods"
+        "es": "Cómo ganar dinero en GTA 6: métodos, cuánto pagan y calculadora",
+        "en": "How to make money in GTA 6: methods, payouts and calculator"
       },
       "desc": {
-        "es": "Cómo ganar dinero en el modo historia de GTA 6, de principio a fin: coches, atracos, cámaras acorazadas y el truco de 250.000 $. Sin spoilers.",
-        "en": "Ways to make money in GTA 6 story mode, ordered from start to finish: stolen cars, jewelry store robberies, bank vaults and the $250,000 cheat. No spoilers."
+        "es": "Cuánto paga cada forma de ganar dinero en el modo historia de GTA 6, desde qué capítulo, cómo no perderlo y una calculadora para llegar a lo que quieres comprar.",
+        "en": "What each way of making money in GTA 6 story mode pays, from which chapter, how not to lose it and a calculator to reach whatever you want to buy."
       },
       "h1": {
         "es": "Cómo ganar dinero en GTA 6",
@@ -660,12 +660,12 @@
       },
       "published": "2026-11-19",
       "lead": {
-        "es": "Los métodos legítimos del modo historia, ordenados según cuándo se desbloquean. Las cantidades son aproximadas y salen de las guías publicadas.",
-        "en": "Legit story-mode methods, ordered by when they unlock. Amounts are approximate and come from published guides."
+        "es": "Los métodos legítimos del modo historia, según cuándo se desbloquean. Las cantidades salen de las guías publicadas y son aproximadas.",
+        "en": "The legitimate story-mode methods, by when they unlock. The amounts come from published guides and are approximate."
       },
       "quick": {
-        "es": "Al principio, vende coches robados sin localizador. A mitad de la historia, atraca joyerías. Más adelante, las cámaras acorazadas de los bancos son lo que más paga. Al terminar la historia tienes el truco de 250.000 $.",
-        "en": "Early on, sell stolen cars without trackers. Mid-story, rob jewelry stores. Later, bank vaults pay the most. After the story you get the $250,000 cheat."
+        "es": "En el capítulo 2, vende coches robados sin localizador. En el 3, atraca joyerías. Desde el final del 4, las cámaras acorazadas son lo que más paga: hasta unos 205.000 $. Antes de acabar el capítulo 1, mete 5.000 $ en el ahorro familiar, porque el resto del dinero se pierde.",
+        "en": "In Chapter 2, sell stolen cars without trackers. In Chapter 3, rob jewelry stores. From the end of Chapter 4, bank vaults pay the most: up to about $205,000. Before Chapter 1 ends, put $5,000 into Family Savings, because the rest of your money is lost."
       },
       "sections": [
         {
@@ -676,34 +676,14 @@
           },
           "items": [
             {
-              "ic": "car",
-              "when": {
-                "es": "Desde el principio",
-                "en": "From the start"
-              },
-              "pay": {
-                "es": "~1.000 $ o más por coche",
-                "en": "~$1,000+ per car"
-              },
-              "stage": 1,
-              "t": {
-                "es": "Vender coches robados",
-                "en": "Sell stolen cars"
-              },
-              "d": {
-                "es": "Lleva coches al comprador de coches robados. Solo acepta los que no llevan localizador, así que fíjate antes de robarlo. Es lo más fácil de repetir al principio.",
-                "en": "Take cars to the stolen-car buyer. He only accepts cars without trackers, so check before you steal one. It's the easiest thing to repeat early on."
-              }
-            },
-            {
               "ic": "store",
               "when": {
-                "es": "Primeras horas",
-                "en": "First hours"
+                "es": "Desde el capítulo 1",
+                "en": "From Chapter 1"
               },
               "pay": {
-                "es": "Variable",
-                "en": "Varies"
+                "es": "~250–1.000 $",
+                "en": "~$250–1,000"
               },
               "stage": 1,
               "t": {
@@ -712,14 +692,34 @@
               },
               "d": {
                 "es": "Rápido y siempre disponible, aunque paga poco y te gana nivel de búsqueda. Úsalo para salir de un apuro.",
-                "en": "Quick and always available, though it pays little and gets you wanted. Use it to get out of a pinch."
+                "en": "Quick and always available, but it pays little and gets you a wanted level. Use it when you're in a pinch."
+              }
+            },
+            {
+              "ic": "car",
+              "when": {
+                "es": "Desde el capítulo 2",
+                "en": "From Chapter 2"
+              },
+              "pay": {
+                "es": "~1.000–3.000 $ por coche",
+                "en": "~$1,000–3,000 per car"
+              },
+              "stage": 1,
+              "t": {
+                "es": "Vender coches robados",
+                "en": "Sell stolen cars"
+              },
+              "d": {
+                "es": "Llévalos al comprador de Port Gellhorn. Solo acepta los que no llevan localizador ni has robado al lado de su garaje. Tras cada venta cierra unos dos minutos: lo justo para buscar el siguiente.",
+                "en": "Take them to the buyer in Port Gellhorn. He only accepts cars without trackers that weren't stolen right by his garage. He closes for about two minutes after each sale: just enough to find the next one."
               }
             },
             {
               "ic": "gem",
               "when": {
-                "es": "A mitad de la historia",
-                "en": "Mid-story"
+                "es": "Desde el capítulo 3",
+                "en": "From Chapter 3"
               },
               "pay": {
                 "es": "~10.000–25.000 $ por tienda",
@@ -731,19 +731,39 @@
                 "en": "Rob jewelry stores"
               },
               "d": {
-                "es": "Cuando se desbloquean, son un buen salto de dinero. Planifica la huida y cambia de coche y ropa después.",
-                "en": "Once unlocked they're a good cash jump. Plan your getaway and change car and clothes afterwards."
+                "es": "Son el primer gran salto. No te vayas sin mirar la caja fuerte de la trastienda, y cambia de coche y de ropa después.",
+                "en": "They're the first big jump. Don't leave without checking the safe in the back room, and switch cars and clothes afterwards."
+              }
+            },
+            {
+              "ic": "fuel",
+              "when": {
+                "es": "Desde el capítulo 3",
+                "en": "From Chapter 3"
+              },
+              "pay": {
+                "es": "~2.500–4.000 $ por coche",
+                "en": "~$2,500–4,000 per car"
+              },
+              "stage": 2,
+              "t": {
+                "es": "Coches con localizador en Pay 'n' Spray",
+                "en": "Tracked cars at Pay 'n' Spray"
+              },
+              "d": {
+                "es": "Aquí sí aceptan los que llevan el localizador normal. Según GTA6Resell, compran tres por día del juego. Llévalos sin golpes: cada daño baja el precio.",
+                "en": "They do take cars with a standard tracker. According to GTA6Resell, they buy three per in-game day. Bring them undamaged: every dent lowers the price."
               }
             },
             {
               "ic": "vault",
               "when": {
-                "es": "Avanzada la historia",
-                "en": "Later in the story"
+                "es": "Desde el final del capítulo 4",
+                "en": "From the end of Chapter 4"
               },
               "pay": {
-                "es": "~200.000 $ por golpe",
-                "en": "~$200,000 per hit"
+                "es": "~65.000–205.000 $ por golpe",
+                "en": "~$65,000–205,000 per hit"
               },
               "stage": 3,
               "t": {
@@ -751,8 +771,8 @@
                 "en": "Bank vaults"
               },
               "d": {
-                "es": "Según la mayoría de guías, es lo que más dinero da en poco tiempo, pero se desbloquea tarde mediante una misión secundaria.",
-                "en": "According to most guides, it's the biggest earner for the time spent, but it unlocks late through a side quest."
+                "es": "Es lo que más da en menos tiempo: unos cinco minutos cuando ya sabes hacerlo. Se desbloquean con una misión opcional y te ponen cuatro estrellas al momento.",
+                "en": "The most money in the least time: about five minutes once you've got the hang of it. They unlock through an optional mission and put you at four stars right away."
               }
             },
             {
@@ -779,38 +799,309 @@
           ]
         },
         {
+          "type": "goal",
+          "title": {
+            "es": "Calculadora: ¿cuánto te falta?",
+            "en": "Calculator: how much do you still need?"
+          },
+          "goals": [
+            {
+              "t": {
+                "es": "Los ocho garajes",
+                "en": "All eight garages"
+              },
+              "v": 200000
+            },
+            {
+              "t": {
+                "es": "El garaje más barato (Mitchell Auto Center)",
+                "en": "The cheapest garage (Mitchell Auto Center)"
+              },
+              "v": 5000
+            },
+            {
+              "t": {
+                "es": "Garaje de 7th Avenue",
+                "en": "7th Avenue garage"
+              },
+              "v": 15000
+            },
+            {
+              "t": {
+                "es": "Garaje de Wyatt Motors",
+                "en": "Wyatt Motors garage"
+              },
+              "v": 27000
+            },
+            {
+              "t": {
+                "es": "El garaje más caro (Atlantic Court)",
+                "en": "The most expensive garage (Atlantic Court)"
+              },
+              "v": 50000
+            },
+            {
+              "t": {
+                "es": "20 % de descuento en garajes (ahorro familiar)",
+                "en": "20% off garages (Family Savings)"
+              },
+              "v": 100000
+            }
+          ],
+          "methods": [
+            {
+              "t": {
+                "es": "Tiendas",
+                "en": "Stores"
+              },
+              "lo": 250,
+              "hi": 1000,
+              "from": 1
+            },
+            {
+              "t": {
+                "es": "Coches sin localizador",
+                "en": "Cars without trackers"
+              },
+              "lo": 1000,
+              "hi": 3000,
+              "from": 2
+            },
+            {
+              "t": {
+                "es": "Coches con localizador",
+                "en": "Cars with trackers"
+              },
+              "lo": 2500,
+              "hi": 4000,
+              "from": 3
+            },
+            {
+              "t": {
+                "es": "Joyerías",
+                "en": "Jewelry stores"
+              },
+              "lo": 10000,
+              "hi": 25000,
+              "from": 3
+            },
+            {
+              "t": {
+                "es": "Cámaras acorazadas",
+                "en": "Bank vaults"
+              },
+              "lo": 65000,
+              "hi": 205000,
+              "from": 5
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": {
+            "es": "Qué haríamos en cada capítulo",
+            "en": "What we'd do in each chapter"
+          },
+          "head": {
+            "es": [
+              "Capítulo",
+              "De dónde sacar dinero",
+              "Qué hacer con él"
+            ],
+            "en": [
+              "Chapter",
+              "Where to get money",
+              "What to do with it"
+            ]
+          },
+          "rows": [
+            [
+              "1",
+              {
+                "es": "Lo que vaya saliendo. No merece la pena dedicarle tiempo",
+                "en": "Whatever comes up. It isn't worth grinding"
+              },
+              {
+                "es": "5.000 $ al ahorro familiar y el resto en armas y ropa, que sí conservas",
+                "en": "$5,000 into Family Savings and the rest on weapons and clothes, which you do keep"
+              }
+            ],
+            [
+              "2",
+              {
+                "es": "Coches robados sin localizador",
+                "en": "Stolen cars without trackers"
+              },
+              {
+                "es": "Solo un garaje si lo necesitas: el de Port Gellhorn es gratis",
+                "en": "A garage only if you need one: the Port Gellhorn one is free"
+              }
+            ],
+            [
+              "3",
+              {
+                "es": "Joyerías, y coches con localizador entre una y otra",
+                "en": "Jewelry stores, with tracked cars in between"
+              },
+              {
+                "es": "Decide si vas a por los ocho garajes antes de comprar el segundo",
+                "en": "Decide whether you want all eight garages before buying a second one"
+              }
+            ],
+            [
+              "4",
+              {
+                "es": "Sigue con las joyerías hasta desbloquear las cámaras acorazadas",
+                "en": "Keep robbing jewelry stores until bank vaults unlock"
+              },
+              {
+                "es": "Buen momento para llegar a 100.000 $ de ahorro familiar",
+                "en": "A good time to reach $100,000 in Family Savings"
+              }
+            ],
+            [
+              "5",
+              {
+                "es": "Cámaras acorazadas",
+                "en": "Bank vaults"
+              },
+              {
+                "es": "Garajes, coches y lo que te falte para el 100 %",
+                "en": "Garages, cars and whatever you're missing for 100%"
+              }
+            ]
+          ],
+          "note": {
+            "es": "Es nuestro orden, hecho con los pagos y las fechas de desbloqueo que dan las guías. No contamos nada de la historia.",
+            "en": "This is our own order, based on the payouts and unlock points given by the guides. No story details."
+          }
+        },
+        {
           "type": "text",
           "title": {
-            "es": "Cómo combinar los métodos sin perder lo que ganas",
-            "en": "How to combine the methods without losing what you earn"
+            "es": "Cómo no perder lo que ganas",
+            "en": "How not to lose what you earn"
           },
           "body": {
             "es": [
-              "Ningún método sirve para toda la partida. Lo que mejor funciona es ir pasando de uno a otro según avanzas en la historia.",
-              "## Al principio: poco riesgo y repetible",
-              "Vende coches robados sin localizador y deja los atracos a tiendas para cuando necesites algo de dinero rápido. Pagan poco, pero no requieren preparación.",
-              "## A mitad de la historia: planifica",
-              "Las joyerías son el primer gran salto. Antes de entrar, piensa la huida: dónde vas a cambiar de coche y de ropa para [[perder a la policía|g:policia]]. Guarda a mano antes de empezar.",
-              "## Más adelante: los golpes grandes",
-              "Las cámaras acorazadas de los bancos son lo que más paga, según la mayoría de guías. Se desbloquean tarde, así que no te agobies si al principio vas justo de dinero.",
-              "## Protege lo que ganas",
-              "Guarda el dinero en el escondite de tu casa o en el banco en cuanto puedas: si te matan, puedes perder parte de lo que llevas encima.",
+              "Llegar al dinero es la mitad del trabajo. La otra mitad es no llevarlo encima.",
+              "## Si mueres o te detienen",
+              "Pierdes todo el dinero en efectivo que lleves. El del banco está a salvo, salvo una pequeña comisión, según GTABase. Si mueres dentro de un coche, pierdes también las bolsas con el botín que haya dentro.",
+              "## Ingresa antes de lo peligroso",
+              "Cada personaje puede llevar como mucho 20.000 $ encima. Después de una joyería, pasa por un cajero antes de hacer nada más. Y antes de entrar, piensa dónde vas a [[perder a la policía|g:policia]].",
+              "## El capítulo 1 es distinto",
+              "Al terminarlo se vacían el bolsillo, la cuenta y el escondite de casa. Solo se salva el ahorro familiar, hasta 5.000 $. Para usarlo, ingresa el dinero en un cajero, abre BuckMe en el móvil y elige el ahorro familiar.",
+              "## ¿Compensa el descuento de garajes?",
+              "Solo por el descuento, no. Hay que ingresar 100.000 $ que ya no podrás gastar, y comprando los [[ocho garajes|g:garajes]] ahorras 40.000 $. Compensa si ibas a llenar el ahorro de todas formas: hazlo antes de comprar el primero.",
               "## Por qué no publicamos glitches",
-              "Los fallos para duplicar dinero suelen desaparecer con el siguiente parche y pueden estropear tu partida. En el modo online, además, van contra las normas de Rockstar y pueden acabar en la suspensión de la cuenta. Aquí solo hay métodos normales del modo historia."
+              "Los fallos para duplicar dinero suelen desaparecer con el siguiente parche y pueden estropear tu partida. En el modo online, además, van contra las normas de Rockstar y pueden acabar en la suspensión de la cuenta."
             ],
             "en": [
-              "No single method works for the whole game. What works best is moving from one to the next as you progress through the story.",
-              "## Early on: low risk and repeatable",
-              "Sell stolen cars without trackers and save store robberies for when you need some quick cash. They pay little, but need no preparation.",
-              "## Mid-story: plan ahead",
-              "Jewelry stores are the first big jump. Before going in, plan your escape: where you'll switch cars and clothes to [[lose the police|g:policia]]. Save manually before you start.",
-              "## Later: the big scores",
-              "Bank vaults pay the most, according to most guides. They unlock late, so don't worry if money is tight at first.",
-              "## Protect what you earn",
-              "Stash your money in your home's hideout or in the bank as soon as you can: if you die, you can lose part of what you're carrying.",
+              "Getting the money is half the job. The other half is not carrying it around.",
+              "## If you die or get arrested",
+              "You lose all the cash you're carrying. Money in the bank is safe, apart from a small fee, according to GTABase. If you die inside a car, you also lose any loot bags in it.",
+              "## Deposit before anything risky",
+              "Each character can carry $20,000 at most. After a jewelry store, stop at an ATM before doing anything else. And before going in, plan where you'll [[lose the police|g:policia]].",
+              "## Chapter 1 is different",
+              "When it ends, your pocket, your account and your stash at home are emptied. Only Family Savings survives, up to $5,000. To use it, deposit your cash at an ATM, open BuckMe on the phone and choose Family Savings.",
+              "## Is the garage discount worth it?",
+              "Not for the discount alone. You have to put in $100,000 you can never spend, and buying all [[eight garages|g:garajes]] saves you $40,000. It's worth it if you were going to fill the savings anyway: do it before buying your first one.",
               "## Why we don't publish glitches",
-              "Money duplication glitches usually disappear with the next patch and can break your save. In online play they also break Rockstar's rules and can get your account suspended. Here you'll only find normal story-mode methods."
+              "Money duplication glitches usually disappear with the next patch and can break your save. In online play they also break Rockstar's rules and can get your account suspended."
             ]
+          }
+        },
+        {
+          "type": "table",
+          "title": {
+            "es": "Ahorro familiar: qué da cada meta",
+            "en": "Family Savings: what each goal gives"
+          },
+          "num": [
+            1,
+            2
+          ],
+          "head": {
+            "es": [
+              "Ahorro",
+              "Tope de la cuenta",
+              "Ventaja"
+            ],
+            "en": [
+              "Saved",
+              "Account limit",
+              "Perk"
+            ]
+          },
+          "rows": [
+            [
+              {
+                "es": "5.000 $",
+                "en": "$5,000"
+              },
+              {
+                "es": "15.000 $",
+                "en": "$15,000"
+              },
+              "–"
+            ],
+            [
+              {
+                "es": "10.000 $",
+                "en": "$10,000"
+              },
+              {
+                "es": "100.000 $",
+                "en": "$100,000"
+              },
+              {
+                "es": "20 % menos en RydeMe",
+                "en": "20% off RydeMe"
+              }
+            ],
+            [
+              {
+                "es": "100.000 $",
+                "en": "$100,000"
+              },
+              {
+                "es": "500.000 $",
+                "en": "$500,000"
+              },
+              {
+                "es": "20 % menos en garajes",
+                "en": "20% off garages"
+              }
+            ],
+            [
+              {
+                "es": "500.000 $",
+                "en": "$500,000"
+              },
+              {
+                "es": "2.000.000 $",
+                "en": "$2,000,000"
+              },
+              {
+                "es": "10 % menos en vinilos",
+                "en": "10% off liveries"
+              }
+            ],
+            [
+              {
+                "es": "1.000.000 $",
+                "en": "$1,000,000"
+              },
+              {
+                "es": "2.000.000 $",
+                "en": "$2,000,000"
+              },
+              "–"
+            ]
+          ],
+          "note": {
+            "es": "Datos de GTABase. Las metas se abren según avanza la historia. Lo que metes en el ahorro familiar no se puede sacar.",
+            "en": "Figures from GTABase. Goals open as the story moves on. You can't withdraw what you put into Family Savings."
           }
         }
       ],
@@ -822,11 +1113,19 @@
         "es": [
           [
             "¿Cuál es la forma más rápida de ganar dinero en GTA 6?",
-            "Según las guías, las cámaras acorazadas de los bancos, que dan unos 200.000 $ por golpe, aunque se desbloquean avanzada la historia."
+            "Las cámaras acorazadas de los bancos: entre 65.000 y 205.000 $ por golpe en unos cinco minutos. Se desbloquean al final del capítulo 4."
           ],
           [
             "¿Cómo gano dinero al principio de GTA 6?",
-            "Vendiendo coches robados sin localizador y atracando tiendas. No conviene acumular mucho dinero encima: guárdalo en tu escondite o en el banco."
+            "En el capítulo 1, atracando tiendas, aunque no merece la pena dedicarle tiempo. En el 2, vendiendo coches robados sin localizador, a unos 1.000–3.000 $ cada uno."
+          ],
+          [
+            "¿Se pierde el dinero al acabar el capítulo 1 de GTA 6?",
+            "Sí: el efectivo, la cuenta de BuckMe y el escondite de casa. Lo que metas antes en el ahorro familiar, hasta 5.000 $, se conserva."
+          ],
+          [
+            "¿Se pierde dinero al morir en GTA 6?",
+            "Pierdes el efectivo que llevas encima. El del banco está a salvo, salvo una pequeña comisión según GTABase. Por eso conviene ingresarlo después de cada golpe."
           ],
           [
             "¿Hay truco de dinero en GTA 6?",
@@ -844,11 +1143,19 @@
         "en": [
           [
             "What's the fastest way to make money in GTA 6?",
-            "According to guides, bank vaults, worth about $200,000 per hit, although they unlock later in the story."
+            "Bank vaults: between $65,000 and $205,000 per hit in about five minutes. They unlock at the end of Chapter 4."
           ],
           [
             "How do I make money early in GTA 6?",
-            "Sell stolen cars without trackers and hold up stores. Don't carry a lot of cash: keep it in your stash or the bank."
+            "In Chapter 1, by holding up stores, though it isn't worth grinding. In Chapter 2, by selling stolen cars without trackers, at about $1,000–3,000 each."
+          ],
+          [
+            "Do you lose your money after Chapter 1 in GTA 6?",
+            "Yes: your cash, your BuckMe account and your stash at home. Whatever you put into Family Savings beforehand, up to $5,000, is kept."
+          ],
+          [
+            "Do you lose money when you die in GTA 6?",
+            "You lose the cash you're carrying. Money in the bank is safe, apart from a small fee according to GTABase. That's why it's best to deposit it after every job."
           ],
           [
             "Is there a money cheat in GTA 6?",
@@ -878,13 +1185,25 @@
           "url": "https://libertycity.net/guides/gta-6/10494-how-to-make-money-fast-in-gta-6-from.html"
         },
         {
-          "name": "Game8",
-          "url": "https://game8.co/games/GTA-6/archives/637017"
+          "name": "GTABase",
+          "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6"
+        },
+        {
+          "name": "AllThings.How",
+          "url": "https://allthings.how/gta-6-lose-money-after-chapter-1/"
+        },
+        {
+          "name": "GTA6Resell",
+          "url": "https://gta6resell.com/prices"
+        },
+        {
+          "name": "GTA 6 Activities",
+          "url": "https://www.gta6activities.com/money/payouts"
         }
       ],
       "short": {
-        "es": "Del principio al final, sin glitches",
-        "en": "From start to finish, no glitches"
+        "es": "Cuánto paga cada método y calculadora",
+        "en": "What each method pays, plus a calculator"
       }
     },
     {
