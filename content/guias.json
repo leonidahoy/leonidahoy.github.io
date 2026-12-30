@@ -5392,7 +5392,7 @@
     {
       "id": "errores",
       "icon": "save",
-      "updated": "2026-12-23",
+      "updated": "2026-12-30",
       "slug": {
         "es": "errores-gta-6-ce-108255-1-soluciones",
         "en": "gta-6-error-codes-ce-108255-1-fix"
@@ -5672,6 +5672,14 @@
           [
             "¿Pierdo la partida si reinstalo GTA 6?",
             "En PS5 las partidas se guardan aparte del juego. No borres los datos guardados y haz antes una copia en la nube."
+          ],
+          [
+            "¿Por qué mi partida de GTA 6 empieza de cero tras un cuelgue?",
+            "Hay jugadores de PS5 y Xbox que cuentan que, tras un cuelgue o un apagón de la consola, al volver a abrir el juego se encuentran en una partida nueva. Rockstar no lo ha explicado. El consejo habitual es guardar a mano antes de salir y no depender solo del autoguardado."
+          ],
+          [
+            "¿Qué hago si GTA 6 se cierra solo en Xbox durante el prólogo?",
+            "Según los jugadores, algunos Xbox Series X|S vuelven al panel de control durante el prólogo y el primer trayecto a la casa de Jason. No hay arreglo oficial. Prueba a actualizar el juego y la consola y a reiniciarla del todo."
           ]
         ],
         "en": [
@@ -5690,6 +5698,14 @@
           [
             "Do I lose my save if I reinstall GTA 6?",
             "On PS5, saves are kept separately from the game. Don't delete your saved data, and make a cloud backup first."
+          ],
+          [
+            "Why does my GTA 6 save start from scratch after a crash?",
+            "Some PS5 and Xbox players say that after a freeze or a console power-off they relaunch the game into a brand-new save. Rockstar hasn't explained it. The usual advice is to save manually before quitting and not rely only on autosave."
+          ],
+          [
+            "What do I do if GTA 6 closes by itself on Xbox during the prologue?",
+            "According to players, some Xbox Series X|S consoles drop to the dashboard during the prologue and the first drive to Jason's house. There's no official fix. Try updating the game and console and fully restarting it."
           ]
         ]
       },
@@ -5717,6 +5733,14 @@
         {
           "name": "XboxPlay",
           "url": "https://xboxplay.games/gta-6/gta-6-error-codes-ps5-amp-xbox-all-meanings-amp-fixes-77914"
+        },
+        {
+          "name": "GTA-Top",
+          "url": "https://gta-top.com/en/gta-6/launch-issues"
+        },
+        {
+          "name": "GTA6BUGS",
+          "url": "https://gta6bugs.com/fix/gta-6-not-working"
         }
       ]
     },
