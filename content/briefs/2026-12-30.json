@@ -34,6 +34,20 @@
       ],
       "detail": "Son alegaciones del demandante, no hechos probados. No sabemos si afectará al juego. Cuando haya respuesta de Rockstar o una resolución, lo contaremos aquí.",
       "why": "Recoge la noticia con cautela, sin dar por probadas las alegaciones."
+    },
+    {
+      "tag": "Actualización",
+      "title": "Un dataminer dice que la 1.003.001 cambió en silencio el sistema de relaciones; jugadores no están contentos",
+      "change": "Según Gaming Bible, el dataminer Tex2 afirma que la actualización 1.003.001 ajustó el sistema de relaciones entre Jason y Lucia sin que figure en las notas del parche, y que algunos jugadores lo califican de decepcionante. Rockstar no ha comentado.",
+      "plain": "Si has notado cambios en las relaciones, puede ser por esa actualización. Es información de un dataminer y de reacciones de jugadores; Rockstar no lo ha confirmado.",
+      "sources": [
+        {
+          "name": "Gaming Bible",
+          "url": "https://www.gamingbible.com/news/gta-6-adjusts-relationship-system-players-brand-update-disappointing-787392-20261230"
+        }
+      ],
+      "detail": "No detallamos el cambio ni la historia para evitar spoilers. Las notas oficiales de la 1.003.001, del 8 de diciembre, hablan de bloqueos de misiones y autoguardado. Cuando Rockstar diga algo, lo contaremos aquí.",
+      "why": "Aclara que hay un cambio no documentado en las notas, pero sin confirmar."
     }
   ],
   "rumors": [],
@@ -65,6 +79,14 @@
         "plain": "It's a lawsuit with one side's allegations; there's no ruling and no change to the game. We'll see what Rockstar says.",
         "detail": "These are the plaintiff's allegations, not proven facts. We don't know whether it will affect the game. When Rockstar responds or there's a ruling, we'll cover it here.",
         "why": "It reports the news with caution, without treating the allegations as proven."
+      },
+      {
+        "tag": "Update",
+        "title": "A dataminer says 1.003.001 quietly changed the relationship system; players aren't happy",
+        "change": "According to Gaming Bible, dataminer Tex2 says update 1.003.001 adjusted the Jason and Lucia relationship system without it appearing in the patch notes, and some players call it disappointing. Rockstar hasn't commented.",
+        "plain": "If you've noticed changes in relationships, it may be from that update. It's dataminer information and player reactions; Rockstar hasn't confirmed it.",
+        "detail": "We don't detail the change or the story to avoid spoilers. The official 1.003.001 notes, from December 8, talk about mission blockers and autosave. When Rockstar says something, we'll cover it here.",
+        "why": "It clarifies there's a change not covered by the notes, but unconfirmed."
       }
     ],
     "rumors": [],
