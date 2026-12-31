@@ -5747,7 +5747,7 @@
     {
       "id": "ajustes",
       "icon": "dpad",
-      "updated": "2026-12-23",
+      "updated": "2026-12-31",
       "slug": {
         "es": "mejores-ajustes-gta-6",
         "en": "gta-6-best-settings"
@@ -6043,6 +6043,14 @@
           [
             "¿La ayuda al apuntar desactiva los trofeos?",
             "Las guías consultadas no dicen que lo haga. Lo que sí los desactiva son los trucos."
+          ],
+          [
+            "¿Hay una opción para quitar el viñeteado de GTA 6?",
+            "Todavía no. Según dataminers, una actualización añadió una opción oculta de «Reducir viñeteado» que no aparece en el menú y que Rockstar no ha anunciado. Mientras tanto no hay forma de quitarlo desde los ajustes."
+          ],
+          [
+            "¿Se puede quitar el filtro amarillo del clima?",
+            "Tampoco por ahora. Vice cuenta que una filtración apunta a una opción para desactivarlo, pero no está en el menú y Rockstar no ha dicho si la activará."
           ]
         ],
         "en": [
@@ -6061,6 +6069,14 @@
           [
             "Does aim assist disable trophies?",
             "The guides we checked don't say it does. What does disable them is using cheats."
+          ],
+          [
+            "Is there an option to remove vignetting in GTA 6?",
+            "Not yet. According to dataminers, an update added a hidden \"Reduce Vignetting\" option that isn't in the menu and that Rockstar hasn't announced. Meanwhile there's no way to remove it from the settings."
+          ],
+          [
+            "Can I turn off the yellow weather filter?",
+            "Not for now either. Vice reports a leak pointing to an option to disable it, but it isn't in the menu and Rockstar hasn't said whether it will enable it."
           ]
         ]
       },
@@ -6076,6 +6092,14 @@
         {
           "name": "GAMES.GG",
           "url": "https://games.gg/grand-theft-auto-vi/guides/gta-6-best-controller-settings/"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-updates-reduce-vignette-settings-option"
+        },
+        {
+          "name": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-update-leak-new-graphics-settings/"
         }
       ]
     },
