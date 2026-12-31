@@ -24,7 +24,22 @@
     }
   ],
   "biggest": 0,
-  "more": [],
+  "more": [
+    {
+      "tag": "Secretos",
+      "title": "Un centro de llamadas fraudulento escondido en Ambrosia, según jugadores",
+      "change": "Según Dexerto, jugadores han encontrado en Ambrosia un centro de llamadas que parece abandonado, con filas de cubículos, ordenadores, teléfonos y auriculares, y creen que explicaría las llamadas basura que recibe Lucia. Es un hallazgo de jugadores y Rockstar no lo ha comentado.",
+      "plain": "Un rincón curioso para visitar. Es opcional y, según el medio, no se puede «tomar venganza» allí. Sin spoilers.",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/"
+        }
+      ],
+      "detail": "La relación con las llamadas basura es una teoría de los jugadores. No detallamos nada de la historia. Los pasos pueden variar según tu partida.",
+      "why": "Un secreto nuevo que se puede comprobar sin avanzar en la historia."
+    }
+  ],
   "rumors": [],
   "posts": [
     "Los vídeos virales de una estatua de Bigfoot o del «Skunk Ape» que cobra vida en GTA VI no son del juego: uno es un mod de PC y el otro no se encuentra, según Beebom y GTABoom. 🚫",
@@ -46,7 +61,16 @@
         "why": "It saves time and avoids dubious downloads or tricks that come with fake clips."
       }
     ],
-    "more": [],
+    "more": [
+      {
+        "tag": "Secrets",
+        "title": "A hidden scam call center in Ambrosia, per players",
+        "change": "According to Dexerto, players found an apparently abandoned call center in Ambrosia with rows of cubicles, computers, phones and headsets, and they think it explains the spam calls Lucia receives. It's a player find and Rockstar hasn't commented.",
+        "plain": "A curious spot to visit. It's optional and, per the outlet, you can't \"take revenge\" there. No spoilers.",
+        "detail": "The link to the spam calls is the players' theory. We don't detail anything about the story. Steps may vary with your save.",
+        "why": "A new secret you can check without advancing the story."
+      }
+    ],
     "rumors": [],
     "posts": [
       "The viral videos of a Bigfoot or \"Skunk Ape\" statue coming alive in GTA VI aren't from the game: one is a PC mod and the other can't be found, per Beebom and GTABoom. 🚫",

@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "id": "centro-llamadas-ambrosia",
+      "date": "2026-12-31",
+      "cat": "secret",
+      "title": {
+        "es": "Un centro de llamadas fraudulento en Ambrosia",
+        "en": "A scam call center in Ambrosia"
+      },
+      "text": {
+        "es": "Según Dexerto, en Ambrosia hay un centro de llamadas que parece abandonado, con cubículos, ordenadores y teléfonos, que los jugadores relacionan con las llamadas basura que recibe Lucia. Es un hallazgo de jugadores y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to Dexerto, Ambrosia has an apparently abandoned call center with cubicles, computers and phones, which players link to the spam calls Lucia receives. It's a player find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/"
+        }
+      ]
+    },
     {
       "id": "guino-arthur-morgan-port-gellhorn",
       "date": "2026-12-29",
