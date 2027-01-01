@@ -34,6 +34,20 @@
       ],
       "detail": "Es un hallazgo de un jugador. No sabemos si Rockstar lo corregirá. Sin spoilers.",
       "why": "Una anécdota de desarrollo que puedes comprobar tú mismo."
+    },
+    {
+      "tag": "Negocio",
+      "title": "El consejero delegado de Take-Two dará una charla en el CES el 7 de enero; no hay nada confirmado sobre GTA VI",
+      "change": "Según Game Rant, Strauss Zelnick, consejero delegado de Take-Two, dará una charla en el CES 2027 el 7 de enero junto a Geoff Keighley. El medio apunta que podría haber novedades de GTA VI Online, pero ni Take-Two ni Rockstar han dicho que vayan a hablar del tema.",
+      "plain": "Hay una cita con fecha, pero no un anuncio. No esperes datos de GTA VI Online hasta que alguien los confirme.",
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-online-strauss-zelnick-ces-keynote-january-7-2027/"
+        }
+      ],
+      "detail": "Que un directivo dé una charla no implica noticias del juego: el medio especula con el tema. Rockstar y Take-Two no han anunciado fecha de GTA VI Online. Cuando haya algo oficial, lo contaremos aquí.",
+      "why": "Marca una fecha a vigilar sin presentar una especulación como anuncio."
     }
   ],
   "rumors": [],
@@ -65,6 +79,14 @@
         "plain": "A curiosity from a development oversight. You can't do anything with it and it adds nothing to the game.",
         "detail": "It's a player's find. We don't know if Rockstar will fix it. No spoilers.",
         "why": "A development anecdote you can check yourself."
+      },
+      {
+        "tag": "Business",
+        "title": "Take-Two's CEO will give a CES talk on January 7; nothing confirmed about GTA VI",
+        "change": "According to Game Rant, Strauss Zelnick, Take-Two's CEO, will give a CES 2027 talk on January 7 alongside Geoff Keighley. The outlet says there could be GTA VI Online news, but neither Take-Two nor Rockstar has said they'll discuss it.",
+        "plain": "There's a dated appointment, but not an announcement. Don't expect GTA VI Online details until someone confirms them.",
+        "detail": "An executive giving a talk doesn't imply game news: the outlet is speculating. Rockstar and Take-Two haven't announced a GTA VI Online date. When there's something official, we'll cover it here.",
+        "why": "It flags a date to watch without presenting speculation as an announcement."
       }
     ],
     "rumors": [],
