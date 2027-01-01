@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "id": "rifle-flotante-rockridge",
+      "date": "2027-01-01",
+      "cat": "secret",
+      "title": {
+        "es": "Un rifle flotante y sin texturas en el tejado de una gasolinera de Rockridge",
+        "en": "A floating, untextured rifle on a Rockridge gas station roof"
+      },
+      "text": {
+        "es": "Según Game Rant, en el tejado de una gasolinera de Rockridge hay un rifle flotante y sin texturas que parece un resto del desarrollo. Es un hallazgo de un jugador y Rockstar no lo ha comentado. Sin spoilers.",
+        "en": "According to Game Rant, a gas station roof in Rockridge has a floating, untextured rifle that looks like a development leftover. It's a player's find and Rockstar hasn't commented. No spoilers."
+      },
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-beta-floating-gun"
+        }
+      ]
+    },
     {
       "id": "centro-llamadas-ambrosia",
       "date": "2026-12-31",

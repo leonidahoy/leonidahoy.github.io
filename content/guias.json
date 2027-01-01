@@ -1209,7 +1209,7 @@
     {
       "id": "radio",
       "icon": "radio",
-      "updated": "2026-12-24",
+      "updated": "2027-01-01",
       "slug": {
         "es": "emisoras-radio-gta-6",
         "en": "gta-6-radio-stations"
@@ -1671,6 +1671,14 @@
           [
             "¿Cómo se desbloquea The Vault Radio?",
             "Escanea con WAiNK el cartel de The Vault que hay dentro del club, tras el primer tramo de escaleras."
+          ],
+          [
+            "¿Hay banda sonora oficial de GTA 6?",
+            "Sí: Justice publicó el Original Score de GTA VI el 11 de diciembre de 2026, con unos 51 temas, según la prensa. Lo anunció Rockstar en su Newswire."
+          ],
+          [
+            "¿Va a cambiar la lista de canciones de la radio?",
+            "Rockstar no ha anunciado cambios. Hay teorías de fans sobre más canciones de nu-metal, según Vice, pero no están confirmadas."
           ]
         ],
         "en": [
@@ -1689,6 +1697,14 @@
           [
             "How do you unlock The Vault Radio?",
             "Use WAiNK to scan The Vault poster inside the club, after the first flight of stairs."
+          ],
+          [
+            "Is there an official GTA 6 soundtrack?",
+            "Yes: Justice released the GTA VI Original Score on December 11, 2026, with about 51 tracks, according to the press. Rockstar announced it on its Newswire."
+          ],
+          [
+            "Will the radio's track list change?",
+            "Rockstar hasn't announced changes. There are fan theories about more nu-metal songs, per Vice, but they're unconfirmed."
           ]
         ]
       },
@@ -1728,6 +1744,10 @@
         {
           "name": "GTABase",
           "url": "https://www.gtabase.com/gta-6/articles/how-to-unlock-secret-radio-stations-in-gta-6"
+        },
+        {
+          "name": "Vice (nu-metal)",
+          "url": "https://www.vice.com/en/article/gta-6-fans-may-have-uncovered-evidence-of-more-nu-metal-songs-coming-to-the-game/"
         }
       ],
       "short": {
