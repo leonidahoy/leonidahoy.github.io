@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-02",
+  "title": "Se especula con que el próximo parche llegue el 4 de enero; Rockstar no ha dado fecha",
+  "summary": "Según Vice City Times, el 4 de enero suena como posible fecha del próximo parche, pero es una suposición. Rockstar no ha anunciado parche desde el del 8 de diciembre.",
+  "lead": "Casi un mes sin parche, y una fecha que solo es una suposición.",
+  "stories": [
+    {
+      "tag": "Parches",
+      "title": "Se especula con que el próximo parche llegue el 4 de enero; Rockstar no ha dado fecha",
+      "change": "Según Vice City Times, la fecha que más suena para el próximo parche de GTA VI es el 4 de enero de 2027, pero es una suposición de un medio, no un anuncio. La última actualización, la 1.003.001, es del 8 de diciembre y Rockstar no ha publicado fecha ni notas de la siguiente.",
+      "plain": "No hay parche confirmado. Si te afecta un fallo, guarda a mano y revisa la sección de parches de la web; cuando Rockstar publique notas, lo contaremos.",
+      "sources": [
+        {
+          "name": "Vice City Times",
+          "url": "https://vicecitytimes.com/news/gta-6-next-update-date/"
+        }
+      ],
+      "detail": "Llevamos casi cuatro semanas sin parche, el mayor hueco desde el lanzamiento, según los seguimientos de fans. Las vacaciones pueden influir, pero es una hipótesis. Hay opciones gráficas ocultas en los archivos que Rockstar no ha activado ni anunciado.",
+      "why": "Pone una fecha en contexto sin presentarla como oficial y da una pauta práctica."
+    }
+  ],
+  "biggest": 0,
+  "more": [],
+  "rumors": [],
+  "posts": [
+    "El 4 de enero suena como posible fecha del próximo parche de GTA VI, pero es una suposición, según Vice City Times. Rockstar no ha dado fecha desde el parche del 8 de diciembre. 🛠️",
+    "Rockstar no ha anunciado versión de PC ni fecha para GTA VI Online. Hay una charla de Take-Two en el CES el 7 de enero, sin nada confirmado. ✅",
+    "Si algún fallo te afecta, guarda a mano antes de salir y consulta la sección de parches de la web. 🎮"
+  ],
+  "context": [],
+  "en": {
+    "title": "Speculation says the next patch could land on January 4; Rockstar has given no date",
+    "summary": "According to Vice City Times, January 4 sounds like a possible date for the next patch, but it's a guess. Rockstar hasn't announced a patch since the December 8 one.",
+    "lead": "Almost a month without a patch, and a date that is only a guess.",
+    "stories": [
+      {
+        "tag": "Patches",
+        "title": "Speculation says the next patch could land on January 4; Rockstar has given no date",
+        "change": "According to Vice City Times, the date most talked about for GTA VI's next patch is January 4, 2027, but it's an outlet's guess, not an announcement. The latest update, 1.003.001, is from December 8 and Rockstar hasn't published a date or notes for the next one.",
+        "plain": "There's no confirmed patch. If a bug affects you, save manually and check the patches section of the site; when Rockstar publishes notes, we'll cover them.",
+        "detail": "It's been almost four weeks without a patch, the longest gap since launch according to fan trackers. The holidays may play a part, but that's a hypothesis. There are hidden graphics options in the files that Rockstar hasn't enabled or announced.",
+        "why": "It puts a date in context without presenting it as official and gives a practical tip."
+      }
+    ],
+    "more": [],
+    "rumors": [],
+    "posts": [
+      "January 4 sounds like a possible date for GTA VI's next patch, but it's a guess, per Vice City Times. Rockstar has given no date since the December 8 patch. 🛠️",
+      "Rockstar hasn't announced a PC version or a date for GTA VI Online. Take-Two has a CES talk on January 7, with nothing confirmed. ✅",
+      "If a bug affects you, save manually before quitting and check the patches section of the site. 🎮"
+    ],
+    "context": []
+  }
+}
